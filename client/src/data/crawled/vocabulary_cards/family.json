@@ -1,0 +1,2231 @@
+{
+  "classes": [
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "nuclear family",
+      "gia đình hạt nhân",
+      "danh từ đếm được; a + nuclear family + of + số người",
+      [
+        "The nuclear family was a postwar arrangement, not an ancient one.",
+        "Housing here is built for a nuclear family of four."
+      ],
+      "ˈnjuːkliə ˈfæməli",
+      0
+    ],
+    [
+      "extended family",
+      "đại gia đình, gia đình mở rộng",
+      "danh từ đếm được; live with/an + extended family",
+      [
+        "Three generations of the extended family share the yard.",
+        "An extended family absorbs a crisis better than a couple can."
+      ],
+      "ɪkˈstendɪd ˈfæməli",
+      0
+    ],
+    [
+      "single-parent family",
+      "gia đình đơn thân",
+      "danh từ đếm được; a + single-parent family + raises",
+      [
+        "A quarter of pupils come from single-parent families.",
+        "Single-parent families lost the most in the benefit freeze."
+      ],
+      "ˈsɪŋɡl ˈpeərənt ˈfæməli",
+      0
+    ],
+    [
+      "blended family",
+      "gia đình tái hôn có con riêng",
+      "danh từ đếm được; a + blended family + forms",
+      [
+        "The blended family took three years to settle.",
+        "In a blended family the rules have to be renegotiated."
+      ],
+      "ˈblendɪd ˈfæməli",
+      0
+    ],
+    [
+      "foster family",
+      "gia đình nhận nuôi tạm thời",
+      "danh từ đếm được; place sb with + a foster family",
+      [
+        "He was placed with a foster family at nine.",
+        "Foster families are paid an allowance, not a wage."
+      ],
+      "ˈfɒstə ˈfæməli",
+      0
+    ],
+    [
+      "adoptive parents",
+      "cha mẹ nuôi",
+      "danh từ số nhiều; her/his + adoptive parents",
+      [
+        "Her adoptive parents told her at seven.",
+        "Adoptive parents wait an average of two years."
+      ],
+      "əˈdɒptɪv ˈpeərənts",
+      0
+    ],
+    [
+      "guardian",
+      "người giám hộ",
+      "danh từ đếm được; a legal + guardian",
+      [
+        "His aunt became his legal guardian.",
+        "A guardian must sign every school form."
+      ],
+      "ˈɡɑːdiən",
+      1
+    ],
+    [
+      "sibling",
+      "anh chị em ruột",
+      "danh từ đếm được; an older/a younger + sibling",
+      [
+        "She has four siblings and sees two of them.",
+        "Older siblings do a third of the childcare here."
+      ],
+      "ˈsɪblɪŋ",
+      1
+    ],
+    [
+      "only child",
+      "con một",
+      "danh từ đếm được; be/grow up as + an only child",
+      [
+        "He grew up as an only child in a crowded street.",
+        "Being an only child was unusual in that generation."
+      ],
+      "ˈəʊnli tʃaɪld",
+      0
+    ],
+    [
+      "twin",
+      "anh chị em sinh đôi",
+      "danh từ đếm được; identical/be + twins",
+      [
+        "The twins were separated at school deliberately.",
+        "Identical twins are studied for exactly this reason."
+      ],
+      "twɪn",
+      1
+    ],
+    [
+      "stepmother",
+      "mẹ kế",
+      "danh từ đếm được; his/her + stepmother",
+      [
+        "His stepmother raised him from the age of six.",
+        "The word stepmother carries a thousand bad stories."
+      ],
+      "ˈstepmʌðə",
+      1
+    ],
+    [
+      "stepchild",
+      "con riêng của vợ hoặc chồng",
+      "danh từ đếm được, số nhiều stepchildren; a + stepchild",
+      [
+        "Her stepchild moved in at fourteen.",
+        "Two stepchildren inherited nothing under the old law."
+      ],
+      "ˈsteptʃaɪld",
+      1
+    ],
+    [
+      "in-laws",
+      "họ hàng bên vợ hoặc chồng",
+      "danh từ số nhiều; his/her + in-laws",
+      [
+        "They lived with his in-laws for two years.",
+        "Her in-laws are nine kilometres away and visit daily."
+      ],
+      "ɪn lɔːz",
+      1
+    ],
+    [
+      "mother-in-law",
+      "mẹ vợ hoặc mẹ chồng",
+      "danh từ đếm được; his/her + mother-in-law",
+      [
+        "Her mother-in-law moved in after the stroke.",
+        "His mother-in-law ran the family finances."
+      ],
+      "ˈmʌðə ɪn lɔː",
+      1
+    ],
+    [
+      "grandparent",
+      "ông bà",
+      "danh từ đếm được; a + grandparent + looks after",
+      [
+        "Grandparents provide most of the childcare in this district.",
+        "Both grandparents live in the next street."
+      ],
+      "ˈɡrænpeərənt",
+      1
+    ],
+    [
+      "ancestor",
+      "tổ tiên",
+      "danh từ đếm được; trace/an + ancestor",
+      [
+        "Her ancestors came over as weavers.",
+        "He traced an ancestor to a single farm."
+      ],
+      "ˈænsestə",
+      1
+    ],
+    [
+      "descendant",
+      "con cháu, hậu duệ",
+      "danh từ đếm được; a direct + descendant",
+      [
+        "A direct descendant still farms the land.",
+        "Nine descendants attended the reunion."
+      ],
+      "dɪˈsendənt",
+      1
+    ],
+    [
+      "relative",
+      "người họ hàng",
+      "danh từ đếm được; a distant/a close + relative",
+      [
+        "A distant relative left her the cottage.",
+        "Close relatives were told before anyone else."
+      ],
+      "ˈrelətɪv",
+      1
+    ],
+    [
+      "kinship",
+      "quan hệ họ hàng",
+      "danh từ không đếm được; kinship + ties/networks",
+      [
+        "Kinship networks found the first jobs for every arrival.",
+        "Kinship decided who inherited the boat."
+      ],
+      "ˈkɪnʃɪp",
+      1
+    ],
+    [
+      "family ties",
+      "các mối ràng buộc gia đình",
+      "danh từ số nhiều; strong/loosen + family ties",
+      [
+        "Family ties pulled him back after nine years abroad.",
+        "Distance loosened the family ties slowly."
+      ],
+      "ˈfæməli taɪz",
+      0
+    ],
+    [
+      "upbringing",
+      "sự nuôi dạy",
+      "danh từ đếm được, thường số ít; a strict/a happy + upbringing",
+      [
+        "He had a strict upbringing and a gentle manner.",
+        "Her upbringing explains her carefulness with money."
+      ],
+      "ˈʌpbrɪŋɪŋ",
+      1
+    ],
+    [
+      "parenting",
+      "việc nuôi dạy con cái",
+      "danh từ không đếm được; shared/a + parenting + class",
+      [
+        "Shared parenting was unusual in that street.",
+        "Parenting classes helped more than the leaflets did."
+      ],
+      "ˈpeərəntɪŋ",
+      1
+    ],
+    [
+      "parenting style",
+      "phong cách nuôi dạy con",
+      "danh từ đếm được; an authoritarian + parenting style",
+      [
+        "Their parenting style was firm and predictable.",
+        "Two parenting styles in one house confuse a child."
+      ],
+      "ˈpeərəntɪŋ staɪl",
+      0
+    ],
+    [
+      "firm boundaries",
+      "giới hạn rõ ràng trong nuôi dạy",
+      "danh từ số nhiều; set/keep + firm boundaries",
+      [
+        "Firm boundaries at home were consistent and gently kept.",
+        "Firm boundaries without warmth produce secrecy."
+      ],
+      "fɜːm ˈbaʊndriz",
+      0
+    ],
+    [
+      "childcare",
+      "việc trông trẻ",
+      "danh từ không đếm được; affordable/arrange + childcare",
+      [
+        "Affordable childcare decides whether mothers return to work.",
+        "Childcare costs more than her rent."
+      ],
+      "ˈtʃaɪldkeə",
+      1
+    ],
+    [
+      "childminder",
+      "người nhận giữ trẻ tại nhà mình",
+      "danh từ đếm được; a registered + childminder",
+      [
+        "A registered childminder takes three children a day.",
+        "The childminder lives two doors away."
+      ],
+      "ˈtʃaɪldmaɪndə",
+      1
+    ],
+    [
+      "babysitter",
+      "người trông trẻ theo giờ",
+      "danh từ đếm được; find/pay + a babysitter",
+      [
+        "Finding a babysitter on a Saturday is impossible here.",
+        "The babysitter is their oldest niece."
+      ],
+      "ˈbeɪbisɪtə",
+      1
+    ],
+    [
+      "maternity leave",
+      "nghỉ thai sản",
+      "danh từ không đếm được; take/return from + maternity leave",
+      [
+        "She took nine months of maternity leave.",
+        "Maternity leave is paid at a fraction of the salary."
+      ],
+      "məˈtɜːnəti liːv",
+      0
+    ],
+    [
+      "paternity leave",
+      "nghỉ phép khi vợ sinh con",
+      "danh từ không đếm được; take/two weeks of + paternity leave",
+      [
+        "Paternity leave is two weeks and rarely all taken.",
+        "He took paternity leave and was asked about it for years."
+      ],
+      "pəˈtɜːnəti liːv",
+      0
+    ],
+    [
+      "child benefit",
+      "trợ cấp nuôi con",
+      "danh từ không đếm được; claim/freeze + child benefit",
+      [
+        "Child benefit was frozen for six years.",
+        "She claims child benefit for three children."
+      ],
+      "tʃaɪld ˈbenɪfɪt",
+      0
+    ],
+    [
+      "marriage",
+      "cuộc hôn nhân",
+      "đếm được hoặc không; a long/an arranged + marriage",
+      [
+        "The marriage lasted fifty-one years.",
+        "Marriage rates have fallen in every age group."
+      ],
+      "ˈmærɪdʒ",
+      1
+    ],
+    [
+      "wedding",
+      "lễ cưới",
+      "danh từ đếm được; hold/a small + wedding",
+      [
+        "The wedding was held in the village hall.",
+        "A small wedding suited them both."
+      ],
+      "ˈwedɪŋ",
+      1
+    ],
+    [
+      "engagement",
+      "sự đính hôn, hôn ước",
+      "danh từ đếm được; announce/break off + an engagement",
+      [
+        "The engagement was announced at Christmas.",
+        "They broke off the engagement and stayed friends."
+      ],
+      "ɪnˈɡeɪdʒmənt",
+      1
+    ],
+    [
+      "honeymoon",
+      "tuần trăng mật",
+      "danh từ đếm được; go on + a honeymoon",
+      [
+        "They went on honeymoon to the next county.",
+        "The honeymoon lasted four days and forty years."
+      ],
+      "ˈhʌnimuːn",
+      1
+    ],
+    [
+      "spouse",
+      "vợ hoặc chồng",
+      "danh từ đếm được; a + spouse + inherits",
+      [
+        "A surviving spouse inherits the tenancy.",
+        "Each spouse kept their own name."
+      ],
+      "spaʊs",
+      1
+    ],
+    [
+      "partner",
+      "người bạn đời",
+      "danh từ đếm được; a long-term + partner",
+      [
+        "Her long-term partner has no legal status here.",
+        "They have been partners for nineteen years."
+      ],
+      "ˈpɑːtnə",
+      1
+    ],
+    [
+      "cohabitation",
+      "việc sống chung không kết hôn",
+      "danh từ không đếm được; cohabitation + rates",
+      [
+        "Cohabitation overtook marriage in that age group.",
+        "Cohabitation carries fewer rights than people assume."
+      ],
+      "kəʊˌhæbɪˈteɪʃn",
+      1
+    ],
+    [
+      "civil partnership",
+      "kết hợp dân sự (tương tự hôn nhân)",
+      "danh từ đếm được; enter into + a civil partnership",
+      [
+        "They entered into a civil partnership in 2006.",
+        "A civil partnership was the only option available then."
+      ],
+      "ˈsɪvl ˈpɑːtnəʃɪp",
+      0
+    ],
+    [
+      "divorce",
+      "việc li hôn",
+      "đếm được hoặc không; file for/go through + a divorce",
+      [
+        "The divorce took two years and most of the savings.",
+        "Divorce rates peaked in the 1990s."
+      ],
+      "dɪˈvɔːs",
+      1
+    ],
+    [
+      "separation",
+      "việc sống li thân",
+      "danh từ đếm được; a trial/a legal + separation",
+      [
+        "The separation was amicable for about a month.",
+        "A legal separation precedes most divorces here."
+      ],
+      "ˌsepəˈreɪʃn",
+      1
+    ],
+    [
+      "child custody",
+      "quyền nuôi con",
+      "danh từ không đếm được; be granted/share + child custody",
+      [
+        "Child custody was shared equally.",
+        "The child custody hearing lasted three days."
+      ],
+      "tʃaɪld ˈkʌstədi",
+      0
+    ],
+    [
+      "alimony",
+      "tiền cấp dưỡng sau li hôn",
+      "danh từ không đếm được; pay/receive + alimony",
+      [
+        "He paid alimony for eleven years.",
+        "Alimony was replaced by a single settlement."
+      ],
+      "ˈælɪməni",
+      1
+    ],
+    [
+      "widow",
+      "goá phụ",
+      "danh từ đếm được; a + widow + inherits",
+      [
+        "The widow kept the farm going alone.",
+        "Nine widows live on the same terrace."
+      ],
+      "ˈwɪdəʊ",
+      1
+    ],
+    [
+      "widower",
+      "người goá vợ",
+      "danh từ đếm được; a + widower + lives",
+      [
+        "The widower cooked for himself for the first time at seventy.",
+        "A widower is more isolated than a widow, the study found."
+      ],
+      "ˈwɪdəʊə",
+      1
+    ],
+    [
+      "relationship",
+      "mối quan hệ",
+      "danh từ đếm được; build/end + a relationship",
+      [
+        "The relationship survived two separations.",
+        "They built the relationship on long letters."
+      ],
+      "rɪˈleɪʃnʃɪp",
+      1
+    ],
+    [
+      "courtship",
+      "giai đoạn tìm hiểu nhau",
+      "danh từ đếm được hoặc không; a long + courtship",
+      [
+        "Their courtship lasted seven years.",
+        "Courtship then involved chaperones and letters."
+      ],
+      "ˈkɔːtʃɪp",
+      1
+    ],
+    [
+      "dating",
+      "việc hẹn hò",
+      "danh từ không đếm được; online + dating",
+      [
+        "Online dating is how most couples here now meet.",
+        "Dating at fifty is a different activity entirely."
+      ],
+      "ˈdeɪtɪŋ",
+      1
+    ],
+    [
+      "long-distance relationship",
+      "quan hệ yêu xa",
+      "danh từ đếm được; be in + a long-distance relationship",
+      [
+        "They were in a long-distance relationship for four years.",
+        "A long-distance relationship survives on routine, not romance."
+      ],
+      "lɒŋ ˈdɪstəns rɪˈleɪʃnʃɪp",
+      0
+    ],
+    [
+      "commitment",
+      "sự cam kết, gắn bó",
+      "đếm được hoặc không; make/avoid + a commitment",
+      [
+        "The commitment was never in doubt.",
+        "He avoided commitment until he was forty."
+      ],
+      "kəˈmɪtmənt",
+      1
+    ],
+    [
+      "loyalty",
+      "lòng trung thành",
+      "danh từ không đếm được; show/repay + loyalty",
+      [
+        "Her loyalty to her brother cost her a job.",
+        "Loyalty in that family was never discussed and never broken."
+      ],
+      "ˈlɔɪəlti",
+      1
+    ],
+    [
+      "affection",
+      "tình cảm yêu thương",
+      "danh từ không đếm được; show/withhold + affection",
+      [
+        "Affection in that house was shown in food, not words.",
+        "He showed affection awkwardly and constantly."
+      ],
+      "əˈfekʃn",
+      1
+    ],
+    [
+      "intimacy",
+      "sự gần gũi thân mật",
+      "danh từ không đếm được; emotional + intimacy",
+      [
+        "Emotional intimacy took them a decade.",
+        "Intimacy is easier to lose than to explain."
+      ],
+      "ˈɪntɪməsi",
+      1
+    ],
+    [
+      "companionship",
+      "sự bầu bạn",
+      "danh từ không đếm được; seek/offer + companionship",
+      [
+        "She married again for companionship and said so.",
+        "The dog provides companionship nobody else can."
+      ],
+      "kəmˈpæniənʃɪp",
+      1
+    ],
+    [
+      "argument",
+      "cuộc tranh cãi",
+      "danh từ đếm được; have/settle + an argument",
+      [
+        "The argument was about money and not about money.",
+        "They had the same argument for thirty years."
+      ],
+      "ˈɑːɡjumənt",
+      1
+    ],
+    [
+      "reconciliation",
+      "sự hoà giải",
+      "danh từ đếm được hoặc không; a + reconciliation + follows",
+      [
+        "The reconciliation came at a funeral.",
+        "Reconciliation took nine years and one letter."
+      ],
+      "ˌrekənsɪliˈeɪʃn",
+      1
+    ],
+    [
+      "estrangement",
+      "sự xa cách, đoạn tuyệt",
+      "danh từ đếm được hoặc không; a long + estrangement",
+      [
+        "The estrangement lasted until his illness.",
+        "Estrangement between siblings is commoner than anyone admits."
+      ],
+      "ɪˈstreɪndʒmənt",
+      1
+    ],
+    [
+      "family feud",
+      "mối hiềm khích trong họ hàng",
+      "danh từ đếm được; a + family feud + splits",
+      [
+        "The family feud began over a field.",
+        "A family feud emptied two pews in the chapel."
+      ],
+      "ˈfæməli fjuːd",
+      0
+    ],
+    [
+      "sibling rivalry",
+      "sự ganh đua giữa anh chị em",
+      "danh từ không đếm được; sibling rivalry + persists",
+      [
+        "Sibling rivalry outlasted both parents.",
+        "Sibling rivalry over the farm ended in court."
+      ],
+      "ˈsɪblɪŋ ˈraɪvlri",
+      0
+    ],
+    [
+      "parental expectation",
+      "kì vọng của cha mẹ",
+      "danh từ đếm được hoặc không; meet/resist + parental expectation",
+      [
+        "She resisted parental expectation and left the business.",
+        "Parental expectation decided which subject he studied."
+      ],
+      "pəˈrentl ˌekspekˈteɪʃn",
+      0
+    ],
+    [
+      "adolescence",
+      "tuổi vị thành niên, tuổi mới lớn",
+      "danh từ không đếm được; during/throughout + adolescence",
+      [
+        "Adolescence lasted longer than either parent expected.",
+        "During adolescence the arguments were nightly."
+      ],
+      "ˌædəˈlesns",
+      1
+    ],
+    [
+      "teenager",
+      "thanh thiếu niên",
+      "danh từ đếm được; a + teenager + rebels/studies",
+      [
+        "Two teenagers share the back bedroom.",
+        "Teenagers here leave for the city at eighteen."
+      ],
+      "ˈtiːneɪdʒə",
+      1
+    ],
+    [
+      "adulthood",
+      "tuổi trưởng thành",
+      "danh từ không đếm được; reach/enter + adulthood",
+      [
+        "They reached adulthood in a recession.",
+        "Adulthood arrives later than it did in 1970."
+      ],
+      "ˈædʌlthʊd",
+      1
+    ],
+    [
+      "middle age",
+      "tuổi trung niên",
+      "danh từ không đếm được; in/reach + middle age",
+      [
+        "In middle age he went back to study.",
+        "Middle age brought the first real free time."
+      ],
+      "ˈmɪdl eɪdʒ",
+      0
+    ],
+    [
+      "old age",
+      "tuổi già",
+      "danh từ không đếm được; in/provide for + old age",
+      [
+        "Old age in that village means neighbours, not nurses.",
+        "Nobody had provided for old age."
+      ],
+      "əʊld eɪdʒ",
+      0
+    ],
+    [
+      "empty nest",
+      "cảnh nhà vắng con",
+      "danh từ đếm được, thường số ít; the + empty nest",
+      [
+        "The empty nest was harder on him than on her.",
+        "They filled the empty nest with lodgers."
+      ],
+      "ˈempti nest",
+      0
+    ],
+    [
+      "family carer",
+      "người chăm sóc trong gia đình",
+      "danh từ đếm được; an unpaid + family carer",
+      [
+        "Unpaid family carers do more than the whole service.",
+        "She has been a family carer since she was nineteen."
+      ],
+      "ˈfæməli ˈkeərə",
+      0
+    ],
+    [
+      "mealtime",
+      "bữa cơm, giờ ăn",
+      "danh từ đếm được; at/a shared + mealtime",
+      [
+        "Mealtimes are the only time all five sit down.",
+        "Shared mealtimes survived the shift work, just."
+      ],
+      "ˈmiːltaɪm",
+      1
+    ],
+    [
+      "get-together",
+      "buổi tụ họp thân mật",
+      "danh từ đếm được; hold/a small + get-together",
+      [
+        "The get-together filled two rooms.",
+        "Every get-together ends with the same stories."
+      ],
+      "ɡet təˈɡeðə",
+      1
+    ],
+    [
+      "family reunion",
+      "buổi họp mặt gia đình",
+      "danh từ đếm được; hold/a + family reunion",
+      [
+        "The family reunion brought nine relatives from abroad.",
+        "A family reunion every five years keeps the cousins in touch."
+      ],
+      "ˈfæməli ˌriːˈjuːniən",
+      0
+    ],
+    [
+      "heirloom",
+      "vật gia truyền",
+      "danh từ đếm được; a family + heirloom",
+      [
+        "The clock is the only heirloom left.",
+        "A family heirloom is worth nothing and everything."
+      ],
+      "ˈeəluːm",
+      1
+    ],
+    [
+      "family name",
+      "họ, tên họ",
+      "danh từ đếm được; keep/take + a family name",
+      [
+        "She kept her family name after marrying.",
+        "The family name died out in the male line."
+      ],
+      "ˈfæməli neɪm",
+      0
+    ],
+    [
+      "family tree",
+      "cây phả hệ",
+      "danh từ đếm được; trace/draw up + a family tree",
+      [
+        "The family tree goes back to 1780.",
+        "Drawing up the family tree revealed two secrets."
+      ],
+      "ˈfæməli triː",
+      0
+    ],
+    [
+      "godparent",
+      "cha mẹ đỡ đầu",
+      "danh từ đếm được; a + godparent + promises",
+      [
+        "Her godparent paid for the piano lessons.",
+        "Godparents were chosen for practical reasons."
+      ],
+      "ˈɡɒdpeərənt",
+      1
+    ],
+    [
+      "raise",
+      "nuôi dạy",
+      "raise + N (a child, a family)",
+      [
+        "She raised four children on one wage.",
+        "They were raised by their grandmother."
+      ],
+      "reɪz",
+      2
+    ],
+    [
+      "nurture",
+      "nuôi dưỡng, bồi đắp",
+      "nurture + N; thường bị động",
+      [
+        "The talent was nurtured by one teacher and one uncle.",
+        "They nurtured the habit of reading at the kitchen table."
+      ],
+      "ˈnɜːtʃə",
+      2
+    ],
+    [
+      "spoil",
+      "chiều hư",
+      "spoil + sb; thường bị động",
+      [
+        "The youngest was spoiled and knows it.",
+        "Grandparents spoil children; that is the arrangement."
+      ],
+      "spɔɪl",
+      2
+    ],
+    [
+      "scold",
+      "mắng",
+      "scold + sb + for + N",
+      [
+        "She scolded them for the mud and fed them anyway.",
+        "He was scolded in two languages."
+      ],
+      "skəʊld",
+      2
+    ],
+    [
+      "praise",
+      "khen ngợi",
+      "praise + sb + for + N; thường bị động",
+      [
+        "He was praised for the effort rather than the mark.",
+        "They praised her in public and corrected her at home."
+      ],
+      "preɪz",
+      2
+    ],
+    [
+      "obey",
+      "vâng lời",
+      "obey + sb; obey + N (a rule)",
+      [
+        "Children obeyed without discussion in that house.",
+        "He obeyed the rule and resented it for years."
+      ],
+      "əˈbeɪ",
+      2
+    ],
+    [
+      "rebel",
+      "chống lại, phản kháng",
+      "rebel against + N",
+      [
+        "She rebelled against the whole arrangement at seventeen.",
+        "He rebelled quietly by reading what he liked."
+      ],
+      "ˈrebl",
+      2
+    ],
+    [
+      "confide",
+      "tâm sự, giãi bày",
+      "confide in + sb",
+      [
+        "She confided in her aunt rather than her mother.",
+        "He confided in nobody for thirty years."
+      ],
+      "kənˈfaɪd",
+      2
+    ],
+    [
+      "bond",
+      "gắn kết tình cảm",
+      "bond with + sb; danh từ a bond",
+      [
+        "They bonded over the garden.",
+        "He bonded with the baby late and completely."
+      ],
+      "bɒnd",
+      2
+    ],
+    [
+      "propose",
+      "cầu hôn",
+      "propose to + sb",
+      [
+        "He proposed on the harbour wall.",
+        "She proposed first and he said yes twice."
+      ],
+      "prəˈpəʊz",
+      2
+    ],
+    [
+      "marry",
+      "cưới, kết hôn",
+      "marry + sb; get married to + sb",
+      [
+        "They married in the same chapel as her parents.",
+        "She married at nineteen and studied at forty."
+      ],
+      "ˈmæri",
+      2
+    ],
+    [
+      "separate",
+      "li thân",
+      "separate; separate from + sb",
+      [
+        "They separated for a year and came back together.",
+        "He separated from his wife in 2014."
+      ],
+      "ˈsepəreɪt",
+      2
+    ],
+    [
+      "adoption process",
+      "quy trình nhận con nuôi",
+      "danh từ đếm được; go through + the adoption process",
+      [
+        "The adoption process took two years.",
+        "They went through the adoption process twice."
+      ],
+      "əˈdɒpʃn ˈprəʊses",
+      0
+    ],
+    [
+      "foster",
+      "nhận nuôi tạm thời",
+      "foster + sb; danh từ fostering",
+      [
+        "They fostered nine children over twenty years.",
+        "He was fostered by a neighbour."
+      ],
+      "ˈfɒstə",
+      2
+    ],
+    [
+      "bring up",
+      "nuôi dạy (con cái)",
+      "bring up + sb hoặc bring + sb + up; tách được",
+      [
+        "She was brought up by her grandmother.",
+        "They brought four children up in two rooms."
+      ],
+      "brɪŋ ʌp",
+      3
+    ],
+    [
+      "get on with",
+      "hợp tính, hoà thuận",
+      "get on with + sb; không tách được",
+      [
+        "He gets on with his stepfather better than with his father.",
+        "The sisters have never got on with each other."
+      ],
+      "ɡet ɒn wɪð",
+      3
+    ],
+    [
+      "fall out with",
+      "bất hoà, cạch mặt",
+      "fall out with + sb; không tách được",
+      [
+        "She fell out with her brother over the will.",
+        "They fell out with the whole family in one evening."
+      ],
+      "fɔːl aʊt wɪð",
+      3
+    ],
+    [
+      "take after",
+      "giống (cha mẹ, người thân)",
+      "take after + sb; không tách được",
+      [
+        "She takes after her mother in everything but temper.",
+        "He takes after an uncle he never met."
+      ],
+      "teɪk ˈɑːftə",
+      3
+    ],
+    [
+      "look up to",
+      "kính trọng, ngưỡng mộ",
+      "look up to + sb; không tách được",
+      [
+        "He looked up to his oldest sister all his life.",
+        "They looked up to a grandfather who said very little."
+      ],
+      "lʊk ʌp tuː",
+      3
+    ],
+    [
+      "settle down",
+      "ổn định, yên bề gia thất",
+      "settle down; settle down with + sb",
+      [
+        "They settled down two streets from her parents.",
+        "He settled down later than his friends."
+      ],
+      "ˈsetl daʊn",
+      3
+    ],
+    [
+      "grow apart",
+      "xa nhau dần",
+      "grow apart; không có tân ngữ",
+      [
+        "The cousins grew apart after the move.",
+        "They grew apart without a single argument."
+      ],
+      "ɡrəʊ əˈpɑːt",
+      3
+    ],
+    [
+      "stick by",
+      "sát cánh, không bỏ rơi",
+      "stick by + sb; không tách được",
+      [
+        "Her family stuck by her through the trial.",
+        "He stuck by his brother and lost most of his friends."
+      ],
+      "stɪk baɪ",
+      3
+    ],
+    [
+      "close-knit",
+      "gắn bó khăng khít",
+      "a close-knit + N (family, community)",
+      [
+        "A close-knit family hides its problems well.",
+        "The street was close-knit and unforgiving."
+      ],
+      "kləʊz nɪt",
+      4
+    ],
+    [
+      "supportive",
+      "luôn ủng hộ, động viên",
+      "a supportive + N (family, partner)",
+      [
+        "A supportive partner made the retraining possible.",
+        "Her family was supportive and completely bewildered."
+      ],
+      "səˈpɔːtɪv",
+      4
+    ],
+    [
+      "strict",
+      "nghiêm khắc",
+      "a strict + N (upbringing, parent)",
+      [
+        "A strict father and a soft mother is the usual story.",
+        "The house was strict about homework and nothing else."
+      ],
+      "strɪkt",
+      4
+    ],
+    [
+      "overprotective",
+      "bảo bọc quá mức",
+      "be overprotective + of + sb",
+      [
+        "They were overprotective of the youngest.",
+        "An overprotective parent produces a cautious adult."
+      ],
+      "ˌəʊvəprəˈtektɪv",
+      4
+    ],
+    [
+      "nurturing",
+      "biết chăm lo, nâng đỡ",
+      "a nurturing + N (environment, home)",
+      [
+        "A nurturing home can outweigh a poor school.",
+        "The ward was a nurturing place for new staff."
+      ],
+      "ˈnɜːtʃərɪŋ",
+      4
+    ],
+    [
+      "estranged",
+      "đã xa cách",
+      "be estranged + from + sb",
+      [
+        "He was estranged from his daughter for nine years.",
+        "Two estranged brothers met at the hospital."
+      ],
+      "ɪˈstreɪndʒd",
+      4
+    ],
+    [
+      "dysfunctional",
+      "bất ổn, không lành mạnh",
+      "a dysfunctional + N (family, household)",
+      [
+        "The word dysfunctional explains nothing on its own.",
+        "A dysfunctional household can still raise careful children."
+      ],
+      "dɪsˈfʌŋkʃənl",
+      4
+    ],
+    [
+      "married",
+      "đã kết hôn",
+      "be married + to + sb",
+      [
+        "They have been married for forty-one years.",
+        "She was married at nineteen and widowed at thirty."
+      ],
+      "ˈmærid",
+      4
+    ],
+    [
+      "divorced",
+      "đã li hôn",
+      "be/get + divorced",
+      [
+        "Both parents are divorced and friendly.",
+        "He got divorced and moved two streets away."
+      ],
+      "dɪˈvɔːst",
+      4
+    ],
+    [
+      "widowed",
+      "goá (vợ hoặc chồng)",
+      "be/be left + widowed",
+      [
+        "She was widowed at forty-three.",
+        "Widowed neighbours eat together on Sundays."
+      ],
+      "ˈwɪdəʊd",
+      4
+    ],
+    [
+      "maternal",
+      "thuộc bên mẹ",
+      "maternal + N (grandmother, line)",
+      [
+        "Her maternal grandmother spoke only the dialect.",
+        "The illness runs in the maternal line."
+      ],
+      "məˈtɜːnl",
+      4
+    ],
+    [
+      "paternal",
+      "thuộc bên cha",
+      "paternal + N (grandfather, side)",
+      [
+        "His paternal side came from the coast.",
+        "The paternal grandfather built the house."
+      ],
+      "pəˈtɜːnl",
+      4
+    ],
+    [
+      "elderly",
+      "cao tuổi",
+      "an elderly + N (relative, parent)",
+      [
+        "Two elderly relatives live in the same street.",
+        "Elderly parents are cared for at home here."
+      ],
+      "ˈeldəli",
+      4
+    ],
+    [
+      "christening",
+      "lễ rửa tội (cho trẻ)",
+      "danh từ đếm được; hold/attend + a christening",
+      [
+        "The christening brought the two sides together.",
+        "They held the christening in the village church."
+      ],
+      "ˈkrɪsnɪŋ",
+      1
+    ],
+    [
+      "family album",
+      "quyển ảnh gia đình",
+      "danh từ đếm được; keep/look through + a family album",
+      [
+        "The family album is the only record of that house.",
+        "They looked through the family album every Christmas."
+      ],
+      "ˈfæməli ˈælbəm",
+      0
+    ],
+    [
+      "blood is thicker than water",
+      "một giọt máu đào hơn ao nước lã",
+      "blood is thicker than water",
+      [
+        "They quarrel constantly, but blood is thicker than water.",
+        "When the business failed, blood proved thicker than water."
+      ],
+      "blʌd ɪz ˈθɪkə ðæn ˈwɔːtə",
+      5
+    ],
+    [
+      "the apple of one's eye",
+      "người được thương nhất",
+      "be + the apple of one's eye",
+      [
+        "The youngest was always the apple of his eye.",
+        "She was the apple of her grandfather's eye."
+      ],
+      "ðə ˈæpl ɒv wʌnz aɪ",
+      5
+    ],
+    [
+      "a chip off the old block",
+      "giống cha mẹ như đúc",
+      "be + a chip off the old block",
+      [
+        "He is a chip off the old block in every argument.",
+        "Everyone says she is a chip off the old block."
+      ],
+      "ə tʃɪp ɒf ðə əʊld blɒk",
+      5
+    ],
+    [
+      "the black sheep of the family",
+      "người lạc loài trong gia đình",
+      "be + the black sheep of the family",
+      [
+        "He was the black sheep of the family for marrying out.",
+        "Every family has a black sheep and usually needs one."
+      ],
+      "ðə blæk ʃiːp ɒv ðə ˈfæməli",
+      5
+    ],
+    [
+      "run in the family",
+      "có tính di truyền trong nhà",
+      "run in the family",
+      [
+        "Stubbornness runs in the family.",
+        "The condition runs in the family on the maternal side."
+      ],
+      "rʌn ɪn ðə ˈfæməli",
+      5
+    ],
+    [
+      "tie the knot",
+      "kết hôn",
+      "tie the knot",
+      [
+        "They tied the knot after nineteen years together.",
+        "She tied the knot in a registry office on a Tuesday."
+      ],
+      "taɪ ðə nɒt",
+      5
+    ],
+    [
+      "see eye to eye",
+      "cùng quan điểm",
+      "see eye to eye + with + sb + on + N",
+      [
+        "Father and son never saw eye to eye about the farm.",
+        "They see eye to eye on everything except money."
+      ],
+      "siː aɪ tuː aɪ",
+      5
+    ],
+    [
+      "under the same roof",
+      "sống cùng một nhà",
+      "live + under the same roof",
+      [
+        "Three generations live under the same roof.",
+        "They stayed under the same roof for the children."
+      ],
+      "ˈʌndə ðə seɪm ruːf",
+      5
+    ],
+    [
+      "household chores",
+      "việc nhà",
+      "danh từ số nhiều; do/share + household chores",
+      [
+        "Household chores were divided by a rota on the fridge.",
+        "She does most of the household chores and all of the planning."
+      ],
+      "ˈhaʊshəʊld tʃɔːz",
+      0
+    ],
+    [
+      "pocket money",
+      "tiền tiêu vặt",
+      "danh từ không đếm được; give/earn + pocket money",
+      [
+        "Pocket money was earned, not given, in that house.",
+        "He saved his pocket money for nine months."
+      ],
+      "ˈpɒkɪt ˈmʌni",
+      0
+    ],
+    [
+      "bedtime routine",
+      "thói quen trước giờ đi ngủ",
+      "danh từ đếm được; a + bedtime routine + helps",
+      [
+        "The bedtime routine has not changed since she was two.",
+        "A predictable bedtime routine settles the whole evening."
+      ],
+      "ˈbedtaɪm ruːˈtiːn",
+      0
+    ],
+    [
+      "family rules",
+      "các quy ước trong nhà",
+      "danh từ số nhiều; set/break + family rules",
+      [
+        "The family rules were short and absolutely enforced.",
+        "Family rules about meals outlasted every other one."
+      ],
+      "ˈfæməli ruːlz",
+      0
+    ],
+    [
+      "role model",
+      "hình mẫu để noi theo",
+      "danh từ đếm được; be/look for + a role model",
+      [
+        "His uncle was the only role model he had.",
+        "Teachers become role models whether they intend to or not."
+      ],
+      "rəʊl ˈmɒdl",
+      0
+    ],
+    [
+      "breadwinner",
+      "người kiếm tiền chính",
+      "danh từ đếm được; the main + breadwinner",
+      [
+        "She became the main breadwinner at thirty-one.",
+        "The breadwinner model assumed one wage per household."
+      ],
+      "ˈbredwɪnə",
+      1
+    ],
+    [
+      "homemaker",
+      "người nội trợ",
+      "danh từ đếm được; a full-time + homemaker",
+      [
+        "She was a full-time homemaker for eighteen years.",
+        "Being a homemaker earned no pension at all."
+      ],
+      "ˈhəʊmmeɪkə",
+      1
+    ],
+    [
+      "dual-income household",
+      "gia đình có hai nguồn thu nhập",
+      "danh từ đếm được; a + dual-income household",
+      [
+        "A dual-income household became the norm after 1980.",
+        "Rents here assume a dual-income household."
+      ],
+      "ˈdjuːəl ˈɪnkʌm ˈhaʊshəʊld",
+      0
+    ],
+    [
+      "domestic life",
+      "sinh hoạt gia đình",
+      "danh từ không đếm được; domestic life + revolves around + N",
+      [
+        "Domestic life revolved around the kitchen table.",
+        "Shift work made domestic life a matter of notes on the door."
+      ],
+      "dəˈmestɪk laɪf",
+      0
+    ],
+    [
+      "division of labour",
+      "sự phân công lao động",
+      "danh từ đếm được, thường số ít; an unequal + division of labour",
+      [
+        "The division of labour at home has barely shifted.",
+        "They negotiated a division of labour that lasted a week."
+      ],
+      "dɪˈvɪʒn ɒv ˈleɪbə",
+      0
+    ],
+    [
+      "family role",
+      "vai trò trong gia đình",
+      "danh từ đếm được; take on/a + family role",
+      [
+        "She took on the family role of peacemaker at nine.",
+        "Family roles harden once everyone accepts them."
+      ],
+      "ˈfæməli rəʊl",
+      0
+    ],
+    [
+      "caregiving",
+      "việc chăm sóc người thân",
+      "danh từ không đếm được; unpaid + caregiving",
+      [
+        "Unpaid caregiving falls mostly on daughters.",
+        "Caregiving for two parents ended her career."
+      ],
+      "ˈkeəɡɪvɪŋ",
+      1
+    ],
+    [
+      "respite break",
+      "kì nghỉ ngắn cho người chăm sóc",
+      "danh từ đếm được; arrange/a + respite break",
+      [
+        "One respite break a year is all she is offered.",
+        "A respite break of two days changes the whole month."
+      ],
+      "ˈrespaɪt breɪk",
+      0
+    ],
+    [
+      "intergenerational support",
+      "sự hỗ trợ giữa các thế hệ",
+      "danh từ không đếm được; rely on + intergenerational support",
+      [
+        "Intergenerational support holds this street together.",
+        "Intergenerational support runs in both directions here."
+      ],
+      "ˌɪntədʒenəˈreɪʃənl səˈpɔːt",
+      0
+    ],
+    [
+      "parental consent",
+      "sự đồng ý của cha mẹ",
+      "danh từ không đếm được; require/give + parental consent",
+      [
+        "The trip requires parental consent in writing.",
+        "He married at seventeen with parental consent."
+      ],
+      "pəˈrentl kənˈsent",
+      0
+    ],
+    [
+      "birth order",
+      "thứ tự sinh",
+      "danh từ đếm được hoặc không; birth order + effects",
+      [
+        "Birth order explains less than people think.",
+        "Birth order decided who left school first."
+      ],
+      "bɜːθ ˈɔːdə",
+      0
+    ],
+    [
+      "firstborn",
+      "con đầu lòng",
+      "danh từ đếm được; the + firstborn + inherits",
+      [
+        "The firstborn inherited the land and the debts.",
+        "Their firstborn was named after both grandfathers."
+      ],
+      "ˈfɜːstbɔːn",
+      1
+    ],
+    [
+      "nephew",
+      "cháu trai",
+      "danh từ đếm được; a + nephew + visits",
+      [
+        "Her nephew drives her to the clinic.",
+        "Two nephews took over the workshop."
+      ],
+      "ˈnefjuː",
+      1
+    ],
+    [
+      "niece",
+      "cháu gái",
+      "danh từ đếm được; a + niece + inherits",
+      [
+        "His niece inherited the whole collection.",
+        "Her niece lives in the next valley."
+      ],
+      "niːs",
+      1
+    ],
+    [
+      "cousin",
+      "anh chị em họ",
+      "danh từ đếm được; a first/a distant + cousin",
+      [
+        "Nine cousins grew up in the same street.",
+        "A distant cousin wrote from abroad."
+      ],
+      "ˈkʌzn",
+      1
+    ],
+    [
+      "next of kin",
+      "người thân gần nhất",
+      "danh từ đếm được; inform/name + a next of kin",
+      [
+        "The hospital could not trace his next of kin.",
+        "She named her sister as next of kin."
+      ],
+      "nekst ɒv kɪn",
+      0
+    ],
+    [
+      "family friend",
+      "bạn của cả gia đình",
+      "danh từ đếm được; a long-standing + family friend",
+      [
+        "A family friend paid the fees quietly.",
+        "He was a family friend for forty years."
+      ],
+      "ˈfæməli frend",
+      0
+    ],
+    [
+      "neighbour",
+      "người láng giềng",
+      "danh từ đếm được; a good/an elderly + neighbour",
+      [
+        "A neighbour kept the spare key for twenty years.",
+        "Neighbours noticed before the family did."
+      ],
+      "ˈneɪbə",
+      1
+    ],
+    [
+      "acquaintance",
+      "người quen sơ",
+      "danh từ đếm được; a mutual/a passing + acquaintance",
+      [
+        "He was an acquaintance rather than a friend.",
+        "A mutual acquaintance introduced them in 1974."
+      ],
+      "əˈkweɪntəns",
+      1
+    ],
+    [
+      "best friend",
+      "bạn thân nhất",
+      "danh từ đếm được; her/his + best friend",
+      [
+        "Her best friend since school lives abroad.",
+        "They were best friends for sixty years."
+      ],
+      "best frend",
+      0
+    ],
+    [
+      "friendship",
+      "tình bạn",
+      "đếm được hoặc không; a lifelong/form + a friendship",
+      [
+        "The friendship survived two emigrations.",
+        "They formed a friendship over a shared allotment."
+      ],
+      "ˈfrendʃɪp",
+      1
+    ],
+    [
+      "confidant",
+      "người tâm giao",
+      "danh từ đếm được; a trusted + confidant",
+      [
+        "Her sister was her only confidant.",
+        "He had no confidant at all after the move."
+      ],
+      "ˈkɒnfɪdænt",
+      1
+    ],
+    [
+      "mutual trust",
+      "sự tin cậy lẫn nhau",
+      "danh từ không đếm được; build/lose + mutual trust",
+      [
+        "Mutual trust took nine years and one crisis.",
+        "Without mutual trust the arrangement collapsed."
+      ],
+      "ˈmjuːtʃuəl trʌst",
+      0
+    ],
+    [
+      "misunderstanding",
+      "sự hiểu lầm",
+      "danh từ đếm được; clear up/a + misunderstanding",
+      [
+        "The misunderstanding lasted a decade.",
+        "A single letter cleared up the misunderstanding."
+      ],
+      "ˌmɪsʌndəˈstændɪŋ",
+      1
+    ],
+    [
+      "compromise",
+      "sự thoả hiệp",
+      "danh từ đếm được; reach/an uneasy + compromise",
+      [
+        "They reached a compromise over the house.",
+        "The compromise suited neither and held for years."
+      ],
+      "ˈkɒmprəmaɪz",
+      1
+    ],
+    [
+      "apology",
+      "lời xin lỗi",
+      "danh từ đếm được; offer/accept + an apology",
+      [
+        "The apology came twenty years late and was accepted.",
+        "He offered an apology nobody had asked for."
+      ],
+      "əˈpɒlədʒi",
+      1
+    ],
+    [
+      "forgiveness",
+      "sự tha thứ",
+      "danh từ không đếm được; ask for/grant + forgiveness",
+      [
+        "Forgiveness arrived slowly and completely.",
+        "She asked for forgiveness in a letter she never sent."
+      ],
+      "fəˈɡɪvnəs",
+      1
+    ],
+    [
+      "jealousy",
+      "sự ghen tị",
+      "danh từ không đếm được; provoke/sibling + jealousy",
+      [
+        "Jealousy over the inheritance split the family.",
+        "Sibling jealousy faded in their forties."
+      ],
+      "ˈdʒeləsi",
+      1
+    ],
+    [
+      "resentment",
+      "sự oán giận âm ỉ",
+      "danh từ không đếm được; harbour/build up + resentment",
+      [
+        "Resentment built up over nine years of unpaid care.",
+        "He harboured resentment and mentioned it once."
+      ],
+      "rɪˈzentmənt",
+      1
+    ],
+    [
+      "nostalgia",
+      "nỗi hoài niệm",
+      "danh từ không đếm được; feel/a wave of + nostalgia",
+      [
+        "Nostalgia for that kitchen outlasted the house itself.",
+        "Nostalgia edits out the cold and the arguments."
+      ],
+      "nɒˈstældʒə",
+      1
+    ],
+    [
+      "childhood memory",
+      "kí ức tuổi thơ",
+      "danh từ đếm được; a vivid + childhood memory",
+      [
+        "Her clearest childhood memory is of a flooded lane.",
+        "Childhood memories of that summer differ between the brothers."
+      ],
+      "ˈtʃaɪldhʊd ˈmeməri",
+      0
+    ],
+    [
+      "childhood sweetheart",
+      "người thương thuở nhỏ",
+      "danh từ đếm được; marry + a childhood sweetheart",
+      [
+        "He married his childhood sweetheart at twenty-two.",
+        "They were childhood sweethearts and met again at sixty."
+      ],
+      "ˈtʃaɪldhʊd ˈswiːthɑːt",
+      0
+    ],
+    [
+      "wedding anniversary",
+      "kỉ niệm ngày cưới",
+      "danh từ đếm được; celebrate/a golden + wedding anniversary",
+      [
+        "They celebrated their golden wedding anniversary in the same hall.",
+        "The wedding anniversary was marked with one bottle and nine photographs."
+      ],
+      "ˈwedɪŋ ˌænɪˈvɜːsəri",
+      0
+    ],
+    [
+      "inheritance",
+      "tài sản thừa kế",
+      "đếm được hoặc không; receive/dispute + an inheritance",
+      [
+        "The inheritance was disputed for four years.",
+        "She spent her inheritance on the workshop."
+      ],
+      "ɪnˈherɪtəns",
+      1
+    ],
+    [
+      "family business",
+      "doanh nghiệp gia đình",
+      "danh từ đếm được; run/take over + a family business",
+      [
+        "The family business is in its fourth generation.",
+        "Taking over the family business was never discussed, only assumed."
+      ],
+      "ˈfæməli ˈbɪznəs",
+      0
+    ],
+    [
+      "nag",
+      "cằn nhằn, nhắc đi nhắc lại",
+      "nag + sb + about + N",
+      [
+        "She nagged him about the gutter for three years.",
+        "He was nagged into going to the doctor and it saved him."
+      ],
+      "næɡ",
+      2
+    ],
+    [
+      "comfort",
+      "an ủi",
+      "comfort + sb; thường bị động",
+      [
+        "He comforted the children and cried later.",
+        "She was comforted by the ordinary routine."
+      ],
+      "ˈkʌmfət",
+      2
+    ],
+    [
+      "reassure",
+      "trấn an",
+      "reassure + sb + that + clause",
+      [
+        "They reassured her that the house was safe.",
+        "He reassured his mother every evening by telephone."
+      ],
+      "ˌriːəˈʃʊə",
+      2
+    ],
+    [
+      "console",
+      "an ủi, vỗ về",
+      "console + sb; thường bị động",
+      [
+        "Neighbours consoled the family for a fortnight.",
+        "Nothing consoled him except work."
+      ],
+      "kənˈsəʊl",
+      2
+    ],
+    [
+      "apologise",
+      "xin lỗi",
+      "apologise to + sb + for + N",
+      [
+        "He apologised to his daughter in writing.",
+        "She apologised for the row and not for the reason."
+      ],
+      "əˈpɒlədʒaɪz",
+      2
+    ],
+    [
+      "forgive",
+      "tha thứ",
+      "forgive + sb + for + N; quá khứ forgave, forgiven",
+      [
+        "She forgave him for the debt and not for the silence.",
+        "They were forgiven long before anyone said so."
+      ],
+      "fəˈɡɪv",
+      2
+    ],
+    [
+      "resent",
+      "oán giận",
+      "resent + N; resent + V-ing",
+      [
+        "He resented being the one who stayed.",
+        "She resented the assumption more than the work."
+      ],
+      "rɪˈzent",
+      2
+    ],
+    [
+      "cherish",
+      "trân trọng",
+      "cherish + N; thường bị động",
+      [
+        "The photographs are cherished more than the furniture.",
+        "They cherished a routine other people found dull."
+      ],
+      "ˈtʃerɪʃ",
+      2
+    ],
+    [
+      "neglect",
+      "bỏ bê",
+      "neglect + N; thường bị động",
+      [
+        "The garden was neglected and the children were not.",
+        "He neglected his own health while caring for hers."
+      ],
+      "nɪˈɡlekt",
+      2
+    ],
+    [
+      "babysit",
+      "trông trẻ hộ",
+      "babysit; babysit + sb",
+      [
+        "Her father babysits every Thursday.",
+        "They babysat the grandchildren for a whole fortnight."
+      ],
+      "ˈbeɪbisɪt",
+      2
+    ],
+    [
+      "mourn",
+      "thương tiếc, để tang",
+      "mourn + sb; mourn for + sb",
+      [
+        "The street mourned him for a month.",
+        "She mourned privately and worked as usual."
+      ],
+      "mɔːn",
+      2
+    ],
+    [
+      "support",
+      "chu cấp, ủng hộ",
+      "support + sb; thường bị động",
+      [
+        "He supported two households on one wage.",
+        "She was supported by her sister through the illness."
+      ],
+      "səˈpɔːt",
+      2
+    ],
+    [
+      "affectionate",
+      "trìu mến",
+      "an affectionate + N (family, letter)",
+      [
+        "The letters are affectionate and very formal.",
+        "He was affectionate in a way his own father had not been."
+      ],
+      "əˈfekʃənət",
+      4
+    ],
+    [
+      "caring",
+      "biết quan tâm",
+      "a caring + N (parent, household)",
+      [
+        "A caring household is not always a calm one.",
+        "She is caring with strangers and brisk with her sons."
+      ],
+      "ˈkeərɪŋ",
+      4
+    ],
+    [
+      "protective",
+      "hay che chở, bảo bọc",
+      "be protective + of/towards + sb",
+      [
+        "He is protective of his younger brother still.",
+        "They were protective towards the new arrival."
+      ],
+      "prəˈtektɪv",
+      4
+    ],
+    [
+      "jealous",
+      "ghen tị",
+      "be jealous + of + sb",
+      [
+        "She was jealous of the attention and said nothing.",
+        "He was never jealous of his brother's success."
+      ],
+      "ˈdʒeləs",
+      4
+    ],
+    [
+      "distant",
+      "xa cách, ít gần gũi",
+      "a distant + N (father, relative)",
+      [
+        "Her father was distant and completely reliable.",
+        "A distant cousin turned out to be the only witness."
+      ],
+      "ˈdɪstənt",
+      4
+    ],
+    [
+      "forgiving",
+      "dễ tha thứ",
+      "a forgiving + N (nature, family)",
+      [
+        "She has a forgiving nature and a long memory.",
+        "The family is forgiving about everything but money."
+      ],
+      "fəˈɡɪvɪŋ",
+      4
+    ],
+    [
+      "dependable",
+      "có thể trông cậy (người)",
+      "a dependable + N (brother, neighbour)",
+      [
+        "A dependable neighbour is worth nine relatives abroad.",
+        "He was dependable in the dull, decisive way."
+      ],
+      "dɪˈpendəbl",
+      4
+    ],
+    [
+      "hospitable",
+      "hiếu khách",
+      "a hospitable + N (family, household)",
+      [
+        "The household is hospitable to the point of exhaustion.",
+        "They were hospitable to everyone who came off the boat."
+      ],
+      "hɒˈspɪtəbl",
+      4
+    ],
+    [
+      "reserved",
+      "ít bộc lộ tình cảm",
+      "a reserved + N (manner, family)",
+      [
+        "His manner is reserved rather than cold.",
+        "A reserved family shows affection by turning up."
+      ],
+      "rɪˈzɜːvd",
+      4
+    ],
+    [
+      "inseparable",
+      "như hình với bóng",
+      "be inseparable; inseparable + N",
+      [
+        "The twins were inseparable until university.",
+        "They were inseparable for nine years and then nothing."
+      ],
+      "ɪnˈsepərəbl",
+      4
+    ],
+    [
+      "well-behaved",
+      "ngoan, biết cư xử",
+      "a well-behaved + N (child, class)",
+      [
+        "The children were well-behaved and plainly bored.",
+        "A well-behaved child is not always a happy one."
+      ],
+      "wel bɪˈheɪvd",
+      4
+    ],
+    [
+      "mischievous",
+      "tinh nghịch",
+      "a mischievous + N (child, grin)",
+      [
+        "He was mischievous rather than disobedient.",
+        "A mischievous grandchild livens up the whole visit."
+      ],
+      "ˈmɪstʃɪvəs",
+      4
+    ],
+    [
+      "grow up",
+      "lớn lên",
+      "grow up; grow up in + N",
+      [
+        "She grew up in two rooms above a shop.",
+        "They grew up speaking the dialect at home."
+      ],
+      "ɡrəʊ ʌp",
+      3
+    ],
+    [
+      "bring together",
+      "gắn kết mọi người lại",
+      "bring together + N hoặc bring + N + together; tách được",
+      [
+        "The illness brought the family together.",
+        "One funeral brought nine cousins together."
+      ],
+      "brɪŋ təˈɡeðə",
+      3
+    ],
+    [
+      "make up",
+      "làm lành",
+      "make up; make up with + sb",
+      [
+        "They made up at the christening.",
+        "He made up with his brother after nine years."
+      ],
+      "meɪk ʌp",
+      3
+    ],
+    [
+      "put up with",
+      "chịu đựng",
+      "put up with + N; không tách được",
+      [
+        "She put up with the arrangement for a decade.",
+        "They put up with the noise because of the children."
+      ],
+      "pʊt ʌp wɪð",
+      3
+    ],
+    [
+      "watch over",
+      "trông coi, để mắt tới",
+      "watch over + sb; không tách được",
+      [
+        "She watched over both parents at once.",
+        "Neighbours watched over the children all summer."
+      ],
+      "wɒtʃ ˈəʊvə",
+      3
+    ],
+    [
+      "drop in on",
+      "ghé thăm không hẹn",
+      "drop in on + sb; không tách được",
+      [
+        "Her aunt drops in on them most Sundays.",
+        "They dropped in on the old neighbour every winter."
+      ],
+      "drɒp ɪn ɒn",
+      3
+    ],
+    [
+      "fall for",
+      "phải lòng",
+      "fall for + sb; không tách được",
+      [
+        "She fell for him at a wedding.",
+        "He fell for her over nine months of letters."
+      ],
+      "fɔːl fɔː",
+      3
+    ],
+    [
+      "split up",
+      "chia tay",
+      "split up; split up with + sb",
+      [
+        "They split up after eleven years.",
+        "She split up with him and kept the flat."
+      ],
+      "splɪt ʌp",
+      3
+    ],
+    [
+      "move in with",
+      "dọn đến sống cùng",
+      "move in with + sb; không tách được",
+      [
+        "He moved in with his daughter after the fall.",
+        "They moved in with her parents to save for a deposit."
+      ],
+      "muːv ɪn wɪð",
+      3
+    ],
+    [
+      "name after",
+      "đặt tên theo",
+      "name + sb + after + sb; tách được",
+      [
+        "The boy was named after his grandfather.",
+        "They named her after a street in the old town."
+      ],
+      "neɪm ˈɑːftə",
+      3
+    ],
+    [
+      "a shoulder to cry on",
+      "chỗ dựa tinh thần",
+      "be/need + a shoulder to cry on",
+      [
+        "Her sister was a shoulder to cry on for thirty years.",
+        "Everybody needs a shoulder to cry on at some point."
+      ],
+      "ə ˈʃəʊldə tuː kraɪ ɒn",
+      5
+    ],
+    [
+      "through thick and thin",
+      "qua mọi thăng trầm",
+      "stand by sb + through thick and thin",
+      [
+        "They stood by each other through thick and thin.",
+        "She supported the family through thick and thin."
+      ],
+      "θruː θɪk ænd θɪn",
+      5
+    ],
+    [
+      "a soft spot for",
+      "có cảm tình riêng với",
+      "have + a soft spot for + sb",
+      [
+        "He has a soft spot for his youngest niece.",
+        "She had a soft spot for the difficult one."
+      ],
+      "ə sɒft spɒt fɔː",
+      5
+    ],
+    [
+      "bury the hatchet",
+      "xoá bỏ hiềm khích",
+      "bury the hatchet",
+      [
+        "They buried the hatchet at their mother's funeral.",
+        "Nobody suggested burying the hatchet for nine years."
+      ],
+      "ˈberi ðə ˈhætʃɪt",
+      5
+    ],
+    [
+      "keep in touch",
+      "giữ liên lạc",
+      "keep in touch + with + sb",
+      [
+        "They kept in touch by letter for forty years.",
+        "She keeps in touch with every cousin abroad."
+      ],
+      "kiːp ɪn tʌtʃ",
+      5
+    ],
+    [
+      "like two peas in a pod",
+      "giống nhau như hai giọt nước",
+      "be + like two peas in a pod",
+      [
+        "The brothers are like two peas in a pod.",
+        "Grandmother and granddaughter were like two peas in a pod."
+      ],
+      "laɪk tuː piːz ɪn ə pɒd",
+      5
+    ],
+    [
+      "a home from home",
+      "chốn thân thuộc như nhà mình",
+      "be + a home from home",
+      [
+        "Her aunt's kitchen was a home from home.",
+        "The club became a home from home for the new arrivals."
+      ],
+      "ə həʊm frɒm həʊm",
+      5
+    ],
+    [
+      "take sides",
+      "chọn phe trong tranh chấp",
+      "take sides + in + N",
+      [
+        "The cousins refused to take sides in the dispute.",
+        "Taking sides in a family quarrel costs you both."
+      ],
+      "teɪk saɪdz",
+      5
+    ]
+  ],
+  "translations": {}
+}

@@ -1,0 +1,2632 @@
+{
+  "classes": [
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "democracy",
+      "chế độ dân chủ",
+      "đếm được hoặc không; a parliamentary/defend + democracy",
+      [
+        "Democracy here survived two attempted coups.",
+        "A parliamentary democracy depends on an opposition with teeth."
+      ],
+      "dɪˈmɒkrəsi",
+      0
+    ],
+    [
+      "dictatorship",
+      "chế độ độc tài",
+      "danh từ đếm được; a military/live under + a dictatorship",
+      [
+        "The dictatorship lasted nineteen years.",
+        "They lived under a military dictatorship until 1985."
+      ],
+      "dɪkˈteɪtəʃɪp",
+      0
+    ],
+    [
+      "constitutional monarchy",
+      "quân chủ lập hiến",
+      "danh từ đếm được; a + constitutional monarchy",
+      [
+        "A constitutional monarchy leaves the real power with parliament.",
+        "The country became a constitutional monarchy in 1849."
+      ],
+      "ˌkɒnstɪˈtjuːʃənl ˈmɒnəki",
+      1
+    ],
+    [
+      "republic",
+      "nền cộng hoà, nước cộng hoà",
+      "danh từ đếm được; declare/a federal + republic",
+      [
+        "The republic was declared after the referendum.",
+        "A federal republic shares power with its regions."
+      ],
+      "rɪˈpʌblɪk",
+      0
+    ],
+    [
+      "federal system",
+      "hệ thống liên bang",
+      "danh từ đếm được; a + federal system + of government",
+      [
+        "A federal system gives the provinces their own taxes.",
+        "The federal system has been renegotiated twice."
+      ],
+      "ˈfedərəl ˈsɪstəm",
+      1
+    ],
+    [
+      "one-party state",
+      "nhà nước một đảng",
+      "danh từ đếm được; a + one-party state",
+      [
+        "The country was a one-party state for a generation.",
+        "A one-party state has no mechanism for admitting error."
+      ],
+      "wʌn ˈpɑːti steɪt",
+      1
+    ],
+    [
+      "coalition government",
+      "chính phủ liên hiệp",
+      "danh từ đếm được; form/a + coalition government",
+      [
+        "A coalition government was formed after nine weeks.",
+        "The coalition government collapsed over the budget."
+      ],
+      "ˌkəʊəˈlɪʃn ˈɡʌvənmənt",
+      1
+    ],
+    [
+      "minority government",
+      "chính phủ thiểu số",
+      "danh từ đếm được; a + minority government + survives",
+      [
+        "The minority government survived on a confidence deal.",
+        "A minority government cannot pass contested bills."
+      ],
+      "maɪˈnɒrəti ˈɡʌvənmənt",
+      1
+    ],
+    [
+      "caretaker government",
+      "chính phủ tạm quyền",
+      "danh từ đếm được; a + caretaker government + holds office",
+      [
+        "A caretaker government held office until the election.",
+        "The caretaker government took no major decisions."
+      ],
+      "ˈkeəteɪkə ˈɡʌvənmənt",
+      1
+    ],
+    [
+      "local government",
+      "chính quyền địa phương",
+      "danh từ không đếm được; reform/fund + local government",
+      [
+        "Local government lost half its funding in a decade.",
+        "Local government reform merged nine districts into three."
+      ],
+      "ˈləʊkl ˈɡʌvənmənt",
+      1
+    ],
+    [
+      "central government",
+      "chính quyền trung ương",
+      "danh từ không đếm được; central government + sets/funds",
+      [
+        "Central government sets the targets and sends the bill.",
+        "Decisions moved from central government to the regions."
+      ],
+      "ˈsentrəl ˈɡʌvənmənt",
+      1
+    ],
+    [
+      "devolution",
+      "việc phân quyền cho địa phương",
+      "danh từ không đếm được; demand/further + devolution",
+      [
+        "Devolution gave the assembly control of health.",
+        "Further devolution was promised and quietly shelved."
+      ],
+      "ˌdiːvəˈluːʃn",
+      0
+    ],
+    [
+      "separation of powers",
+      "tam quyền phân lập",
+      "danh từ không đếm được; the + separation of powers",
+      [
+        "The separation of powers keeps the courts out of politics.",
+        "Emergency rules blurred the separation of powers."
+      ],
+      "ˌsepəˈreɪʃn ɒv ˈpaʊəz",
+      1
+    ],
+    [
+      "checks and balances",
+      "cơ chế kiểm soát và đối trọng",
+      "danh từ số nhiều; weaken/rely on + checks and balances",
+      [
+        "Checks and balances slowed the reform and improved it.",
+        "Weakening checks and balances is easy and hard to undo."
+      ],
+      "tʃeks ænd ˈbælənsɪz",
+      1
+    ],
+    [
+      "rule of law",
+      "nguyên tắc pháp quyền",
+      "danh từ không đếm được; uphold/undermine + the rule of law",
+      [
+        "The rule of law applies to ministers as well.",
+        "Emergency powers undermined the rule of law for two years."
+      ],
+      "ruːl ɒv lɔː",
+      1
+    ],
+    [
+      "constitution",
+      "hiến pháp",
+      "danh từ đếm được; amend/a written + constitution",
+      [
+        "The constitution has been amended eleven times.",
+        "The country has no written constitution at all."
+      ],
+      "ˌkɒnstɪˈtjuːʃn",
+      0
+    ],
+    [
+      "legislation",
+      "luật pháp, đạo luật",
+      "danh từ không đếm được; pass/draft + legislation",
+      [
+        "The legislation passed with two amendments.",
+        "Drafting the legislation took four years."
+      ],
+      "ˌledʒɪsˈleɪʃn",
+      0
+    ],
+    [
+      "bill",
+      "dự luật",
+      "danh từ đếm được; introduce/block + a bill",
+      [
+        "The bill was blocked in the upper house.",
+        "A private member's bill rarely becomes law."
+      ],
+      "bɪl",
+      0
+    ],
+    [
+      "act of parliament",
+      "đạo luật do quốc hội thông qua",
+      "danh từ đếm được; an + act of parliament + requires",
+      [
+        "An act of parliament is needed to close the line.",
+        "The charity was created by an act of parliament."
+      ],
+      "ækt ɒv ˈpɑːləmənt",
+      1
+    ],
+    [
+      "amendment",
+      "bản sửa đổi, bổ sung",
+      "danh từ đếm được; table/pass + an amendment",
+      [
+        "The amendment was defeated by nine votes.",
+        "They tabled forty amendments to delay the vote."
+      ],
+      "əˈmendmənt",
+      0
+    ],
+    [
+      "referendum",
+      "cuộc trưng cầu ý dân",
+      "danh từ đếm được; hold/call + a referendum",
+      [
+        "The referendum split every party.",
+        "A referendum was held on the same day as the local elections."
+      ],
+      "ˌrefəˈrendəm",
+      0
+    ],
+    [
+      "general election",
+      "tổng tuyển cử",
+      "danh từ đếm được; call/win + a general election",
+      [
+        "A general election was called two years early.",
+        "She has fought four general elections."
+      ],
+      "ˈdʒenrəl ɪˈlekʃn",
+      1
+    ],
+    [
+      "by-election",
+      "cuộc bầu cử bổ sung",
+      "danh từ đếm được; trigger/lose + a by-election",
+      [
+        "The resignation triggered a by-election.",
+        "They lost the by-election on a low turnout."
+      ],
+      "baɪ ɪˈlekʃn",
+      0
+    ],
+    [
+      "electoral system",
+      "hệ thống bầu cử",
+      "danh từ đếm được; reform/the + electoral system",
+      [
+        "The electoral system rewards concentrated support.",
+        "Reforming the electoral system was rejected by referendum."
+      ],
+      "ɪˈlektərəl ˈsɪstəm",
+      1
+    ],
+    [
+      "first past the post",
+      "đa số tương đối (nhiều phiếu nhất thắng)",
+      "danh từ không đếm được; under + first past the post",
+      [
+        "Under first past the post a third of the vote can win a majority.",
+        "First past the post produces decisive results and unhappy minorities."
+      ],
+      "fɜːst pɑːst ðə pəʊst",
+      1
+    ],
+    [
+      "proportional representation",
+      "đại diện theo tỉ lệ",
+      "danh từ không đếm được; adopt + proportional representation",
+      [
+        "Proportional representation gave the small parties seats at last.",
+        "The assembly uses proportional representation; the parliament does not."
+      ],
+      "prəˈpɔːʃənl ˌreprɪzenˈteɪʃn",
+      1
+    ],
+    [
+      "constituency",
+      "đơn vị bầu cử",
+      "danh từ đếm được; a marginal/represent + a constituency",
+      [
+        "She represents a marginal constituency on the coast.",
+        "Constituency boundaries were redrawn in 2019."
+      ],
+      "kənˈstɪtjuənsi",
+      0
+    ],
+    [
+      "electorate",
+      "toàn bộ cử tri",
+      "danh từ đếm được, thường số ít; the + electorate + votes",
+      [
+        "The electorate has grown younger and less loyal.",
+        "Half the electorate stayed at home."
+      ],
+      "ɪˈlektərət",
+      0
+    ],
+    [
+      "turnout",
+      "tỉ lệ đi bỏ phiếu",
+      "danh từ đếm được hoặc không; a low/record + turnout",
+      [
+        "Turnout fell below forty per cent.",
+        "A record turnout surprised both campaigns."
+      ],
+      "ˈtɜːnaʊt",
+      0
+    ],
+    [
+      "ballot paper",
+      "phiếu bầu",
+      "danh từ đếm được; mark/spoil + a ballot paper",
+      [
+        "Nine hundred ballot papers were spoiled.",
+        "The ballot paper listed eleven candidates."
+      ],
+      "ˈbælət ˈpeɪpə",
+      1
+    ],
+    [
+      "polling station",
+      "điểm bỏ phiếu",
+      "danh từ đếm được; at/open + a polling station",
+      [
+        "The polling station opens at seven.",
+        "Queues formed outside every polling station."
+      ],
+      "ˈpəʊlɪŋ ˈsteɪʃn",
+      1
+    ],
+    [
+      "postal vote",
+      "phiếu bầu qua bưu điện",
+      "danh từ đếm được; apply for/a + postal vote",
+      [
+        "Postal votes decided two seats.",
+        "She applied for a postal vote from hospital."
+      ],
+      "ˈpəʊstl vəʊt",
+      1
+    ],
+    [
+      "manifesto",
+      "cương lĩnh tranh cử",
+      "danh từ đếm được; publish/a + manifesto + commitment",
+      [
+        "The manifesto promised nine new hospitals.",
+        "Nothing in the manifesto mentioned the sale."
+      ],
+      "ˌmænɪˈfestəʊ",
+      0
+    ],
+    [
+      "swing voter",
+      "cử tri dao động",
+      "danh từ đếm được; target/a + swing voter",
+      [
+        "Both campaigns chase the same swing voters.",
+        "Swing voters decided the outcome in four seats."
+      ],
+      "swɪŋ ˈvəʊtə",
+      1
+    ],
+    [
+      "mandate",
+      "sự uỷ nhiệm của cử tri",
+      "danh từ đếm được; claim/have + a mandate for + N",
+      [
+        "They claimed a mandate on a third of the vote.",
+        "The government has no mandate for that sale."
+      ],
+      "ˈmændeɪt",
+      0
+    ],
+    [
+      "landslide victory",
+      "thắng lợi áp đảo",
+      "danh từ đếm được; win + a landslide victory",
+      [
+        "The party won a landslide victory and lost its direction.",
+        "A landslide victory hides a shallow coalition of voters."
+      ],
+      "ˈlændslaɪd ˈvɪktəri",
+      1
+    ],
+    [
+      "hung parliament",
+      "quốc hội không đảng nào quá bán",
+      "danh từ đếm được; a + hung parliament + results",
+      [
+        "A hung parliament forced nine weeks of talks.",
+        "The polls pointed to a hung parliament."
+      ],
+      "hʌŋ ˈpɑːləmənt",
+      1
+    ],
+    [
+      "vote of no confidence",
+      "cuộc bỏ phiếu bất tín nhiệm",
+      "danh từ đếm được; table/survive + a vote of no confidence",
+      [
+        "The minister survived a vote of no confidence.",
+        "A vote of no confidence was tabled that afternoon."
+      ],
+      "vəʊt ɒv nəʊ ˈkɒnfɪdəns",
+      1
+    ],
+    [
+      "parliamentary session",
+      "kì họp quốc hội",
+      "danh từ đếm được; open/a + parliamentary session",
+      [
+        "The parliamentary session was extended twice.",
+        "Four bills fell when the parliamentary session ended."
+      ],
+      "ˌpɑːləˈmentəri ˈseʃən",
+      1
+    ],
+    [
+      "select committee",
+      "uỷ ban chuyên trách",
+      "danh từ đếm được; sit on/a + select committee",
+      [
+        "The select committee called both directors.",
+        "She sits on the select committee for transport."
+      ],
+      "sɪˈlekt kəˈmɪti",
+      1
+    ],
+    [
+      "opposition",
+      "lực lượng đối lập",
+      "danh từ không đếm được; the + opposition + opposes/tables",
+      [
+        "The opposition forced a debate on the closure.",
+        "A weak opposition is bad for the government too."
+      ],
+      "ˌɒpəˈzɪʃən",
+      0
+    ],
+    [
+      "backbencher",
+      "nghị sĩ hàng ghế sau",
+      "danh từ đếm được; a + backbencher + rebels",
+      [
+        "Forty backbenchers voted against their own party.",
+        "A backbencher raised the case in the chamber."
+      ],
+      "ˌbækˈbentʃə",
+      0
+    ],
+    [
+      "cabinet",
+      "nội các",
+      "danh từ đếm được; sit in/a + cabinet + meeting",
+      [
+        "The cabinet met twice that week.",
+        "She sat in the cabinet for six years."
+      ],
+      "ˈkæbɪnət",
+      0
+    ],
+    [
+      "cabinet reshuffle",
+      "đợt cải tổ nội các",
+      "danh từ đếm được; a + cabinet reshuffle + follows",
+      [
+        "A cabinet reshuffle followed the by-election.",
+        "The cabinet reshuffle moved four ministers in one morning."
+      ],
+      "ˈkæbɪnət ˌriːˈʃʌfl",
+      1
+    ],
+    [
+      "prime minister",
+      "thủ tướng",
+      "danh từ đếm được; the + prime minister + announces",
+      [
+        "The prime minister announced the inquiry herself.",
+        "Three prime ministers held office in one year."
+      ],
+      "praɪm ˈmɪnɪstə",
+      1
+    ],
+    [
+      "head of state",
+      "nguyên thủ quốc gia",
+      "danh từ đếm được; the + head of state + signs",
+      [
+        "The head of state signs but does not decide.",
+        "The roles of head of state and head of government are separate."
+      ],
+      "hed ɒv steɪt",
+      1
+    ],
+    [
+      "minister",
+      "bộ trưởng",
+      "danh từ đếm được; a + minister + resigns/announces",
+      [
+        "The minister resigned before the report appeared.",
+        "Two ministers denied seeing the advice."
+      ],
+      "ˈmɪnɪstə",
+      0
+    ],
+    [
+      "ministry",
+      "bộ, cơ quan cấp bộ",
+      "danh từ đếm được; the + ministry + of + N",
+      [
+        "The ministry employs nine thousand people.",
+        "Responsibility passed to another ministry entirely."
+      ],
+      "ˈmɪnɪstri",
+      0
+    ],
+    [
+      "civil service",
+      "bộ máy công vụ",
+      "danh từ đếm được, thường số ít; join/reform + the civil service",
+      [
+        "The civil service keeps working while ministers change.",
+        "She joined the civil service straight from university."
+      ],
+      "ˈsɪvl ˈsɜːvɪs",
+      1
+    ],
+    [
+      "civil servant",
+      "công chức",
+      "danh từ đếm được; a senior + civil servant",
+      [
+        "A senior civil servant gave evidence for two hours.",
+        "Civil servants cannot campaign publicly."
+      ],
+      "ˈsɪvl ˈsɜːvənt",
+      1
+    ],
+    [
+      "bureaucracy",
+      "bộ máy quan liêu",
+      "đếm được hoặc không; cut/layers of + bureaucracy",
+      [
+        "Bureaucracy added nine months to every application.",
+        "They cut the bureaucracy and the oversight with it."
+      ],
+      "bjʊəˈrɒkrəsi",
+      0
+    ],
+    [
+      "red tape",
+      "thủ tục giấy tờ phiền hà",
+      "danh từ không đếm được; cut/be buried in + red tape",
+      [
+        "Small firms are buried in red tape.",
+        "Cutting red tape is promised at every election."
+      ],
+      "red teɪp",
+      1
+    ],
+    [
+      "public inquiry",
+      "cuộc điều tra công khai",
+      "danh từ đếm được; hold/call for + a public inquiry",
+      [
+        "A public inquiry sat for three years.",
+        "Families campaigned for a public inquiry from the first week."
+      ],
+      "ˈpʌblɪk ɪnˈkwaɪəri",
+      1
+    ],
+    [
+      "white paper",
+      "sách trắng (văn kiện chính sách)",
+      "danh từ đếm được; publish/a + white paper + on + N",
+      [
+        "The white paper on housing appeared in March.",
+        "A white paper sets out what the government intends to legislate."
+      ],
+      "waɪt ˈpeɪpə",
+      1
+    ],
+    [
+      "green paper",
+      "sách xanh (văn bản lấy ý kiến)",
+      "danh từ đếm được; publish/a + green paper",
+      [
+        "The green paper invited comment for twelve weeks.",
+        "A green paper tests the water before any bill."
+      ],
+      "ɡriːn ˈpeɪpə",
+      1
+    ],
+    [
+      "think tank",
+      "viện nghiên cứu chính sách",
+      "danh từ đếm được; a + think tank + publishes",
+      [
+        "The think tank published the costings first.",
+        "Two think tanks reached opposite conclusions."
+      ],
+      "θɪŋk tæŋk",
+      1
+    ],
+    [
+      "lobbying",
+      "hoạt động vận động hành lang",
+      "danh từ không đếm được; regulate/intense + lobbying",
+      [
+        "Lobbying by the industry delayed the rules for years.",
+        "Lobbying is legal and almost invisible."
+      ],
+      "ˈlɒbiɪŋ",
+      0
+    ],
+    [
+      "pressure group",
+      "nhóm áp lực",
+      "danh từ đếm được; form/a + pressure group",
+      [
+        "A pressure group collected ninety thousand signatures.",
+        "Pressure groups reach ministers faster than voters do."
+      ],
+      "ˈpreʃə ɡruːp",
+      1
+    ],
+    [
+      "sovereignty",
+      "chủ quyền",
+      "danh từ không đếm được; cede/assert + sovereignty",
+      [
+        "The treaty cedes no sovereignty at all.",
+        "Both states assert sovereignty over the same islands."
+      ],
+      "ˈsɒvrənti",
+      0
+    ],
+    [
+      "political party",
+      "đảng chính trị",
+      "danh từ đếm được; found/join + a political party",
+      [
+        "Four political parties contested the seat.",
+        "She has never joined a political party."
+      ],
+      "pəˈlɪtɪkl ˈpɑːti",
+      1
+    ],
+    [
+      "party leader",
+      "lãnh đạo đảng",
+      "danh từ đếm được; elect/a + party leader",
+      [
+        "The party leader was elected by the membership.",
+        "Two party leaders resigned in the same week."
+      ],
+      "ˈpɑːti ˈliːdə",
+      1
+    ],
+    [
+      "leadership contest",
+      "cuộc đua giành chức lãnh đạo",
+      "danh từ đếm được; a + leadership contest + begins",
+      [
+        "The leadership contest lasted nine weeks.",
+        "A leadership contest paralysed the government."
+      ],
+      "ˈliːdəʃɪp ˈkɒntest",
+      1
+    ],
+    [
+      "free vote",
+      "bỏ phiếu tự do (theo lương tâm)",
+      "danh từ đếm được; allow/a + free vote",
+      [
+        "Members were allowed a free vote on the bill.",
+        "A free vote split both front benches."
+      ],
+      "friː vəʊt",
+      1
+    ],
+    [
+      "abstention",
+      "việc bỏ phiếu trắng",
+      "danh từ đếm được hoặc không; a mass + abstention",
+      [
+        "Nine abstentions decided the outcome.",
+        "Abstention was the only protest available to them."
+      ],
+      "əbˈstenʃn",
+      0
+    ],
+    [
+      "legislature",
+      "cơ quan lập pháp",
+      "danh từ đếm được; an elected + legislature",
+      [
+        "The legislature meets for eight months a year.",
+        "An elected legislature controls the budget."
+      ],
+      "ˈledʒɪsleɪtʃə",
+      0
+    ],
+    [
+      "executive",
+      "cơ quan hành pháp",
+      "danh từ đếm được, thường số ít; the + executive + governs",
+      [
+        "The executive governs; the legislature scrutinises.",
+        "Power shifted steadily towards the executive."
+      ],
+      "ɪɡˈzekjətɪv",
+      0
+    ],
+    [
+      "judiciary",
+      "cơ quan tư pháp",
+      "danh từ đếm được, thường số ít; an independent + judiciary",
+      [
+        "An independent judiciary is the last safeguard.",
+        "The judiciary struck down the order within a month."
+      ],
+      "dʒuːˈdɪʃəri",
+      0
+    ],
+    [
+      "upper house",
+      "thượng viện",
+      "danh từ đếm được; the + upper house + amends",
+      [
+        "The upper house amended the bill nine times.",
+        "Members of the upper house are appointed, not elected."
+      ],
+      "ˈʌpə haʊs",
+      1
+    ],
+    [
+      "lower house",
+      "hạ viện",
+      "danh từ đếm được; the + lower house + votes",
+      [
+        "The lower house voted it through at midnight.",
+        "Only the lower house can approve taxation."
+      ],
+      "ˈləʊə haʊs",
+      1
+    ],
+    [
+      "mayor",
+      "thị trưởng",
+      "danh từ đếm được; elect/a directly elected + mayor",
+      [
+        "The city elected its first mayor in 2002.",
+        "A directly elected mayor can be removed only at the ballot box."
+      ],
+      "meə",
+      0
+    ],
+    [
+      "councillor",
+      "uỷ viên hội đồng",
+      "danh từ đếm được; a + councillor + represents",
+      [
+        "Three councillors represent each ward.",
+        "A councillor raised the drainage every year for a decade."
+      ],
+      "ˈkaʊnsələ",
+      0
+    ],
+    [
+      "ombudsman",
+      "thanh tra tiếp nhận khiếu nại",
+      "danh từ đếm được; complain to/the + ombudsman",
+      [
+        "The ombudsman upheld nine complaints in ten.",
+        "She complained to the ombudsman after two years of letters."
+      ],
+      "ˈɒmbʊdzmən",
+      0
+    ],
+    [
+      "watchdog",
+      "cơ quan giám sát độc lập",
+      "danh từ đếm được; a + watchdog + criticises",
+      [
+        "The watchdog criticised both departments.",
+        "A watchdog without powers is a newsletter."
+      ],
+      "ˈwɒtʃdɒɡ",
+      0
+    ],
+    [
+      "taxpayer",
+      "người nộp thuế",
+      "danh từ đếm được; the + taxpayer + funds",
+      [
+        "The taxpayer funded the whole rescue.",
+        "Taxpayers were never told the final figure."
+      ],
+      "ˈtækspeɪə",
+      0
+    ],
+    [
+      "public consultation",
+      "việc lấy ý kiến người dân",
+      "danh từ đếm được; hold/a sham + public consultation",
+      [
+        "The public consultation ran over Christmas.",
+        "A public consultation that ignores the replies is theatre."
+      ],
+      "ˈpʌblɪk ˌkɒnslˈteɪʃn",
+      1
+    ],
+    [
+      "petition",
+      "bản kiến nghị",
+      "danh từ đếm được; sign/present + a petition",
+      [
+        "The petition gathered forty thousand signatures.",
+        "They presented the petition at the town hall."
+      ],
+      "pəˈtɪʃn",
+      0
+    ],
+    [
+      "demonstration",
+      "cuộc biểu tình",
+      "danh từ đếm được; hold/a peaceful + demonstration",
+      [
+        "A peaceful demonstration filled the square.",
+        "Two demonstrations met at the bridge."
+      ],
+      "ˌdemənˈstreɪʃn",
+      0
+    ],
+    [
+      "civil disobedience",
+      "bất tuân dân sự",
+      "danh từ không đếm được; a campaign of + civil disobedience",
+      [
+        "The campaign of civil disobedience lasted a summer.",
+        "Civil disobedience is deliberate and openly done."
+      ],
+      "ˈsɪvl ˌdɪsəˈbiːdiəns",
+      1
+    ],
+    [
+      "political apathy",
+      "sự thờ ơ với chính trị",
+      "danh từ không đếm được; widespread + political apathy",
+      [
+        "Political apathy is a verdict, not a failing.",
+        "Political apathy among young voters has been overstated."
+      ],
+      "pəˈlɪtɪkl ˈæpəθi",
+      1
+    ],
+    [
+      "transparency",
+      "tính công khai minh bạch",
+      "danh từ không đếm được; demand/greater + transparency",
+      [
+        "Transparency over contracts arrived four years late.",
+        "They promised transparency and published a summary."
+      ],
+      "trænsˈpærənsi",
+      0
+    ],
+    [
+      "public accountability",
+      "trách nhiệm giải trình trước công chúng",
+      "danh từ không đếm được; strengthen + public accountability",
+      [
+        "Public accountability ends where the contract begins.",
+        "Elected mayors strengthened public accountability in two cities."
+      ],
+      "ˈpʌblɪk əˌkaʊntəˈbɪləti",
+      1
+    ],
+    [
+      "govern",
+      "cầm quyền, quản trị",
+      "govern + N; danh từ government, governance",
+      [
+        "They governed for eleven years without a majority.",
+        "The islands are governed from the mainland."
+      ],
+      "ˈɡʌvn",
+      2
+    ],
+    [
+      "legislate",
+      "ban hành luật",
+      "legislate; legislate for/against + N",
+      [
+        "Parliament legislated against the practice in 2004.",
+        "They cannot legislate for every case."
+      ],
+      "ˈledʒɪsleɪt",
+      2
+    ],
+    [
+      "enact",
+      "ban hành thành luật",
+      "enact + N; thường bị động",
+      [
+        "The measure was enacted within a month.",
+        "They enacted the ban and never enforced it."
+      ],
+      "ɪˈnækt",
+      2
+    ],
+    [
+      "ratify",
+      "phê chuẩn",
+      "ratify + N; thường bị động",
+      [
+        "The treaty was ratified by nine states.",
+        "Parliament ratified the agreement without debate."
+      ],
+      "ˈrætɪfaɪ",
+      2
+    ],
+    [
+      "veto",
+      "phủ quyết",
+      "veto + N; cũng là danh từ a veto",
+      [
+        "The president vetoed the bill twice.",
+        "One member can veto the whole decision."
+      ],
+      "ˈviːtəʊ",
+      2
+    ],
+    [
+      "repeal",
+      "bãi bỏ luật",
+      "repeal + N; thường bị động",
+      [
+        "The act was repealed after forty years.",
+        "They repealed the clause and kept the fines."
+      ],
+      "rɪˈpiːl",
+      2
+    ],
+    [
+      "amend",
+      "sửa đổi văn bản",
+      "amend + N; thường bị động",
+      [
+        "The bill was amended in committee.",
+        "They amended the wording and lost the meaning."
+      ],
+      "əˈmend",
+      2
+    ],
+    [
+      "implement",
+      "triển khai thực hiện",
+      "implement + N; danh từ implementation",
+      [
+        "The policy was implemented unevenly across the regions.",
+        "Nobody was funded to implement the guidance."
+      ],
+      "ˈɪmplɪment",
+      2
+    ],
+    [
+      "enforce",
+      "thi hành, cưỡng chế",
+      "enforce + N; danh từ enforcement",
+      [
+        "The rule exists but nobody enforces it.",
+        "They enforced the ban on the first weekend only."
+      ],
+      "ɪnˈfɔːs",
+      2
+    ],
+    [
+      "elect",
+      "bầu chọn",
+      "elect + sb + as/to + N; thường bị động",
+      [
+        "She was elected to the assembly at twenty-six.",
+        "They elect the chair every two years."
+      ],
+      "ɪˈlekt",
+      2
+    ],
+    [
+      "campaign",
+      "vận động, vận động tranh cử",
+      "campaign for/against + N",
+      [
+        "Residents campaigned against the closure for nine years.",
+        "She campaigned in every ward herself."
+      ],
+      "kæmˈpeɪn",
+      2
+    ],
+    [
+      "canvass",
+      "đi vận động từng nhà",
+      "canvass + N; canvass for + sb",
+      [
+        "Volunteers canvassed the whole estate twice.",
+        "He canvassed for a candidate he barely knew."
+      ],
+      "ˈkænvəs",
+      2
+    ],
+    [
+      "vote",
+      "bỏ phiếu",
+      "vote for/against + N; vote on + N",
+      [
+        "Members voted against their own front bench.",
+        "The town voted on the bypass in 1998."
+      ],
+      "vəʊt",
+      2
+    ],
+    [
+      "abstain",
+      "bỏ phiếu trắng",
+      "abstain; abstain from + N",
+      [
+        "Nine members abstained rather than rebel.",
+        "She abstained and explained why in writing."
+      ],
+      "əbˈsteɪn",
+      2
+    ],
+    [
+      "lobby",
+      "vận động hành lang",
+      "lobby + sb + for/against + N",
+      [
+        "The industry lobbied against the labelling rules.",
+        "Parents lobbied the council for a crossing."
+      ],
+      "ˈlɒbi",
+      2
+    ],
+    [
+      "devolve",
+      "phân quyền, giao quyền cho cấp dưới",
+      "devolve + N + to + N; thường bị động",
+      [
+        "Health was devolved to the assembly in 1999.",
+        "They devolved the duties and kept the money."
+      ],
+      "dɪˈvɒlv",
+      2
+    ],
+    [
+      "reshuffle",
+      "cải tổ nhân sự chính phủ",
+      "reshuffle + N; cũng là danh từ",
+      [
+        "The prime minister reshuffled the cabinet in July.",
+        "They reshuffled two departments out of existence."
+      ],
+      "ˌriːˈʃʌfl",
+      2
+    ],
+    [
+      "impeach",
+      "luận tội quan chức",
+      "impeach + sb; thường bị động",
+      [
+        "The governor was impeached and acquitted.",
+        "They moved to impeach the minister over the contracts."
+      ],
+      "ɪmˈpiːtʃ",
+      2
+    ],
+    [
+      "dissolve",
+      "giải tán cơ quan lập pháp",
+      "dissolve + N; thường bị động",
+      [
+        "Parliament was dissolved in April.",
+        "The council was dissolved and replaced by commissioners."
+      ],
+      "dɪˈzɒlv",
+      2
+    ],
+    [
+      "nominate",
+      "đề cử",
+      "nominate + sb + for/as + N",
+      [
+        "She was nominated as the party candidate.",
+        "They nominated three names for one post."
+      ],
+      "ˈnɒmɪneɪt",
+      2
+    ],
+    [
+      "oust",
+      "phế truất, buộc rời chức",
+      "oust + sb; thường bị động",
+      [
+        "The leader was ousted by her own members.",
+        "They ousted the chair at the annual meeting."
+      ],
+      "aʊst",
+      2
+    ],
+    [
+      "democratic",
+      "dân chủ",
+      "democratic + N (process, mandate)",
+      [
+        "The democratic process survived the scandal.",
+        "No democratic mandate covered that decision."
+      ],
+      "ˌdeməˈkrætɪk",
+      3
+    ],
+    [
+      "authoritarian",
+      "độc đoán, chuyên chế",
+      "an authoritarian + N (regime, turn)",
+      [
+        "The government took an authoritarian turn after the riots.",
+        "Authoritarian regimes dislike local elections most of all."
+      ],
+      "ɔːˌθɒrɪˈteəriən",
+      3
+    ],
+    [
+      "bureaucratic",
+      "quan liêu, nặng thủ tục",
+      "bureaucratic + N (delay, process)",
+      [
+        "Bureaucratic delay cost the project a year.",
+        "The process is bureaucratic because nobody trusts anybody."
+      ],
+      "ˌbjʊərəˈkrætɪk",
+      3
+    ],
+    [
+      "left-wing",
+      "thuộc cánh tả",
+      "a left-wing + N (party, government)",
+      [
+        "A left-wing coalition held the city for a decade.",
+        "The left-wing press attacked the compromise."
+      ],
+      "left wɪŋ",
+      3
+    ],
+    [
+      "right-wing",
+      "thuộc cánh hữu",
+      "a right-wing + N (party, press)",
+      [
+        "A right-wing government privatised the docks.",
+        "Two right-wing parties fought over the same voters."
+      ],
+      "raɪt wɪŋ",
+      3
+    ],
+    [
+      "centrist",
+      "trung dung (giữa tả và hữu)",
+      "a centrist + N (party, programme)",
+      [
+        "A centrist programme won the suburbs and lost the coalfields.",
+        "She is a centrist in a party that has moved."
+      ],
+      "ˈsentrɪst",
+      3
+    ],
+    [
+      "partisan",
+      "mang tính đảng phái, thiên vị",
+      "partisan + N (politics, appointment)",
+      [
+        "The appointment was openly partisan.",
+        "Partisan politics stopped the inquiry twice."
+      ],
+      "ˌpɑːtɪˈzæn",
+      3
+    ],
+    [
+      "populist",
+      "mang tính dân tuý",
+      "a populist + N (campaign, promise)",
+      [
+        "The populist campaign promised lower taxes and better services.",
+        "A populist movement grew out of the closures."
+      ],
+      "ˈpɒpjəlɪst",
+      3
+    ],
+    [
+      "liberal",
+      "theo khuynh hướng tự do",
+      "liberal + N (reform, democracy)",
+      [
+        "Liberal reforms opened the archives at last.",
+        "Liberal democracy is a set of habits, not a slogan."
+      ],
+      "ˈlɪbərəl",
+      3
+    ],
+    [
+      "moderate",
+      "ôn hoà",
+      "a moderate + N (wing, proposal)",
+      [
+        "The moderate wing lost the leadership contest.",
+        "A moderate proposal passed where a bold one failed."
+      ],
+      "ˈmɒdərət",
+      3
+    ],
+    [
+      "elected",
+      "do dân bầu",
+      "an elected + N (mayor, assembly)",
+      [
+        "An elected assembly replaced the appointed board.",
+        "Elected members outnumber officials nine to one."
+      ],
+      "ɪˈlektɪd",
+      3
+    ],
+    [
+      "unelected",
+      "không do dân bầu",
+      "an unelected + N (body, official)",
+      [
+        "An unelected body sets the fares.",
+        "Unelected advisers wrote most of the policy."
+      ],
+      "ˌʌnɪˈlektɪd",
+      3
+    ],
+    [
+      "accountable",
+      "phải chịu trách nhiệm giải trình",
+      "be accountable + to + N",
+      [
+        "The agency is accountable to nobody in practice.",
+        "Ministers are accountable to parliament, not to the party."
+      ],
+      "əˈkaʊntəbl",
+      3
+    ],
+    [
+      "constitutional",
+      "thuộc hiến pháp",
+      "constitutional + N (reform, crisis)",
+      [
+        "The refusal provoked a constitutional crisis.",
+        "Constitutional reform needs a two-thirds majority."
+      ],
+      "ˌkɒnstɪˈtjuːʃənl",
+      3
+    ],
+    [
+      "head of government",
+      "người đứng đầu chính phủ",
+      "danh từ đếm được; the + head of government + appoints",
+      [
+        "The head of government appoints every minister.",
+        "In that republic the head of government is chosen by parliament."
+      ],
+      "hed ɒv ˈɡʌvənmənt",
+      1
+    ],
+    [
+      "government department",
+      "bộ, ban ngành chính phủ",
+      "danh từ đếm được; a + government department + funds",
+      [
+        "Four government departments claimed the same saving.",
+        "The government department was abolished in the review."
+      ],
+      "ˈɡʌvənmənt dɪˈpɑːtmənt",
+      1
+    ],
+    [
+      "policy making",
+      "việc hoạch định chính sách",
+      "danh từ không đếm được; evidence-based + policy making",
+      [
+        "Policy making improved once the data was published.",
+        "Policy making here starts with the press release."
+      ],
+      "ˈpɒləsi ˈmeɪkɪŋ",
+      1
+    ],
+    [
+      "state funding",
+      "kinh phí nhà nước",
+      "danh từ không đếm được; receive/withdraw + state funding",
+      [
+        "State funding covers two thirds of the cost.",
+        "State funding was withdrawn from the smaller bodies."
+      ],
+      "steɪt ˈfʌndɪŋ",
+      1
+    ],
+    [
+      "public money",
+      "tiền công quỹ",
+      "danh từ không đếm được; spend/waste + public money",
+      [
+        "Public money paid for a stadium nobody fills.",
+        "Spending public money without competition is now unlawful."
+      ],
+      "ˈpʌblɪk ˈmʌni",
+      1
+    ],
+    [
+      "spending review",
+      "đợt rà soát chi tiêu",
+      "danh từ đếm được; a + spending review + sets",
+      [
+        "The spending review cut nine budgets and protected two.",
+        "Every department prepared for the spending review."
+      ],
+      "ˈspendɪŋ rɪˈvjuː",
+      1
+    ],
+    [
+      "welfare state",
+      "nhà nước phúc lợi",
+      "danh từ đếm được, thường số ít; build/dismantle + the welfare state",
+      [
+        "The welfare state was built in a decade and trimmed for four.",
+        "Dismantling the welfare state was never put to a vote."
+      ],
+      "ˈwelfeə steɪt",
+      1
+    ],
+    [
+      "welfare benefits",
+      "các khoản trợ cấp xã hội",
+      "danh từ số nhiều; claim/cut + welfare benefits",
+      [
+        "Welfare benefits were frozen for four years.",
+        "She claimed welfare benefits for the first time at fifty."
+      ],
+      "ˈwelfeə ˈbenɪfɪts",
+      1
+    ],
+    [
+      "social security",
+      "hệ thống an sinh xã hội",
+      "danh từ không đếm được; the + social security + system",
+      [
+        "The social security system assumes everyone has a bank account.",
+        "Social security spending rises in every recession."
+      ],
+      "ˈsəʊʃl sɪˈkjʊərəti",
+      1
+    ],
+    [
+      "state pension",
+      "lương hưu nhà nước",
+      "danh từ đếm được; draw/the + state pension + age",
+      [
+        "The state pension age rose twice in a decade.",
+        "A full state pension requires thirty-five years of contributions."
+      ],
+      "steɪt ˈpenʃn",
+      1
+    ],
+    [
+      "public services",
+      "các dịch vụ công",
+      "danh từ số nhiều; fund/cut + public services",
+      [
+        "Public services absorbed the cuts quietly for years.",
+        "Public services here are run by three different bodies."
+      ],
+      "ˈpʌblɪk ˈsɜːvɪsɪz",
+      1
+    ],
+    [
+      "public ownership",
+      "sở hữu công",
+      "danh từ không đếm được; return sth to + public ownership",
+      [
+        "The water company returned to public ownership in 2021.",
+        "Public ownership of the grid is popular across every party."
+      ],
+      "ˈpʌblɪk ˈəʊnəʃɪp",
+      1
+    ],
+    [
+      "regulation",
+      "quy định quản lí",
+      "đếm được hoặc không; tighten/comply with + regulation",
+      [
+        "Regulation followed the disaster, as it usually does.",
+        "Nine regulations govern the same shed."
+      ],
+      "ˌreɡjuˈleɪʃn",
+      0
+    ],
+    [
+      "regulator",
+      "cơ quan điều tiết",
+      "danh từ đếm được; the + regulator + fines/approves",
+      [
+        "The regulator fined both companies.",
+        "A toothless regulator suits the industry perfectly."
+      ],
+      "ˈreɡjəleɪtə",
+      0
+    ],
+    [
+      "compliance",
+      "việc tuân thủ quy định",
+      "danh từ không đếm được; ensure/full + compliance",
+      [
+        "Compliance is checked once every three years.",
+        "Full compliance costs less than one prosecution."
+      ],
+      "kəmˈplaɪəns",
+      0
+    ],
+    [
+      "oversight",
+      "sự giám sát",
+      "danh từ không đếm được; parliamentary/weak + oversight",
+      [
+        "Parliamentary oversight of the contracts was minimal.",
+        "Weak oversight invites exactly this kind of loss."
+      ],
+      "ˈəʊvəsaɪt",
+      0
+    ],
+    [
+      "scrutiny",
+      "sự xem xét kĩ lưỡng",
+      "danh từ không đếm được; come under/withstand + scrutiny",
+      [
+        "The figures did not withstand scrutiny.",
+        "The deal came under scrutiny only after signature."
+      ],
+      "ˈskruːtɪni",
+      0
+    ],
+    [
+      "governance",
+      "cách thức quản trị",
+      "danh từ không đếm được; good/corporate + governance",
+      [
+        "Good governance is boring and indispensable.",
+        "Governance of the trust was criticised in every report."
+      ],
+      "ˈɡʌvənəns",
+      0
+    ],
+    [
+      "legitimacy",
+      "tính chính danh",
+      "danh từ không đếm được; lose/question + legitimacy",
+      [
+        "The council lost legitimacy with the whole estate.",
+        "Low turnout raised questions about legitimacy."
+      ],
+      "lɪˈdʒɪtɪməsi",
+      0
+    ],
+    [
+      "political will",
+      "ý chí chính trị",
+      "danh từ không đếm được; lack/summon + political will",
+      [
+        "The money existed; the political will did not.",
+        "Political will appeared only after the flooding."
+      ],
+      "pəˈlɪtɪkl wɪl",
+      1
+    ],
+    [
+      "vested interest",
+      "lợi ích riêng, nhóm lợi ích",
+      "danh từ đếm được; a + vested interest + in + N",
+      [
+        "Every landowner had a vested interest in the route.",
+        "Vested interests delayed the reform for a generation."
+      ],
+      "ˈvestɪd ˈɪntrəst",
+      1
+    ],
+    [
+      "conflict of interest",
+      "xung đột lợi ích",
+      "danh từ đếm được; declare/a clear + conflict of interest",
+      [
+        "He failed to declare a conflict of interest.",
+        "The conflict of interest was obvious to everyone but the panel."
+      ],
+      "ˈkɒnflɪkt ɒv ˈɪntrəst",
+      1
+    ],
+    [
+      "patronage",
+      "việc ban phát chức tước",
+      "danh từ không đếm được; political + patronage",
+      [
+        "Political patronage filled half the appointments.",
+        "Patronage survives wherever competition is optional."
+      ],
+      "ˈpætrənɪdʒ",
+      0
+    ],
+    [
+      "nepotism",
+      "thói gia đình trị",
+      "danh từ không đếm được; accuse sb of + nepotism",
+      [
+        "The mayor was accused of nepotism over two contracts.",
+        "Nepotism is hardest to prove and easiest to see."
+      ],
+      "ˈnepətɪzəm",
+      0
+    ],
+    [
+      "cronyism",
+      "chủ nghĩa thân hữu",
+      "danh từ không đếm được; allege + cronyism",
+      [
+        "Cronyism in procurement cost the hospital a wing.",
+        "The report described cronyism without using the word."
+      ],
+      "ˈkrəʊniɪzəm",
+      0
+    ],
+    [
+      "freedom of information",
+      "quyền tiếp cận thông tin",
+      "danh từ không đếm được; a + freedom of information + request",
+      [
+        "A freedom of information request produced the minutes.",
+        "Freedom of information law has been narrowed twice."
+      ],
+      "ˈfriːdəm ɒv ˌɪnfəˈmeɪʃn",
+      1
+    ],
+    [
+      "official secret",
+      "bí mật nhà nước",
+      "danh từ đếm được; disclose/an + official secret",
+      [
+        "The papers were classed as official secrets.",
+        "Disclosing an official secret carries a prison term."
+      ],
+      "əˈfɪʃl ˈsiːkrət",
+      1
+    ],
+    [
+      "state of emergency",
+      "tình trạng khẩn cấp",
+      "danh từ đếm được; declare/lift + a state of emergency",
+      [
+        "A state of emergency was declared for nine days.",
+        "The state of emergency outlasted the flooding by months."
+      ],
+      "steɪt ɒv ɪˈmɜːdʒənsi",
+      1
+    ],
+    [
+      "martial law",
+      "thiết quân luật",
+      "danh từ không đếm được; impose/under + martial law",
+      [
+        "Martial law was imposed in the two border provinces.",
+        "The city lived under martial law for a year."
+      ],
+      "ˈmɑːʃl lɔː",
+      1
+    ],
+    [
+      "coup",
+      "cuộc đảo chính",
+      "danh từ đếm được; stage/a failed + coup",
+      [
+        "The coup failed within forty-eight hours.",
+        "A coup in 1973 ended the republic."
+      ],
+      "kuː",
+      0
+    ],
+    [
+      "uprising",
+      "cuộc nổi dậy",
+      "danh từ đếm được; crush/a popular + uprising",
+      [
+        "The uprising began in the mining districts.",
+        "A popular uprising forced the government out."
+      ],
+      "ˈʌpraɪzɪŋ",
+      0
+    ],
+    [
+      "revolution",
+      "cuộc cách mạng",
+      "danh từ đếm được; a peaceful + revolution",
+      [
+        "The revolution was over before the army arrived.",
+        "A peaceful revolution changed the constitution in a fortnight."
+      ],
+      "ˌrevəˈluːʃən",
+      0
+    ],
+    [
+      "regime",
+      "chế độ cầm quyền",
+      "danh từ đếm được; a military/topple + a regime",
+      [
+        "The regime fell when the police stopped obeying.",
+        "Two regimes used the same prison."
+      ],
+      "reɪˈʒiːm",
+      0
+    ],
+    [
+      "political prisoner",
+      "tù nhân chính trị",
+      "danh từ đếm được; release/a + political prisoner",
+      [
+        "Nine political prisoners were released under the amnesty.",
+        "He was a political prisoner for eleven years."
+      ],
+      "pəˈlɪtɪkl ˈprɪznə",
+      1
+    ],
+    [
+      "human rights",
+      "quyền con người",
+      "danh từ số nhiều; protect/violate + human rights",
+      [
+        "Human rights were suspended during the emergency.",
+        "The court found a clear breach of human rights."
+      ],
+      "ˈhjuːmən raɪts",
+      1
+    ],
+    [
+      "civil liberties",
+      "các quyền tự do dân sự",
+      "danh từ số nhiều; defend/erode + civil liberties",
+      [
+        "Civil liberties eroded one statute at a time.",
+        "Lawyers defended civil liberties in court for a decade."
+      ],
+      "ˈsɪvl ˈlɪbətiz",
+      1
+    ],
+    [
+      "freedom of speech",
+      "quyền tự do ngôn luận",
+      "danh từ không đếm được; protect/restrict + freedom of speech",
+      [
+        "Freedom of speech protects the unpopular or it protects nobody.",
+        "The law restricted freedom of speech in the name of order."
+      ],
+      "ˈfriːdəm ɒv spiːtʃ",
+      1
+    ],
+    [
+      "freedom of assembly",
+      "quyền tự do hội họp",
+      "danh từ không đếm được; the right to + freedom of assembly",
+      [
+        "Freedom of assembly was limited to two approved sites.",
+        "Freedom of assembly matters most when the cause is unpopular."
+      ],
+      "ˈfriːdəm ɒv əˈsembli",
+      1
+    ],
+    [
+      "citizenship",
+      "quốc tịch, tư cách công dân",
+      "danh từ không đếm được; apply for/be granted + citizenship",
+      [
+        "She was granted citizenship after nine years.",
+        "Citizenship brings the vote and the jury summons."
+      ],
+      "ˈsɪtɪzənʃɪp",
+      0
+    ],
+    [
+      "voter registration",
+      "việc đăng kí cử tri",
+      "danh từ không đếm được; a + voter registration + drive",
+      [
+        "A voter registration drive added nine thousand names.",
+        "Voter registration is lowest among private tenants."
+      ],
+      "ˈvəʊtə ˌredʒɪˈstreɪʃn",
+      1
+    ],
+    [
+      "election observer",
+      "quan sát viên bầu cử",
+      "danh từ đếm được; invite/an + election observer",
+      [
+        "Election observers reported no serious irregularities.",
+        "Two election observers were refused entry."
+      ],
+      "ɪˈlekʃn əbˈzɜːvə",
+      1
+    ],
+    [
+      "electoral fraud",
+      "gian lận bầu cử",
+      "danh từ không đếm được; allege/prove + electoral fraud",
+      [
+        "Electoral fraud was alleged in three wards.",
+        "Proven electoral fraud voided the result."
+      ],
+      "ɪˈlektərəl frɔːd",
+      1
+    ],
+    [
+      "gerrymandering",
+      "thao túng ranh giới khu bầu cử",
+      "danh từ không đếm được; accuse sb of + gerrymandering",
+      [
+        "Gerrymandering made nine seats effectively safe.",
+        "The new boundaries were attacked as gerrymandering."
+      ],
+      "ˈdʒerimændərɪŋ",
+      0
+    ],
+    [
+      "incumbent",
+      "người đang giữ chức",
+      "danh từ đếm được; the + incumbent + defends",
+      [
+        "The incumbent defended a majority of ninety.",
+        "Incumbents win four contests in five here."
+      ],
+      "ɪnˈkʌmbənt",
+      0
+    ],
+    [
+      "scrutinise",
+      "xem xét kĩ lưỡng",
+      "scrutinise + N; thường bị động",
+      [
+        "The committee scrutinised every clause.",
+        "Contracts were scrutinised only after the money had gone."
+      ],
+      "ˈskruːtənaɪz",
+      2
+    ],
+    [
+      "uphold",
+      "giữ nguyên (phán quyết); bảo vệ (hiến pháp)",
+      "uphold + N; thường bị động",
+      [
+        "The court upheld the original decision.",
+        "Officials are sworn to uphold the constitution."
+      ],
+      "ʌpˈhəʊld",
+      2
+    ],
+    [
+      "intervene",
+      "can thiệp",
+      "intervene; intervene in + N",
+      [
+        "Ministers intervened only when the story broke.",
+        "The regulator intervened in two takeovers."
+      ],
+      "ˌɪntəˈviːn",
+      2
+    ],
+    [
+      "decentralise",
+      "phân cấp, phân quyền",
+      "decentralise + N; thường bị động",
+      [
+        "Planning was decentralised to the districts.",
+        "They decentralised the staff and centralised the decisions."
+      ],
+      "diːˈsentrəlaɪz",
+      2
+    ],
+    [
+      "centralise",
+      "tập trung hoá",
+      "centralise + N; thường bị động",
+      [
+        "Procurement was centralised to save money.",
+        "Centralising the service closed nine local offices."
+      ],
+      "ˈsentrəlaɪz",
+      2
+    ],
+    [
+      "mobilise",
+      "huy động lực lượng",
+      "mobilise + N",
+      [
+        "The campaign mobilised nine thousand volunteers.",
+        "They mobilised the membership within a weekend."
+      ],
+      "ˈməʊbəlaɪz",
+      2
+    ],
+    [
+      "concede",
+      "chấp nhận thất bại hoặc nhượng bộ",
+      "concede + N; concede that + clause",
+      [
+        "She conceded within an hour of the count.",
+        "The minister conceded two of the four points."
+      ],
+      "kənˈsiːd",
+      2
+    ],
+    [
+      "rig",
+      "gian lận kết quả",
+      "rig + N (an election, a ballot)",
+      [
+        "The ballot was rigged in nine polling stations.",
+        "They rigged the selection and lost the seat anyway."
+      ],
+      "rɪɡ",
+      2
+    ],
+    [
+      "pledge",
+      "cam kết công khai",
+      "pledge + N; pledge to + V",
+      [
+        "Both parties pledged to protect the allowance.",
+        "They pledged nine million and delivered three."
+      ],
+      "pledʒ",
+      2
+    ],
+    [
+      "consult",
+      "tham vấn",
+      "consult + sb + on/about + N",
+      [
+        "Nobody consulted the tenants on the demolition.",
+        "They consulted the trade before the inspectors."
+      ],
+      "kənˈsʌlt",
+      2
+    ],
+    [
+      "stand down",
+      "thôi giữ chức, không tái tranh cử",
+      "stand down; stand down as + N",
+      [
+        "She stood down after four terms.",
+        "He stood down as leader but kept his seat."
+      ],
+      "stænd daʊn",
+      4
+    ],
+    [
+      "run for",
+      "ra tranh cử",
+      "run for + N (office, mayor)",
+      [
+        "She ran for mayor and lost by nine votes.",
+        "He ran for office twice before winning."
+      ],
+      "rʌn fɔː",
+      4
+    ],
+    [
+      "come to power",
+      "lên cầm quyền",
+      "come to power; come to power in + năm",
+      [
+        "The coalition came to power in 2017.",
+        "They came to power promising to abolish the charge."
+      ],
+      "kʌm tuː ˈpaʊə",
+      4
+    ],
+    [
+      "take office",
+      "nhậm chức",
+      "take office; take office as + N",
+      [
+        "She took office in the middle of the strike.",
+        "He took office as mayor the following Monday."
+      ],
+      "teɪk ˈɒfɪs",
+      4
+    ],
+    [
+      "push through",
+      "ép thông qua",
+      "push through + N hoặc push + N + through; tách được",
+      [
+        "They pushed the bill through in a single night.",
+        "The reform was pushed through without consultation."
+      ],
+      "pʊʃ θruː",
+      4
+    ],
+    [
+      "water down",
+      "làm nhẹ bớt nội dung",
+      "water down + N hoặc water + N + down; tách được",
+      [
+        "The clause was watered down in committee.",
+        "They watered the targets down to nothing."
+      ],
+      "ˈwɔːtə daʊn",
+      4
+    ],
+    [
+      "back down",
+      "rút lại lập trường",
+      "back down; back down over + N",
+      [
+        "The minister backed down over the fee.",
+        "Neither side would back down for a fortnight."
+      ],
+      "bæk daʊn",
+      4
+    ],
+    [
+      "opt out",
+      "xin rút, không tham gia (chương trình, thoả thuận)",
+      "opt out of + N",
+      [
+        "Two councils opted out of the scheme.",
+        "Schools were allowed to opt out entirely."
+      ],
+      "ɒpt aʊt",
+      4
+    ],
+    [
+      "sit on",
+      "là thành viên (hội đồng, uỷ ban)",
+      "sit on + N (a committee, a board)",
+      [
+        "She sits on three committees and chairs none.",
+        "He sat on the board for eleven years."
+      ],
+      "sɪt ɒn",
+      4
+    ],
+    [
+      "stand for",
+      "ra ứng cử",
+      "stand for + N (election, parliament)",
+      [
+        "He stood for parliament at twenty-four.",
+        "She stood for election in a ward she had never visited."
+      ],
+      "stænd fɔː",
+      4
+    ],
+    [
+      "rule out",
+      "loại trừ (khả năng)",
+      "rule out + N hoặc rule + N + out; tách được",
+      [
+        "Ministers ruled out any new charge.",
+        "They ruled the option out before the consultation closed."
+      ],
+      "ruːl aʊt",
+      4
+    ],
+    [
+      "bring forward",
+      "dời lên sớm hơn; đưa ra",
+      "bring forward + N hoặc bring + N + forward; tách được",
+      [
+        "The vote was brought forward by a week.",
+        "They brought the legislation forward after the fire."
+      ],
+      "brɪŋ ˈfɔːwəd",
+      4
+    ],
+    [
+      "step aside",
+      "nhường chỗ cho người khác",
+      "step aside; step aside for + sb",
+      [
+        "He stepped aside for a younger candidate.",
+        "She stepped aside rather than split the party."
+      ],
+      "step əˈsaɪd",
+      4
+    ],
+    [
+      "win over",
+      "thuyết phục được",
+      "win over + sb hoặc win + sb + over; tách được",
+      [
+        "The plan won over the sceptics in the end.",
+        "She won the committee over with one table of figures."
+      ],
+      "wɪn ˈəʊvə",
+      4
+    ],
+    [
+      "shadow cabinet",
+      "nội các đối lập",
+      "danh từ đếm được; the + shadow cabinet + responds",
+      [
+        "The shadow cabinet published its own costings.",
+        "Three members of the shadow cabinet resigned together."
+      ],
+      "ˈʃædəʊ ˈkæbɪnət",
+      1
+    ],
+    [
+      "party whip",
+      "người đốc thúc kỉ luật đảng",
+      "danh từ đếm được; the + party whip + instructs",
+      [
+        "The party whip told members to support the bill.",
+        "She defied the party whip twice in one session."
+      ],
+      "ˈpɑːti wɪp",
+      1
+    ],
+    [
+      "ministerial responsibility",
+      "trách nhiệm của bộ trưởng",
+      "danh từ không đếm được; collective + ministerial responsibility",
+      [
+        "Collective ministerial responsibility used to mean resignation.",
+        "Nobody accepted ministerial responsibility for the loss."
+      ],
+      "ˌmɪnɪˈstɪəriəl rɪˌspɒnsəˈbɪləti",
+      1
+    ],
+    [
+      "statutory duty",
+      "nghĩa vụ do luật định",
+      "danh từ đếm được; have/breach + a statutory duty",
+      [
+        "Councils have a statutory duty to house the homeless.",
+        "The authority breached its statutory duty for two years."
+      ],
+      "ˈstætʃətri ˈdjuːti",
+      1
+    ],
+    [
+      "local byelaw",
+      "quy định của chính quyền địa phương",
+      "danh từ đếm được; pass/enforce + a local byelaw",
+      [
+        "A local byelaw bans drinking in the square.",
+        "The local byelaw was never enforced after 1998."
+      ],
+      "ˈləʊkl ˈbaɪlɔː",
+      1
+    ],
+    [
+      "term of office",
+      "nhiệm kì",
+      "danh từ đếm được; serve/a four-year + term of office",
+      [
+        "She served two terms of office as mayor.",
+        "The term of office was shortened to four years."
+      ],
+      "tɜːm ɒv ˈɒfɪs",
+      1
+    ],
+    [
+      "toe the party line",
+      "làm theo chủ trương của đảng",
+      "toe the party line",
+      [
+        "Most members toed the party line and said nothing.",
+        "He refused to toe the party line on the closure."
+      ],
+      "təʊ ðə ˈpɑːti laɪn",
+      5
+    ],
+    [
+      "in office",
+      "đang cầm quyền",
+      "be/remain + in office",
+      [
+        "They were in office for eleven years.",
+        "She remained in office through two scandals."
+      ],
+      "ɪn ˈɒfɪs",
+      5
+    ],
+    [
+      "behind closed doors",
+      "trong phòng kín, không công khai",
+      "be decided/meet + behind closed doors",
+      [
+        "The deal was agreed behind closed doors.",
+        "Committees that meet behind closed doors invite suspicion."
+      ],
+      "bɪˈhaɪnd kləʊzd dɔːz",
+      5
+    ],
+    [
+      "a political hot potato",
+      "vấn đề chính trị gai góc",
+      "be/become + a political hot potato",
+      [
+        "Rural bus funding became a political hot potato.",
+        "The site is a political hot potato nobody will touch."
+      ],
+      "ə pəˈlɪtɪkl hɒt pəˈteɪtəʊ",
+      5
+    ],
+    [
+      "cross the floor",
+      "đổi sang đảng khác",
+      "cross the floor + to + N",
+      [
+        "Two members crossed the floor that session.",
+        "He crossed the floor and lost the next election."
+      ],
+      "krɒs ðə flɔː",
+      5
+    ],
+    [
+      "a safe seat",
+      "ghế chắc thắng",
+      "hold/inherit + a safe seat",
+      [
+        "She inherited a safe seat and never canvassed again.",
+        "A safe seat makes a lazy representative."
+      ],
+      "ə seɪf siːt",
+      5
+    ],
+    [
+      "the corridors of power",
+      "hậu trường quyền lực",
+      "in/walk + the corridors of power",
+      [
+        "Decisions are made in the corridors of power, not the chamber.",
+        "He spent thirty years in the corridors of power."
+      ],
+      "ðə ˈkɒrɪdɔːz ɒv ˈpaʊə",
+      5
+    ],
+    [
+      "a u-turn",
+      "cú quay ngoắt 180 độ",
+      "make/perform + a u-turn + on + N",
+      [
+        "The government made a u-turn on the charge within a week.",
+        "A u-turn is cheaper than a bad policy."
+      ],
+      "ə juː tɜːn",
+      5
+    ],
+    [
+      "in the public eye",
+      "dưới con mắt dư luận",
+      "be/live + in the public eye",
+      [
+        "Ministers live in the public eye and complain about it.",
+        "The inquiry put the department in the public eye."
+      ],
+      "ɪn ðə ˈpʌblɪk aɪ",
+      5
+    ],
+    [
+      "pass the buck",
+      "đùn đẩy trách nhiệm",
+      "pass the buck + to + N",
+      [
+        "Each department passed the buck to the next.",
+        "Nobody could pass the buck once the minutes were published."
+      ],
+      "pɑːs ðə bʌk",
+      5
+    ]
+  ],
+  "translations": {
+    "Democracy here survived two attempted coups.": "Nền dân chủ ở đây đã sống sót qua hai vụ mưu toan đảo chính.",
+    "A parliamentary democracy depends on an opposition with teeth.": "Một nền dân chủ nghị viện phụ thuộc vào một lực lượng đối lập có thực lực.",
+    "The dictatorship lasted nineteen years.": "Chế độ độc tài kéo dài mười chín năm.",
+    "They lived under a military dictatorship until 1985.": "Họ sống dưới chế độ độc tài quân sự cho tới năm 1985.",
+    "A constitutional monarchy leaves the real power with parliament.": "Chế độ quân chủ lập hiến để quyền lực thực sự lại cho nghị viện.",
+    "The country became a constitutional monarchy in 1849.": "Nước này trở thành chế độ quân chủ lập hiến vào năm 1849.",
+    "The republic was declared after the referendum.": "Nền cộng hòa được tuyên bố sau cuộc trưng cầu ý dân.",
+    "A federal republic shares power with its regions.": "Một nền cộng hòa liên bang chia sẻ quyền lực với các vùng của mình.",
+    "A federal system gives the provinces their own taxes.": "Thể chế liên bang cho các tỉnh nguồn thuế riêng của mình.",
+    "The federal system has been renegotiated twice.": "Thể chế liên bang đã được thương lượng lại hai lần.",
+    "The country was a one-party state for a generation.": "Nước này là nhà nước độc đảng suốt một thế hệ.",
+    "A one-party state has no mechanism for admitting error.": "Nhà nước độc đảng không có cơ chế nào để thừa nhận sai sót.",
+    "A coalition government was formed after nine weeks.": "Một chính phủ liên minh được thành lập sau chín tuần.",
+    "The coalition government collapsed over the budget.": "Chính phủ liên minh sụp đổ vì chuyện ngân sách.",
+    "The minority government survived on a confidence deal.": "Chính phủ thiểu số trụ được nhờ một thỏa thuận tín nhiệm.",
+    "A minority government cannot pass contested bills.": "Chính phủ thiểu số không thể thông qua những dự luật gây tranh cãi.",
+    "A caretaker government held office until the election.": "Một chính phủ tạm quyền giữ việc cho tới kỳ bầu cử.",
+    "The caretaker government took no major decisions.": "Chính phủ tạm quyền không đưa ra quyết định lớn nào.",
+    "Local government lost half its funding in a decade.": "Chính quyền địa phương mất một nửa kinh phí chỉ trong một thập niên.",
+    "Local government reform merged nine districts into three.": "Cuộc cải cách chính quyền địa phương đã gộp chín quận thành ba.",
+    "Central government sets the targets and sends the bill.": "Chính quyền trung ương đặt ra chỉ tiêu rồi gửi hóa đơn.",
+    "Decisions moved from central government to the regions.": "Các quyết định được chuyển từ chính quyền trung ương về các vùng.",
+    "Devolution gave the assembly control of health.": "Việc phân quyền đã trao cho hội đồng vùng quyền quản lý y tế.",
+    "Further devolution was promised and quietly shelved.": "Việc phân quyền thêm nữa được hứa rồi âm thầm gác lại.",
+    "The separation of powers keeps the courts out of politics.": "Nguyên tắc phân lập quyền lực giữ cho tòa án đứng ngoài chính trị.",
+    "Emergency rules blurred the separation of powers.": "Các quy định tình trạng khẩn cấp đã làm mờ ranh giới phân lập quyền lực.",
+    "Checks and balances slowed the reform and improved it.": "Cơ chế kiểm soát và đối trọng làm cuộc cải cách chậm lại nhưng tốt hơn.",
+    "Weakening checks and balances is easy and hard to undo.": "Làm yếu cơ chế kiểm soát và đối trọng thì dễ mà khó đảo ngược.",
+    "The rule of law applies to ministers as well.": "Nguyên tắc pháp quyền áp dụng cả với các bộ trưởng.",
+    "Emergency powers undermined the rule of law for two years.": "Các quyền hạn khẩn cấp đã làm xói mòn nguyên tắc pháp quyền suốt hai năm.",
+    "The constitution has been amended eleven times.": "Hiến pháp đã được sửa đổi mười một lần.",
+    "The country has no written constitution at all.": "Nước này không có hiến pháp thành văn nào cả.",
+    "The legislation passed with two amendments.": "Luật được thông qua với hai điều sửa đổi.",
+    "Drafting the legislation took four years.": "Việc soạn thảo luật mất bốn năm.",
+    "The bill was blocked in the upper house.": "Dự luật bị chặn ở thượng viện.",
+    "A private member's bill rarely becomes law.": "Một dự luật do nghị sĩ tự đề xuất rất ít khi thành luật.",
+    "An act of parliament is needed to close the line.": "Cần một luật của nghị viện mới đóng được tuyến đường này.",
+    "The charity was created by an act of parliament.": "Tổ chức thiện nguyện này được lập ra bằng một luật của nghị viện.",
+    "The amendment was defeated by nine votes.": "Điều sửa đổi bị phủ quyết với chín phiếu chênh lệch.",
+    "They tabled forty amendments to delay the vote.": "Họ trình bốn mươi điều sửa đổi để trì hoãn cuộc bỏ phiếu.",
+    "The referendum split every party.": "Cuộc trưng cầu ý dân chia rẽ mọi đảng phái.",
+    "A referendum was held on the same day as the local elections.": "Cuộc trưng cầu ý dân được tổ chức cùng ngày với bầu cử địa phương.",
+    "A general election was called two years early.": "Một cuộc tổng tuyển cử được triệu tập sớm hai năm.",
+    "She has fought four general elections.": "Cô đã tranh bốn kỳ tổng tuyển cử.",
+    "The resignation triggered a by-election.": "Việc từ nhiệm đã dẫn tới một cuộc bầu cử bổ sung.",
+    "They lost the by-election on a low turnout.": "Họ thất bại ở cuộc bầu cử bổ sung với tỷ lệ đi bầu thấp.",
+    "The electoral system rewards concentrated support.": "Hệ thống bầu cử có lợi cho những nơi ủng hộ tập trung.",
+    "Reforming the electoral system was rejected by referendum.": "Việc cải cách hệ thống bầu cử bị bác bỏ qua trưng cầu ý dân.",
+    "Under first past the post a third of the vote can win a majority.": "Theo cơ chế người nhiều phiếu nhất thắng, một phần ba số phiếu vẫn có thể giành đa số ghế.",
+    "First past the post produces decisive results and unhappy minorities.": "Cơ chế người nhiều phiếu nhất thắng cho kết quả dứt khoát và những nhóm thiểu số bất bình.",
+    "Proportional representation gave the small parties seats at last.": "Cơ chế đại diện theo tỷ lệ cuối cùng đã cho các đảng nhỏ có ghế.",
+    "The assembly uses proportional representation; the parliament does not.": "Hội đồng vùng dùng cơ chế đại diện theo tỷ lệ; nghị viện thì không.",
+    "She represents a marginal constituency on the coast.": "Cô đại diện cho một đơn vị bầu cử sát sao ở vùng duyên hải.",
+    "Constituency boundaries were redrawn in 2019.": "Ranh giới các đơn vị bầu cử được vạch lại năm 2019.",
+    "The electorate has grown younger and less loyal.": "Khối cử tri đã trẻ hơn và ít trung thành hơn.",
+    "Half the electorate stayed at home.": "Một nửa khối cử tri ở nhà.",
+    "Turnout fell below forty per cent.": "Tỷ lệ đi bầu tụt xuống dưới bốn mươi phần trăm.",
+    "A record turnout surprised both campaigns.": "Tỷ lệ đi bầu cao kỷ lục làm cả hai bên vận động bất ngờ.",
+    "Nine hundred ballot papers were spoiled.": "Chín trăm phiếu bầu bị coi là không hợp lệ.",
+    "The ballot paper listed eleven candidates.": "Phiếu bầu liệt kê mười một ứng cử viên.",
+    "The polling station opens at seven.": "Điểm bỏ phiếu mở cửa lúc bảy giờ.",
+    "Queues formed outside every polling station.": "Người ta xếp hàng trước mọi điểm bỏ phiếu.",
+    "Postal votes decided two seats.": "Phiếu bầu qua đường bưu chính đã quyết định hai ghế.",
+    "She applied for a postal vote from hospital.": "Cô xin bỏ phiếu qua đường bưu chính từ trong bệnh viện.",
+    "The manifesto promised nine new hospitals.": "Bản cương lĩnh hứa hẹn chín bệnh viện mới.",
+    "Nothing in the manifesto mentioned the sale.": "Không có gì trong bản cương lĩnh nhắc tới việc bán ấy.",
+    "Both campaigns chase the same swing voters.": "Cả hai bên vận động đều đuổi theo cùng những cử tri còn do dự.",
+    "Swing voters decided the outcome in four seats.": "Cử tri còn do dự đã quyết định kết quả ở bốn ghế.",
+    "They claimed a mandate on a third of the vote.": "Họ tuyên bố có sự uỷ nhiệm của dân với một phần ba số phiếu.",
+    "The government has no mandate for that sale.": "Chính phủ không có sự uỷ nhiệm nào của dân cho việc bán ấy.",
+    "The party won a landslide victory and lost its direction.": "Đảng này thắng áp đảo rồi mất phương hướng.",
+    "A landslide victory hides a shallow coalition of voters.": "Một chiến thắng áp đảo che đi một liên minh cử tri rất mỏng.",
+    "A hung parliament forced nine weeks of talks.": "Một nghị viện treo đã buộc phải thương lượng suốt chín tuần.",
+    "The polls pointed to a hung parliament.": "Các cuộc thăm dò cho thấy sẽ có một nghị viện treo.",
+    "The minister survived a vote of no confidence.": "Bộ trưởng trụ lại được sau một cuộc bỏ phiếu bất tín nhiệm.",
+    "A vote of no confidence was tabled that afternoon.": "Một cuộc bỏ phiếu bất tín nhiệm được trình ngay chiều hôm đó.",
+    "The parliamentary session was extended twice.": "Kỳ họp nghị viện được kéo dài hai lần.",
+    "Four bills fell when the parliamentary session ended.": "Bốn dự luật bị bỏ dở khi kỳ họp nghị viện kết thúc.",
+    "The select committee called both directors.": "Uỷ ban chuyên trách đã triệu cả hai giám đốc.",
+    "She sits on the select committee for transport.": "Cô là thành viên uỷ ban chuyên trách về giao thông.",
+    "The opposition forced a debate on the closure.": "Lực lượng đối lập đã buộc phải mở một cuộc tranh luận về việc đóng cửa.",
+    "A weak opposition is bad for the government too.": "Một lực lượng đối lập yếu thì cũng tệ cho chính phủ.",
+    "Forty backbenchers voted against their own party.": "Bốn mươi nghị sĩ thường bỏ phiếu chống lại chính đảng mình.",
+    "A backbencher raised the case in the chamber.": "Một nghị sĩ thường đã nêu vụ việc ngay trong phòng họp.",
+    "The cabinet met twice that week.": "Nội các họp hai lần trong tuần đó.",
+    "She sat in the cabinet for six years.": "Cô ở trong nội các sáu năm.",
+    "A cabinet reshuffle followed the by-election.": "Một cuộc cải tổ nội các diễn ra sau cuộc bầu cử bổ sung.",
+    "The cabinet reshuffle moved four ministers in one morning.": "Cuộc cải tổ nội các đã chuyển bốn bộ trưởng chỉ trong một buổi sáng.",
+    "The prime minister announced the inquiry herself.": "Chính thủ tướng công bố cuộc điều tra.",
+    "Three prime ministers held office in one year.": "Ba thủ tướng nhậm chức chỉ trong một năm.",
+    "The head of state signs but does not decide.": "Nguyên thủ quốc gia ký nhưng không ra quyết định.",
+    "The roles of head of state and head of government are separate.": "Vai trò nguyên thủ quốc gia và người đứng đầu chính phủ là tách biệt.",
+    "The minister resigned before the report appeared.": "Bộ trưởng từ nhiệm trước khi bản báo cáo xuất hiện.",
+    "Two ministers denied seeing the advice.": "Hai bộ trưởng phủ nhận đã thấy bản tư vấn ấy.",
+    "The ministry employs nine thousand people.": "Bộ này sử dụng chín nghìn người.",
+    "Responsibility passed to another ministry entirely.": "Trách nhiệm được chuyển sang hẳn một bộ khác.",
+    "The civil service keeps working while ministers change.": "Bộ máy công vụ vẫn chạy trong khi các bộ trưởng thay đổi.",
+    "She joined the civil service straight from university.": "Cô vào bộ máy công vụ ngay sau khi rời trường đại học.",
+    "A senior civil servant gave evidence for two hours.": "Một công chức cấp cao đã ra khai chứng suốt hai tiếng.",
+    "Civil servants cannot campaign publicly.": "Công chức không được vận động tranh cử công khai.",
+    "Bureaucracy added nine months to every application.": "Thủ tục hành chính rườm rà làm mỗi đơn xin kéo dài thêm chín tháng.",
+    "They cut the bureaucracy and the oversight with it.": "Họ cắt bớt thủ tục hành chính rườm rà và cắt luôn cả việc giám sát.",
+    "Small firms are buried in red tape.": "Doanh nghiệp nhỏ bị chôn vùi trong giấy tờ thủ tục.",
+    "Cutting red tape is promised at every election.": "Việc cắt giảm giấy tờ thủ tục được hứa ở mọi kỳ bầu cử.",
+    "A public inquiry sat for three years.": "Một cuộc điều tra công khai đã làm việc suốt ba năm.",
+    "Families campaigned for a public inquiry from the first week.": "Các gia đình vận động đòi điều tra công khai ngay từ tuần đầu.",
+    "The white paper on housing appeared in March.": "Sách trắng về nhà ở xuất hiện vào tháng Ba.",
+    "A white paper sets out what the government intends to legislate.": "Sách trắng trình bày những gì chính phủ dự định đưa thành luật.",
+    "The green paper invited comment for twelve weeks.": "Sách xanh mở lấy ý kiến trong mười hai tuần.",
+    "A green paper tests the water before any bill.": "Sách xanh dùng để dò phản ứng trước khi có bất kỳ dự luật nào.",
+    "The think tank published the costings first.": "Viện nghiên cứu chính sách công bố phần tính toán chi phí trước.",
+    "Two think tanks reached opposite conclusions.": "Hai viện nghiên cứu chính sách đi tới những kết luận trái ngược nhau.",
+    "Lobbying by the industry delayed the rules for years.": "Hoạt động vận động hành lang của ngành đã làm chậm các quy định suốt nhiều năm.",
+    "Lobbying is legal and almost invisible.": "Vận động hành lang là hợp pháp và gần như không ai thấy.",
+    "A pressure group collected ninety thousand signatures.": "Một nhóm gây áp lực đã thu được chín mươi nghìn chữ ký.",
+    "Pressure groups reach ministers faster than voters do.": "Các nhóm gây áp lực tiếp cận bộ trưởng nhanh hơn cử tri.",
+    "The treaty cedes no sovereignty at all.": "Hiệp ước không nhượng chủ quyền chút nào.",
+    "Both states assert sovereignty over the same islands.": "Cả hai nhà nước đều khẳng định chủ quyền với cùng những hòn đảo ấy.",
+    "Four political parties contested the seat.": "Bốn đảng chính trị tranh ghế này.",
+    "She has never joined a political party.": "Cô chưa bao giờ vào một đảng chính trị nào.",
+    "The party leader was elected by the membership.": "Lãnh đạo đảng được các đảng viên bầu ra.",
+    "Two party leaders resigned in the same week.": "Hai lãnh đạo đảng từ nhiệm trong cùng một tuần.",
+    "The leadership contest lasted nine weeks.": "Cuộc đua giành chức lãnh đạo kéo dài chín tuần.",
+    "A leadership contest paralysed the government.": "Một cuộc đua giành chức lãnh đạo đã làm chính phủ tê liệt.",
+    "Members were allowed a free vote on the bill.": "Các nghị sĩ được bỏ phiếu tự do với dự luật này.",
+    "A free vote split both front benches.": "Một cuộc bỏ phiếu tự do đã chia rẽ hàng ghế đầu của cả hai bên.",
+    "Nine abstentions decided the outcome.": "Chín phiếu trắng đã quyết định kết quả.",
+    "Abstention was the only protest available to them.": "Bỏ phiếu trắng là cách phản đối duy nhất họ có.",
+    "The legislature meets for eight months a year.": "Cơ quan lập pháp họp tám tháng mỗi năm.",
+    "An elected legislature controls the budget.": "Một cơ quan lập pháp do dân bầu thì kiểm soát ngân sách.",
+    "The executive governs; the legislature scrutinises.": "Hành pháp thì cai quản; lập pháp thì giám sát.",
+    "Power shifted steadily towards the executive.": "Quyền lực dịch chuyển dần về phía hành pháp.",
+    "An independent judiciary is the last safeguard.": "Một nền tư pháp độc lập là lớp bảo vệ cuối cùng.",
+    "The judiciary struck down the order within a month.": "Tư pháp đã hủy bỏ sắc lệnh ấy chỉ trong một tháng.",
+    "The upper house amended the bill nine times.": "Thượng viện sửa dự luật tới chín lần.",
+    "Members of the upper house are appointed, not elected.": "Thành viên thượng viện được chỉ định, không do bầu.",
+    "The lower house voted it through at midnight.": "Hạ viện thông qua vào lúc nửa đêm.",
+    "Only the lower house can approve taxation.": "Chỉ hạ viện mới có quyền chuẩn y việc đánh thuế.",
+    "The city elected its first mayor in 2002.": "Thành phố bầu thị trưởng đầu tiên của mình vào năm 2002.",
+    "A directly elected mayor can be removed only at the ballot box.": "Một thị trưởng do dân trực tiếp bầu chỉ có thể bị bãi qua thùng phiếu.",
+    "Three councillors represent each ward.": "Mỗi phường có ba nghị viên hội đồng đại diện.",
+    "A councillor raised the drainage every year for a decade.": "Một nghị viên hội đồng đã nêu chuyện tiêu nước năm nào cũng nêu suốt một thập niên.",
+    "The ombudsman upheld nine complaints in ten.": "Thanh tra quốc hội chấp nhận chín trong mười đơn khiếu nại.",
+    "She complained to the ombudsman after two years of letters.": "Cô khiếu nại tới thanh tra quốc hội sau hai năm gửi thư.",
+    "The watchdog criticised both departments.": "Cơ quan giám sát chỉ trích cả hai bộ.",
+    "A watchdog without powers is a newsletter.": "Một cơ quan giám sát không có quyền hạn thì chỉ là một bản tin.",
+    "The taxpayer funded the whole rescue.": "Người nộp thuế đã chi trả cho toàn bộ gói giải cứu.",
+    "Taxpayers were never told the final figure.": "Người nộp thuế chưa bao giờ được cho biết con số cuối cùng.",
+    "The public consultation ran over Christmas.": "Đợt lấy ý kiến công chúng diễn ra trong dịp Giáng sinh.",
+    "A public consultation that ignores the replies is theatre.": "Một đợt lấy ý kiến công chúng mà bỏ qua các phản hồi thì chỉ là diễn.",
+    "The petition gathered forty thousand signatures.": "Lá đơn kiến nghị thu được bốn mươi nghìn chữ ký.",
+    "They presented the petition at the town hall.": "Họ trình lá đơn kiến nghị ở tòa thị chính.",
+    "A peaceful demonstration filled the square.": "Một cuộc biểu tình hòa bình chật kín quảng trường.",
+    "Two demonstrations met at the bridge.": "Hai cuộc biểu tình gặp nhau ở cây cầu.",
+    "The campaign of civil disobedience lasted a summer.": "Chiến dịch bất tuân dân sự kéo dài một mùa hè.",
+    "Civil disobedience is deliberate and openly done.": "Bất tuân dân sự là hành động có chủ ý và làm công khai.",
+    "Political apathy is a verdict, not a failing.": "Sự thờ ơ chính trị là một phán quyết, không phải một khuyết điểm.",
+    "Political apathy among young voters has been overstated.": "Sự thờ ơ chính trị của cử tri trẻ đã bị nói quá.",
+    "Transparency over contracts arrived four years late.": "Việc minh bạch hợp đồng tới muộn bốn năm.",
+    "They promised transparency and published a summary.": "Họ hứa minh bạch rồi công bố một bản tóm tắt.",
+    "Public accountability ends where the contract begins.": "Trách nhiệm giải trình trước công chúng dừng lại ở chỗ hợp đồng bắt đầu.",
+    "Elected mayors strengthened public accountability in two cities.": "Thị trưởng do dân bầu đã củng cố trách nhiệm giải trình trước công chúng ở hai thành phố.",
+    "They governed for eleven years without a majority.": "Họ cầm quyền mười một năm mà không có đa số.",
+    "The islands are governed from the mainland.": "Các hòn đảo được cai quản từ đất liền.",
+    "Parliament legislated against the practice in 2004.": "Nghị viện đã ra luật ngăn cách làm ấy vào năm 2004.",
+    "They cannot legislate for every case.": "Họ không thể ra luật cho mọi trường hợp.",
+    "The measure was enacted within a month.": "Biện pháp này được ban hành chỉ trong một tháng.",
+    "They enacted the ban and never enforced it.": "Họ ban hành lệnh cấm rồi chẳng bao giờ thực thi.",
+    "The treaty was ratified by nine states.": "Hiệp ước được chín nhà nước phê chuẩn.",
+    "Parliament ratified the agreement without debate.": "Nghị viện phê chuẩn thỏa thuận mà không tranh luận.",
+    "The president vetoed the bill twice.": "Tổng thống phủ quyết dự luật hai lần.",
+    "One member can veto the whole decision.": "Chỉ một thành viên có thể phủ quyết cả quyết định ấy.",
+    "The act was repealed after forty years.": "Luật này bị bãi bỏ sau bốn mươi năm.",
+    "They repealed the clause and kept the fines.": "Họ bãi bỏ điều khoản ấy mà giữ lại các khoản tiền phạt.",
+    "The bill was amended in committee.": "Dự luật được sửa ở cấp uỷ ban.",
+    "They amended the wording and lost the meaning.": "Họ sửa câu chữ rồi làm mất luôn ý nghĩa.",
+    "The policy was implemented unevenly across the regions.": "Chính sách được thực hiện không đồng đều giữa các vùng.",
+    "Nobody was funded to implement the guidance.": "Không ai được cấp kinh phí để thực hiện bản hướng dẫn ấy.",
+    "The rule exists but nobody enforces it.": "Quy định có đó mà chẳng ai thực thi.",
+    "They enforced the ban on the first weekend only.": "Họ chỉ thực thi lệnh cấm trong cuối tuần đầu tiên.",
+    "She was elected to the assembly at twenty-six.": "Cô được bầu vào hội đồng vùng khi hai mươi sáu tuổi.",
+    "They elect the chair every two years.": "Họ bầu chủ tịch hai năm một lần.",
+    "Residents campaigned against the closure for nine years.": "Người dân vận động phản đối việc đóng cửa suốt chín năm.",
+    "She campaigned in every ward herself.": "Cô tự mình đi vận động ở từng phường.",
+    "Volunteers canvassed the whole estate twice.": "Tình nguyện viên đi vận động cả khu nhà tới hai lần.",
+    "He canvassed for a candidate he barely knew.": "Anh đi vận động cho một ứng cử viên mà anh gần như không biết.",
+    "Members voted against their own front bench.": "Các nghị sĩ bỏ phiếu chống lại chính hàng ghế đầu của mình.",
+    "The town voted on the bypass in 1998.": "Thị trấn bỏ phiếu về đường tránh vào năm 1998.",
+    "Nine members abstained rather than rebel.": "Chín nghị sĩ bỏ phiếu trắng chứ không phản đảng.",
+    "She abstained and explained why in writing.": "Cô bỏ phiếu trắng và giải thích lý do bằng văn bản.",
+    "The industry lobbied against the labelling rules.": "Ngành này vận động hành lang chống lại các quy định ghi nhãn.",
+    "Parents lobbied the council for a crossing.": "Phụ huynh vận động hội đồng làm một vạch sang đường.",
+    "Health was devolved to the assembly in 1999.": "Y tế được phân quyền về hội đồng vùng vào năm 1999.",
+    "They devolved the duties and kept the money.": "Họ phân quyền các nhiệm vụ mà giữ lại tiền.",
+    "The prime minister reshuffled the cabinet in July.": "Thủ tướng cải tổ nội các vào tháng Bảy.",
+    "They reshuffled two departments out of existence.": "Họ cải tổ khiến hai bộ không còn tồn tại.",
+    "The governor was impeached and acquitted.": "Thống đốc bị luận tội rồi được tuyên vô tội.",
+    "They moved to impeach the minister over the contracts.": "Họ đề nghị luận tội bộ trưởng vì các hợp đồng ấy.",
+    "Parliament was dissolved in April.": "Nghị viện bị giải thể vào tháng Tư.",
+    "The council was dissolved and replaced by commissioners.": "Hội đồng bị giải thể và thay bằng các u��� viên được chỉ định.",
+    "She was nominated as the party candidate.": "Cô được đề cử làm ứng cử viên của đảng.",
+    "They nominated three names for one post.": "Họ đề cử ba cái tên cho một chức.",
+    "The leader was ousted by her own members.": "Lãnh đạo bị chính các đảng viên của mình hạ bệ.",
+    "They ousted the chair at the annual meeting.": "Họ hạ bệ chủ tịch ở kỳ họp thường niên.",
+    "The democratic process survived the scandal.": "Tiến trình dân chủ đã sống sót qua vụ bê bối.",
+    "No democratic mandate covered that decision.": "Không có sự uỷ nhiệm dân chủ nào bao trùm quyết định ấy.",
+    "The government took an authoritarian turn after the riots.": "Chính phủ ngả sang hướng chuyên quyền sau các vụ bạo loạn.",
+    "Authoritarian regimes dislike local elections most of all.": "Các chế độ chuyên quyền ghét bầu cử địa phương hơn mọi thứ khác.",
+    "Bureaucratic delay cost the project a year.": "Sự trì trệ của bộ máy hành chính làm dự án mất một năm.",
+    "The process is bureaucratic because nobody trusts anybody.": "Quy trình nặng tính hành chính vì chẳng ai tin ai.",
+    "A left-wing coalition held the city for a decade.": "Một liên minh cánh tả giữ thành phố suốt một thập niên.",
+    "The left-wing press attacked the compromise.": "Báo chí cánh tả công kích sự nhượng bộ ấy.",
+    "A right-wing government privatised the docks.": "Một chính phủ cánh hữu đã tư nhân hóa khu bến tàu.",
+    "Two right-wing parties fought over the same voters.": "Hai đảng cánh hữu tranh nhau cùng một khối cử tri.",
+    "A centrist programme won the suburbs and lost the coalfields.": "Một chương trình trung dung thắng ở vùng ngoại ô và thất bại ở vùng mỏ than.",
+    "She is a centrist in a party that has moved.": "Cô là người trung dung trong một đảng đã dịch chuyển.",
+    "The appointment was openly partisan.": "Việc bổ nhiệm mang tính phe phái một cách công khai.",
+    "Partisan politics stopped the inquiry twice.": "Chính trị phe phái đã chặn cuộc điều tra hai lần.",
+    "The populist campaign promised lower taxes and better services.": "Chiến dịch dân túy hứa hẹn thuế thấp hơn và dịch vụ tốt hơn.",
+    "A populist movement grew out of the closures.": "Một phong trào dân túy nảy ra từ các đợt đóng cửa.",
+    "Liberal reforms opened the archives at last.": "Những cải cách tự do cuối cùng đã mở các kho lưu trữ.",
+    "Liberal democracy is a set of habits, not a slogan.": "Dân chủ tự do là một tập hợp các tập quán, không phải một khẩu hiệu.",
+    "The moderate wing lost the leadership contest.": "Cánh ôn hòa thất bại trong cuộc đua giành chức lãnh đạo.",
+    "A moderate proposal passed where a bold one failed.": "Một đề xuất ôn hòa được thông qua ở nơi một đề xuất mạnh tay đã thất bại.",
+    "An elected assembly replaced the appointed board.": "Một hội đồng do dân bầu đã thay cho ban quản trị được chỉ định.",
+    "Elected members outnumber officials nine to one.": "Thành viên do dân bầu nhiều hơn quan chức theo tỷ lệ chín trên một.",
+    "An unelected body sets the fares.": "Một cơ quan không do dân bầu lại đặt ra giá vé.",
+    "Unelected advisers wrote most of the policy.": "Các cố vấn không do dân bầu đã viết phần lớn chính sách.",
+    "The agency is accountable to nobody in practice.": "Trên thực tế, cơ quan này không phải giải trình với ai.",
+    "Ministers are accountable to parliament, not to the party.": "Bộ trưởng phải giải trình trước nghị viện, không phải trước đảng.",
+    "The refusal provoked a constitutional crisis.": "Việc từ chối ấy đã gây ra một cuộc khủng hoảng hiến pháp.",
+    "Constitutional reform needs a two-thirds majority.": "Cải cách hiến pháp cần đa số hai phần ba.",
+    "The head of government appoints every minister.": "Người đứng đầu chính phủ bổ nhiệm mọi bộ trưởng.",
+    "In that republic the head of government is chosen by parliament.": "Ở nền cộng hòa ấy, người đứng đầu chính phủ do nghị viện chọn.",
+    "Four government departments claimed the same saving.": "Bốn bộ của chính phủ cùng nhận công một khoản tiết kiệm.",
+    "The government department was abolished in the review.": "Bộ này bị bãi bỏ trong lần rà soát.",
+    "Policy making improved once the data was published.": "Việc hoạch định chính sách khá lên khi dữ liệu được công bố.",
+    "Policy making here starts with the press release.": "Việc hoạch định chính sách ở đây bắt đầu từ bản thông cáo báo chí.",
+    "State funding covers two thirds of the cost.": "Nguồn vốn nhà nước chi trả hai phần ba chi phí.",
+    "State funding was withdrawn from the smaller bodies.": "Nguồn vốn nhà nước bị rút khỏi các đơn vị nhỏ hơn.",
+    "Public money paid for a stadium nobody fills.": "Tiền công đã chi cho một sân vận động chẳng ai lấp kín.",
+    "Spending public money without competition is now unlawful.": "Giờ việc chi tiền công mà không qua đấu thầu là trái pháp luật.",
+    "The spending review cut nine budgets and protected two.": "Lần rà soát chi tiêu đã cắt chín khoản ngân sách và bảo vệ hai khoản.",
+    "Every department prepared for the spending review.": "Bộ nào cũng chuẩn bị cho lần rà soát chi tiêu.",
+    "The welfare state was built in a decade and trimmed for four.": "Nhà nước phúc lợi được dựng lên trong một thập niên và bị tỉa gọt suốt bốn thập niên.",
+    "Dismantling the welfare state was never put to a vote.": "Việc tháo dỡ nhà nước phúc lợi chưa bao giờ được đưa ra bỏ phiếu.",
+    "Welfare benefits were frozen for four years.": "Các khoản trợ cấp phúc lợi bị đóng băng suốt bốn năm.",
+    "She claimed welfare benefits for the first time at fifty.": "Cô nhận trợ cấp phúc lợi lần đầu tiên ở tuổi năm mươi.",
+    "The social security system assumes everyone has a bank account.": "Hệ thống bảo trợ xã hội mặc định rằng ai cũng có tài khoản ngân hàng.",
+    "Social security spending rises in every recession.": "Chi cho bảo trợ xã hội tăng lên trong mọi đợt suy thoái.",
+    "The state pension age rose twice in a decade.": "Tuổi hưởng lương hưu nhà nước tăng hai lần chỉ trong một thập niên.",
+    "A full state pension requires thirty-five years of contributions.": "Lương hưu nhà nước đầy đủ cần ba mươi lăm năm đóng góp.",
+    "Public services absorbed the cuts quietly for years.": "Các dịch vụ công âm thầm hứng các đợt cắt giảm suốt nhiều năm.",
+    "Public services here are run by three different bodies.": "Các dịch vụ công ở đây do ba cơ quan khác nhau điều hành.",
+    "The water company returned to public ownership in 2021.": "Công ty nước trở về sở hữu công vào năm 2021.",
+    "Public ownership of the grid is popular across every party.": "Việc lưới điện thuộc sở hữu công được mọi đảng phái ủng hộ.",
+    "Regulation followed the disaster, as it usually does.": "Quy định ra sau thảm họa, như vẫn thường vậy.",
+    "Nine regulations govern the same shed.": "Chín văn bản quy định cùng điều chỉnh một cái nhà kho.",
+    "The regulator fined both companies.": "Cơ quan quản lý phạt cả hai công ty.",
+    "A toothless regulator suits the industry perfectly.": "Một cơ quan quản lý không có răng thì rất hợp ý ngành này.",
+    "Compliance is checked once every three years.": "Việc tuân thủ chỉ được kiểm tra ba năm một lần.",
+    "Full compliance costs less than one prosecution.": "Tuân thủ đầy đủ còn tốn ít hơn một lần bị truy tố.",
+    "Parliamentary oversight of the contracts was minimal.": "Việc nghị viện giám sát các hợp đồng này là rất ít ỏi.",
+    "Weak oversight invites exactly this kind of loss.": "Giám sát lỏng lẻo thì mời gọi đúng kiểu thất thoát này.",
+    "The figures did not withstand scrutiny.": "Các con số không đứng vững khi bị soi xét.",
+    "The deal came under scrutiny only after signature.": "Thương vụ chỉ bị soi xét sau khi đã ký.",
+    "Good governance is boring and indispensable.": "Việc quản trị tốt thì nhàm chán mà không thể thiếu.",
+    "Governance of the trust was criticised in every report.": "Việc quản trị quỹ này bị chỉ trích trong mọi bản báo cáo.",
+    "The council lost legitimacy with the whole estate.": "Hội đồng mất tính chính danh với cả khu nhà.",
+    "Low turnout raised questions about legitimacy.": "Tỷ lệ đi bầu thấp đặt ra câu hỏi về tính chính danh.",
+    "The money existed; the political will did not.": "Tiền thì có; ý chí chính trị thì không.",
+    "Political will appeared only after the flooding.": "Ý chí chính trị chỉ xuất hiện sau các đợt lũ.",
+    "Every landowner had a vested interest in the route.": "Mọi chủ đất đều có lợi ích riêng gắn vào tuyến đường ấy.",
+    "Vested interests delayed the reform for a generation.": "Các nhóm lợi ích đã làm cuộc cải cách chậm lại suốt một thế hệ.",
+    "He failed to declare a conflict of interest.": "Anh đã không khai báo xung đột lợi ích.",
+    "The conflict of interest was obvious to everyone but the panel.": "Xung đột lợi ích thì ai cũng thấy rõ, trừ hội đồng xét.",
+    "Political patronage filled half the appointments.": "Sự ban phát chức tước chính trị đã lấp một nửa số chỗ bổ nhiệm.",
+    "Patronage survives wherever competition is optional.": "Việc ban phát chức tước còn tồn tại ở bất cứ đâu cạnh tranh chỉ là tùy chọn.",
+    "The mayor was accused of nepotism over two contracts.": "Thị trưởng bị tố thiên vị người thân qua hai hợp đồng.",
+    "Nepotism is hardest to prove and easiest to see.": "Thiên vị người thân là chuyện khó chứng minh nhất mà dễ thấy nhất.",
+    "Cronyism in procurement cost the hospital a wing.": "Việc ưu ái người thân quen trong đấu thầu làm bệnh viện mất một khu nhà.",
+    "The report described cronyism without using the word.": "Bản báo cáo đã mô tả việc ưu ái người thân quen mà không dùng tới từ ấy.",
+    "A freedom of information request produced the minutes.": "Một yêu cầu tiếp cận thông tin đã cho ra biên bản cuộc họp.",
+    "Freedom of information law has been narrowed twice.": "Luật tiếp cận thông tin đã bị thu hẹp hai lần.",
+    "The papers were classed as official secrets.": "Các tài liệu được xếp vào loại bí mật nhà nước.",
+    "Disclosing an official secret carries a prison term.": "Việc tiết lộ bí mật nhà nước chịu án tù.",
+    "A state of emergency was declared for nine days.": "Tình trạng khẩn cấp được ban bố trong chín ngày.",
+    "The state of emergency outlasted the flooding by months.": "Tình trạng khẩn cấp kéo dài hơn đợt lũ tới mấy tháng.",
+    "Martial law was imposed in the two border provinces.": "Thiết quân luật được áp đặt ở hai tỉnh biên giới.",
+    "The city lived under martial law for a year.": "Thành phố sống dưới thiết quân luật suốt một năm.",
+    "The coup failed within forty-eight hours.": "Cuộc đảo chính thất bại chỉ trong bốn mươi tám tiếng.",
+    "A coup in 1973 ended the republic.": "Một cuộc đảo chính năm 1973 đã kết thúc nền cộng hòa.",
+    "The uprising began in the mining districts.": "Cuộc khởi nghĩa bắt đầu ở các vùng khai mỏ.",
+    "A popular uprising forced the government out.": "Một cuộc khởi nghĩa của dân chúng đã buộc chính phủ phải ra đi.",
+    "The revolution was over before the army arrived.": "Cuộc cách mạng đã xong trước khi quân đội tới.",
+    "A peaceful revolution changed the constitution in a fortnight.": "Một cuộc cách mạng hòa bình đã thay đổi hiến pháp chỉ trong hai tuần.",
+    "The regime fell when the police stopped obeying.": "Chế độ sụp đổ khi cảnh sát thôi tuân lệnh.",
+    "Two regimes used the same prison.": "Hai chế độ đã dùng cùng một nhà tù.",
+    "Nine political prisoners were released under the amnesty.": "Chín tù nhân chính trị được thả theo lệnh đại xá.",
+    "He was a political prisoner for eleven years.": "Anh làm tù nhân chính trị suốt mười một năm.",
+    "Human rights were suspended during the emergency.": "Các quyền con người bị đình chỉ trong thời gian khẩn cấp.",
+    "The court found a clear breach of human rights.": "Tòa kết luận có sự vi phạm rõ ràng quyền con người.",
+    "Civil liberties eroded one statute at a time.": "Các quyền tự do dân sự bị bào mòn từng văn bản luật một.",
+    "Lawyers defended civil liberties in court for a decade.": "Luật sư bảo vệ các quyền tự do dân sự trước tòa suốt một thập niên.",
+    "Freedom of speech protects the unpopular or it protects nobody.": "Tự do ngôn luận bảo vệ những điều không được lòng công chúng, nếu không thì chẳng bảo vệ được ai.",
+    "The law restricted freedom of speech in the name of order.": "Luật này hạn chế tự do ngôn luận nhân danh trật tự.",
+    "Freedom of assembly was limited to two approved sites.": "Tự do hội họp bị giới hạn ở hai địa điểm được chấp thuận.",
+    "Freedom of assembly matters most when the cause is unpopular.": "Tự do hội họp quan trọng nhất khi lý do ấy không được lòng công chúng.",
+    "She was granted citizenship after nine years.": "Cô được nhận quốc tịch sau chín năm.",
+    "Citizenship brings the vote and the jury summons.": "Quốc tịch mang lại quyền bầu cử và cả giấy triệu tập làm bồi thẩm viên.",
+    "A voter registration drive added nine thousand names.": "Một đợt vận động ghi danh cử tri đã thêm được chín nghìn tên.",
+    "Voter registration is lowest among private tenants.": "Việc ghi danh cử tri thấp nhất ở nhóm người thuê nhà của tư nhân.",
+    "Election observers reported no serious irregularities.": "Các quan sát viên bầu cử báo cáo không có sai phạm nghiêm trọng nào.",
+    "Two election observers were refused entry.": "Hai quan sát viên bầu cử bị từ chối nhập cảnh.",
+    "Electoral fraud was alleged in three wards.": "Có cáo buộc gian lận bầu cử ở ba phường.",
+    "Proven electoral fraud voided the result.": "Gian lận bầu cử được chứng minh đã làm kết quả bị vô hiệu.",
+    "Gerrymandering made nine seats effectively safe.": "Việc vạch lại ranh giới có lợi cho một bên đã khiến chín ghế gần như chắc chắn.",
+    "The new boundaries were attacked as gerrymandering.": "Ranh giới mới bị công kích là vạch lại có lợi cho một bên.",
+    "The incumbent defended a majority of ninety.": "Người đang giữ ghế bảo vệ mức chênh lệch chín mươi phiếu.",
+    "Incumbents win four contests in five here.": "Ở đây người đang giữ ghế thắng bốn trong năm lần tranh cử.",
+    "The committee scrutinised every clause.": "Uỷ ban soi xét từng điều khoản.",
+    "Contracts were scrutinised only after the money had gone.": "Các hợp đồng chỉ bị soi xét sau khi tiền đã đi mất.",
+    "The court upheld the original decision.": "Tòa giữ nguyên quyết định ban đầu.",
+    "Officials are sworn to uphold the constitution.": "Quan chức tuyên thệ bảo vệ hiến pháp.",
+    "Ministers intervened only when the story broke.": "Các bộ trưởng chỉ can thiệp khi câu chuyện bị phanh phui.",
+    "The regulator intervened in two takeovers.": "Cơ quan quản lý đã can thiệp vào hai vụ thâu tóm.",
+    "Planning was decentralised to the districts.": "Việc quy hoạch được phân cấp xuống các quận.",
+    "They decentralised the staff and centralised the decisions.": "Họ phân cấp nhân sự mà tập trung các quyết định.",
+    "Procurement was centralised to save money.": "Việc đấu thầu được tập trung lại để tiết kiệm tiền.",
+    "Centralising the service closed nine local offices.": "Việc tập trung hóa dịch vụ đã đóng chín văn phòng địa phương.",
+    "The campaign mobilised nine thousand volunteers.": "Chiến dịch đã huy động được chín nghìn tình nguyện viên.",
+    "They mobilised the membership within a weekend.": "Họ huy động các đảng viên chỉ trong một cuối tuần.",
+    "She conceded within an hour of the count.": "Cô nhận thua chỉ một tiếng sau khi kiểm phiếu.",
+    "The minister conceded two of the four points.": "Bộ trưởng nhượng bộ hai trong bốn điểm.",
+    "The ballot was rigged in nine polling stations.": "Cuộc bỏ phiếu bị gian lận ở chín điểm bỏ phiếu.",
+    "They rigged the selection and lost the seat anyway.": "Họ gian lận ở khâu chọn ứng viên mà rồi vẫn mất ghế.",
+    "Both parties pledged to protect the allowance.": "Cả hai đảng đều cam kết bảo vệ khoản phụ cấp này.",
+    "They pledged nine million and delivered three.": "Họ cam kết chín triệu rồi đưa ra có ba.",
+    "Nobody consulted the tenants on the demolition.": "Không ai hỏi ý kiến người thuê nhà về việc phá dỡ.",
+    "They consulted the trade before the inspectors.": "Họ hỏi ý kiến giới buôn bán trước khi hỏi thanh tra.",
+    "She stood down after four terms.": "Cô rút không tranh nữa sau bốn nhiệm kỳ.",
+    "He stood down as leader but kept his seat.": "Anh rút khỏi chức lãnh đạo nhưng vẫn giữ ghế của mình.",
+    "She ran for mayor and lost by nine votes.": "Cô ra tranh chức thị trưởng và thua chín phiếu.",
+    "He ran for office twice before winning.": "Anh ra tranh chức hai lần trước khi thắng.",
+    "The coalition came to power in 2017.": "Liên minh lên cầm quyền vào năm 2017.",
+    "They came to power promising to abolish the charge.": "Họ lên cầm quyền với lời hứa bãi bỏ khoản phí ấy.",
+    "She took office in the middle of the strike.": "Cô nhậm chức giữa lúc đang có đình công.",
+    "He took office as mayor the following Monday.": "Anh nhậm chức thị trưởng vào thứ Hai tuần sau đó.",
+    "They pushed the bill through in a single night.": "Họ ép thông qua dự luật chỉ trong một đêm.",
+    "The reform was pushed through without consultation.": "Cuộc cải cách bị ép thông qua mà không lấy ý kiến.",
+    "The clause was watered down in committee.": "Điều khoản bị làm nhẹ bớt ở cấp uỷ ban.",
+    "They watered the targets down to nothing.": "Họ làm nhẹ bớt các chỉ tiêu tới mức chẳng còn gì.",
+    "The minister backed down over the fee.": "Bộ trưởng phải nhượng bộ về khoản phí.",
+    "Neither side would back down for a fortnight.": "Suốt hai tuần không bên nào chịu nhượng bộ.",
+    "Two councils opted out of the scheme.": "Hai hội đồng chọn không tham gia chương trình.",
+    "Schools were allowed to opt out entirely.": "Trường học được phép chọn không tham gia hoàn toàn.",
+    "She sits on three committees and chairs none.": "Cô là thành viên ba uỷ ban mà không chủ trì uỷ ban nào.",
+    "He sat on the board for eleven years.": "Anh ở trong ban quản trị mười một năm.",
+    "He stood for parliament at twenty-four.": "Anh ra tranh ghế nghị viện khi hai mươi bốn tuổi.",
+    "She stood for election in a ward she had never visited.": "Cô ra tranh cử ở một phường mà cô chưa từng đặt chân tới.",
+    "Ministers ruled out any new charge.": "Các bộ trưởng loại trừ mọi khoản phí mới.",
+    "They ruled the option out before the consultation closed.": "Họ đã loại trừ phương án ấy trước khi kết thúc lấy ý kiến.",
+    "The vote was brought forward by a week.": "Cuộc bỏ phiếu được dời lên sớm một tuần.",
+    "They brought the legislation forward after the fire.": "Họ đưa dự luật ra sớm hơn sau vụ cháy.",
+    "He stepped aside for a younger candidate.": "Anh nhường chỗ cho một ứng cử viên trẻ hơn.",
+    "She stepped aside rather than split the party.": "Cô nhường chỗ chứ không muốn làm đảng bị chia rẽ.",
+    "The plan won over the sceptics in the end.": "Cuối cùng kế hoạch đã thuyết phục được những người còn ngờ vực.",
+    "She won the committee over with one table of figures.": "Cô thuyết phục được uỷ ban chỉ bằng một bảng số liệu.",
+    "The shadow cabinet published its own costings.": "Nội các đối lập công bố bản tính toán chi phí riêng của mình.",
+    "Three members of the shadow cabinet resigned together.": "Ba thành viên nội các đối lập cùng từ nhiệm một lúc.",
+    "The party whip told members to support the bill.": "Người điều hành kỷ luật đảng yêu cầu các nghị sĩ ủng hộ dự luật.",
+    "She defied the party whip twice in one session.": "Cô chống lại kỷ luật đảng hai lần trong một kỳ họp.",
+    "Collective ministerial responsibility used to mean resignation.": "Trách nhiệm tập thể của bộ trưởng từng có nghĩa là phải từ nhiệm.",
+    "Nobody accepted ministerial responsibility for the loss.": "Không ai nhận trách nhiệm bộ trưởng về khoản thất thoát ấy.",
+    "Councils have a statutory duty to house the homeless.": "Hội đồng có nghĩa vụ luật định phải lo nhà cho người không nhà.",
+    "The authority breached its statutory duty for two years.": "Cơ quan này vi phạm nghĩa vụ luật định của mình suốt hai năm.",
+    "A local byelaw bans drinking in the square.": "Một quy chế địa phương cấm uống rượu ở quảng trường.",
+    "The local byelaw was never enforced after 1998.": "Quy chế địa phương ấy chưa bao giờ được thực thi sau năm 1998.",
+    "She served two terms of office as mayor.": "Cô làm hai nhiệm kỳ thị trưởng.",
+    "The term of office was shortened to four years.": "Nhiệm kỳ được rút ngắn xuống bốn năm.",
+    "Most members toed the party line and said nothing.": "Phần lớn nghị sĩ đi theo đường lối đảng và không nói gì.",
+    "He refused to toe the party line on the closure.": "Anh từ chối đi theo đường lối đảng trong việc đóng cửa.",
+    "They were in office for eleven years.": "Họ cầm quyền suốt mười một năm.",
+    "She remained in office through two scandals.": "Cô vẫn giữ chức qua hai vụ bê bối.",
+    "The deal was agreed behind closed doors.": "Thương vụ được thống nhất sau những cánh cửa đóng kín.",
+    "Committees that meet behind closed doors invite suspicion.": "Những uỷ ban họp sau cánh cửa đóng kín thì mời gọi sự ngờ vực.",
+    "Rural bus funding became a political hot potato.": "Kinh phí cho xe buýt nông thôn trở thành củ khoai nóng về chính trị.",
+    "The site is a political hot potato nobody will touch.": "Khu đất ấy là củ khoai nóng về chính trị mà chẳng ai muốn đụng tới.",
+    "Two members crossed the floor that session.": "Hai nghị sĩ đã chuyển sang đảng khác trong kỳ họp đó.",
+    "He crossed the floor and lost the next election.": "Anh chuyển sang đảng khác và thất bại ở kỳ bầu cử sau.",
+    "She inherited a safe seat and never canvassed again.": "Cô thừa hưởng một ghế chắc chắn và không bao giờ đi vận động nữa.",
+    "A safe seat makes a lazy representative.": "Một ghế chắc chắn tạo ra một người đại diện lười.",
+    "Decisions are made in the corridors of power, not the chamber.": "Các quyết định được đưa ra ở hành lang quyền lực, không phải trong phòng họp.",
+    "He spent thirty years in the corridors of power.": "Anh đã ở ba mươi năm trong hành lang quyền lực.",
+    "The government made a u-turn on the charge within a week.": "Chính phủ quay ngoắt chính sách về khoản phí ấy chỉ trong một tuần.",
+    "A u-turn is cheaper than a bad policy.": "Quay ngoắt chính sách còn rẻ hơn là giữ một chính sách tệ.",
+    "Ministers live in the public eye and complain about it.": "Các bộ trưởng sống trong tầm mắt công chúng rồi lại phàn nàn về chuyện đó.",
+    "The inquiry put the department in the public eye.": "Cuộc điều tra đã đưa bộ này vào tầm mắt công chúng.",
+    "Each department passed the buck to the next.": "Bộ nào cũng đẩy trách nhiệm sang bộ kế tiếp.",
+    "Nobody could pass the buck once the minutes were published.": "Không ai đẩy được trách nhiệm đi nữa khi biên bản được công bố."
+  }
+}

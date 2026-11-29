@@ -1,0 +1,2235 @@
+{
+  "classes": [
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Collocation · IELTS",
+      "Cụm tính từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "cuisine",
+      "nền ẩm thực",
+      "danh từ đếm được hoặc không; regional/traditional + cuisine",
+      [
+        "The regional cuisine is built on three vegetables.",
+        "Their cuisine travelled with the fishing fleets."
+      ],
+      "kwɪˈziːn",
+      0
+    ],
+    [
+      "staple food",
+      "lương thực chính",
+      "danh từ đếm được; a + staple food + of + N",
+      [
+        "Rice is the staple food of half the world.",
+        "Potatoes became a staple food within two generations."
+      ],
+      "ˈsteɪpl fuːd",
+      1
+    ],
+    [
+      "nutrient",
+      "chất dinh dưỡng",
+      "danh từ đếm được; essential/lose + nutrients",
+      [
+        "Boiling removes nutrients the steaming would keep.",
+        "Nine essential nutrients come from that single crop."
+      ],
+      "ˈnjuːtriənt",
+      0
+    ],
+    [
+      "carbohydrate",
+      "chất bột đường",
+      "danh từ đếm được hoặc không; complex + carbohydrates",
+      [
+        "Complex carbohydrates release energy slowly.",
+        "The meal is mostly carbohydrate and salt."
+      ],
+      "ˌkɑːbəʊˈhaɪdreɪt",
+      0
+    ],
+    [
+      "wholemeal flour",
+      "bột mì nguyên cám",
+      "danh từ không đếm được; bake with + wholemeal flour",
+      [
+        "Bread made with wholemeal flour keeps you full for longer.",
+        "Wholemeal flour went out of fashion with the roller mill."
+      ],
+      "ˈhəʊlmiːl ˈflaʊə",
+      1
+    ],
+    [
+      "helping",
+      "phần ăn, suất ăn",
+      "danh từ đếm được; a second/a generous + helping",
+      [
+        "A second helping was always offered and rarely refused.",
+        "The helpings have grown by a third since 1990."
+      ],
+      "ˈhelpɪŋ",
+      0
+    ],
+    [
+      "ingredient",
+      "nguyên liệu nấu ăn",
+      "danh từ đếm được; fresh/list + the ingredients",
+      [
+        "The dish has four ingredients and no shortcuts.",
+        "Fresh ingredients cost more and cook faster."
+      ],
+      "ɪnˈɡriːdiənt",
+      0
+    ],
+    [
+      "recipe",
+      "công thức nấu ăn",
+      "danh từ đếm được; follow/pass on + a recipe",
+      [
+        "The recipe was passed on without being written down.",
+        "She follows the recipe and then ignores it."
+      ],
+      "ˈresəpi",
+      0
+    ],
+    [
+      "seasoning",
+      "gia vị nêm nếm",
+      "danh từ đếm được hoặc không; adjust/taste for + seasoning",
+      [
+        "Check the seasoning before you serve it.",
+        "The seasoning is salt, pepper and patience."
+      ],
+      "ˈsiːznɪŋ",
+      0
+    ],
+    [
+      "spice",
+      "gia vị khô",
+      "danh từ đếm được; grind/toast + a spice",
+      [
+        "The spices are toasted before grinding.",
+        "Nine spices go into the mixture."
+      ],
+      "spaɪs",
+      0
+    ],
+    [
+      "herb",
+      "rau thơm",
+      "danh từ đếm được; fresh/dried + herbs",
+      [
+        "Fresh herbs are added at the end.",
+        "She grows nine herbs in a window box."
+      ],
+      "hɜːb",
+      0
+    ],
+    [
+      "condiment",
+      "đồ chấm, nước chấm",
+      "danh từ đếm được; a + condiment + accompanies",
+      [
+        "Three condiments sit on every table.",
+        "The condiment is fermented for a year."
+      ],
+      "ˈkɒndɪmənt",
+      0
+    ],
+    [
+      "marinade",
+      "nước ướp",
+      "danh từ đếm được; make/leave sth in + a marinade",
+      [
+        "The marinade needs eight hours to work.",
+        "A simple marinade of oil and lemon is enough."
+      ],
+      "ˌmærɪˈneɪd",
+      0
+    ],
+    [
+      "broth",
+      "nước dùng",
+      "danh từ đếm được hoặc không; simmer/a clear + broth",
+      [
+        "The broth simmers for six hours.",
+        "A clear broth shows whether the cook was careful."
+      ],
+      "brɒθ",
+      0
+    ],
+    [
+      "street food",
+      "món ăn đường phố",
+      "danh từ không đếm được; sell/eat + street food",
+      [
+        "Street food feeds the whole market by seven.",
+        "Street food here is cheaper than cooking at home."
+      ],
+      "striːt fuːd",
+      1
+    ],
+    [
+      "fast food",
+      "đồ ăn nhanh",
+      "danh từ không đếm được; eat/a + fast food + outlet",
+      [
+        "Nine fast food outlets stand within a hundred metres of the school.",
+        "Fast food is not the cause and is part of it."
+      ],
+      "fɑːst fuːd",
+      1
+    ],
+    [
+      "processed food",
+      "thực phẩm chế biến sẵn",
+      "danh từ không đếm được; ultra-processed/rely on + processed food",
+      [
+        "Ultra-processed food fills most of the trolley.",
+        "Processed food keeps longer and satisfies less."
+      ],
+      "ˈprəʊsest fuːd",
+      1
+    ],
+    [
+      "ready meal",
+      "suất ăn làm sẵn",
+      "danh từ đếm được; heat/buy + a ready meal",
+      [
+        "A ready meal costs less than the ingredients here.",
+        "Ready meals get people through a working week."
+      ],
+      "ˈredi miːl",
+      1
+    ],
+    [
+      "takeaway",
+      "đồ mang về",
+      "danh từ đếm được; order/a + takeaway",
+      [
+        "They order a takeaway once a fortnight.",
+        "The takeaway closed and the street went quiet."
+      ],
+      "ˈteɪkəweɪ",
+      0
+    ],
+    [
+      "home cooking",
+      "món nhà nấu, cơm nhà",
+      "danh từ không đếm được; miss/good + home cooking",
+      [
+        "Home cooking takes time nobody is given.",
+        "Good home cooking is mostly knowing when to stop."
+      ],
+      "həʊm ˈkʊkɪŋ",
+      1
+    ],
+    [
+      "organic produce",
+      "rau quả hữu cơ",
+      "danh từ không đếm được; grow/buy + organic produce",
+      [
+        "Organic produce costs a third more and sells out first.",
+        "They have grown organic produce since 1998."
+      ],
+      "ɔːˈɡænɪk ˈprɒdjuːs",
+      1
+    ],
+    [
+      "seasonal produce",
+      "rau quả theo mùa",
+      "danh từ không đếm được; use/sell + seasonal produce",
+      [
+        "The menu changes with the seasonal produce.",
+        "Seasonal produce means nine weeks of beans and then none."
+      ],
+      "ˈsiːzənl ˈprɒdjuːs",
+      1
+    ],
+    [
+      "farmers' market",
+      "chợ nông sản (nông dân bán trực tiếp)",
+      "danh từ đếm được; hold/a + farmers' market",
+      [
+        "The farmers' market runs on the first Saturday.",
+        "A farmers' market pays the grower directly."
+      ],
+      "ˈfɑːməz ˈmɑːkɪt",
+      1
+    ],
+    [
+      "greengrocer",
+      "người bán rau quả",
+      "danh từ đếm được; a + greengrocer + sells",
+      [
+        "The last greengrocer closed in 2011.",
+        "Her greengrocer keeps the awkward vegetables for her."
+      ],
+      "ˈɡriːnɡrəʊsə",
+      0
+    ],
+    [
+      "butcher",
+      "người bán thịt",
+      "danh từ đếm được; a + butcher + cuts",
+      [
+        "The butcher cuts to order and advises for free.",
+        "Two butchers share the same abattoir."
+      ],
+      "ˈbʊtʃə",
+      0
+    ],
+    [
+      "fishmonger",
+      "người bán cá",
+      "danh từ đếm được; a + fishmonger + fillets",
+      [
+        "The fishmonger fillets it while you wait.",
+        "No fishmonger has traded here since the quay closed."
+      ],
+      "ˈfɪʃmʌŋɡə",
+      0
+    ],
+    [
+      "delicatessen",
+      "cửa hàng đồ nguội và đặc sản",
+      "danh từ đếm được; a + delicatessen + stocks",
+      [
+        "The delicatessen stocks nine kinds of olive.",
+        "A delicatessen opened where the dairy had been."
+      ],
+      "ˌdelɪkəˈtesn",
+      0
+    ],
+    [
+      "canteen",
+      "nhà ăn tập thể",
+      "danh từ đếm được; a works/a school + canteen",
+      [
+        "The works canteen fed four hundred in two sittings.",
+        "The school canteen is the only hot meal for some pupils."
+      ],
+      "kænˈtiːn",
+      0
+    ],
+    [
+      "menu",
+      "thực đơn",
+      "danh từ đếm được; a short/change + a menu",
+      [
+        "The menu is short because the kitchen is small.",
+        "They change the menu every fortnight."
+      ],
+      "ˈmenjuː",
+      0
+    ],
+    [
+      "set menu",
+      "thực đơn cố định",
+      "danh từ đếm được; a + set menu + offers",
+      [
+        "The set menu is three courses for a fixed price.",
+        "A set menu lets a kitchen plan its buying."
+      ],
+      "set ˈmenjuː",
+      1
+    ],
+    [
+      "starter",
+      "món khai vị",
+      "danh từ đếm được; order/a + starter",
+      [
+        "The starter was better than the main course.",
+        "They share one starter between two."
+      ],
+      "ˈstɑːtə",
+      0
+    ],
+    [
+      "main course",
+      "món chính",
+      "danh từ đếm được; the + main course + arrives",
+      [
+        "The main course arrived cold.",
+        "A good main course needs two components, not nine."
+      ],
+      "meɪn kɔːs",
+      1
+    ],
+    [
+      "side dish",
+      "món phụ ăn kèm",
+      "danh từ đếm được; order/a + side dish",
+      [
+        "The side dish outshone everything else.",
+        "Three side dishes come with the fish."
+      ],
+      "saɪd dɪʃ",
+      1
+    ],
+    [
+      "dessert",
+      "món tráng miệng",
+      "danh từ đếm được; serve/skip + dessert",
+      [
+        "Dessert is fruit and cheese, nothing more.",
+        "They skipped dessert and walked home."
+      ],
+      "dɪˈzɜːt",
+      0
+    ],
+    [
+      "snack",
+      "món ăn nhẹ",
+      "danh từ đếm được; a mid-morning + snack",
+      [
+        "A mid-morning snack keeps the whole shift going.",
+        "Snacks account for a fifth of what most people eat."
+      ],
+      "snæk",
+      0
+    ],
+    [
+      "leftovers",
+      "đồ ăn thừa",
+      "danh từ số nhiều; use up/eat + leftovers",
+      [
+        "The leftovers become tomorrow's lunch.",
+        "Nothing is wasted; leftovers are planned for."
+      ],
+      "ˈleftəʊvəz",
+      0
+    ],
+    [
+      "buffet",
+      "tiệc tự chọn",
+      "danh từ đếm được; a cold/lay out + a buffet",
+      [
+        "The buffet was laid out in the side room.",
+        "A cold buffet feeds ninety people without a kitchen."
+      ],
+      "ˈbʊfeɪ",
+      0
+    ],
+    [
+      "barbecue",
+      "tiệc nướng ngoài trời",
+      "danh từ đếm được; hold/light + a barbecue",
+      [
+        "The barbecue was rained off twice.",
+        "They light the barbecue at the first warm evening."
+      ],
+      "ˈbɑːbɪkjuː",
+      0
+    ],
+    [
+      "picnic",
+      "bữa ăn dã ngoại",
+      "danh từ đếm được; have/pack + a picnic",
+      [
+        "The picnic was eaten in the car.",
+        "They pack a picnic for every long journey."
+      ],
+      "ˈpɪknɪk",
+      0
+    ],
+    [
+      "feast",
+      "bữa tiệc thịnh soạn",
+      "danh từ đếm được; hold/a wedding + feast",
+      [
+        "The wedding feast lasted two days.",
+        "What they called a simple meal was a feast."
+      ],
+      "fiːst",
+      0
+    ],
+    [
+      "food safety",
+      "an toàn thực phẩm",
+      "danh từ không đếm được; food safety + rules/inspection",
+      [
+        "Food safety rules closed the stall for a week.",
+        "Food safety here depends on refrigeration nobody can afford."
+      ],
+      "fuːd ˈseɪfti",
+      1
+    ],
+    [
+      "food hygiene",
+      "vệ sinh thực phẩm",
+      "danh từ không đếm được; a + food hygiene + rating",
+      [
+        "The food hygiene rating is displayed by the door.",
+        "Food hygiene training lasts one morning."
+      ],
+      "fuːd ˈhaɪdʒiːn",
+      1
+    ],
+    [
+      "use-by date",
+      "hạn sử dụng",
+      "danh từ đếm được; check/pass + a use-by date",
+      [
+        "The use-by date matters; the best-before date is advice.",
+        "Nine trays were binned a day after the use-by date."
+      ],
+      "juːs baɪ deɪt",
+      1
+    ],
+    [
+      "best-before date",
+      "hạn sử dụng tốt nhất",
+      "danh từ đếm được; a + best-before date + indicates quality",
+      [
+        "Food past its best-before date is often perfectly good.",
+        "The best-before date sends tonnes to landfill."
+      ],
+      "best bɪˈfɔː deɪt",
+      1
+    ],
+    [
+      "food poisoning",
+      "ngộ độc thực phẩm",
+      "danh từ không đếm được; get/cause + food poisoning",
+      [
+        "Nine guests got food poisoning from the same dish.",
+        "Food poisoning closed the restaurant for a fortnight."
+      ],
+      "fuːd ˈpɔɪzənɪŋ",
+      1
+    ],
+    [
+      "refrigeration",
+      "việc bảo quản lạnh",
+      "danh từ không đếm được; rely on/lose + refrigeration",
+      [
+        "Refrigeration changed what a city could eat.",
+        "The power cut destroyed everything without refrigeration."
+      ],
+      "rɪˌfrɪdʒəˈreɪʃn",
+      0
+    ],
+    [
+      "preservative",
+      "chất bảo quản",
+      "danh từ đếm được; add/free from + preservatives",
+      [
+        "The bread contains no preservatives and lasts a day.",
+        "Preservatives made long supply chains possible."
+      ],
+      "prɪˈzɜːvətɪv",
+      0
+    ],
+    [
+      "additive",
+      "phụ gia",
+      "danh từ đếm được; contain/ban + an additive",
+      [
+        "Two additives were banned in the same year.",
+        "The label lists nine additives by number."
+      ],
+      "ˈædətɪv",
+      0
+    ],
+    [
+      "food labelling",
+      "việc ghi nhãn thực phẩm",
+      "danh từ không đếm được; clear/improve + food labelling",
+      [
+        "Food labelling rules were fought line by line.",
+        "Clear food labelling helps the people who read labels."
+      ],
+      "fuːd ˈleɪblɪŋ",
+      1
+    ],
+    [
+      "allergen",
+      "chất gây dị ứng",
+      "danh từ đếm được; declare/an + allergen",
+      [
+        "Every allergen must be declared on the menu.",
+        "One undeclared allergen caused the whole case."
+      ],
+      "ˈælədʒən",
+      0
+    ],
+    [
+      "food allergy",
+      "dị ứng thực phẩm",
+      "danh từ đếm được; have/a severe + food allergy",
+      [
+        "A severe food allergy means reading every label.",
+        "Food allergies are commoner than they were in 1980."
+      ],
+      "fuːd ˈælədʒi",
+      1
+    ],
+    [
+      "intolerance",
+      "chứng không dung nạp",
+      "đếm được hoặc không; lactose/gluten + intolerance",
+      [
+        "Lactose intolerance is the norm in most of the world.",
+        "Her intolerance was diagnosed after nine years."
+      ],
+      "ɪnˈtɒlərəns",
+      0
+    ],
+    [
+      "dairy",
+      "sản phẩm từ sữa",
+      "danh từ không đếm được; cut out/eat + dairy",
+      [
+        "She cut out dairy and felt no different.",
+        "Dairy is the biggest line on the household bill."
+      ],
+      "ˈdeəri",
+      0
+    ],
+    [
+      "vegetarianism",
+      "việc ăn chay",
+      "danh từ không đếm được; adopt + vegetarianism",
+      [
+        "Vegetarianism spread fastest among the youngest group.",
+        "Vegetarianism here is older than the word."
+      ],
+      "ˌvedʒəˈteəriənɪzəm",
+      0
+    ],
+    [
+      "veganism",
+      "lối sống thuần chay",
+      "danh từ không đếm được; adopt/practise + veganism",
+      [
+        "Veganism forced the supermarkets to reformulate.",
+        "Veganism accounts for a small but steady share."
+      ],
+      "ˈviːɡənɪzəm",
+      0
+    ],
+    [
+      "plant-based food",
+      "thực phẩm có nguồn gốc thực vật",
+      "danh từ không đếm được; eat/stock + plant-based food",
+      [
+        "Plant-based food filled a whole aisle within five years.",
+        "Plant-based food need not be processed to be popular."
+      ],
+      "plɑːnt beɪst fuːd",
+      1
+    ],
+    [
+      "food bank",
+      "ngân hàng thực phẩm (từ thiện)",
+      "danh từ đếm được; run/use + a food bank",
+      [
+        "The food bank served nine hundred families last winter.",
+        "A food bank in a working town is a political fact."
+      ],
+      "fuːd bæŋk",
+      1
+    ],
+    [
+      "food shortage",
+      "tình trạng thiếu thực phẩm",
+      "danh từ đếm được; face/cause + a food shortage",
+      [
+        "The food shortage lasted one bad season.",
+        "Export bans caused a food shortage two countries away."
+      ],
+      "fuːd ˈʃɔːtɪdʒ",
+      1
+    ],
+    [
+      "famine",
+      "nạn đói",
+      "danh từ đếm được hoặc không; suffer/avert + famine",
+      [
+        "The famine of 1847 emptied the parish.",
+        "Famine is a failure of distribution more often than of harvest."
+      ],
+      "ˈfæmɪn",
+      0
+    ],
+    [
+      "hunger",
+      "tình trạng đói",
+      "danh từ không đếm được; tackle/hidden + hunger",
+      [
+        "Hidden hunger exists in households with full cupboards.",
+        "Hunger in school holidays is measurable here."
+      ],
+      "ˈhʌŋɡə",
+      0
+    ],
+    [
+      "crop yield",
+      "năng suất cây trồng",
+      "danh từ đếm được; a poor/improve + crop yield",
+      [
+        "Crop yields were in by the second week of August and disappointing.",
+        "A poor crop yield raises prices two continents away."
+      ],
+      "krɒp jiːld",
+      1
+    ],
+    [
+      "crop",
+      "cây trồng, vụ mùa",
+      "danh từ đếm được; grow/lose + a crop",
+      [
+        "The whole crop was lost to one storm.",
+        "They rotate four crops over four years."
+      ],
+      "krɒp",
+      0
+    ],
+    [
+      "livestock",
+      "gia súc, vật nuôi",
+      "danh từ không đếm được; keep/graze + livestock",
+      [
+        "Livestock grazes the high ground in summer.",
+        "Livestock numbers have halved since 1980."
+      ],
+      "ˈlaɪvstɒk",
+      0
+    ],
+    [
+      "dairy farming",
+      "chăn nuôi bò sữa",
+      "danh từ không đếm được; dairy farming + declines",
+      [
+        "Dairy farming here survives on nine large herds.",
+        "Dairy farming left the valley within a generation."
+      ],
+      "ˈdeəri ˈfɑːmɪŋ",
+      1
+    ],
+    [
+      "arable farming",
+      "trồng trọt",
+      "danh từ không đếm được; arable farming + dominates",
+      [
+        "Arable farming dominates the flat eastern parishes.",
+        "Arable farming needs fewer hands than it did."
+      ],
+      "ˈærəbl ˈfɑːmɪŋ",
+      1
+    ],
+    [
+      "smallholding",
+      "nông trại nhỏ",
+      "danh từ đếm được; run/a + smallholding",
+      [
+        "The smallholding feeds three households.",
+        "She runs a smallholding and a full-time job."
+      ],
+      "ˈsmɔːlhəʊldɪŋ",
+      0
+    ],
+    [
+      "orchard",
+      "vườn cây ăn quả",
+      "danh từ đếm được; plant/grub up + an orchard",
+      [
+        "The orchard has nine varieties, eight of them unsellable.",
+        "Two orchards were grubbed up for housing."
+      ],
+      "ˈɔːtʃəd",
+      0
+    ],
+    [
+      "vineyard",
+      "vườn nho",
+      "danh từ đếm được; plant/a + vineyard",
+      [
+        "A vineyard was planted on the south slope.",
+        "The vineyard produces nine thousand bottles."
+      ],
+      "ˈvɪnjəd",
+      0
+    ],
+    [
+      "slaughterhouse",
+      "lò mổ",
+      "danh từ đếm được; a local + slaughterhouse",
+      [
+        "The local slaughterhouse closed and the journeys doubled.",
+        "Nine farms used the same slaughterhouse."
+      ],
+      "ˈslɔːtəhaʊs",
+      0
+    ],
+    [
+      "food processing",
+      "ngành chế biến thực phẩm",
+      "danh từ không đếm được; food processing + plant",
+      [
+        "The food processing plant is the largest employer here.",
+        "Food processing adds value and removes fibre."
+      ],
+      "fuːd ˈprəʊsesɪŋ",
+      1
+    ],
+    [
+      "food industry",
+      "ngành thực phẩm",
+      "danh từ đếm được, thường số ít; the + food industry + lobbies",
+      [
+        "The food industry lobbied against the labelling rules.",
+        "The food industry employs more people than farming."
+      ],
+      "fuːd ˈɪndəstri",
+      1
+    ],
+    [
+      "cold chain",
+      "chuỗi cung ứng lạnh",
+      "danh từ đếm được; break/maintain + the cold chain",
+      [
+        "One broken cold chain spoiled the whole consignment.",
+        "Maintaining the cold chain costs more than the fish."
+      ],
+      "kəʊld tʃeɪn",
+      1
+    ],
+    [
+      "cook",
+      "nấu nướng",
+      "cook + N; cook for + sb",
+      [
+        "He cooks for nine people every Sunday.",
+        "She learned to cook from a grandmother who measured nothing."
+      ],
+      "kʊk",
+      2
+    ],
+    [
+      "bake",
+      "nướng trong lò",
+      "bake + N; thường bị động",
+      [
+        "The bread is baked twice a day.",
+        "They bake in a wood oven that takes three hours to heat."
+      ],
+      "beɪk",
+      2
+    ],
+    [
+      "roast",
+      "quay, nướng lò; rang",
+      "roast + N; thường bị động",
+      [
+        "The vegetables are roasted with the meat.",
+        "They roast the beans in small batches."
+      ],
+      "rəʊst",
+      2
+    ],
+    [
+      "boil",
+      "luộc, đun sôi",
+      "boil + N; bring + N + to the boil",
+      [
+        "Boil the water before you add the salt.",
+        "The pulses are boiled for an hour."
+      ],
+      "bɔɪl",
+      2
+    ],
+    [
+      "simmer",
+      "đun nhỏ lửa",
+      "simmer + N; thường bị động",
+      [
+        "Simmer the sauce for twenty minutes.",
+        "The stew simmers all afternoon."
+      ],
+      "ˈsɪmə",
+      2
+    ],
+    [
+      "fry",
+      "chiên, xào",
+      "fry + N; stir-fry + N",
+      [
+        "Fry the onions until they are soft.",
+        "The fish is fried in a shallow pan."
+      ],
+      "fraɪ",
+      2
+    ],
+    [
+      "grill",
+      "nướng trên vỉ",
+      "grill + N; thường bị động",
+      [
+        "The fish is grilled over charcoal.",
+        "Grill the bread on one side only."
+      ],
+      "ɡrɪl",
+      2
+    ],
+    [
+      "steam",
+      "hấp",
+      "steam + N; thường bị động",
+      [
+        "Steam the greens for four minutes.",
+        "The buns are steamed in stacked baskets."
+      ],
+      "stiːm",
+      2
+    ],
+    [
+      "whisk",
+      "đánh bông",
+      "whisk + N; danh từ a whisk",
+      [
+        "Whisk the eggs until they thicken.",
+        "The cream is whisked by hand."
+      ],
+      "wɪsk",
+      2
+    ],
+    [
+      "knead",
+      "nhào bột",
+      "knead + N; thường bị động",
+      [
+        "Knead the dough for ten minutes.",
+        "The dough is kneaded twice before proving."
+      ],
+      "niːd",
+      2
+    ],
+    [
+      "chop",
+      "băm, chặt nhỏ",
+      "chop + N; finely chopped",
+      [
+        "Chop the herbs at the last moment.",
+        "The onions are finely chopped."
+      ],
+      "tʃɒp",
+      2
+    ],
+    [
+      "slice",
+      "cắt lát",
+      "slice + N; thinly sliced",
+      [
+        "Slice the bread thickly.",
+        "The ham is thinly sliced to order."
+      ],
+      "slaɪs",
+      2
+    ],
+    [
+      "peel",
+      "gọt vỏ",
+      "peel + N; danh từ peel",
+      [
+        "Peel the potatoes only if the skin is tough.",
+        "The apples are peeled and cored."
+      ],
+      "piːl",
+      2
+    ],
+    [
+      "grate",
+      "nạo nhỏ",
+      "grate + N; freshly grated",
+      [
+        "Grate the cheese coarsely.",
+        "Freshly grated nutmeg changes the whole dish."
+      ],
+      "ɡreɪt",
+      2
+    ],
+    [
+      "season",
+      "nêm nếm",
+      "season + N + with + N",
+      [
+        "Season the stock at the end, not the start.",
+        "The dish is seasoned with salt and vinegar."
+      ],
+      "ˈsiːzn",
+      2
+    ],
+    [
+      "marinate",
+      "ướp",
+      "marinate + N + in + N",
+      [
+        "Marinate the meat overnight.",
+        "The fish is marinated in lime juice."
+      ],
+      "ˈmærɪneɪt",
+      2
+    ],
+    [
+      "garnish",
+      "trang trí món ăn",
+      "garnish + N + with + N",
+      [
+        "Garnish the soup with a few leaves.",
+        "The plate is garnished with nothing at all."
+      ],
+      "ˈɡɑːnɪʃ",
+      2
+    ],
+    [
+      "serve",
+      "dọn ra, phục vụ",
+      "serve + N + with + N",
+      [
+        "Serve the stew with bread, not rice.",
+        "Nine hundred meals are served every lunchtime."
+      ],
+      "sɜːv",
+      2
+    ],
+    [
+      "savour",
+      "thưởng thức chậm rãi",
+      "savour + N",
+      [
+        "He savours the first cup of the day.",
+        "They savoured a meal they had waited a year for."
+      ],
+      "ˈseɪvə",
+      2
+    ],
+    [
+      "chew",
+      "nhai",
+      "chew + N; danh từ a chew",
+      [
+        "Chew slowly; the bread is dense.",
+        "She chewed each mouthful deliberately."
+      ],
+      "tʃuː",
+      2
+    ],
+    [
+      "overeat",
+      "ăn quá nhiều",
+      "overeat; không có tân ngữ",
+      [
+        "It is easy to overeat when the portions are vast.",
+        "He overate at every family gathering."
+      ],
+      "ˌəʊvərˈiːt",
+      2
+    ],
+    [
+      "ferment",
+      "lên men",
+      "ferment + N; thường bị động",
+      [
+        "The cabbage is fermented in brine.",
+        "They ferment the paste for nine months."
+      ],
+      "fəˈment",
+      2
+    ],
+    [
+      "salt down",
+      "ướp muối để trữ",
+      "salt down + N hoặc salt + N + down; tách được",
+      [
+        "The fish was salted down for the winter.",
+        "They salt the beans down in a crock."
+      ],
+      "sɒlt daʊn",
+      3
+    ],
+    [
+      "delicious",
+      "rất ngon",
+      "a delicious + N (meal, smell)",
+      [
+        "The simplest dish on the menu was delicious.",
+        "A delicious smell came from the back kitchen."
+      ],
+      "dɪˈlɪʃəs",
+      4
+    ],
+    [
+      "tasty",
+      "có vị ngon",
+      "a tasty + N (stew, snack)",
+      [
+        "A tasty stew can be made from almost nothing.",
+        "The cheapest cut makes the tastiest meal."
+      ],
+      "ˈteɪsti",
+      4
+    ],
+    [
+      "bland",
+      "nhạt nhẽo",
+      "be bland; a bland + N",
+      [
+        "The soup was bland until the vinegar went in.",
+        "Hospital food is bland by design and nobody eats it."
+      ],
+      "blænd",
+      4
+    ],
+    [
+      "savoury",
+      "mặn (không phải đồ ngọt)",
+      "a savoury + N (dish, pastry)",
+      [
+        "The savoury pastries sell out before nine.",
+        "They serve something savoury before the sweet course."
+      ],
+      "ˈseɪvəri",
+      4
+    ],
+    [
+      "sour",
+      "chua",
+      "a sour + N (taste, cream)",
+      [
+        "The sour cream balances the heat.",
+        "The milk had gone sour in the heat."
+      ],
+      "ˈsaʊə",
+      4
+    ],
+    [
+      "bitter",
+      "đắng",
+      "a bitter + N (taste, leaf)",
+      [
+        "The leaves are bitter and are eaten anyway.",
+        "A bitter edge keeps the dish from being dull."
+      ],
+      "ˈbɪtə",
+      4
+    ],
+    [
+      "spicy",
+      "cay, nhiều gia vị",
+      "a spicy + N (sauce, dish)",
+      [
+        "The sauce is spicy without being hot.",
+        "Spicy food here means fragrant, not fiery."
+      ],
+      "ˈspaɪsi",
+      4
+    ],
+    [
+      "crispy",
+      "giòn",
+      "a crispy + N (skin, base)",
+      [
+        "The skin is crispy and the inside soft.",
+        "A crispy base is the whole point."
+      ],
+      "ˈkrɪspi",
+      4
+    ],
+    [
+      "tender",
+      "mềm, dễ ăn",
+      "tender + N (meat, beans)",
+      [
+        "Slow cooking makes the cheapest meat tender.",
+        "The beans are tender after an hour."
+      ],
+      "ˈtendə",
+      4
+    ],
+    [
+      "chewy",
+      "dai",
+      "a chewy + N (crust, texture)",
+      [
+        "The crust is chewy and keeps for two days.",
+        "A chewy texture suits that flour."
+      ],
+      "ˈtʃuːi",
+      4
+    ],
+    [
+      "stale",
+      "để lâu không còn tươi",
+      "go/be + stale",
+      [
+        "Stale bread becomes the next day's pudding.",
+        "The biscuits had gone stale in the tin."
+      ],
+      "steɪl",
+      4
+    ],
+    [
+      "ripe",
+      "chín (trái cây)",
+      "be/go + ripe",
+      [
+        "The fruit is picked before it is ripe and softens in the lorry.",
+        "A ripe tomato tastes nothing like a red one."
+      ],
+      "raɪp",
+      4
+    ],
+    [
+      "raw",
+      "sống, chưa nấu chín",
+      "raw + N (fish, vegetable)",
+      [
+        "Raw fish needs absolute freshness.",
+        "They eat the leaves raw in spring."
+      ],
+      "rɔː",
+      4
+    ],
+    [
+      "undercooked",
+      "chưa chín kĩ",
+      "be undercooked; undercooked + N",
+      [
+        "The chicken was dangerously undercooked.",
+        "Undercooked pulses cause real illness."
+      ],
+      "ˌʌndəˈkʊkt",
+      4
+    ],
+    [
+      "filling",
+      "chắc bụng, no lâu",
+      "a filling + N (meal, dish)",
+      [
+        "The meal is filling and costs very little.",
+        "A filling breakfast was the point of the job."
+      ],
+      "ˈfɪlɪŋ",
+      4
+    ],
+    [
+      "satisfying",
+      "no nê, thoả mãn",
+      "a satisfying + N (meal, dish)",
+      [
+        "A satisfying meal need not be expensive.",
+        "The dish is satisfying in a way the price does not explain."
+      ],
+      "ˈsætɪsfaɪɪŋ",
+      4
+    ],
+    [
+      "hearty",
+      "thịnh soạn, đậm đà",
+      "a hearty + N (stew, breakfast)",
+      [
+        "A hearty stew is the whole repertoire in winter.",
+        "They served a hearty breakfast at four in the morning."
+      ],
+      "ˈhɑːti",
+      4
+    ],
+    [
+      "mouth-watering",
+      "hấp dẫn, khiến thèm thuồng",
+      "a mouth-watering + N (smell, display)",
+      [
+        "The display was mouth-watering and far too expensive.",
+        "A mouth-watering smell drifts across the market."
+      ],
+      "maʊθ ˈwɔːtərɪŋ",
+      4
+    ],
+    [
+      "homemade",
+      "nhà làm",
+      "homemade + N (bread, jam)",
+      [
+        "Homemade bread lasts two days and tastes like four.",
+        "Everything on the stall is homemade."
+      ],
+      "ˌhəʊmˈmeɪd",
+      4
+    ],
+    [
+      "locally sourced",
+      "có nguồn gốc tại địa phương",
+      "locally sourced + N (produce, meat)",
+      [
+        "The menu is locally sourced within forty kilometres.",
+        "Locally sourced meat costs more and travels less."
+      ],
+      "ˈləʊkəli sɔːst",
+      5
+    ],
+    [
+      "free-range",
+      "thả vườn, nuôi thả",
+      "free-range + N (eggs, chicken)",
+      [
+        "Free-range eggs outsell the cheaper ones here.",
+        "Free-range means space, not paradise."
+      ],
+      "friː reɪndʒ",
+      4
+    ],
+    [
+      "eat out",
+      "ăn ở ngoài",
+      "eat out; không có tân ngữ",
+      [
+        "They eat out once a month at most.",
+        "Eating out costs four times what cooking does."
+      ],
+      "iːt aʊt",
+      3
+    ],
+    [
+      "tuck into",
+      "ăn ngon lành",
+      "tuck into + N; không tách được",
+      [
+        "They tucked into the stew without speaking.",
+        "He tucked into a second helping."
+      ],
+      "tʌk ˈɪntuː",
+      3
+    ],
+    [
+      "pick at",
+      "ăn uể oải, ăn lấy lệ",
+      "pick at + N; không tách được",
+      [
+        "She picked at the food and left most of it.",
+        "He picked at the salad and waited for the pudding."
+      ],
+      "pɪk æt",
+      3
+    ],
+    [
+      "wolf down",
+      "ăn ngấu nghiến",
+      "wolf down + N hoặc wolf + N + down; tách được",
+      [
+        "He wolfed down the sandwich between shifts.",
+        "They wolfed the whole tray down in minutes."
+      ],
+      "wʊlf daʊn",
+      3
+    ],
+    [
+      "warm up",
+      "hâm nóng lại",
+      "warm up + N hoặc warm + N + up; tách được",
+      [
+        "Warm up the soup slowly.",
+        "She warmed the leftovers up for breakfast."
+      ],
+      "wɔːm ʌp",
+      3
+    ],
+    [
+      "fill up on",
+      "ăn cho no bằng món gì",
+      "fill up on + N; không tách được",
+      [
+        "They fill up on bread before the main dish.",
+        "He filled up on potatoes and left the meat."
+      ],
+      "fɪl ʌp ɒn",
+      3
+    ],
+    [
+      "cook up",
+      "xoay xở nấu vội",
+      "cook up + N hoặc cook + N + up; tách được",
+      [
+        "She cooked up a meal from three tins.",
+        "They cooked something up for nine unexpected guests."
+      ],
+      "kʊk ʌp",
+      3
+    ],
+    [
+      "dig in",
+      "bắt đầu ăn",
+      "dig in; không có tân ngữ",
+      [
+        "Sit down and dig in before it cools.",
+        "They dug in the moment the dish arrived."
+      ],
+      "dɪɡ ɪn",
+      3
+    ],
+    [
+      "appetite",
+      "sự thèm ăn",
+      "danh từ đếm được; lose/have a good + appetite",
+      [
+        "He lost his appetite for a fortnight.",
+        "Children come back from the beach with an appetite."
+      ],
+      "ˈæpɪtaɪt",
+      0
+    ],
+    [
+      "palate",
+      "vị giác, khẩu vị",
+      "danh từ đếm được; a refined/educate + the palate",
+      [
+        "A refined palate is mostly practice.",
+        "The dish was too sharp for her palate."
+      ],
+      "ˈpælət",
+      0
+    ],
+    [
+      "flavour",
+      "hương vị",
+      "danh từ đếm được hoặc không; a strong/bring out + the flavour",
+      [
+        "Slow roasting brings out the flavour.",
+        "The flavour comes from the bones, not the meat."
+      ],
+      "ˈfleɪvə",
+      0
+    ],
+    [
+      "texture",
+      "kết cấu món ăn",
+      "danh từ đếm được hoặc không; a smooth/ruin + the texture",
+      [
+        "The texture matters more than the flavour here.",
+        "Freezing ruins the texture of soft fruit."
+      ],
+      "ˈtekstʃə",
+      0
+    ],
+    [
+      "aroma",
+      "mùi thơm",
+      "danh từ đếm được; a rich + aroma + fills + N",
+      [
+        "The aroma of baking filled the whole stairwell.",
+        "A rich aroma does half the work of the dish."
+      ],
+      "əˈrəʊmə",
+      0
+    ],
+    [
+      "presentation",
+      "cách trình bày món",
+      "danh từ không đếm được; careful + presentation",
+      [
+        "Careful presentation justifies half the price.",
+        "The presentation was plain and the cooking exact."
+      ],
+      "ˌprezənˈteɪʃn",
+      0
+    ],
+    [
+      "utensil",
+      "dụng cụ nhà bếp",
+      "danh từ đếm được; a kitchen + utensil",
+      [
+        "Three utensils do everything in that kitchen.",
+        "Every utensil hangs within reach of the stove."
+      ],
+      "juːˈtensl",
+      0
+    ],
+    [
+      "chopping board",
+      "thớt",
+      "danh từ đếm được; use/a separate + chopping board",
+      [
+        "A separate chopping board is used for raw meat.",
+        "The chopping board is older than the kitchen."
+      ],
+      "ˈtʃɒpɪŋ bɔːd",
+      1
+    ],
+    [
+      "frying pan",
+      "chảo chiên",
+      "danh từ đếm được; heat/a heavy + frying pan",
+      [
+        "A heavy frying pan holds its heat.",
+        "The frying pan has not been washed with soap in years."
+      ],
+      "ˈfraɪɪŋ pæn",
+      1
+    ],
+    [
+      "saucepan",
+      "xoong, nồi có cán",
+      "danh từ đếm được; a small + saucepan",
+      [
+        "Everything is cooked in one saucepan.",
+        "The smallest saucepan is the one in daily use."
+      ],
+      "ˈsɔːspən",
+      0
+    ],
+    [
+      "wok",
+      "chảo lòng sâu",
+      "danh từ đếm được; season/a + wok",
+      [
+        "A well-seasoned wok needs very little oil.",
+        "The wok sits over the hottest ring."
+      ],
+      "wɒk",
+      0
+    ],
+    [
+      "oven",
+      "lò nướng",
+      "danh từ đếm được; preheat/a fan + oven",
+      [
+        "Preheat the oven for twenty minutes.",
+        "The oven has one working shelf."
+      ],
+      "ˈʌvn",
+      0
+    ],
+    [
+      "hob",
+      "mặt bếp nấu",
+      "danh từ đếm được; a gas/an electric + hob",
+      [
+        "The gas hob was replaced with an induction one.",
+        "Two rings on the hob have never worked."
+      ],
+      "hɒb",
+      0
+    ],
+    [
+      "kettle",
+      "ấm đun nước",
+      "danh từ đếm được; boil/fill + a kettle",
+      [
+        "The kettle goes on before anyone speaks.",
+        "She boils the kettle nine times a day."
+      ],
+      "ˈketl",
+      0
+    ],
+    [
+      "pressure cooker",
+      "nồi áp suất",
+      "danh từ đếm được; use/a + pressure cooker",
+      [
+        "A pressure cooker halves the fuel and the time.",
+        "The pressure cooker is the most useful thing in the house."
+      ],
+      "ˈpreʃə ˈkʊkə",
+      1
+    ],
+    [
+      "steamer",
+      "nồi hấp",
+      "danh từ đếm được; a bamboo + steamer",
+      [
+        "The bamboo steamer stacks three layers.",
+        "Vegetables keep their colour in a steamer."
+      ],
+      "ˈstiːmə",
+      0
+    ],
+    [
+      "pantry",
+      "buồng trữ thực phẩm",
+      "danh từ đếm được; a cool + pantry",
+      [
+        "The pantry stays cool without any electricity.",
+        "Nine jars of preserve line the pantry shelf."
+      ],
+      "ˈpæntri",
+      0
+    ],
+    [
+      "store cupboard",
+      "tủ trữ đồ khô",
+      "danh từ đếm được; stock/a well-stocked + store cupboard",
+      [
+        "A well-stocked store cupboard makes a meal out of nothing.",
+        "The store cupboard holds rice, pulses and tinned fish."
+      ],
+      "stɔː ˈkʌbəd",
+      1
+    ],
+    [
+      "refrigerator",
+      "tủ lạnh",
+      "danh từ đếm được; keep sth in + a refrigerator",
+      [
+        "The refrigerator is older than the tenancy.",
+        "Nothing keeps outside a refrigerator in that heat."
+      ],
+      "rɪˈfrɪdʒəreɪtə",
+      0
+    ],
+    [
+      "freezer",
+      "tủ đông",
+      "danh từ đếm được; fill/defrost + a freezer",
+      [
+        "The freezer holds a whole summer of beans.",
+        "A full freezer is cheaper to run than an empty one."
+      ],
+      "ˈfriːzə",
+      0
+    ],
+    [
+      "shopping list",
+      "danh sách mua sắm",
+      "danh từ đếm được; write/stick to + a shopping list",
+      [
+        "Sticking to a shopping list saves a tenth of the bill.",
+        "The shopping list is written on the back of an envelope."
+      ],
+      "ˈʃɒpɪŋ lɪst",
+      1
+    ],
+    [
+      "grocery shopping",
+      "việc đi chợ",
+      "danh từ không đếm được; do + the grocery shopping",
+      [
+        "He does the grocery shopping on the way home.",
+        "Grocery shopping online suits households without a car."
+      ],
+      "ˈɡrəʊsəri ˈʃɒpɪŋ",
+      1
+    ],
+    [
+      "weekly shop",
+      "chuyến đi chợ hằng tuần",
+      "danh từ đếm được; do + the weekly shop",
+      [
+        "The weekly shop takes two buses.",
+        "Their weekly shop has risen by a fifth."
+      ],
+      "ˈwiːkli ʃɒp",
+      1
+    ],
+    [
+      "food price",
+      "giá thực phẩm",
+      "danh từ đếm được; food prices + rise/stabilise",
+      [
+        "Food prices rose faster than wages for three years.",
+        "One bad harvest moves food prices everywhere."
+      ],
+      "fuːd praɪs",
+      1
+    ],
+    [
+      "bulk buying",
+      "việc mua số lượng lớn",
+      "danh từ không đếm được; bulk buying + saves",
+      [
+        "Bulk buying saves money if you have somewhere to store it.",
+        "Bulk buying is impossible in one room with no cupboard."
+      ],
+      "bʌlk ˈbaɪɪŋ",
+      1
+    ],
+    [
+      "own-brand product",
+      "sản phẩm nhãn riêng của siêu thị",
+      "danh từ đếm được; buy/an + own-brand product",
+      [
+        "Own-brand products are made in the same factory.",
+        "She buys own-brand products and nobody notices."
+      ],
+      "əʊn brænd ˈprɒdʌkt",
+      1
+    ],
+    [
+      "meal planning",
+      "việc lên kế hoạch bữa ăn",
+      "danh từ không đếm được; meal planning + reduces waste",
+      [
+        "Meal planning cut their food bill by a fifth.",
+        "Meal planning takes half an hour and saves nine."
+      ],
+      "miːl ˈplænɪŋ",
+      1
+    ],
+    [
+      "batch cooking",
+      "nấu một lần dùng nhiều bữa",
+      "danh từ không đếm được; do + batch cooking",
+      [
+        "Batch cooking on Sunday feeds them until Wednesday.",
+        "Batch cooking needs a freezer and a free afternoon."
+      ],
+      "bætʃ ˈkʊkɪŋ",
+      1
+    ],
+    [
+      "pickling",
+      "việc muối chua",
+      "danh từ không đếm được; pickling + preserves",
+      [
+        "Pickling kept the household in vegetables all winter.",
+        "Pickling is coming back into fashion."
+      ],
+      "ˈpɪklɪŋ",
+      0
+    ],
+    [
+      "sourdough",
+      "bánh mì men chua",
+      "danh từ không đếm được; bake/a + sourdough + loaf",
+      [
+        "Sourdough takes three days and almost no work.",
+        "The sourdough starter is nineteen years old."
+      ],
+      "ˈsaʊədəʊ",
+      0
+    ],
+    [
+      "wholegrain",
+      "ngũ cốc nguyên hạt",
+      "danh từ đếm được hoặc không; eat/choose + wholegrain",
+      [
+        "Wholegrain bread keeps you full for longer.",
+        "Wholegrain costs more because it sells less."
+      ],
+      "ˈhəʊlɡreɪn",
+      0
+    ],
+    [
+      "refined sugar",
+      "đường tinh luyện",
+      "danh từ không đếm được; cut out/reduce + refined sugar",
+      [
+        "Refined sugar hides in the savoury aisles too.",
+        "She cut out refined sugar for a year."
+      ],
+      "rɪˈfaɪnd ˈʃʊɡə",
+      1
+    ],
+    [
+      "saturated fat",
+      "chất béo bão hoà",
+      "danh từ không đếm được; high in + saturated fat",
+      [
+        "The pastry is high in saturated fat and worth it occasionally.",
+        "Saturated fat advice has changed twice in thirty years."
+      ],
+      "ˈsætʃəreɪtɪd fæt",
+      1
+    ],
+    [
+      "salt intake",
+      "lượng muối tiêu thụ",
+      "danh từ không đếm được; reduce/high + salt intake",
+      [
+        "Average salt intake is twice the recommendation.",
+        "Reducing salt intake is mostly about processed food."
+      ],
+      "sɒlt ˈɪnteɪk",
+      1
+    ],
+    [
+      "soft drink",
+      "nước ngọt",
+      "danh từ đếm được; a sugary + soft drink",
+      [
+        "A tax on sugary soft drinks changed the recipes.",
+        "Soft drinks are cheaper than milk in that shop."
+      ],
+      "sɒft drɪŋk",
+      1
+    ],
+    [
+      "devour",
+      "ngốn sạch, ăn lấy ăn để",
+      "devour + N",
+      [
+        "The children devoured the whole tray.",
+        "He devoured a loaf and apologised."
+      ],
+      "dɪˈvaʊə",
+      2
+    ],
+    [
+      "nibble",
+      "nhấm nháp",
+      "nibble + N; nibble at + N",
+      [
+        "She nibbled a biscuit and talked for an hour.",
+        "They nibbled at the bread while the stew cooked."
+      ],
+      "ˈnɪbl",
+      2
+    ],
+    [
+      "gulp",
+      "nuốt vội, nốc",
+      "gulp + N; gulp down + N",
+      [
+        "He gulped the tea and ran for the bus.",
+        "They gulped down a bowl each and went back out."
+      ],
+      "ɡʌlp",
+      2
+    ],
+    [
+      "sip",
+      "uống từng ngụm nhỏ",
+      "sip + N; danh từ a sip",
+      [
+        "She sipped the broth slowly.",
+        "They sipped tea and said nothing for ten minutes."
+      ],
+      "sɪp",
+      2
+    ],
+    [
+      "blend",
+      "xay nhuyễn, trộn đều",
+      "blend + N; thường bị động",
+      [
+        "The soup is blended until smooth.",
+        "They blend two flours in equal parts."
+      ],
+      "blend",
+      2
+    ],
+    [
+      "sieve",
+      "rây, lọc",
+      "sieve + N; danh từ a sieve",
+      [
+        "Sieve the flour twice.",
+        "The stock is sieved before it is cooled."
+      ],
+      "sɪv",
+      2
+    ],
+    [
+      "strain",
+      "chắt nước, lọc",
+      "strain + N; thường bị động",
+      [
+        "Strain the pasta and keep a cup of the water.",
+        "The stock is strained through muslin."
+      ],
+      "streɪn",
+      2
+    ],
+    [
+      "baste",
+      "rưới mỡ, nước thịt khi nướng",
+      "baste + N + with + N",
+      [
+        "Baste the meat every twenty minutes.",
+        "The bird is basted with its own fat."
+      ],
+      "beɪst",
+      2
+    ],
+    [
+      "skim",
+      "hớt váng, vớt bọt",
+      "skim + N; skim off + N",
+      [
+        "Skim the fat from the top of the stock.",
+        "The cream is skimmed by hand."
+      ],
+      "skɪm",
+      2
+    ],
+    [
+      "sweeten",
+      "làm ngọt",
+      "sweeten + N + with + N",
+      [
+        "The drink is sweetened with honey.",
+        "They sweeten nothing in that kitchen."
+      ],
+      "ˈswiːtn",
+      2
+    ],
+    [
+      "fresh",
+      "tươi",
+      "fresh + N (bread, fish, produce)",
+      [
+        "Fresh fish arrives twice a week.",
+        "Fresh bread is a luxury and a habit."
+      ],
+      "freʃ",
+      4
+    ],
+    [
+      "frozen",
+      "đông lạnh",
+      "frozen + N (peas, fish)",
+      [
+        "Frozen peas are picked and frozen within hours.",
+        "The frozen fish is better than the fresh in that shop."
+      ],
+      "ˈfrəʊzn",
+      4
+    ],
+    [
+      "tinned",
+      "đóng hộp",
+      "tinned + N (tomatoes, fish)",
+      [
+        "Tinned tomatoes are the backbone of the whole repertoire.",
+        "Tinned fish keeps for four years."
+      ],
+      "tɪnd",
+      4
+    ],
+    [
+      "dried",
+      "sấy khô",
+      "dried + N (fruit, pulses, herbs)",
+      [
+        "Dried pulses cost a third of the tinned ones.",
+        "Dried herbs lose their point after a year."
+      ],
+      "draɪd",
+      4
+    ],
+    [
+      "smoked",
+      "xông khói",
+      "smoked + N (fish, cheese)",
+      [
+        "Smoked fish was how the catch survived the journey.",
+        "The smoked cheese is made nine kilometres away."
+      ],
+      "sməʊkt",
+      4
+    ],
+    [
+      "cured",
+      "ướp muối để bảo quản",
+      "cured + N (meat, ham)",
+      [
+        "Cured meat hangs in the cellar for a year.",
+        "Cured ham needs nothing but bread."
+      ],
+      "kjʊəd",
+      4
+    ],
+    [
+      "sugary",
+      "nhiều đường",
+      "sugary + N (drink, snack)",
+      [
+        "Sugary drinks fell by a fifth after the levy.",
+        "Sugary snacks sit at the height of a child's eye."
+      ],
+      "ˈʃʊɡəri",
+      4
+    ],
+    [
+      "fatty",
+      "nhiều chất béo",
+      "fatty + N (cut, food)",
+      [
+        "The fatty cuts cook into the best stew.",
+        "Fatty food is cheap because fat is cheap."
+      ],
+      "ˈfæti",
+      4
+    ],
+    [
+      "wholesome",
+      "lành, bổ dưỡng",
+      "a wholesome + N (meal, diet)",
+      [
+        "A wholesome meal need not be dull.",
+        "The food is wholesome and entirely unfashionable."
+      ],
+      "ˈhəʊlsəm",
+      4
+    ],
+    [
+      "moreish",
+      "ăn rồi muốn ăn nữa",
+      "be moreish",
+      [
+        "The biscuits are dangerously moreish.",
+        "Salted nuts are moreish by design."
+      ],
+      "ˈmɔːrɪʃ",
+      4
+    ],
+    [
+      "eat in",
+      "ăn ở nhà",
+      "eat in; không có tân ngữ",
+      [
+        "They eat in six nights a week.",
+        "Eating in is cheaper and takes longer."
+      ],
+      "iːt ɪn",
+      3
+    ],
+    [
+      "boil over",
+      "sôi trào",
+      "boil over; không có tân ngữ",
+      [
+        "The pan boiled over onto the hob.",
+        "Milk boils over the moment you turn away."
+      ],
+      "bɔɪl ˈəʊvə",
+      3
+    ],
+    [
+      "stir in",
+      "cho vào khuấy đều",
+      "stir in + N hoặc stir + N + in; tách được",
+      [
+        "Stir in the cream at the very end.",
+        "They stirred the herbs in off the heat."
+      ],
+      "stɜː ɪn",
+      3
+    ],
+    [
+      "top up",
+      "thêm cho đầy",
+      "top up + N hoặc top + N + up; tách được",
+      [
+        "Top up the pan with hot water.",
+        "She topped the glasses up without asking."
+      ],
+      "tɒp ʌp",
+      3
+    ],
+    [
+      "whip up",
+      "làm nhanh một món",
+      "whip up + N hoặc whip + N + up; tách được",
+      [
+        "He whipped up a meal from the store cupboard.",
+        "She whipped something up for nine people."
+      ],
+      "wɪp ʌp",
+      3
+    ],
+    [
+      "go off",
+      "bị hỏng, ôi thiu",
+      "go off; không có tân ngữ",
+      [
+        "The milk goes off within a day in this heat.",
+        "Nothing had gone off, despite the power cut."
+      ],
+      "ɡəʊ ɒf",
+      3
+    ],
+    [
+      "live on",
+      "sống bằng món gì",
+      "live on + N; không tách được",
+      [
+        "They lived on potatoes and herring for a winter.",
+        "He lives on bread, cheese and tea."
+      ],
+      "lɪv ɒn",
+      3
+    ],
+    [
+      "sit down to",
+      "ngồi vào bàn ăn",
+      "sit down to + N; không tách được",
+      [
+        "They sit down to a meal together every evening.",
+        "Nine of them sat down to dinner."
+      ],
+      "sɪt daʊn tuː",
+      3
+    ],
+    [
+      "pig out",
+      "ăn thả cửa",
+      "pig out on + N",
+      [
+        "They pigged out on the leftovers.",
+        "He pigged out at the buffet and regretted it."
+      ],
+      "pɪɡ aʊt",
+      3
+    ],
+    [
+      "table manners",
+      "phép tắc trên bàn ăn",
+      "danh từ số nhiều; teach/have good + table manners",
+      [
+        "Table manners were taught before reading in that house.",
+        "Table manners differ from one family to the next."
+      ],
+      "ˈteɪbl ˈmænəz",
+      1
+    ],
+    [
+      "kitchen garden",
+      "vườn rau cạnh nhà",
+      "danh từ đếm được; keep/a + kitchen garden",
+      [
+        "The kitchen garden supplies half the vegetables.",
+        "A kitchen garden of nine beds feeds two households."
+      ],
+      "ˈkɪtʃɪn ˈɡɑːdn",
+      1
+    ],
+    [
+      "a piece of cake",
+      "dễ như ăn kẹo",
+      "be + a piece of cake",
+      [
+        "After the first loaf it was a piece of cake.",
+        "The exam was a piece of cake for her."
+      ],
+      "ə piːs ɒv keɪk",
+      6
+    ],
+    [
+      "the icing on the cake",
+      "như thêu hoa trên gấm",
+      "be + the icing on the cake",
+      [
+        "The prize was the icing on the cake.",
+        "A warm evening was the icing on the cake."
+      ],
+      "ðə ˈaɪsɪŋ ɒn ðə keɪk",
+      6
+    ],
+    [
+      "a recipe for disaster",
+      "chắc chắn dẫn đến thảm hoạ",
+      "be + a recipe for disaster",
+      [
+        "Nine cooks and one hob is a recipe for disaster.",
+        "Cutting the inspections was a recipe for disaster."
+      ],
+      "ə ˈresəpi fɔː dɪˈzɑːstə",
+      6
+    ],
+    [
+      "have a sweet tooth",
+      "thích đồ ngọt",
+      "have a sweet tooth",
+      [
+        "He has a sweet tooth and the dentist to prove it.",
+        "She has a sweet tooth that no diet has survived."
+      ],
+      "hæv ə swiːt tuːθ",
+      6
+    ],
+    [
+      "eat like a horse",
+      "ăn rất nhiều",
+      "eat like a horse",
+      [
+        "The boy eats like a horse and weighs nothing.",
+        "After a shift on the boats they eat like horses."
+      ],
+      "iːt laɪk ə hɔːs",
+      6
+    ],
+    [
+      "spice things up",
+      "làm cho thú vị hơn",
+      "spice things up",
+      [
+        "One new face spiced things up at the committee.",
+        "They spiced things up by moving the market to the square."
+      ],
+      "spaɪs θɪŋz ʌp",
+      6
+    ],
+    [
+      "bread and butter",
+      "nguồn thu chính, cần câu cơm",
+      "be + sb's bread and butter",
+      [
+        "Repairs are the bread and butter of the business.",
+        "Weddings are their bread and butter."
+      ],
+      "bred ænd ˈbʌtə",
+      6
+    ],
+    [
+      "a pinch of salt",
+      "thái độ bán tín bán nghi",
+      "take sth with + a pinch of salt",
+      [
+        "Take the survey with a pinch of salt.",
+        "His version should be taken with a pinch of salt."
+      ],
+      "ə pɪntʃ ɒv sɒlt",
+      6
+    ],
+    [
+      "the proof of the pudding",
+      "thực tiễn là thước đo",
+      "the proof of the pudding + is in the eating",
+      [
+        "The proof of the pudding is in the eating, not the brochure.",
+        "They cited the trial as the proof of the pudding."
+      ],
+      "ðə pruːf ɒv ðə ˈpʊdɪŋ",
+      6
+    ],
+    [
+      "cry over spilt milk",
+      "tiếc chuyện đã rồi",
+      "cry over spilt milk",
+      [
+        "There is no point crying over spilt milk now.",
+        "She refused to cry over spilt milk and started again."
+      ],
+      "kraɪ ˈəʊvə spɪlt mɪlk",
+      6
+    ]
+  ],
+  "translations": {}
+}

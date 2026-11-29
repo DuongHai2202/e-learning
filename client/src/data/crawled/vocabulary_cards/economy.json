@@ -1,0 +1,2632 @@
+{
+  "classes": [
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "economic growth",
+      "tăng trưởng kinh tế",
+      "danh từ không đếm được; sustain/stall + economic growth",
+      [
+        "Economic growth stalled in the second quarter.",
+        "The province sustained economic growth for a decade."
+      ],
+      "ˌiːkəˈnɒmɪk ɡrəʊθ",
+      0
+    ],
+    [
+      "gross domestic product",
+      "tổng sản phẩm quốc nội",
+      "danh từ không đếm được, viết tắt GDP; a share of + gross domestic product",
+      [
+        "Health spending is eight per cent of gross domestic product.",
+        "Gross domestic product tells you nothing about distribution."
+      ],
+      "ɡrəʊs dəˈmestɪk ˈprɒdʌkt",
+      0
+    ],
+    [
+      "recession",
+      "suy thoái kinh tế",
+      "danh từ đếm được; enter/come out of + a recession",
+      [
+        "The country entered a recession in the spring.",
+        "Two quarters of decline define a recession."
+      ],
+      "rɪˈseʃn",
+      1
+    ],
+    [
+      "inflation",
+      "lạm phát",
+      "danh từ không đếm được; curb/rising + inflation",
+      [
+        "Inflation reached nine per cent that winter.",
+        "The bank raised rates to curb inflation."
+      ],
+      "ɪnˈfleɪʃn",
+      1
+    ],
+    [
+      "deflation",
+      "giảm phát",
+      "danh từ không đếm được; slip into/fear + deflation",
+      [
+        "Japan slipped into deflation for years.",
+        "Falling wages and deflation reinforce each other."
+      ],
+      "diːˈfleɪʃn",
+      1
+    ],
+    [
+      "economic downturn",
+      "sự suy giảm kinh tế",
+      "danh từ đếm được; a sharp/weather + an economic downturn",
+      [
+        "Small shops rarely weather an economic downturn.",
+        "The economic downturn hit tourism first."
+      ],
+      "ˌiːkəˈnɒmɪk ˈdaʊntɜːn",
+      0
+    ],
+    [
+      "upturn",
+      "sự khởi sắc, đà phục hồi",
+      "danh từ đếm được, thường số ít; a modest/an upturn in + N",
+      [
+        "The upturn reached the coast two years late.",
+        "An upturn in orders saved the foundry."
+      ],
+      "ˈʌptɜːn",
+      1
+    ],
+    [
+      "business cycle",
+      "chu kì kinh doanh",
+      "danh từ đếm được; the business cycle + peaks/turns",
+      [
+        "Every business cycle ends in the same complacency.",
+        "Housing follows the business cycle closely."
+      ],
+      "ˈbɪznəs ˈsaɪkl",
+      0
+    ],
+    [
+      "fiscal policy",
+      "chính sách tài khoá",
+      "danh từ không đếm được; tighten/loosen + fiscal policy",
+      [
+        "Fiscal policy was tightened to calm the markets.",
+        "Fiscal policy covers both taxation and spending."
+      ],
+      "ˈfɪskl ˈpɒləsi",
+      0
+    ],
+    [
+      "monetary policy",
+      "chính sách tiền tệ",
+      "danh từ không đếm được; set/ease + monetary policy",
+      [
+        "The central bank sets monetary policy independently.",
+        "Monetary policy was eased three times that year."
+      ],
+      "ˈmʌnɪtri ˈpɒləsi",
+      0
+    ],
+    [
+      "interest rate",
+      "lãi suất",
+      "danh từ đếm được; raise/cut + interest rates",
+      [
+        "Interest rates were cut to half a per cent.",
+        "A single rise in interest rates emptied the showrooms."
+      ],
+      "ˈɪntrəst reɪt",
+      0
+    ],
+    [
+      "exchange rate",
+      "tỉ giá hối đoái",
+      "danh từ đếm được; a favourable/the exchange rate + falls",
+      [
+        "The exchange rate moved against exporters.",
+        "A favourable exchange rate brought in tourists."
+      ],
+      "ɪksˈtʃeɪndʒ reɪt",
+      0
+    ],
+    [
+      "currency",
+      "đồng tiền, tiền tệ",
+      "danh từ đếm được; a strong/devalue + a currency",
+      [
+        "The currency lost a fifth of its value.",
+        "Three countries share the same currency."
+      ],
+      "ˈkʌrənsi",
+      1
+    ],
+    [
+      "devaluation",
+      "việc phá giá đồng tiền",
+      "danh từ đếm được hoặc không; a sharp + devaluation",
+      [
+        "Devaluation made imported medicine unaffordable.",
+        "The sudden devaluation wiped out savings."
+      ],
+      "diːˌvæljuˈeɪʃn",
+      1
+    ],
+    [
+      "budget deficit",
+      "thâm hụt ngân sách",
+      "danh từ đếm được; run/close + a budget deficit",
+      [
+        "The state has run a budget deficit since 2008.",
+        "Closing the budget deficit took eight years."
+      ],
+      "ˈbʌdʒɪt ˈdefɪsɪt",
+      0
+    ],
+    [
+      "national debt",
+      "nợ công",
+      "danh từ không đếm được; service/reduce + the national debt",
+      [
+        "Servicing the national debt costs more than schools.",
+        "The national debt doubled within a decade."
+      ],
+      "ˈnæʃnəl det",
+      0
+    ],
+    [
+      "trade surplus",
+      "thặng dư thương mại",
+      "danh từ đếm được; run/record + a trade surplus",
+      [
+        "The country runs a trade surplus with its neighbours.",
+        "A record trade surplus pushed the currency up."
+      ],
+      "treɪd ˈsɜːpləs",
+      0
+    ],
+    [
+      "trade deficit",
+      "thâm hụt thương mại",
+      "danh từ đếm được; a widening + trade deficit",
+      [
+        "The trade deficit widened for six months running.",
+        "Cheap imports explain most of the trade deficit."
+      ],
+      "treɪd ˈdefɪsɪt",
+      0
+    ],
+    [
+      "public spending",
+      "chi tiêu công",
+      "danh từ không đếm được; cut/increase + public spending",
+      [
+        "Public spending was cut in every department but defence.",
+        "Public spending rises faster than revenue."
+      ],
+      "ˈpʌblɪk ˈspendɪŋ",
+      0
+    ],
+    [
+      "austerity",
+      "chính sách thắt lưng buộc bụng",
+      "danh từ không đếm được; impose/a decade of + austerity",
+      [
+        "A decade of austerity emptied the youth centres.",
+        "Austerity was imposed in the name of the deficit."
+      ],
+      "ɒˈsterəti",
+      1
+    ],
+    [
+      "stimulus package",
+      "gói kích thích kinh tế",
+      "danh từ đếm được; announce/a fiscal + stimulus package",
+      [
+        "The stimulus package favoured construction.",
+        "A second stimulus package was announced in June."
+      ],
+      "ˈstɪmjʊləs ˈpækɪdʒ",
+      0
+    ],
+    [
+      "subsidy",
+      "khoản trợ cấp",
+      "danh từ đếm được; receive/withdraw + a subsidy",
+      [
+        "Bus routes survive on a public subsidy.",
+        "The fuel subsidy was withdrawn overnight."
+      ],
+      "ˈsʌbsɪdi",
+      1
+    ],
+    [
+      "taxation",
+      "hệ thống thuế",
+      "danh từ không đếm được; progressive/reform + taxation",
+      [
+        "Progressive taxation narrows the gap after wages.",
+        "Taxation was reformed twice in five years."
+      ],
+      "tækˈseɪʃn",
+      1
+    ],
+    [
+      "tax revenue",
+      "nguồn thu từ thuế",
+      "danh từ không đếm được; raise/lose + tax revenue",
+      [
+        "Tax revenue fell with every factory closure.",
+        "The levy raised modest tax revenue."
+      ],
+      "tæks ˈrevənjuː",
+      0
+    ],
+    [
+      "tax evasion",
+      "hành vi trốn thuế",
+      "danh từ không đếm được; prosecute sb for + tax evasion",
+      [
+        "Two directors were prosecuted for tax evasion.",
+        "Tax evasion is a crime; avoidance is not."
+      ],
+      "tæks ɪˈveɪʒn",
+      0
+    ],
+    [
+      "tax avoidance",
+      "việc lách thuế",
+      "danh từ không đếm được; aggressive/clamp down on + tax avoidance",
+      [
+        "Aggressive tax avoidance is legal and corrosive.",
+        "Governments clamp down on tax avoidance slowly."
+      ],
+      "tæks əˈvɔɪdəns",
+      0
+    ],
+    [
+      "tariff",
+      "thuế quan",
+      "danh từ đếm được; impose/lift + a tariff on + N",
+      [
+        "A tariff was imposed on imported steel.",
+        "Tariffs on grain were lifted in March."
+      ],
+      "ˈtærɪf",
+      1
+    ],
+    [
+      "import quota",
+      "hạn ngạch nhập khẩu",
+      "danh từ đếm được; set/scrap + an import quota",
+      [
+        "An import quota protected local mills.",
+        "The import quota was scrapped under the treaty."
+      ],
+      "ˈɪmpɔːt ˈkwəʊtə",
+      0
+    ],
+    [
+      "supply and demand",
+      "cung và cầu",
+      "danh từ không đếm được; the law of + supply and demand",
+      [
+        "Rents are set by supply and demand, not by need.",
+        "Supply and demand explain the shortage only partly."
+      ],
+      "səˈplaɪ ænd dɪˈmɑːnd",
+      0
+    ],
+    [
+      "market share",
+      "thị phần",
+      "danh từ đếm được hoặc không; gain/lose + market share",
+      [
+        "The firm lost market share to cheaper rivals.",
+        "Two companies hold ninety per cent of the market share."
+      ],
+      "ˈmɑːkɪt ʃeə",
+      0
+    ],
+    [
+      "competition",
+      "sự cạnh tranh",
+      "danh từ không đếm được (nghĩa này); face/stifle + competition",
+      [
+        "Local bakers face competition from supermarkets.",
+        "Patents stifle competition for twenty years."
+      ],
+      "ˌkɒmpəˈtɪʃn",
+      1
+    ],
+    [
+      "monopoly",
+      "sự độc quyền",
+      "danh từ đếm được; hold/break up + a monopoly",
+      [
+        "One operator held a monopoly on the route.",
+        "Regulators broke up the monopoly in 1998."
+      ],
+      "məˈnɒpəli",
+      1
+    ],
+    [
+      "cartel",
+      "liên minh độc quyền (thao túng giá)",
+      "danh từ đếm được; form/expose + a cartel",
+      [
+        "Six suppliers had formed a cartel.",
+        "The cartel fixed prices for eleven years."
+      ],
+      "kɑːˈtel",
+      1
+    ],
+    [
+      "deregulation",
+      "việc nới lỏng, bãi bỏ quy định",
+      "danh từ không đếm được; financial + deregulation",
+      [
+        "Financial deregulation preceded the crash.",
+        "Deregulation lowered fares and safety standards alike."
+      ],
+      "ˌdiːreɡjuˈleɪʃn",
+      1
+    ],
+    [
+      "privatisation",
+      "việc tư nhân hoá",
+      "danh từ đếm được hoặc không; the privatisation of + N",
+      [
+        "The privatisation of water remains contested.",
+        "Privatisation raised cash and lost control."
+      ],
+      "ˌpraɪvətaɪˈzeɪʃn",
+      1
+    ],
+    [
+      "nationalisation",
+      "việc quốc hữu hoá",
+      "danh từ đếm được hoặc không; call for + nationalisation",
+      [
+        "Unions called for the nationalisation of the grid.",
+        "Nationalisation followed the second bailout."
+      ],
+      "ˌnæʃnəlaɪˈzeɪʃn",
+      1
+    ],
+    [
+      "state-owned enterprise",
+      "doanh nghiệp nhà nước",
+      "danh từ đếm được; reform/a loss-making + state-owned enterprise",
+      [
+        "Loss-making state-owned enterprises were merged.",
+        "The port is still a state-owned enterprise."
+      ],
+      "steɪt əʊnd ˈentəpraɪz",
+      0
+    ],
+    [
+      "private sector",
+      "khu vực tư nhân",
+      "danh từ đếm được, thường số ít; in/work in + the private sector",
+      [
+        "Most new jobs are in the private sector.",
+        "She moved to the private sector for the pay."
+      ],
+      "ˈpraɪvət ˈsektə",
+      0
+    ],
+    [
+      "public sector",
+      "khu vực công",
+      "danh từ đếm được, thường số ít; public sector + pay/workers",
+      [
+        "Public sector pay was frozen for four years.",
+        "The public sector employs a fifth of the workforce."
+      ],
+      "ˈpʌblɪk ˈsektə",
+      0
+    ],
+    [
+      "consumer spending",
+      "chi tiêu tiêu dùng",
+      "danh từ không đếm được; consumer spending + rises/weakens",
+      [
+        "Consumer spending weakened before the layoffs began.",
+        "Christmas consumer spending beat every forecast."
+      ],
+      "kənˈsjuːmə ˈspendɪŋ",
+      0
+    ],
+    [
+      "consumer confidence",
+      "niềm tin người tiêu dùng",
+      "danh từ không đếm được; restore/dent + consumer confidence",
+      [
+        "Consumer confidence fell to a ten-year low.",
+        "Nothing dents consumer confidence like a rate rise."
+      ],
+      "kənˈsjuːmə ˈkɒnfɪdəns",
+      0
+    ],
+    [
+      "purchasing power",
+      "sức mua",
+      "danh từ không đếm được; lose/erode + purchasing power",
+      [
+        "Wages rose but purchasing power fell.",
+        "Inflation eroded the purchasing power of pensions."
+      ],
+      "ˈpɜːtʃəsɪŋ ˈpaʊə",
+      0
+    ],
+    [
+      "cost of living",
+      "chi phí sinh hoạt (mặt bằng giá cả)",
+      "danh từ không đếm được; the rising + cost of living",
+      [
+        "The rising cost of living emptied the restaurants.",
+        "Cost of living differs hugely between the two cities."
+      ],
+      "kɒst ɒv ˈlɪvɪŋ",
+      0
+    ],
+    [
+      "price index",
+      "chỉ số giá",
+      "danh từ đếm được; the consumer + price index",
+      [
+        "The consumer price index rose for the ninth month.",
+        "Housing is weighted oddly in the price index."
+      ],
+      "praɪs ˈɪndeks",
+      0
+    ],
+    [
+      "price war",
+      "cuộc chiến giá cả",
+      "danh từ đếm được; start/be locked in + a price war",
+      [
+        "Two airlines were locked in a price war.",
+        "The price war destroyed both margins."
+      ],
+      "praɪs wɔː",
+      0
+    ],
+    [
+      "profit margin",
+      "tỉ suất lợi nhuận",
+      "danh từ đếm được; a thin/squeeze + a profit margin",
+      [
+        "Profit margins in grocery are famously thin.",
+        "Energy costs squeezed the profit margin to nothing."
+      ],
+      "ˈprɒfɪt ˈmɑːdʒɪn",
+      0
+    ],
+    [
+      "revenue",
+      "doanh thu",
+      "đếm được hoặc không; generate/annual + revenue",
+      [
+        "Advertising generates most of the revenue.",
+        "Annual revenue passed a billion in 2021."
+      ],
+      "ˈrevənjuː",
+      1
+    ],
+    [
+      "overheads",
+      "chi phí chung (thuê nhà, điện nước)",
+      "danh từ số nhiều; cut/high + overheads",
+      [
+        "High overheads closed the city branch.",
+        "Working from home cut overheads sharply."
+      ],
+      "ˈəʊvəhedz",
+      1
+    ],
+    [
+      "break-even point",
+      "điểm hoà vốn",
+      "danh từ đếm được; reach/pass + the break-even point",
+      [
+        "The service reached its break-even point in year three.",
+        "They passed the break-even point before the grant ended."
+      ],
+      "breɪk ˈiːvn pɔɪnt",
+      0
+    ],
+    [
+      "bankruptcy",
+      "sự phá sản",
+      "đếm được hoặc không; file for/face + bankruptcy",
+      [
+        "The chain filed for bankruptcy in August.",
+        "Two suppliers face bankruptcy because of the delay."
+      ],
+      "ˈbæŋkrəptsi",
+      1
+    ],
+    [
+      "insolvency",
+      "tình trạng mất khả năng thanh toán",
+      "đếm được hoặc không; trading while + insolvent",
+      [
+        "The firm traded for months in clear insolvency.",
+        "Insolvency proceedings began in October."
+      ],
+      "ɪnˈsɒlvənsi",
+      1
+    ],
+    [
+      "liquidation",
+      "việc thanh lí doanh nghiệp",
+      "danh từ không đếm được; go into + liquidation",
+      [
+        "The builder went into liquidation owing wages.",
+        "Liquidation returned nine pence in the pound."
+      ],
+      "ˌlɪkwɪˈdeɪʃn",
+      1
+    ],
+    [
+      "merger",
+      "sự sáp nhập",
+      "danh từ đếm được; block/approve + a merger",
+      [
+        "Regulators blocked the merger on competition grounds.",
+        "The merger created the largest carrier in the region."
+      ],
+      "ˈmɜːdʒə",
+      1
+    ],
+    [
+      "acquisition",
+      "việc mua lại doanh nghiệp",
+      "danh từ đếm được; complete/fund + an acquisition",
+      [
+        "The acquisition was completed in March.",
+        "Debt funded the whole acquisition."
+      ],
+      "ˌækwɪˈzɪʃən",
+      1
+    ],
+    [
+      "takeover bid",
+      "lời đề nghị thâu tóm",
+      "danh từ đếm được; launch/reject + a takeover bid",
+      [
+        "The board rejected a hostile takeover bid.",
+        "A second takeover bid arrived within weeks."
+      ],
+      "ˈteɪkəʊvə bɪd",
+      0
+    ],
+    [
+      "small business",
+      "doanh nghiệp nhỏ",
+      "danh từ đếm được; run/support + a small business",
+      [
+        "Small businesses carry the whole high street.",
+        "She has run a small business since 2011."
+      ],
+      "smɔːl ˈbɪznəs",
+      0
+    ],
+    [
+      "venture capital",
+      "vốn đầu tư mạo hiểm",
+      "danh từ không đếm được; raise/attract + venture capital",
+      [
+        "They raised venture capital on a slide deck.",
+        "Venture capital avoids anything with a long payback."
+      ],
+      "ˈventʃə ˈkæpɪtl",
+      0
+    ],
+    [
+      "shareholder",
+      "cổ đông",
+      "danh từ đếm được; a major/reward + shareholders",
+      [
+        "Shareholders voted against the pay package.",
+        "The split rewarded shareholders and nobody else."
+      ],
+      "ˈʃeəhəʊldə",
+      1
+    ],
+    [
+      "stock market",
+      "thị trường chứng khoán",
+      "danh từ đếm được, thường số ít; the stock market + rallies/plunges",
+      [
+        "The stock market plunged on the announcement.",
+        "She has never put a cent in the stock market."
+      ],
+      "stɒk ˈmɑːkɪt",
+      0
+    ],
+    [
+      "share price",
+      "giá cổ phiếu",
+      "danh từ đếm được; the share price + rises/halves",
+      [
+        "The share price halved in a fortnight.",
+        "A good harvest lifted the share price."
+      ],
+      "ʃeə praɪs",
+      0
+    ],
+    [
+      "dividend",
+      "cổ tức",
+      "danh từ đếm được; pay/suspend + a dividend",
+      [
+        "The company suspended its dividend for a year.",
+        "Dividends are paid twice annually."
+      ],
+      "ˈdɪvɪdend",
+      1
+    ],
+    [
+      "government bond",
+      "trái phiếu chính phủ",
+      "danh từ đếm được; issue/buy + a government bond",
+      [
+        "The treasury issued ten-year government bonds.",
+        "Pension funds hold mostly government bonds."
+      ],
+      "ˈɡʌvənmənt bɒnd",
+      0
+    ],
+    [
+      "asset",
+      "tài sản",
+      "danh từ đếm được; sell off/a liquid + asset",
+      [
+        "The group sold off its overseas assets.",
+        "Property is not a liquid asset."
+      ],
+      "ˈæset",
+      1
+    ],
+    [
+      "liability",
+      "khoản nợ phải trả",
+      "danh từ đếm được; carry/pension + liabilities",
+      [
+        "Pension liabilities dwarf the annual profit.",
+        "The balance sheet carries hidden liabilities."
+      ],
+      "ˌlaɪəˈbɪləti",
+      1
+    ],
+    [
+      "capital",
+      "vốn",
+      "danh từ không đếm được; raise/tie up + capital",
+      [
+        "They raised capital from three regional banks.",
+        "Stock ties up capital that could pay wages."
+      ],
+      "ˈkæpɪtl",
+      1
+    ],
+    [
+      "investment",
+      "sự đầu tư",
+      "đếm được hoặc không; attract/foreign + investment",
+      [
+        "The zone attracted foreign investment for a decade.",
+        "Investment in track and signals had been deferred."
+      ],
+      "ɪnˈvestmənt",
+      1
+    ],
+    [
+      "speculation",
+      "sự đầu cơ, nạn đầu cơ",
+      "danh từ không đếm được; currency/fuel + speculation",
+      [
+        "Currency speculation drained the reserves.",
+        "Cheap credit fuelled speculation in land."
+      ],
+      "ˌspekjʊˈleɪʃn",
+      1
+    ],
+    [
+      "asset bubble",
+      "bong bóng tài sản",
+      "danh từ đếm được; inflate/burst + an asset bubble",
+      [
+        "The asset bubble burst within eighteen months.",
+        "Low rates inflated an asset bubble in housing."
+      ],
+      "ˈæset ˈbʌbl",
+      0
+    ],
+    [
+      "stock market crash",
+      "sự sụp đổ thị trường chứng khoán",
+      "danh từ đếm được; trigger/survive + a stock market crash",
+      [
+        "The stock market crash wiped out small investors.",
+        "A single default triggered the stock market crash."
+      ],
+      "stɒk ˈmɑːkɪt kræʃ",
+      0
+    ],
+    [
+      "credit crunch",
+      "khủng hoảng tín dụng",
+      "danh từ đếm được, thường số ít; a severe + credit crunch",
+      [
+        "The credit crunch froze lending for a year.",
+        "Builders felt the credit crunch first."
+      ],
+      "ˈkredɪt krʌntʃ",
+      0
+    ],
+    [
+      "bailout",
+      "gói cứu trợ, gói giải cứu",
+      "danh từ đếm được; receive/a state + bailout",
+      [
+        "The bank received a state bailout of nine billion.",
+        "Two bailouts in three years changed public opinion."
+      ],
+      "ˈbeɪlaʊt",
+      1
+    ],
+    [
+      "manufacturing",
+      "ngành sản xuất",
+      "danh từ không đếm được; decline in/shift + manufacturing",
+      [
+        "Manufacturing employs a tenth of what it did.",
+        "Manufacturing shifted abroad over two decades."
+      ],
+      "ˌmænjuˈfæktʃərɪŋ",
+      1
+    ],
+    [
+      "heavy industry",
+      "công nghiệp nặng",
+      "danh từ không đếm được; decline of + heavy industry",
+      [
+        "Heavy industry defined the valley until the 1980s.",
+        "The decline of heavy industry emptied the terraces."
+      ],
+      "ˈhevi ˈɪndəstri",
+      0
+    ],
+    [
+      "service sector",
+      "khu vực dịch vụ",
+      "danh từ đếm được, thường số ít; the service sector + grows",
+      [
+        "The service sector now dominates the economy.",
+        "Most entry jobs are in the service sector."
+      ],
+      "ˈsɜːvɪs ˈsektə",
+      0
+    ],
+    [
+      "primary sector",
+      "khu vực kinh tế thứ nhất",
+      "danh từ đếm được, thường số ít; employment in + the primary sector",
+      [
+        "Employment in the primary sector keeps falling.",
+        "Fishing and forestry belong to the primary sector."
+      ],
+      "ˈpraɪməri ˈsektə",
+      0
+    ],
+    [
+      "retail",
+      "ngành bán lẻ",
+      "danh từ không đếm được; work in/online + retail",
+      [
+        "Retail lost a fifth of its floor space.",
+        "She has worked in retail since leaving school."
+      ],
+      "ˈriːteɪl",
+      1
+    ],
+    [
+      "wholesale",
+      "ngành bán buôn, bán sỉ",
+      "danh từ không đếm được; buy at/wholesale + price",
+      [
+        "Restaurants buy at wholesale prices.",
+        "Wholesale costs rose before the shelf price did."
+      ],
+      "ˈhəʊlseɪl",
+      1
+    ],
+    [
+      "logistics",
+      "hậu cần, vận hành chuỗi cung ứng",
+      "danh từ không đếm được; the logistics + of + N",
+      [
+        "Logistics decides which harvest reaches the city.",
+        "The logistics of the move defeated two contractors."
+      ],
+      "ləˈdʒɪstɪks",
+      1
+    ],
+    [
+      "invest",
+      "đầu tư",
+      "invest + N + in + N",
+      [
+        "The city invested heavily in flood defences.",
+        "She invests a tenth of her salary every month."
+      ],
+      "ɪnˈvest",
+      2
+    ],
+    [
+      "borrow",
+      "đi vay",
+      "borrow + N + from + sb",
+      [
+        "The council borrowed against future rents.",
+        "He borrowed from two banks at once."
+      ],
+      "ˈbɒrəʊ",
+      2
+    ],
+    [
+      "lend",
+      "cho vay",
+      "lend + sb + N; lend + N + to + sb",
+      [
+        "Banks stopped lending to small builders.",
+        "They lent the cooperative enough to restock."
+      ],
+      "lend",
+      2
+    ],
+    [
+      "repay",
+      "hoàn trả",
+      "repay + N; repay + sb + N",
+      [
+        "The loan was repaid eleven years early.",
+        "She repays the balance each month."
+      ],
+      "rɪˈpeɪ",
+      2
+    ],
+    [
+      "fluctuate",
+      "biến động",
+      "fluctuate between + N + and + N",
+      [
+        "Prices fluctuate between harvests.",
+        "The exchange rate fluctuated all summer."
+      ],
+      "ˈflʌktʃueɪt",
+      2
+    ],
+    [
+      "plummet",
+      "lao dốc",
+      "plummet; plummet by/to + N",
+      [
+        "Orders plummeted after the announcement.",
+        "The share price plummeted by a third."
+      ],
+      "ˈplʌmɪt",
+      2
+    ],
+    [
+      "soar",
+      "tăng vọt",
+      "soar; soar to + N",
+      [
+        "Freight costs soared within a month.",
+        "Rents soared to levels nobody local could meet."
+      ],
+      "sɔː",
+      2
+    ],
+    [
+      "stagnate",
+      "trì trệ",
+      "stagnate; danh từ stagnation",
+      [
+        "Real wages stagnated for fifteen years.",
+        "The economy stagnated despite the stimulus."
+      ],
+      "stæɡˈneɪt",
+      2
+    ],
+    [
+      "levy",
+      "đánh thuế, thu phí",
+      "levy + N + on + N; cũng là danh từ a levy",
+      [
+        "A charge was levied on every plastic bag.",
+        "The state levies duty on imported cars."
+      ],
+      "ˈlevi",
+      2
+    ],
+    [
+      "privatise",
+      "tư nhân hoá",
+      "privatise + N; thường bị động",
+      [
+        "The railways were privatised in 1994.",
+        "They privatised the water board without a vote."
+      ],
+      "ˈpraɪvətaɪz",
+      2
+    ],
+    [
+      "diversify",
+      "đa dạng hoá",
+      "diversify; diversify into + N",
+      [
+        "The port diversified into cruise traffic.",
+        "Farmers diversified to survive the drought."
+      ],
+      "daɪˈvɜːsɪfaɪ",
+      2
+    ],
+    [
+      "export",
+      "xuất khẩu",
+      "export + N + to + N; cũng là danh từ exports",
+      [
+        "The region exports rice to six countries.",
+        "They export almost nothing outside the bloc."
+      ],
+      "ˈekspɔːt",
+      2
+    ],
+    [
+      "import",
+      "nhập khẩu",
+      "import + N + from + N; cũng là danh từ imports",
+      [
+        "The country imports most of its wheat.",
+        "They import components from three suppliers."
+      ],
+      "ˈɪmpɔːt",
+      2
+    ],
+    [
+      "speculate",
+      "đầu cơ",
+      "speculate in/on + N",
+      [
+        "Investors speculated in farmland for years.",
+        "He speculated on currencies and lost everything."
+      ],
+      "ˈspekjʊleɪt",
+      2
+    ],
+    [
+      "subsidise",
+      "trợ giá",
+      "subsidise + N; heavily subsidised",
+      [
+        "The state subsidises rural bus routes.",
+        "Fuel was subsidised until last winter."
+      ],
+      "ˈsʌbsɪdaɪz",
+      2
+    ],
+    [
+      "undercut",
+      "bán rẻ hơn đối thủ",
+      "undercut + N + by + N",
+      [
+        "Importers undercut local growers by a third.",
+        "The chain undercuts every independent shop."
+      ],
+      "ˌʌndəˈkʌt",
+      2
+    ],
+    [
+      "curb",
+      "kiềm chế",
+      "curb + N (inflation, spending)",
+      [
+        "The measure curbed speculative building.",
+        "Nothing curbed spending until rates rose."
+      ],
+      "kɜːb",
+      2
+    ],
+    [
+      "outstrip",
+      "vượt quá",
+      "outstrip + N (demand, supply, growth)",
+      [
+        "Demand outstripped supply within a fortnight.",
+        "Rents have outstripped wages since 2012."
+      ],
+      "ˌaʊtˈstrɪp",
+      2
+    ],
+    [
+      "allocate",
+      "phân bổ",
+      "allocate + N + to + N",
+      [
+        "The budget allocates most funds to transport.",
+        "Only a tenth was allocated to maintenance."
+      ],
+      "ˈæləkeɪt",
+      2
+    ],
+    [
+      "economic",
+      "thuộc về kinh tế",
+      "economic + N (growth, policy, crisis)",
+      [
+        "The economic case was weaker than the political one.",
+        "Economic policy changed with every minister."
+      ],
+      "ˌiːkəˈnɒmɪk",
+      3
+    ],
+    [
+      "economical",
+      "tiết kiệm, ít tốn kém",
+      "economical + N; be economical with + N",
+      [
+        "The smaller engine is far more economical.",
+        "It proved economical to repair rather than replace."
+      ],
+      "ˌiːkəˈnɒmɪkl",
+      3
+    ],
+    [
+      "affluent",
+      "giàu có, sung túc",
+      "an affluent + N (suburb, society)",
+      [
+        "The affluent suburbs pay the lowest property rates.",
+        "An affluent society still rations dentistry."
+      ],
+      "ˈæfluənt",
+      3
+    ],
+    [
+      "prosperous",
+      "thịnh vượng",
+      "a prosperous + N (region, period)",
+      [
+        "The delta was prosperous before the silting.",
+        "Those were prosperous years for the shipyards."
+      ],
+      "ˈprɒspərəs",
+      3
+    ],
+    [
+      "impoverished",
+      "bị bần cùng hoá",
+      "an impoverished + N (region, household)",
+      [
+        "Impoverished districts lost their clinics first.",
+        "The reform left pensioners impoverished."
+      ],
+      "ɪmˈpɒvərɪʃt",
+      3
+    ],
+    [
+      "viable",
+      "khả thi về kinh tế",
+      "be viable; commercially + viable",
+      [
+        "The line is not commercially viable without subsidy.",
+        "Small dairies are barely viable now."
+      ],
+      "ˈvaɪəbl",
+      3
+    ],
+    [
+      "lucrative",
+      "sinh lời cao",
+      "a lucrative + N (contract, market)",
+      [
+        "The maintenance contract proved lucrative.",
+        "Tutoring is a lucrative sideline here."
+      ],
+      "ˈluːkrətɪv",
+      3
+    ],
+    [
+      "profitable",
+      "có lợi nhuận",
+      "be profitable; highly profitable",
+      [
+        "The branch was profitable until the bypass opened.",
+        "Only two routes are profitable."
+      ],
+      "ˈprɒfɪtəbl",
+      3
+    ],
+    [
+      "volatile",
+      "dễ biến động mạnh",
+      "volatile + N (market, price)",
+      [
+        "Commodity prices are notoriously volatile.",
+        "The market stayed volatile for a fortnight."
+      ],
+      "ˈvɒlətaɪl",
+      3
+    ],
+    [
+      "sluggish",
+      "ì ạch, trì trệ",
+      "sluggish + N (growth, demand)",
+      [
+        "Demand has been sluggish since February.",
+        "Sluggish growth masks a deeper problem."
+      ],
+      "ˈslʌɡɪʃ",
+      3
+    ],
+    [
+      "buoyant",
+      "khởi sắc, sôi động",
+      "a buoyant + N (market, economy)",
+      [
+        "A buoyant export market saved the season.",
+        "Sales stayed buoyant through the strike."
+      ],
+      "ˈbɔɪənt",
+      3
+    ],
+    [
+      "inflationary",
+      "gây lạm phát",
+      "inflationary + N (pressure, spiral)",
+      [
+        "Wage rises here are not inflationary.",
+        "Inflationary pressure came from energy alone."
+      ],
+      "ɪnˈfleɪʃənri",
+      3
+    ],
+    [
+      "cost-effective",
+      "hiệu quả về chi phí",
+      "be cost-effective; a cost-effective + N",
+      [
+        "Insulation is the most cost-effective measure available.",
+        "Screening proved cost-effective within three years."
+      ],
+      "kɒst ɪˈfektɪv",
+      3
+    ],
+    [
+      "overpriced",
+      "đắt quá mức",
+      "be overpriced; wildly overpriced",
+      [
+        "City flats are wildly overpriced.",
+        "The tickets were overpriced and sold out anyway."
+      ],
+      "ˌəʊvəˈpraɪst",
+      3
+    ],
+    [
+      "overvalued",
+      "bị định giá quá cao",
+      "be overvalued; an overvalued + N",
+      [
+        "The currency stayed overvalued for a decade.",
+        "Analysts called the whole sector overvalued."
+      ],
+      "ˌəʊvəˈvæljuːd",
+      3
+    ],
+    [
+      "cut back",
+      "cắt giảm",
+      "cut back on + N; cũng dùng cut + N + back",
+      [
+        "Households cut back on meat before anything else.",
+        "The ministry cut back its research budget."
+      ],
+      "kʌt bæk",
+      4
+    ],
+    [
+      "pay off",
+      "trả hết nợ; mang lại kết quả",
+      "pay off + N hoặc pay + N + off; tách được",
+      [
+        "They paid off the loan in nine years.",
+        "The investment in track paid off by 2019."
+      ],
+      "peɪ ɒf",
+      4
+    ],
+    [
+      "run up",
+      "để nợ chồng chất",
+      "run up + N (debts, a bill); tách được",
+      [
+        "The council ran up debts of forty million.",
+        "He ran up a bill he could not settle."
+      ],
+      "rʌn ʌp",
+      4
+    ],
+    [
+      "bail out",
+      "giải cứu (bằng tiền)",
+      "bail out + N hoặc bail + N + out; tách được",
+      [
+        "The state bailed out two lenders in a month.",
+        "Nobody bailed the suppliers out."
+      ],
+      "beɪl aʊt",
+      4
+    ],
+    [
+      "go under",
+      "sụp đổ, phá sản",
+      "go under; không có tân ngữ",
+      [
+        "Three suppliers went under that winter.",
+        "The yard nearly went under twice."
+      ],
+      "ɡəʊ ˈʌndə",
+      4
+    ],
+    [
+      "break even",
+      "hoà vốn",
+      "break even; không có tân ngữ",
+      [
+        "The café broke even in its second year.",
+        "They need eighty covers a night to break even."
+      ],
+      "breɪk ˈiːvn",
+      4
+    ],
+    [
+      "write off",
+      "xoá nợ, ghi giảm giá trị",
+      "write off + N hoặc write + N + off; tách được",
+      [
+        "The bank wrote off the remaining debt.",
+        "Lenders wrote several million off quietly."
+      ],
+      "raɪt ɒf",
+      4
+    ],
+    [
+      "scale back",
+      "thu hẹp quy mô",
+      "scale back + N hoặc scale + N + back; tách được",
+      [
+        "They scaled back the project to one terminal.",
+        "Plans were scaled back after the referendum."
+      ],
+      "skeɪl bæk",
+      4
+    ],
+    [
+      "boom",
+      "thời kì bùng nổ",
+      "danh từ đếm được; a construction/housing + boom",
+      [
+        "The housing boom lasted until the credit dried up.",
+        "A construction boom reshaped the waterfront."
+      ],
+      "buːm",
+      1
+    ],
+    [
+      "slump",
+      "giai đoạn sụt giảm",
+      "danh từ đếm được; a slump in + N",
+      [
+        "A slump in orders followed the tariff.",
+        "The slump lasted three quarters."
+      ],
+      "slʌmp",
+      1
+    ],
+    [
+      "economies of scale",
+      "lợi thế kinh tế theo quy mô",
+      "danh từ số nhiều; achieve/benefit from + economies of scale",
+      [
+        "Merging achieved real economies of scale.",
+        "Small dairies cannot reach economies of scale."
+      ],
+      "ɪˈkɒnəmiz ɒv skeɪl",
+      0
+    ],
+    [
+      "market forces",
+      "các lực lượng thị trường",
+      "danh từ số nhiều; leave sth to + market forces",
+      [
+        "Housing was left to market forces for twenty years.",
+        "Market forces will not build rural broadband."
+      ],
+      "ˈmɑːkɪt ˈfɔːsɪz",
+      0
+    ],
+    [
+      "free market",
+      "thị trường tự do",
+      "danh từ đếm được, thường số ít; a free market + in + N",
+      [
+        "A free market in energy produced eleven suppliers.",
+        "The free market works badly for medicines."
+      ],
+      "friː ˈmɑːkɪt",
+      0
+    ],
+    [
+      "black market",
+      "chợ đen",
+      "danh từ đếm được, thường số ít; a black market + in + N",
+      [
+        "A black market in tickets sprang up at once.",
+        "The black market in currency set the real rate."
+      ],
+      "blæk ˈmɑːkɪt",
+      0
+    ],
+    [
+      "commodity",
+      "hàng hoá cơ bản",
+      "danh từ đếm được; commodity + prices/markets",
+      [
+        "Commodity prices moved against the growers.",
+        "Coffee is traded as a commodity, not as a crop."
+      ],
+      "kəˈmɒdəti",
+      1
+    ],
+    [
+      "raw materials",
+      "các nguyên liệu thô (nói chung)",
+      "danh từ số nhiều; import/the cost of + raw materials",
+      [
+        "The mill imports all its raw materials.",
+        "Raw materials account for half the unit cost."
+      ],
+      "rɔː məˈtɪəriəlz",
+      0
+    ],
+    [
+      "supply chain",
+      "chuỗi cung ứng",
+      "danh từ đếm được; disrupt/shorten + a supply chain",
+      [
+        "One closed port disrupted the whole supply chain.",
+        "They shortened the supply chain after the delays."
+      ],
+      "səˈplaɪ tʃeɪn",
+      0
+    ],
+    [
+      "consumer goods",
+      "hàng tiêu dùng",
+      "danh từ số nhiều; durable + consumer goods",
+      [
+        "Consumer goods filled the new malls.",
+        "Demand for durable consumer goods fell first."
+      ],
+      "kənˈsjuːmə ɡʊdz",
+      0
+    ],
+    [
+      "turnover",
+      "doanh thu trong kì",
+      "danh từ đếm được hoặc không; an annual + turnover of + N",
+      [
+        "Annual turnover reached two million.",
+        "Turnover grew while profit shrank."
+      ],
+      "ˈtɜːnəʊvə",
+      1
+    ],
+    [
+      "cash flow",
+      "dòng tiền",
+      "danh từ không đếm được; a healthy/cash flow + problems",
+      [
+        "Late payment creates cash flow problems downstream.",
+        "The business is profitable but short of cash flow."
+      ],
+      "kæʃ fləʊ",
+      0
+    ],
+    [
+      "working capital",
+      "vốn lưu động",
+      "danh từ không đếm được; tie up/free up + working capital",
+      [
+        "Unsold stock ties up working capital.",
+        "The overdraft provides working capital in winter."
+      ],
+      "ˈwɜːkɪŋ ˈkæpɪtl",
+      0
+    ],
+    [
+      "balance sheet",
+      "bảng cân đối kế toán",
+      "danh từ đếm được; a strong/repair + a balance sheet",
+      [
+        "The balance sheet hid two leases.",
+        "Repairing the balance sheet took four years."
+      ],
+      "ˈbæləns ʃiːt",
+      0
+    ],
+    [
+      "audit",
+      "cuộc kiểm toán",
+      "danh từ đếm được; carry out/an external + audit",
+      [
+        "An external audit found the discrepancy.",
+        "The audit covered three financial years."
+      ],
+      "ˈɔːdɪt",
+      1
+    ],
+    [
+      "accountant",
+      "kế toán viên",
+      "danh từ đếm được; a chartered/consult + an accountant",
+      [
+        "A chartered accountant signed off the accounts.",
+        "Her accountant spotted the error in minutes."
+      ],
+      "əˈkaʊntənt",
+      1
+    ],
+    [
+      "bookkeeping",
+      "việc ghi chép sổ sách",
+      "danh từ không đếm được; careless/do the + bookkeeping",
+      [
+        "Careless bookkeeping cost them the contract.",
+        "She does the bookkeeping on Sunday evenings."
+      ],
+      "ˈbʊkkiːpɪŋ",
+      1
+    ],
+    [
+      "invoice",
+      "hoá đơn thanh toán",
+      "danh từ đếm được; issue/settle + an invoice",
+      [
+        "The invoice was settled sixty days late.",
+        "They issue an invoice at the end of each month."
+      ],
+      "ˈɪnvɔɪs",
+      1
+    ],
+    [
+      "value added tax",
+      "thuế giá trị gia tăng",
+      "danh từ không đếm được, viết tắt VAT; charge/reclaim + value added tax",
+      [
+        "Value added tax is charged at twenty per cent.",
+        "Exporters reclaim value added tax on inputs."
+      ],
+      "ˈvæljuː ˈædɪd tæks",
+      0
+    ],
+    [
+      "excise duty",
+      "thuế tiêu thụ đặc biệt",
+      "danh từ đếm được hoặc không; raise/pay + excise duty",
+      [
+        "Excise duty on spirits rose again.",
+        "Fuel carries both excise duty and value added tax."
+      ],
+      "ˈeksaɪz ˈdjuːti",
+      0
+    ],
+    [
+      "customs",
+      "cơ quan hải quan",
+      "danh từ số nhiều về hình thức; clear/go through + customs",
+      [
+        "The shipment cleared customs on Friday.",
+        "Customs seized the whole consignment."
+      ],
+      "ˈkʌstəmz",
+      1
+    ],
+    [
+      "central bank",
+      "ngân hàng trung ương",
+      "danh từ đếm được; the central bank + sets/intervenes",
+      [
+        "The central bank intervened twice in one week.",
+        "Central banks set rates, not wages."
+      ],
+      "ˈsentrəl bæŋk",
+      0
+    ],
+    [
+      "commercial bank",
+      "ngân hàng thương mại",
+      "danh từ đếm được; a commercial bank + lends",
+      [
+        "Commercial banks stopped lending to the trade.",
+        "Only one commercial bank kept a rural branch."
+      ],
+      "kəˈmɜːʃl bæŋk",
+      0
+    ],
+    [
+      "foreign reserves",
+      "dự trữ ngoại hối",
+      "danh từ số nhiều; run down/build up + foreign reserves",
+      [
+        "Foreign reserves were run down defending the currency.",
+        "The country built up foreign reserves after the crisis."
+      ],
+      "ˈfɒrən rɪˈzɜːvz",
+      0
+    ],
+    [
+      "sovereign wealth fund",
+      "quỹ đầu tư quốc gia",
+      "danh từ đếm được; a sovereign wealth fund + invests",
+      [
+        "A sovereign wealth fund bought the terminal.",
+        "The sovereign wealth fund holds oil revenue for later."
+      ],
+      "ˈsɒvrɪn welθ fʌnd",
+      0
+    ],
+    [
+      "hedge fund",
+      "quỹ phòng hộ (quỹ đầu cơ)",
+      "danh từ đếm được; a hedge fund + buys/shorts",
+      [
+        "A hedge fund took a large stake in the retailer.",
+        "Two hedge funds bet against the currency."
+      ],
+      "hedʒ fʌnd",
+      0
+    ],
+    [
+      "pension fund",
+      "quỹ lương hưu",
+      "danh từ đếm được; a pension fund + invests/a deficit in",
+      [
+        "The pension fund owns most of the high street.",
+        "Pension funds dislike volatile assets."
+      ],
+      "ˈpenʃn fʌnd",
+      0
+    ],
+    [
+      "stakeholder",
+      "bên liên quan",
+      "danh từ đếm được; consult/a key + stakeholder",
+      [
+        "Every stakeholder was consulted except the tenants.",
+        "Stakeholders include staff, not only owners."
+      ],
+      "ˈsteɪkhəʊldə",
+      1
+    ],
+    [
+      "entrepreneur",
+      "doanh nhân khởi nghiệp",
+      "danh từ đếm được; a young/back + an entrepreneur",
+      [
+        "The fund backs entrepreneurs under thirty.",
+        "She is an entrepreneur by necessity, not by choice."
+      ],
+      "ˌɒntrəprəˈnɜː",
+      1
+    ],
+    [
+      "entrepreneurship",
+      "tinh thần khởi nghiệp",
+      "danh từ không đếm được; encourage/foster + entrepreneurship",
+      [
+        "Grants encourage entrepreneurship in the old coalfields.",
+        "Entrepreneurship needs cheap premises more than seminars."
+      ],
+      "ˌɒntrəprəˈnɜːʃɪp",
+      1
+    ],
+    [
+      "sole trader",
+      "người kinh doanh cá thể",
+      "danh từ đếm được; register as + a sole trader",
+      [
+        "He registered as a sole trader in April.",
+        "A sole trader carries every liability personally."
+      ],
+      "səʊl ˈtreɪdə",
+      0
+    ],
+    [
+      "franchise",
+      "nhượng quyền thương mại",
+      "danh từ đếm được; buy/run + a franchise",
+      [
+        "She runs a franchise rather than her own shop.",
+        "The franchise sets the prices and the menu."
+      ],
+      "ˈfræntʃaɪz",
+      1
+    ],
+    [
+      "brand",
+      "thương hiệu",
+      "danh từ đếm được; build/damage + a brand",
+      [
+        "The recall damaged the brand for years.",
+        "They built the brand on one product."
+      ],
+      "brænd",
+      1
+    ],
+    [
+      "branding",
+      "việc xây dựng thương hiệu",
+      "danh từ không đếm được; rebrand/clever + branding",
+      [
+        "Clever branding sold a very ordinary biscuit.",
+        "Branding cannot hide a weak product for long."
+      ],
+      "ˈbrændɪŋ",
+      1
+    ],
+    [
+      "market research",
+      "nghiên cứu thị trường",
+      "danh từ không đếm được; conduct/commission + market research",
+      [
+        "Market research warned them a year earlier.",
+        "They commissioned market research in four cities."
+      ],
+      "ˈmɑːkɪt rɪˈsɜːtʃ",
+      0
+    ],
+    [
+      "wage bill",
+      "quỹ lương",
+      "danh từ đếm được; cut/the annual + wage bill",
+      [
+        "The wage bill swallows two thirds of income.",
+        "They cut the wage bill by closing a shift."
+      ],
+      "weɪdʒ bɪl",
+      0
+    ],
+    [
+      "labour cost",
+      "chi phí lao động",
+      "danh từ đếm được hoặc không; rising/lower + labour costs",
+      [
+        "Rising labour costs pushed the work offshore.",
+        "Labour costs here are double those next door."
+      ],
+      "ˈleɪbə kɒst",
+      0
+    ],
+    [
+      "unit cost",
+      "chi phí trên một đơn vị",
+      "danh từ đếm được; reduce/the unit cost of + N",
+      [
+        "Longer runs reduce the unit cost.",
+        "The unit cost of panels has fallen tenfold."
+      ],
+      "ˈjuːnɪt kɒst",
+      0
+    ],
+    [
+      "fixed cost",
+      "chi phí cố định",
+      "danh từ đếm được; cover/high + fixed costs",
+      [
+        "Fixed costs continue whether the kiln runs or not.",
+        "High fixed costs make quiet months dangerous."
+      ],
+      "fɪkst kɒst",
+      0
+    ],
+    [
+      "running costs",
+      "chi phí vận hành",
+      "danh từ số nhiều; low/meet + running costs",
+      [
+        "The running costs are low after installation.",
+        "Grants cover building work but not running costs."
+      ],
+      "ˈrʌnɪŋ kɒsts",
+      0
+    ],
+    [
+      "economic sanctions",
+      "biện pháp trừng phạt kinh tế",
+      "danh từ số nhiều; impose/lift + economic sanctions",
+      [
+        "Economic sanctions were imposed in 2014.",
+        "Economic sanctions hurt the poorest households most."
+      ],
+      "ˌiːkəˈnɒmɪk ˈsæŋkʃnz",
+      0
+    ],
+    [
+      "windfall tax",
+      "thuế lợi nhuận bất thường",
+      "danh từ đếm được; levy/a one-off + windfall tax",
+      [
+        "A windfall tax was levied on the energy companies.",
+        "The windfall tax raised four billion."
+      ],
+      "ˈwɪndfɔːl tæks",
+      0
+    ],
+    [
+      "wealth tax",
+      "thuế tài sản",
+      "danh từ đếm được; introduce/oppose + a wealth tax",
+      [
+        "A wealth tax was proposed and quietly dropped.",
+        "Only two countries still levy a wealth tax."
+      ],
+      "welθ tæks",
+      0
+    ],
+    [
+      "corporation tax",
+      "thuế thu nhập doanh nghiệp",
+      "danh từ không đếm được; cut/pay + corporation tax",
+      [
+        "Corporation tax was cut to attract headquarters.",
+        "The group paid no corporation tax for three years."
+      ],
+      "ˌkɔːpəˈreɪʃn tæks",
+      0
+    ],
+    [
+      "cost-cutting",
+      "việc cắt giảm chi phí",
+      "danh từ không đếm được; a cost-cutting + drive/exercise",
+      [
+        "The cost-cutting drive reached the laundry.",
+        "Cost-cutting saved the quarter and lost the staff."
+      ],
+      "kɒst ˈkʌtɪŋ",
+      1
+    ],
+    [
+      "standard of living",
+      "mức sống",
+      "danh từ đếm được, thường số ít; raise/a falling + standard of living",
+      [
+        "The standard of living doubled in a generation.",
+        "A falling standard of living shows up in dentistry first."
+      ],
+      "ˈstændəd ɒv ˈlɪvɪŋ",
+      0
+    ],
+    [
+      "economic indicator",
+      "chỉ số kinh tế",
+      "danh từ đếm được; a leading + economic indicator",
+      [
+        "Freight volume is a leading economic indicator.",
+        "Every economic indicator pointed the same way."
+      ],
+      "ˌiːkəˈnɒmɪk ˈɪndɪkeɪtə",
+      0
+    ],
+    [
+      "float",
+      "phát hành cổ phiếu ra công chúng",
+      "float + N (a company) + on + N",
+      [
+        "They floated the company on the smaller exchange.",
+        "The brewery was floated in 1997."
+      ],
+      "fləʊt",
+      2
+    ],
+    [
+      "merge",
+      "sáp nhập",
+      "merge with + N; merge + N + and + N",
+      [
+        "Two regional carriers merged last year.",
+        "They merged the two depots to save rent."
+      ],
+      "mɜːdʒ",
+      2
+    ],
+    [
+      "acquire",
+      "thâu tóm, mua lại",
+      "acquire + N; danh từ acquisition",
+      [
+        "The group acquired its main rival in May.",
+        "They acquired the licence rather than the factory."
+      ],
+      "əˈkwaɪə",
+      2
+    ],
+    [
+      "liquidate",
+      "thanh lí",
+      "liquidate + N (a company, assets)",
+      [
+        "The receiver liquidated the remaining assets.",
+        "The firm was liquidated within six weeks."
+      ],
+      "ˈlɪkwɪdeɪt",
+      2
+    ],
+    [
+      "devalue",
+      "phá giá",
+      "devalue + N; thường bị động",
+      [
+        "The currency was devalued twice in a year.",
+        "Devaluing helped exporters and nobody else."
+      ],
+      "diːˈvæljuː",
+      2
+    ],
+    [
+      "deregulate",
+      "nới lỏng, bãi bỏ quy định",
+      "deregulate + N; thường bị động",
+      [
+        "Coach routes were deregulated in the 1980s.",
+        "They deregulated lending and then regretted it."
+      ],
+      "diːˈreɡjuleɪt",
+      2
+    ],
+    [
+      "forecast",
+      "dự báo (thời tiết, kinh tế)",
+      "forecast + N; quá khứ forecast hoặc forecasted",
+      [
+        "The bank forecast growth of one per cent.",
+        "Nobody forecast a fall of that size."
+      ],
+      "ˈfɔːkɑːst",
+      2
+    ],
+    [
+      "haggle",
+      "mặc cả",
+      "haggle over + N; haggle with + sb",
+      [
+        "Buyers haggle over every crate at dawn.",
+        "She haggled with three wholesalers."
+      ],
+      "ˈhæɡl",
+      2
+    ],
+    [
+      "squander",
+      "phung phí",
+      "squander + N + on + N",
+      [
+        "The windfall was squandered on consultants.",
+        "They squandered a decade of revenue."
+      ],
+      "ˈskwɒndə",
+      2
+    ],
+    [
+      "hoard",
+      "găm giữ, tích trữ",
+      "hoard + N; danh từ a hoard",
+      [
+        "Traders hoarded rice until the price doubled.",
+        "Households hoarded fuel before the levy."
+      ],
+      "hɔːd",
+      2
+    ],
+    [
+      "insolvent",
+      "mất khả năng thanh toán",
+      "be/become + insolvent",
+      [
+        "The club had been insolvent for months.",
+        "Two contractors became insolvent mid-project."
+      ],
+      "ɪnˈsɒlvənt",
+      3
+    ],
+    [
+      "state-funded",
+      "do nhà nước cấp kinh phí",
+      "a state-funded + N (scheme, body)",
+      [
+        "The scheme is state-funded but locally run.",
+        "State-funded research produced the patent."
+      ],
+      "steɪt ˈfʌndɪd",
+      3
+    ],
+    [
+      "debt-ridden",
+      "chìm trong nợ",
+      "a debt-ridden + N (company, economy)",
+      [
+        "A debt-ridden airline cannot refit its fleet.",
+        "They inherited a debt-ridden estate."
+      ],
+      "det ˈrɪdn",
+      3
+    ],
+    [
+      "cash-strapped",
+      "eo hẹp tài chính",
+      "a cash-strapped + N (council, firm)",
+      [
+        "Cash-strapped councils sold their buildings.",
+        "A cash-strapped hospital delays every repair."
+      ],
+      "kæʃ stræpt",
+      3
+    ],
+    [
+      "labour-intensive",
+      "cần nhiều lao động",
+      "a labour-intensive + N (industry, process)",
+      [
+        "Tea picking remains labour-intensive.",
+        "The process is labour-intensive and hard to automate."
+      ],
+      "ˈleɪbə ɪnˈtensɪv",
+      3
+    ],
+    [
+      "capital-intensive",
+      "cần nhiều vốn",
+      "a capital-intensive + N (sector, project)",
+      [
+        "Steel is a capital-intensive business.",
+        "Capital-intensive projects need patient money."
+      ],
+      "ˈkæpɪtl ɪnˈtensɪv",
+      3
+    ],
+    [
+      "thriving",
+      "phát đạt",
+      "a thriving + N (market, trade, sector)",
+      [
+        "A thriving repair trade grew up beside the plant.",
+        "The market square is thriving again."
+      ],
+      "ˈθraɪvɪŋ",
+      3
+    ],
+    [
+      "recession-hit",
+      "chịu ảnh hưởng của suy thoái",
+      "a recession-hit + N (town, industry)",
+      [
+        "Recession-hit towns lost their last bank branch.",
+        "The scheme targets recession-hit regions."
+      ],
+      "rɪˈseʃn hɪt",
+      3
+    ],
+    [
+      "cash in on",
+      "tranh thủ kiếm lời từ",
+      "cash in on + N; không tách được",
+      [
+        "Landlords cashed in on the student boom.",
+        "Nobody cashed in on the shortage faster than the agencies."
+      ],
+      "kæʃ ɪn ɒn",
+      4
+    ],
+    [
+      "plough back",
+      "tái đầu tư lợi nhuận",
+      "plough back + N hoặc plough + N + back; tách được",
+      [
+        "They ploughed back every profit for five years.",
+        "Surpluses are ploughed back into the kitchen."
+      ],
+      "plaʊ bæk",
+      4
+    ],
+    [
+      "pull out of",
+      "rút khỏi (dự án, thoả thuận)",
+      "pull out of + N; không tách được",
+      [
+        "The investor pulled out of the deal in June.",
+        "Two banks pulled out of the market entirely."
+      ],
+      "pʊl aʊt ɒv",
+      4
+    ],
+    [
+      "pour money into",
+      "dồn tiền vào",
+      "pour money into + N; tách được",
+      [
+        "The state poured money into the shipyards.",
+        "They poured money into advertising and lost it."
+      ],
+      "pɔː ˈmʌni ˈɪntuː",
+      4
+    ],
+    [
+      "sell off",
+      "bán bớt, bán tháo (tài sản)",
+      "sell off + N hoặc sell + N + off; tách được",
+      [
+        "The board sold off the overseas division.",
+        "They sold two depots off to cover the deficit."
+      ],
+      "sel ɒf",
+      4
+    ],
+    [
+      "branch out",
+      "mở rộng sang lĩnh vực mới",
+      "branch out into + N",
+      [
+        "The bakery branched out into catering.",
+        "He branched out after the first good year."
+      ],
+      "brɑːntʃ aʊt",
+      4
+    ],
+    [
+      "tighten the belt",
+      "thắt lưng buộc bụng",
+      "tighten + one's belt",
+      [
+        "Households tightened their belts before the bills arrived.",
+        "The ministry was told to tighten its belt again."
+      ],
+      "ˈtaɪtn ðə belt",
+      5
+    ],
+    [
+      "the bottom line",
+      "lợi nhuận ròng",
+      "affect/improve + the bottom line",
+      [
+        "Every delay hits the bottom line.",
+        "Training improved the bottom line within a year."
+      ],
+      "ðə ˈbɒtəm laɪn",
+      5
+    ],
+    [
+      "in the red",
+      "trong tình trạng thua lỗ",
+      "be/stay + in the red",
+      [
+        "The branch has been in the red since 2019.",
+        "They stayed in the red for three winters."
+      ],
+      "ɪn ðə red",
+      5
+    ],
+    [
+      "in the black",
+      "có lãi",
+      "be in + the black; move into + the black",
+      [
+        "Two routes are comfortably in the black.",
+        "The company moved into the black last autumn."
+      ],
+      "ɪn ðə blæk",
+      5
+    ],
+    [
+      "a cash cow",
+      "nguồn thu béo bở",
+      "be/treat sth as + a cash cow",
+      [
+        "The car park became a cash cow for the hospital.",
+        "Textbooks are a cash cow for publishers."
+      ],
+      "ə kæʃ kaʊ",
+      5
+    ],
+    [
+      "boom and bust",
+      "chu kì bùng nổ rồi sụp đổ",
+      "a cycle of + boom and bust",
+      [
+        "Housing here runs on boom and bust.",
+        "Thirty years of boom and bust taught nobody anything."
+      ],
+      "buːm ænd bʌst",
+      5
+    ],
+    [
+      "money talks",
+      "có tiền là có quyền",
+      "money talks (không đổi hình thức)",
+      [
+        "Money talks loudest at planning hearings.",
+        "In that committee money talks and evidence waits."
+      ],
+      "ˈmʌni tɔːks",
+      5
+    ],
+    [
+      "make a killing",
+      "trúng đậm, lời lớn",
+      "make a killing + on/out of + N",
+      [
+        "Early investors made a killing on the flotation.",
+        "Someone made a killing out of the land rezoning."
+      ],
+      "meɪk ə ˈkɪlɪŋ",
+      5
+    ],
+    [
+      "cost an arm and a leg",
+      "cực kì đắt đỏ",
+      "cost + an arm and a leg",
+      [
+        "Spare parts for that model cost an arm and a leg.",
+        "The repair cost an arm and a leg and lasted a year."
+      ],
+      "kɒst ən ɑːm ænd ə leɡ",
+      5
+    ]
+  ],
+  "translations": {
+    "Economic growth stalled in the second quarter.": "Tăng trưởng kinh tế chững lại trong quý hai.",
+    "The province sustained economic growth for a decade.": "Tỉnh này duy trì được tăng trưởng kinh tế suốt một thập niên.",
+    "Health spending is eight per cent of gross domestic product.": "Chi cho y tế chiếm tám phần trăm tổng sản phẩm quốc nội.",
+    "Gross domestic product tells you nothing about distribution.": "Tổng sản phẩm quốc nội chẳng nói gì về chuyện phân phối.",
+    "The country entered a recession in the spring.": "Đất nước bước vào suy thoái vào mùa xuân.",
+    "Two quarters of decline define a recession.": "Hai quý sụt giảm liên tiếp là định nghĩa của suy thoái.",
+    "Inflation reached nine per cent that winter.": "Lạm phát lên tới chín phần trăm vào mùa đông năm đó.",
+    "The bank raised rates to curb inflation.": "Ngân hàng nâng lãi suất để kìm lạm phát.",
+    "Japan slipped into deflation for years.": "Nhật Bản rơi vào giảm phát suốt nhiều năm.",
+    "Falling wages and deflation reinforce each other.": "Lương giảm và giảm phát cứ thế đẩy nhau đi xuống.",
+    "Small shops rarely weather an economic downturn.": "Cửa hàng nhỏ hiếm khi trụ nổi qua một đợt suy giảm kinh tế.",
+    "The economic downturn hit tourism first.": "Đợt suy giảm kinh tế giáng vào ngành du lịch trước tiên.",
+    "The upturn reached the coast two years late.": "Đà phục hồi tới vùng ven biển chậm mất hai năm.",
+    "An upturn in orders saved the foundry.": "Đơn hàng khởi sắc đã cứu được xưởng đúc.",
+    "Every business cycle ends in the same complacency.": "Chu kỳ kinh tế nào cũng kết thúc trong cùng một sự chủ quan.",
+    "Housing follows the business cycle closely.": "Thị trường nhà ở bám sát chu kỳ kinh tế.",
+    "Fiscal policy was tightened to calm the markets.": "Chính sách tài khóa được siết lại để trấn an thị trường.",
+    "Fiscal policy covers both taxation and spending.": "Chính sách tài khóa bao gồm cả thuế lẫn chi tiêu.",
+    "The central bank sets monetary policy independently.": "Ngân hàng trung ương hoạch định chính sách tiền tệ một cách độc lập.",
+    "Monetary policy was eased three times that year.": "Chính sách tiền tệ được nới lỏng ba lần trong năm đó.",
+    "Interest rates were cut to half a per cent.": "Lãi suất bị cắt xuống còn nửa phần trăm.",
+    "A single rise in interest rates emptied the showrooms.": "Chỉ một lần tăng lãi suất là các phòng trưng bày xe vắng tanh.",
+    "The exchange rate moved against exporters.": "Tỷ giá hối đoái biến động bất lợi cho nhà xuất khẩu.",
+    "A favourable exchange rate brought in tourists.": "Tỷ giá thuận lợi đã kéo khách du lịch tới.",
+    "The currency lost a fifth of its value.": "Đồng tiền mất một phần năm giá trị.",
+    "Three countries share the same currency.": "Ba nước dùng chung một đồng tiền.",
+    "Devaluation made imported medicine unaffordable.": "Phá giá khiến thuốc nhập khẩu thành thứ không ai mua nổi.",
+    "The sudden devaluation wiped out savings.": "Cú phá giá đột ngột xóa sạch tiền tiết kiệm.",
+    "The state has run a budget deficit since 2008.": "Nhà nước thâm hụt ngân sách từ năm 2008.",
+    "Closing the budget deficit took eight years.": "Phải mất tám năm mới xóa được thâm hụt ngân sách.",
+    "Servicing the national debt costs more than schools.": "Trả lãi nợ công tốn hơn cả chi cho trường học.",
+    "The national debt doubled within a decade.": "Nợ công tăng gấp đôi chỉ trong một thập niên.",
+    "The country runs a trade surplus with its neighbours.": "Nước này xuất siêu với các nước láng giềng.",
+    "A record trade surplus pushed the currency up.": "Mức xuất siêu kỷ lục đã đẩy giá đồng tiền lên.",
+    "The trade deficit widened for six months running.": "Thâm hụt thương mại giãn rộng sáu tháng liên tiếp.",
+    "Cheap imports explain most of the trade deficit.": "Hàng nhập giá rẻ giải thích phần lớn mức thâm hụt thương mại.",
+    "Public spending was cut in every department but defence.": "Chi tiêu công bị cắt ở mọi bộ ngành trừ quốc phòng.",
+    "Public spending rises faster than revenue.": "Chi tiêu công tăng nhanh hơn nguồn thu.",
+    "A decade of austerity emptied the youth centres.": "Một thập niên thắt lưng buộc bụng làm trống rỗng các nhà văn hóa thanh niên.",
+    "Austerity was imposed in the name of the deficit.": "Chính sách khắc khổ được áp đặt nhân danh việc giảm thâm hụt.",
+    "The stimulus package favoured construction.": "Gói kích thích ưu ái ngành xây dựng.",
+    "A second stimulus package was announced in June.": "Gói kích thích thứ hai được công bố vào tháng Sáu.",
+    "Bus routes survive on a public subsidy.": "Các tuyến xe buýt sống nhờ trợ cấp của nhà nước.",
+    "The fuel subsidy was withdrawn overnight.": "Trợ giá xăng dầu bị bãi bỏ chỉ sau một đêm.",
+    "Progressive taxation narrows the gap after wages.": "Thuế lũy tiến thu hẹp khoảng cách sau khi tính lương.",
+    "Taxation was reformed twice in five years.": "Hệ thống thuế được cải cách hai lần trong năm năm.",
+    "Tax revenue fell with every factory closure.": "Nguồn thu thuế giảm theo từng nhà máy đóng cửa.",
+    "The levy raised modest tax revenue.": "Khoản phí này chỉ mang lại nguồn thu thuế khiêm tốn.",
+    "Two directors were prosecuted for tax evasion.": "Hai giám đốc bị truy tố vì trốn thuế.",
+    "Tax evasion is a crime; avoidance is not.": "Trốn thuế là tội hình sự; lách thuế thì không.",
+    "Aggressive tax avoidance is legal and corrosive.": "Lách thuế quyết liệt là việc hợp pháp mà bào mòn xã hội.",
+    "Governments clamp down on tax avoidance slowly.": "Chính phủ các nước siết nạn lách thuế một cách chậm chạp.",
+    "A tariff was imposed on imported steel.": "M��t mức thuế quan được áp lên thép nhập khẩu.",
+    "Tariffs on grain were lifted in March.": "Thuế quan với ngũ cốc được dỡ bỏ vào tháng Ba.",
+    "An import quota protected local mills.": "Hạn ngạch nhập khẩu đã che chắn cho các nhà máy trong nước.",
+    "The import quota was scrapped under the treaty.": "Hạn ngạch nhập khẩu bị bãi bỏ theo hiệp định.",
+    "Rents are set by supply and demand, not by need.": "Giá thuê nhà do cung cầu quyết định, không phải do nhu cầu thực.",
+    "Supply and demand explain the shortage only partly.": "Cung cầu chỉ giải thích được một phần tình trạng khan hiếm.",
+    "The firm lost market share to cheaper rivals.": "Công ty mất thị phần vào tay các đối thủ rẻ hơn.",
+    "Two companies hold ninety per cent of the market share.": "Hai công ty nắm chín mươi phần trăm thị phần.",
+    "Local bakers face competition from supermarkets.": "Tiệm bánh địa phương phải cạnh tranh với siêu thị.",
+    "Patents stifle competition for twenty years.": "Bằng sáng chế kìm hãm cạnh tranh suốt hai mươi năm.",
+    "One operator held a monopoly on the route.": "Một nhà khai thác độc quyền tuyến đường này.",
+    "Regulators broke up the monopoly in 1998.": "Cơ quan quản lý phá thế độc quyền ấy vào năm 1998.",
+    "Six suppliers had formed a cartel.": "Sáu nhà cung cấp đã lập thành một liên minh thao túng giá.",
+    "The cartel fixed prices for eleven years.": "Liên minh này giữ giá suốt mười một năm.",
+    "Financial deregulation preceded the crash.": "Nới lỏng quản lý tài chính diễn ra ngay trước cú sụp đổ.",
+    "Deregulation lowered fares and safety standards alike.": "Nới lỏng quản lý làm giá vé rẻ đi và chuẩn an toàn cũng thấp đi.",
+    "The privatisation of water remains contested.": "Việc tư nhân hóa ngành nước vẫn còn gây tranh cãi.",
+    "Privatisation raised cash and lost control.": "Tư nhân hóa mang lại tiền mặt và làm mất quyền kiểm soát.",
+    "Unions called for the nationalisation of the grid.": "Công đoàn kêu gọi quốc hữu hóa lưới điện.",
+    "Nationalisation followed the second bailout.": "Quốc hữu hóa diễn ra sau gói giải cứu thứ hai.",
+    "Loss-making state-owned enterprises were merged.": "Các doanh nghiệp nhà nước thua lỗ bị sáp nhập.",
+    "The port is still a state-owned enterprise.": "Cảng vẫn là doanh nghiệp nhà nước.",
+    "Most new jobs are in the private sector.": "Phần lớn việc làm mới nằm ở khu vực tư nhân.",
+    "She moved to the private sector for the pay.": "Cô chuyển sang khu vực tư nhân vì lương.",
+    "Public sector pay was frozen for four years.": "Lương khu vực công bị đóng băng suốt bốn năm.",
+    "The public sector employs a fifth of the workforce.": "Khu vực công sử dụng một phần năm lực lượng lao động.",
+    "Consumer spending weakened before the layoffs began.": "Chi tiêu tiêu dùng yếu đi từ trước khi các đợt sa thải bắt đầu.",
+    "Christmas consumer spending beat every forecast.": "Chi tiêu tiêu dùng dịp Giáng sinh vượt mọi dự báo.",
+    "Consumer confidence fell to a ten-year low.": "Niềm tin tiêu dùng rơi xuống mức thấp nhất mười năm.",
+    "Nothing dents consumer confidence like a rate rise.": "Không gì làm sứt mẻ niềm tin tiêu dùng bằng một đợt tăng lãi suất.",
+    "Wages rose but purchasing power fell.": "Lương tăng nhưng sức mua lại giảm.",
+    "Inflation eroded the purchasing power of pensions.": "Lạm phát bào mòn sức mua của lương hưu.",
+    "The rising cost of living emptied the restaurants.": "Chi phí sinh hoạt tăng làm các nhà hàng vắng khách.",
+    "Cost of living differs hugely between the two cities.": "Chi phí sinh hoạt ở hai thành phố chênh lệch rất lớn.",
+    "The consumer price index rose for the ninth month.": "Chỉ số giá tiêu dùng tăng tháng thứ chín liên tiếp.",
+    "Housing is weighted oddly in the price index.": "Nhà ở được tính trọng số một cách kỳ lạ trong chỉ số giá.",
+    "Two airlines were locked in a price war.": "Hai hãng hàng không lao vào một cuộc chiến giá.",
+    "The price war destroyed both margins.": "Cuộc chiến giá phá hỏng biên lợi nhuận của cả hai.",
+    "Profit margins in grocery are famously thin.": "Biên lợi nhuận ngành thực phẩm nổi tiếng là mỏng.",
+    "Energy costs squeezed the profit margin to nothing.": "Chi phí năng lượng bóp biên lợi nhuận xuống còn số không.",
+    "Advertising generates most of the revenue.": "Quảng cáo mang lại phần lớn doanh thu.",
+    "Annual revenue passed a billion in 2021.": "Doanh thu hằng năm vượt một tỷ vào năm 2021.",
+    "High overheads closed the city branch.": "Chi phí vận hành cao khiến chi nhánh trong thành phố phải đóng.",
+    "Working from home cut overheads sharply.": "Làm việc tại nhà đã cắt giảm mạnh chi phí vận hành.",
+    "The service reached its break-even point in year three.": "Dịch vụ này hòa vốn vào năm thứ ba.",
+    "They passed the break-even point before the grant ended.": "Họ vượt điểm hòa vốn trước khi khoản tài trợ kết thúc.",
+    "The chain filed for bankruptcy in August.": "Chuỗi cửa hàng nộp đơn phá sản vào tháng Tám.",
+    "Two suppliers face bankruptcy because of the delay.": "Hai nhà cung cấp đứng trước nguy cơ phá sản vì đợt chậm trễ này.",
+    "The firm traded for months in clear insolvency.": "Công ty vẫn hoạt động nhiều tháng trong tình trạng mất khả năng thanh toán rõ ràng.",
+    "Insolvency proceedings began in October.": "Thủ tục phá sản bắt đầu vào tháng Mười.",
+    "The builder went into liquidation owing wages.": "Nhà thầu xây dựng bị thanh lý khi còn nợ lương.",
+    "Liquidation returned nine pence in the pound.": "Việc thanh lý chỉ trả lại được chín phần trăm số nợ.",
+    "Regulators blocked the merger on competition grounds.": "Cơ quan quản lý chặn vụ sáp nhập vì lý do cạnh tranh.",
+    "The merger created the largest carrier in the region.": "Vụ sáp nhập tạo ra hãng vận tải lớn nhất vùng.",
+    "The acquisition was completed in March.": "Thương vụ mua lại hoàn tất vào tháng Ba.",
+    "Debt funded the whole acquisition.": "Toàn bộ thương vụ mua lại được tài trợ bằng nợ vay.",
+    "The board rejected a hostile takeover bid.": "Hội đồng quản trị bác bỏ một đề nghị thâu tóm thù địch.",
+    "A second takeover bid arrived within weeks.": "Đề nghị thâu tóm thứ hai tới chỉ sau vài tuần.",
+    "Small businesses carry the whole high street.": "Doanh nghiệp nhỏ gánh cả khu phố buôn bán.",
+    "She has run a small business since 2011.": "Cô điều hành một doanh nghiệp nhỏ từ năm 2011.",
+    "They raised venture capital on a slide deck.": "Họ gọi được vốn mạo hiểm chỉ bằng một bộ trang chiếu.",
+    "Venture capital avoids anything with a long payback.": "Vốn mạo hiểm né mọi thứ có thời gian hoàn vốn dài.",
+    "Shareholders voted against the pay package.": "Cổ đông bỏ phiếu chống gói thù lao ấy.",
+    "The split rewarded shareholders and nobody else.": "Việc chia tách chỉ có lợi cho cổ đông, không cho ai khác.",
+    "The stock market plunged on the announcement.": "Thị trường chứng khoán lao dốc ngay khi tin được công bố.",
+    "She has never put a cent in the stock market.": "Cô chưa từng bỏ một xu nào vào thị trường chứng khoán.",
+    "The share price halved in a fortnight.": "Giá cổ phiếu giảm một nửa chỉ trong hai tuần.",
+    "A good harvest lifted the share price.": "Vụ mùa bội thu đã nâng giá cổ phiếu.",
+    "The company suspended its dividend for a year.": "Công ty tạm ngừng chia cổ tức trong một năm.",
+    "Dividends are paid twice annually.": "Cổ tức được trả hai lần mỗi năm.",
+    "The treasury issued ten-year government bonds.": "Kho bạc phát hành trái phiếu chính phủ kỳ hạn mười năm.",
+    "Pension funds hold mostly government bonds.": "Các quỹ hưu trí nắm giữ chủ yếu là trái phiếu chính phủ.",
+    "The group sold off its overseas assets.": "Tập đoàn bán hết tài sản ở nước ngoài.",
+    "Property is not a liquid asset.": "Bất động sản không phải là tài sản dễ chuyển thành tiền.",
+    "Pension liabilities dwarf the annual profit.": "Nghĩa vụ chi trả lương hưu lớn hơn hẳn lợi nhuận hằng năm.",
+    "The balance sheet carries hidden liabilities.": "Bảng cân đối kế toán còn ẩn những khoản nợ phải trả.",
+    "They raised capital from three regional banks.": "Họ huy động vốn từ ba ngân hàng trong vùng.",
+    "Stock ties up capital that could pay wages.": "Hàng tồn kho giam vốn lẽ ra dùng để trả lương.",
+    "The zone attracted foreign investment for a decade.": "Khu kinh tế thu hút đầu tư nước ngoài suốt một thập niên.",
+    "Investment in track and signals had been deferred.": "Việc đầu tư vào đường ray và tín hiệu đã bị hoãn lại.",
+    "Currency speculation drained the reserves.": "Đầu cơ tiền tệ rút cạn dự trữ ngoại hối.",
+    "Cheap credit fuelled speculation in land.": "Tín dụng giá rẻ thổi bùng nạn đầu cơ đất.",
+    "The asset bubble burst within eighteen months.": "Bong bóng tài sản vỡ trong vòng mười tám tháng.",
+    "Low rates inflated an asset bubble in housing.": "Lãi suất thấp đã thổi phồng bong bóng tài sản trong lĩnh vực nhà ở.",
+    "The stock market crash wiped out small investors.": "Cú sụp đổ thị trường chứng khoán xóa sổ các nhà đầu tư nhỏ.",
+    "A single default triggered the stock market crash.": "Chỉ một vụ vỡ nợ đã châm ngòi cho cú sụp đổ thị trường.",
+    "The credit crunch froze lending for a year.": "Cuộc khủng hoảng tín dụng làm đóng băng hoạt động cho vay suốt một năm.",
+    "Builders felt the credit crunch first.": "Giới xây dựng cảm nhận khủng hoảng tín dụng trước tiên.",
+    "The bank received a state bailout of nine billion.": "Ngân hàng nhận gói giải cứu chín tỷ từ nhà nước.",
+    "Two bailouts in three years changed public opinion.": "Hai gói giải cứu trong ba năm đã làm thay đổi dư luận.",
+    "Manufacturing employs a tenth of what it did.": "Ngành chế tạo nay chỉ còn tạo việc làm bằng một phần mười trước kia.",
+    "Manufacturing shifted abroad over two decades.": "Ngành chế tạo dịch chuyển ra nước ngoài suốt hai thập niên.",
+    "Heavy industry defined the valley until the 1980s.": "Công nghiệp nặng định hình cả thung lũng cho tới thập niên 1980.",
+    "The decline of heavy industry emptied the terraces.": "Sự lụi tàn của công nghiệp nặng làm trống rỗng những dãy nhà.",
+    "The service sector now dominates the economy.": "Khu vực dịch vụ nay chiếm ưu thế trong nền kinh tế.",
+    "Most entry jobs are in the service sector.": "Phần lớn việc làm cho người mới nằm ở khu vực dịch vụ.",
+    "Employment in the primary sector keeps falling.": "Việc làm trong khu vực sơ cấp cứ giảm dần.",
+    "Fishing and forestry belong to the primary sector.": "Đánh bắt và lâm nghiệp thuộc khu vực sơ cấp.",
+    "Retail lost a fifth of its floor space.": "Ngành bán lẻ mất một phần năm diện tích mặt bằng.",
+    "She has worked in retail since leaving school.": "Cô làm trong ngành bán lẻ từ khi rời ghế nhà trường.",
+    "Restaurants buy at wholesale prices.": "Nhà hàng mua hàng theo giá bán buôn.",
+    "Wholesale costs rose before the shelf price did.": "Giá bán buôn tăng trước khi giá trên kệ tăng.",
+    "Logistics decides which harvest reaches the city.": "Khâu hậu cần quyết định vụ mùa nào tới được thành phố.",
+    "The logistics of the move defeated two contractors.": "Khâu hậu cần của đợt di dời làm hai nhà thầu bó tay.",
+    "The city invested heavily in flood defences.": "Thành phố đầu tư mạnh vào công trình chống lũ.",
+    "She invests a tenth of her salary every month.": "Cô đầu tư một phần mười lương mỗi tháng.",
+    "The council borrowed against future rents.": "Hội đồng vay tiền thế chấp bằng nguồn thu cho thuê trong tương lai.",
+    "He borrowed from two banks at once.": "Anh vay từ hai ngân hàng cùng lúc.",
+    "Banks stopped lending to small builders.": "Các ngân hàng ngừng cho nhà thầu nhỏ vay.",
+    "They lent the cooperative enough to restock.": "Họ cho hợp tác xã vay đủ để nhập hàng lại.",
+    "The loan was repaid eleven years early.": "Khoản vay được trả hết sớm mười một năm.",
+    "She repays the balance each month.": "Cô trả dần số dư mỗi tháng.",
+    "Prices fluctuate between harvests.": "Giá cả dao động giữa các vụ thu hoạch.",
+    "The exchange rate fluctuated all summer.": "Tỷ giá dao động suốt cả mùa hè.",
+    "Orders plummeted after the announcement.": "Đơn hàng rơi thẳng đứng sau thông báo đó.",
+    "The share price plummeted by a third.": "Giá cổ phiếu rơi mất một phần ba.",
+    "Freight costs soared within a month.": "Cước vận tải tăng vọt chỉ trong một tháng.",
+    "Rents soared to levels nobody local could meet.": "Giá thuê nhà vọt lên mức không người dân địa phương nào kham nổi.",
+    "Real wages stagnated for fifteen years.": "Lương thực tế giậm chân suốt mười lăm năm.",
+    "The economy stagnated despite the stimulus.": "Nền kinh tế trì trệ bất chấp gói kích thích.",
+    "A charge was levied on every plastic bag.": "Một khoản phí được thu trên mỗi túi nhựa.",
+    "The state levies duty on imported cars.": "Nhà nước thu thuế đối với ô tô nhập khẩu.",
+    "The railways were privatised in 1994.": "Đường sắt được tư nhân hóa năm 1994.",
+    "They privatised the water board without a vote.": "Họ tư nhân hóa công ty nước mà không qua bỏ phiếu.",
+    "The port diversified into cruise traffic.": "Cảng chuyển hướng sang đón tàu du lịch.",
+    "Farmers diversified to survive the drought.": "Nông dân đa dạng hóa cây trồng để sống qua đợt hạn.",
+    "The region exports rice to six countries.": "Vùng này xuất khẩu gạo sang sáu nước.",
+    "They export almost nothing outside the bloc.": "Họ gần như không xuất gì ra ngoài khối.",
+    "The country imports most of its wheat.": "Nước này nhập khẩu phần lớn lúa mì.",
+    "They import components from three suppliers.": "Họ nhập linh kiện từ ba nhà cung cấp.",
+    "Investors speculated in farmland for years.": "Giới đầu tư đầu cơ đất nông nghiệp suốt nhiều năm.",
+    "He speculated on currencies and lost everything.": "Anh đầu cơ tiền tệ và mất sạch.",
+    "The state subsidises rural bus routes.": "Nhà nước trợ giá cho các tuyến xe buýt nông thôn.",
+    "Fuel was subsidised until last winter.": "Xăng dầu được trợ giá cho tới mùa đông năm ngoái.",
+    "Importers undercut local growers by a third.": "Nhà nhập khẩu bán rẻ hơn người trồng trong nước tới m���t phần ba.",
+    "The chain undercuts every independent shop.": "Chuỗi cửa hàng bán rẻ hơn mọi tiệm độc lập.",
+    "The measure curbed speculative building.": "Biện pháp này đã kìm được nạn xây dựng đầu cơ.",
+    "Nothing curbed spending until rates rose.": "Chẳng gì kìm được chi tiêu cho tới khi lãi suất tăng.",
+    "Demand outstripped supply within a fortnight.": "Cầu vượt cung chỉ trong hai tuần.",
+    "Rents have outstripped wages since 2012.": "Giá thuê nhà đã vượt xa tiền lương kể từ năm 2012.",
+    "The budget allocates most funds to transport.": "Ngân sách dành phần lớn kinh phí cho giao thông.",
+    "Only a tenth was allocated to maintenance.": "Chỉ một phần mười được phân bổ cho bảo trì.",
+    "The economic case was weaker than the political one.": "Lập luận kinh tế yếu hơn lập luận chính trị.",
+    "Economic policy changed with every minister.": "Chính sách kinh tế đổi theo từng đời bộ trưởng.",
+    "The smaller engine is far more economical.": "Loại động cơ nhỏ hơn tiết kiệm hơn hẳn.",
+    "It proved economical to repair rather than replace.": "Hóa ra sửa lại tiết kiệm hơn là thay mới.",
+    "The affluent suburbs pay the lowest property rates.": "Những khu ngoại ô khá giả lại đóng thuế nhà đất thấp nhất.",
+    "An affluent society still rations dentistry.": "Một xã hội giàu có vẫn phải phân bổ hạn chế dịch vụ nha khoa.",
+    "The delta was prosperous before the silting.": "Vùng châu thổ từng thịnh vượng trước khi bị bồi lấp.",
+    "Those were prosperous years for the shipyards.": "Đó là những năm thịnh vượng của các xưởng đóng tàu.",
+    "Impoverished districts lost their clinics first.": "Những khu nghèo khó bị mất phòng khám trước tiên.",
+    "The reform left pensioners impoverished.": "Cuộc cải cách đẩy người về hưu vào cảnh bần cùng.",
+    "The line is not commercially viable without subsidy.": "Tuyến đường này không khả thi về thương mại nếu không có trợ cấp.",
+    "Small dairies are barely viable now.": "Các cơ sở sữa nhỏ nay gần như không còn khả thi.",
+    "The maintenance contract proved lucrative.": "Hợp đồng bảo trì tỏ ra rất sinh lời.",
+    "Tutoring is a lucrative sideline here.": "Dạy kèm là nghề phụ sinh lời ở đây.",
+    "The branch was profitable until the bypass opened.": "Chi nhánh vẫn có lãi cho tới khi tuyến đường tránh mở.",
+    "Only two routes are profitable.": "Chỉ có hai tuyến là có lãi.",
+    "Commodity prices are notoriously volatile.": "Giá hàng hóa cơ bản nổi tiếng là thất thường.",
+    "The market stayed volatile for a fortnight.": "Thị trường còn chao đảo thêm hai tuần nữa.",
+    "Demand has been sluggish since February.": "Nhu cầu ảm đạm từ tháng Hai.",
+    "Sluggish growth masks a deeper problem.": "Tăng trưởng chậm che lấp một vấn đề sâu hơn.",
+    "A buoyant export market saved the season.": "Thị trường xuất khẩu sôi động đã cứu cả vụ.",
+    "Sales stayed buoyant through the strike.": "Doanh số vẫn sôi động suốt cuộc đình công.",
+    "Wage rises here are not inflationary.": "Việc tăng lương ở đây không gây lạm phát.",
+    "Inflationary pressure came from energy alone.": "Áp lực lạm phát chỉ đến từ năng lượng.",
+    "Insulation is the most cost-effective measure available.": "Cách nhiệt là biện pháp hiệu quả nhất về chi phí hiện có.",
+    "Screening proved cost-effective within three years.": "Việc tầm soát tỏ ra hiệu quả về chi phí chỉ sau ba năm.",
+    "City flats are wildly overpriced.": "Căn hộ trong thành phố bị đội giá quá đáng.",
+    "The tickets were overpriced and sold out anyway.": "Vé bị đội giá mà vẫn bán hết.",
+    "The currency stayed overvalued for a decade.": "Đồng tiền bị định giá quá cao suốt một thập niên.",
+    "Analysts called the whole sector overvalued.": "Các nhà phân tích cho rằng cả ngành đang bị định giá quá cao.",
+    "Households cut back on meat before anything else.": "Các gia đình cắt giảm thịt trước mọi thứ khác.",
+    "The ministry cut back its research budget.": "Bộ cắt giảm ngân sách nghiên cứu của mình.",
+    "They paid off the loan in nine years.": "Họ trả hết khoản vay trong chín năm.",
+    "The investment in track paid off by 2019.": "Khoản đầu tư vào đường ray đã sinh lợi vào năm 2019.",
+    "The council ran up debts of forty million.": "Hội đồng để nợ chồng lên tới bốn mươi triệu.",
+    "He ran up a bill he could not settle.": "Anh để hóa đơn chồng lên quá khả năng chi trả.",
+    "The state bailed out two lenders in a month.": "Nhà nước giải cứu hai tổ chức cho vay trong một tháng.",
+    "Nobody bailed the suppliers out.": "Không ai giải cứu các nhà cung cấp.",
+    "Three suppliers went under that winter.": "Ba nhà cung cấp sụp đổ mùa đông năm đó.",
+    "The yard nearly went under twice.": "Xưởng này suýt sụp đổ hai lần.",
+    "The café broke even in its second year.": "Quán cà phê hòa vốn vào năm thứ hai.",
+    "They need eighty covers a night to break even.": "Họ cần tám mươi suất mỗi tối mới hòa vốn.",
+    "The bank wrote off the remaining debt.": "Ngân hàng xóa phần nợ còn lại.",
+    "Lenders wrote several million off quietly.": "Các tổ chức cho vay âm thầm xóa vài triệu.",
+    "They scaled back the project to one terminal.": "Họ thu hẹp dự án xuống còn một nhà ga.",
+    "Plans were scaled back after the referendum.": "Kế hoạch bị thu hẹp sau cuộc trưng cầu ý dân.",
+    "The housing boom lasted until the credit dried up.": "Cơn sốt nhà ở kéo dài tới khi tín dụng cạn.",
+    "A construction boom reshaped the waterfront.": "Cơn sốt xây dựng làm thay đổi cả dải bờ sông.",
+    "A slump in orders followed the tariff.": "Đơn hàng sụt giảm ngay sau khi áp thuế quan.",
+    "The slump lasted three quarters.": "Đợt sụt giảm kéo dài ba quý.",
+    "Merging achieved real economies of scale.": "Việc sáp nhập thực sự tạo ra lợi thế quy mô.",
+    "Small dairies cannot reach economies of scale.": "Các cơ sở sữa nhỏ không thể đạt được lợi thế quy mô.",
+    "Housing was left to market forces for twenty years.": "Nhà ở bị phó cho các lực thị trường suốt hai mươi năm.",
+    "Market forces will not build rural broadband.": "Lực thị trường sẽ không tự xây mạng internet cho nông thôn.",
+    "A free market in energy produced eleven suppliers.": "Thị trường năng lượng tự do cho ra mười một nhà cung cấp.",
+    "The free market works badly for medicines.": "Thị trường tự do hoạt động rất tệ với thuốc chữa bệnh.",
+    "A black market in tickets sprang up at once.": "Chợ đen vé xuất hiện ngay lập tức.",
+    "The black market in currency set the real rate.": "Chợ đen ngoại tệ mới định ra tỷ giá thật.",
+    "Commodity prices moved against the growers.": "Giá hàng hóa cơ bản chuyển động bất lợi cho người trồng.",
+    "Coffee is traded as a commodity, not as a crop.": "Cà phê được giao dịch như một mặt hàng hóa, không phải như một loại cây trồng.",
+    "The mill imports all its raw materials.": "Nhà máy nhập toàn bộ nguyên liệu thô.",
+    "Raw materials account for half the unit cost.": "Nguyên liệu thô chiếm một nửa giá thành đơn vị.",
+    "One closed port disrupted the whole supply chain.": "Chỉ một cảng đóng cửa đã làm rối cả chuỗi cung ứng.",
+    "They shortened the supply chain after the delays.": "Họ rút ngắn chuỗi cung ứng sau những đợt chậm trễ.",
+    "Consumer goods filled the new malls.": "Hàng tiêu dùng lấp đầy các trung tâm thương mại mới.",
+    "Demand for durable consumer goods fell first.": "Nhu cầu hàng tiêu dùng lâu bền giảm trước tiên.",
+    "Annual turnover reached two million.": "Doanh thu hằng năm đạt hai triệu.",
+    "Turnover grew while profit shrank.": "Doanh thu tăng trong khi lợi nhuận teo lại.",
+    "Late payment creates cash flow problems downstream.": "Chậm thanh toán gây khó khăn dòng tiền cho các bên phía sau.",
+    "The business is profitable but short of cash flow.": "Doanh nghiệp có lãi nhưng thiếu dòng tiền.",
+    "Unsold stock ties up working capital.": "Hàng không bán được giam vốn lưu động.",
+    "The overdraft provides working capital in winter.": "Khoản thấu chi cung cấp vốn lưu động trong mùa đông.",
+    "The balance sheet hid two leases.": "Bảng cân đối kế toán giấu hai hợp đồng thuê.",
+    "Repairing the balance sheet took four years.": "Phải mất bốn năm mới chấn chỉnh được bảng cân đối kế toán.",
+    "An external audit found the discrepancy.": "Một cuộc kiểm toán độc lập đã tìm ra khoản chênh lệch.",
+    "The audit covered three financial years.": "Cuộc kiểm toán bao quát ba năm tài chính.",
+    "A chartered accountant signed off the accounts.": "Một kế toán viên công chứng đã ký xác nhận báo cáo.",
+    "Her accountant spotted the error in minutes.": "Kế toán của cô phát hiện lỗi chỉ trong vài phút.",
+    "Careless bookkeeping cost them the contract.": "Việc ghi sổ cẩu thả làm họ mất hợp đồng.",
+    "She does the bookkeeping on Sunday evenings.": "Cô làm sổ sách vào các tối Chủ nhật.",
+    "The invoice was settled sixty days late.": "Hóa đơn được thanh toán trễ sáu mươi ngày.",
+    "They issue an invoice at the end of each month.": "Họ xuất hóa đơn vào cuối mỗi tháng.",
+    "Value added tax is charged at twenty per cent.": "Thuế giá trị gia tăng được thu ở mức hai mươi phần trăm.",
+    "Exporters reclaim value added tax on inputs.": "Nhà xuất khẩu được hoàn thuế giá trị gia tăng đầu vào.",
+    "Excise duty on spirits rose again.": "Thuế tiêu thụ đặc biệt với rượu mạnh lại tăng.",
+    "Fuel carries both excise duty and value added tax.": "Xăng dầu chịu cả thuế tiêu thụ đặc biệt lẫn thuế giá trị gia tăng.",
+    "The shipment cleared customs on Friday.": "Lô hàng được thông quan vào thứ Sáu.",
+    "Customs seized the whole consignment.": "Hải quan thu giữ cả chuyến hàng.",
+    "The central bank intervened twice in one week.": "Ngân hàng trung ương can thiệp hai lần chỉ trong một tuần.",
+    "Central banks set rates, not wages.": "Ngân hàng trung ương đặt ra lãi suất, không đặt ra tiền lương.",
+    "Commercial banks stopped lending to the trade.": "Các ngân hàng thương mại ngừng cho ngành này vay.",
+    "Only one commercial bank kept a rural branch.": "Chỉ một ngân hàng thương mại còn giữ chi nhánh ở nông thôn.",
+    "Foreign reserves were run down defending the currency.": "Dự trữ ngoại hối bị tiêu dần để bảo vệ đồng tiền.",
+    "The country built up foreign reserves after the crisis.": "Nước này tích lũy dự trữ ngoại hối sau cuộc khủng hoảng.",
+    "A sovereign wealth fund bought the terminal.": "Một quỹ đầu tư quốc gia đã mua lại nhà ga.",
+    "The sovereign wealth fund holds oil revenue for later.": "Quỹ đầu tư quốc gia giữ nguồn thu dầu mỏ để dành cho sau này.",
+    "A hedge fund took a large stake in the retailer.": "Một quỹ đầu cơ nắm cổ phần lớn trong chuỗi bán lẻ.",
+    "Two hedge funds bet against the currency.": "Hai quỹ đầu cơ đặt cược vào việc đồng tiền mất giá.",
+    "The pension fund owns most of the high street.": "Quỹ hưu trí sở hữu phần lớn khu phố buôn bán.",
+    "Pension funds dislike volatile assets.": "Các quỹ hưu trí không thích tài sản thất thường.",
+    "Every stakeholder was consulted except the tenants.": "Mọi bên liên quan đều được hỏi ý kiến, trừ người thuê nhà.",
+    "Stakeholders include staff, not only owners.": "Các bên liên quan bao gồm cả nhân viên, không chỉ chủ sở hữu.",
+    "The fund backs entrepreneurs under thirty.": "Quỹ này hỗ trợ các doanh nhân dưới ba mươi tuổi.",
+    "She is an entrepreneur by necessity, not by choice.": "Cô làm doanh nhân vì bắt buộc, không phải vì lựa chọn.",
+    "Grants encourage entrepreneurship in the old coalfields.": "Các khoản tài trợ khuyến khích tinh thần khởi nghiệp ở vùng mỏ than cũ.",
+    "Entrepreneurship needs cheap premises more than seminars.": "Tinh thần khởi nghiệp cần mặt bằng giá rẻ hơn là cần hội thảo.",
+    "He registered as a sole trader in April.": "Anh đăng ký làm hộ kinh doanh cá thể vào tháng Tư.",
+    "A sole trader carries every liability personally.": "Hộ kinh doanh cá thể tự chịu mọi trách nhiệm bằng tài sản cá nhân.",
+    "She runs a franchise rather than her own shop.": "Cô kinh doanh nhượng quyền chứ không mở tiệm riêng.",
+    "The franchise sets the prices and the menu.": "Bên nhượng quyền quy định cả giá cả lẫn thực đơn.",
+    "The recall damaged the brand for years.": "Vụ thu hồi sản phẩm làm tổn hại thương hiệu nhiều năm.",
+    "They built the brand on one product.": "Họ dựng nên thương hiệu chỉ bằng một sản phẩm.",
+    "Clever branding sold a very ordinary biscuit.": "Việc xây dựng thương hiệu khéo léo đã bán được một loại bánh rất tầm thường.",
+    "Branding cannot hide a weak product for long.": "Xây dựng thương hiệu không che được sản phẩm yếu lâu dài.",
+    "Market research warned them a year earlier.": "Nghiên cứu thị trường đã cảnh báo họ từ một năm trước.",
+    "They commissioned market research in four cities.": "Họ đặt làm nghiên cứu thị trường ở bốn thành phố.",
+    "The wage bill swallows two thirds of income.": "Quỹ lương ngốn hai phần ba thu nhập.",
+    "They cut the wage bill by closing a shift.": "Họ giảm quỹ lương bằng cách bỏ một kíp làm.",
+    "Rising labour costs pushed the work offshore.": "Chi phí lao động tăng đã đẩy công việc ra nước ngoài.",
+    "Labour costs here are double those next door.": "Chi phí lao động ở đây cao gấp đôi nước bên cạnh.",
+    "Longer runs reduce the unit cost.": "Sản xuất lô dài hơn giúp giảm giá thành đơn vị.",
+    "The unit cost of panels has fallen tenfold.": "Giá thành mỗi tấm pin đã giảm mười lần.",
+    "Fixed costs continue whether the kiln runs or not.": "Chi phí cố định vẫn phát sinh dù lò có chạy hay không.",
+    "High fixed costs make quiet months dangerous.": "Chi phí cố định cao làm những tháng vắng khách trở nên nguy hiểm.",
+    "The running costs are low after installation.": "Chi phí vận hành thấp sau khi lắp đặt xong.",
+    "Grants cover building work but not running costs.": "Các khoản tài trợ chi trả phần xây dựng nhưng không chi phí vận hành.",
+    "Economic sanctions were imposed in 2014.": "Các lệnh trừng phạt kinh tế được áp đặt năm 2014.",
+    "Economic sanctions hurt the poorest households most.": "Trừng phạt kinh tế gây tổn hại nặng nhất cho những gia đình nghèo nhất.",
+    "A windfall tax was levied on the energy companies.": "Một khoản thuế lợi nhuận bất thường được áp lên các công ty năng lượng.",
+    "The windfall tax raised four billion.": "Thuế lợi nhuận bất thường thu về bốn tỷ.",
+    "A wealth tax was proposed and quietly dropped.": "Thuế tài sản được đề xuất rồi âm thầm bị gác lại.",
+    "Only two countries still levy a wealth tax.": "Chỉ còn hai nước thu thuế tài sản.",
+    "Corporation tax was cut to attract headquarters.": "Thuế doanh nghiệp được giảm để thu hút các trụ sở chính.",
+    "The group paid no corporation tax for three years.": "Tập đoàn không nộp thuế doanh nghiệp suốt ba năm.",
+    "The cost-cutting drive reached the laundry.": "Chiến dịch cắt giảm chi phí lan tới cả khâu giặt ủi.",
+    "Cost-cutting saved the quarter and lost the staff.": "Cắt giảm chi phí cứu được quý ấy nhưng làm mất nhân sự.",
+    "The standard of living doubled in a generation.": "Mức sống tăng gấp đôi chỉ trong một thế hệ.",
+    "A falling standard of living shows up in dentistry first.": "Mức sống giảm thể hiện trước tiên ở việc chăm sóc răng.",
+    "Freight volume is a leading economic indicator.": "Khối lượng hàng vận chuyển là một chỉ báo kinh tế dẫn dắt.",
+    "Every economic indicator pointed the same way.": "Mọi chỉ báo kinh tế đều chỉ về cùng một hướng.",
+    "They floated the company on the smaller exchange.": "Họ niêm yết công ty trên sàn nhỏ hơn.",
+    "The brewery was floated in 1997.": "Nhà máy bia được niêm yết năm 1997.",
+    "Two regional carriers merged last year.": "Hai hãng vận tải trong vùng đã sáp nhập năm ngoái.",
+    "They merged the two depots to save rent.": "Họ gộp hai kho lại để tiết kiệm tiền thuê.",
+    "The group acquired its main rival in May.": "Tập đoàn thâu tóm đối thủ chính vào tháng Năm.",
+    "They acquired the licence rather than the factory.": "Họ mua lại giấy phép thay vì mua nhà máy.",
+    "The receiver liquidated the remaining assets.": "Người quản lý tài sản đã thanh lý số tài sản còn lại.",
+    "The firm was liquidated within six weeks.": "Công ty bị thanh lý chỉ trong sáu tuần.",
+    "The currency was devalued twice in a year.": "Đồng tiền bị phá giá hai lần trong một năm.",
+    "Devaluing helped exporters and nobody else.": "Phá giá chỉ giúp được nhà xuất khẩu, không giúp ai khác.",
+    "Coach routes were deregulated in the 1980s.": "Các tuyến xe khách được nới lỏng quản lý trong thập niên 1980.",
+    "They deregulated lending and then regretted it.": "Họ nới lỏng quản lý cho vay rồi hối tiếc.",
+    "The bank forecast growth of one per cent.": "Ngân hàng dự báo mức tăng trưởng một phần trăm.",
+    "Nobody forecast a fall of that size.": "Không ai dự báo được mức sụt giảm lớn như vậy.",
+    "Buyers haggle over every crate at dawn.": "Người mua mặc cả từng thùng hàng từ lúc tinh mơ.",
+    "She haggled with three wholesalers.": "Cô mặc cả với ba nhà bán buôn.",
+    "The windfall was squandered on consultants.": "Khoản lợi bất ngờ bị tiêu hoang vào các nhà tư vấn.",
+    "They squandered a decade of revenue.": "Họ tiêu hoang nguồn thu của cả một thập niên.",
+    "Traders hoarded rice until the price doubled.": "Thương nhân găm gạo cho tới khi giá tăng gấp đôi.",
+    "Households hoarded fuel before the levy.": "Các gia đình găm xăng dầu trước khi khoản phí có hiệu lực.",
+    "The club had been insolvent for months.": "Câu lạc bộ đã mất khả năng thanh toán từ nhiều tháng.",
+    "Two contractors became insolvent mid-project.": "Hai nhà thầu mất khả năng thanh toán giữa lúc dự án đang chạy.",
+    "The scheme is state-funded but locally run.": "Chương trình do nhà nước cấp vốn nhưng do địa phương điều hành.",
+    "State-funded research produced the patent.": "Nghiên cứu do nhà nước cấp vốn đã cho ra bằng sáng chế này.",
+    "A debt-ridden airline cannot refit its fleet.": "Một hãng bay chìm trong nợ nần không thể nâng cấp đội tàu bay.",
+    "They inherited a debt-ridden estate.": "Họ thừa hưởng một gia sản chìm trong nợ nần.",
+    "Cash-strapped councils sold their buildings.": "Các hội đồng cạn tiền đã bán đi những tòa nhà của mình.",
+    "A cash-strapped hospital delays every repair.": "Một bệnh viện cạn tiền trì hoãn mọi việc sửa chữa.",
+    "Tea picking remains labour-intensive.": "Hái trà vẫn là công việc thâm dụng lao động.",
+    "The process is labour-intensive and hard to automate.": "Quy trình này thâm dụng lao động và khó tự động hóa.",
+    "Steel is a capital-intensive business.": "Thép là ngành thâm dụng vốn.",
+    "Capital-intensive projects need patient money.": "Những dự án thâm dụng vốn cần dòng tiền kiên nhẫn.",
+    "A thriving repair trade grew up beside the plant.": "Một ngành sửa chữa phát đạt mọc lên bên cạnh nhà máy.",
+    "The market square is thriving again.": "Khu chợ trung tâm lại phát đạt trở lại.",
+    "Recession-hit towns lost their last bank branch.": "Những thị trấn bị suy thoái giáng xuống mất luôn chi nhánh ngân hàng cuối cùng.",
+    "The scheme targets recession-hit regions.": "Chương trình nhắm vào những vùng bị suy thoái giáng xuống.",
+    "Landlords cashed in on the student boom.": "Chủ nhà trọ hốt bạc nhờ làn sóng sinh viên.",
+    "Nobody cashed in on the shortage faster than the agencies.": "Không ai hốt bạc nhanh hơn các công ty môi giới khi hàng khan hiếm.",
+    "They ploughed back every profit for five years.": "Họ tái đầu tư toàn bộ lợi nhuận suốt năm năm.",
+    "Surpluses are ploughed back into the kitchen.": "Phần dư được tái đầu tư vào gian bếp.",
+    "The investor pulled out of the deal in June.": "Nhà đầu tư rút khỏi thương vụ vào tháng Sáu.",
+    "Two banks pulled out of the market entirely.": "Hai ngân hàng rút hẳn khỏi thị trường.",
+    "The state poured money into the shipyards.": "Nhà nước dốc tiền vào các xưởng đóng tàu.",
+    "They poured money into advertising and lost it.": "Họ dốc tiền vào quảng cáo rồi mất sạch.",
+    "The board sold off the overseas division.": "Hội đồng quản trị bán đi bộ phận ở nước ngoài.",
+    "They sold two depots off to cover the deficit.": "Họ bán hai kho đi để bù phần thiếu hụt.",
+    "The bakery branched out into catering.": "Lò bánh mở rộng sang nghề cung cấp suất ăn.",
+    "He branched out after the first good year.": "Anh mở rộng sang hướng khác sau năm đầu ăn nên làm ra.",
+    "Households tightened their belts before the bills arrived.": "Các gia đình thắt lưng buộc bụng trước khi hóa đơn tới.",
+    "The ministry was told to tighten its belt again.": "Bộ lại được yêu cầu thắt lưng buộc bụng.",
+    "Every delay hits the bottom line.": "Mỗi lần chậm trễ đều ảnh hưởng tới lợi nhuận cuối cùng.",
+    "Training improved the bottom line within a year.": "Việc đào tạo cải thiện lợi nhuận cuối cùng chỉ trong một năm.",
+    "The branch has been in the red since 2019.": "Chi nhánh thua lỗ liên tục từ năm 2019.",
+    "They stayed in the red for three winters.": "Họ chịu lỗ suốt ba mùa đông.",
+    "Two routes are comfortably in the black.": "Hai tuyến đường có lãi khá vững.",
+    "The company moved into the black last autumn.": "Công ty chuyển sang có lãi vào mùa thu năm ngoái.",
+    "The car park became a cash cow for the hospital.": "Bãi đỗ xe trở thành con bò sữa của bệnh viện.",
+    "Textbooks are a cash cow for publishers.": "Sách giáo khoa là con bò sữa của các nhà xuất bản.",
+    "Housing here runs on boom and bust.": "Nhà ở ở đây chạy theo chu kỳ bùng nổ rồi vỡ.",
+    "Thirty years of boom and bust taught nobody anything.": "Ba mươi năm bùng nổ rồi vỡ chẳng dạy được ai điều gì.",
+    "Money talks loudest at planning hearings.": "Đồng tiền nói to nhất ở các buổi điều trần quy hoạch.",
+    "In that committee money talks and evidence waits.": "Ở ủy ban ấy, đồng tiền lên tiếng còn bằng chứng phải chờ.",
+    "Early investors made a killing on the flotation.": "Những nhà đầu tư sớm hốt đậm nhờ vụ niêm yết.",
+    "Someone made a killing out of the land rezoning.": "Có người hốt đậm nhờ việc chuyển đổi mục đích sử dụng đất.",
+    "Spare parts for that model cost an arm and a leg.": "Phụ tùng cho mẫu xe đó đắt như vàng.",
+    "The repair cost an arm and a leg and lasted a year.": "Lần sửa ấy đắt như vàng mà chỉ dùng được một năm."
+  }
+}

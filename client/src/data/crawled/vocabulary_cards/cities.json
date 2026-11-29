@@ -1,0 +1,2637 @@
+{
+  "classes": [
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Collocation · IELTS",
+      "Cụm tính từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "urbanisation",
+      "quá trình đô thị hoá",
+      "danh từ không đếm được; rapid/unplanned + urbanisation",
+      [
+        "Rapid urbanisation outran the water network.",
+        "Urbanisation slowed once the mills closed."
+      ],
+      "ˌɜːbənaɪˈzeɪʃn",
+      0
+    ],
+    [
+      "urban sprawl",
+      "sự lan rộng vô tổ chức của đô thị",
+      "danh từ không đếm được; contain/unchecked + urban sprawl",
+      [
+        "Urban sprawl swallowed four villages.",
+        "The green belt was drawn to contain urban sprawl."
+      ],
+      "ˈɜːbən sprɔːl",
+      1
+    ],
+    [
+      "megacity",
+      "siêu đô thị",
+      "danh từ đếm được; a sprawling + megacity",
+      [
+        "Three megacities sit on the same delta.",
+        "A megacity cannot be governed from one office."
+      ],
+      "ˈmeɡəsɪti",
+      0
+    ],
+    [
+      "metropolis",
+      "đại đô thị",
+      "danh từ đếm được; a bustling + metropolis",
+      [
+        "The port grew into a metropolis in fifty years.",
+        "Everything in the province is decided in the metropolis."
+      ],
+      "məˈtrɒpəlɪs",
+      0
+    ],
+    [
+      "conurbation",
+      "chùm đô thị (liền dải)",
+      "danh từ đếm được; a single + conurbation",
+      [
+        "Five towns have merged into one conurbation.",
+        "The conurbation stretches along the whole estuary."
+      ],
+      "ˌkɒnɜːˈbeɪʃn",
+      0
+    ],
+    [
+      "city centre",
+      "trung tâm thành phố",
+      "danh từ đếm được; in/revive + the city centre",
+      [
+        "The city centre empties after seven in the evening.",
+        "Reviving the city centre took a decade of small grants."
+      ],
+      "ˈsɪti ˈsentə",
+      1,
+      "Anh-Anh; Anh-Mỹ nói downtown."
+    ],
+    [
+      "central business district",
+      "khu trung tâm thương mại",
+      "danh từ đếm được, viết tắt CBD; work in + the central business district",
+      [
+        "The central business district holds half the office space.",
+        "Nobody lives in the central business district."
+      ],
+      "ˈsentrəl ˈbɪznəs ˈdɪstrɪkt",
+      1
+    ],
+    [
+      "inner city",
+      "khu nội đô cũ (thường nghèo)",
+      "danh từ đếm được, thường số ít; inner city + schools/estates",
+      [
+        "Inner city schools lost a third of their pupils.",
+        "The inner city was rebuilt twice in one century."
+      ],
+      "ˈɪnə ˈsɪti",
+      1
+    ],
+    [
+      "suburb",
+      "khu ngoại ô",
+      "danh từ đếm được; a leafy/move to + a suburb",
+      [
+        "They moved to a suburb for the garden.",
+        "The outer suburbs have no evening bus."
+      ],
+      "ˈsʌbɜːb",
+      0
+    ],
+    [
+      "outskirts",
+      "vùng ven",
+      "danh từ số nhiều; on the outskirts of + N",
+      [
+        "The depot sits on the outskirts of town.",
+        "Cheap land on the outskirts attracted the warehouses."
+      ],
+      "ˈaʊtskɜːts",
+      0
+    ],
+    [
+      "commuter belt",
+      "vành đai ngoại thành (dân đi làm vào phố)",
+      "danh từ đếm được, thường số ít; in/live in + the commuter belt",
+      [
+        "House prices in the commuter belt doubled.",
+        "The commuter belt now reaches ninety kilometres out."
+      ],
+      "kəˈmjuːtə belt",
+      1
+    ],
+    [
+      "satellite town",
+      "đô thị vệ tinh",
+      "danh từ đếm được; build/a planned + satellite town",
+      [
+        "Three satellite towns were built after the war.",
+        "The satellite town has houses but no jobs."
+      ],
+      "ˈsætəlaɪt taʊn",
+      1
+    ],
+    [
+      "shanty town",
+      "khu ổ chuột",
+      "danh từ đếm được; a sprawling + shanty town",
+      [
+        "A shanty town grew along the railway embankment.",
+        "The shanty town was cleared without rehousing anyone."
+      ],
+      "ˈʃænti taʊn",
+      1
+    ],
+    [
+      "informal settlement",
+      "khu dân cư tự phát",
+      "danh từ đếm được; upgrade/an + informal settlement",
+      [
+        "Upgrading the informal settlement began with drainage.",
+        "A fifth of the city lives in informal settlements."
+      ],
+      "ɪnˈfɔːml ˈsetlmənt",
+      1
+    ],
+    [
+      "gentrification",
+      "quý tộc hoá đô thị",
+      "danh từ không đếm được; resist/rapid + gentrification",
+      [
+        "Gentrification priced out the families who stayed through the bad years.",
+        "The market resisted gentrification longer than the side streets."
+      ],
+      "ˌdʒentrɪfɪˈkeɪʃn",
+      0
+    ],
+    [
+      "urban regeneration",
+      "tái thiết đô thị",
+      "danh từ không đếm được; fund/an urban regeneration + scheme",
+      [
+        "Urban regeneration brought a cinema and little else.",
+        "The scheme is urban regeneration in name only."
+      ],
+      "ˈɜːbən rɪˌdʒenəˈreɪʃn",
+      1
+    ],
+    [
+      "redevelopment",
+      "việc cải tạo, xây dựng lại",
+      "danh từ đếm được hoặc không; approve/the redevelopment of + N",
+      [
+        "The redevelopment of the docks took twenty years.",
+        "Redevelopment was approved despite four hundred objections."
+      ],
+      "ˌriːdɪˈveləpmənt",
+      0
+    ],
+    [
+      "derelict land",
+      "đất bị bỏ hoang",
+      "danh từ không đếm được; reclaim/a patch of + derelict land",
+      [
+        "Derelict land along the canal became allotments.",
+        "Reclaiming derelict land costs more than building on fields."
+      ],
+      "ˈderəlɪkt lænd",
+      1
+    ],
+    [
+      "brownfield site",
+      "khu đất công nghiệp cũ",
+      "danh từ đếm được; build on/clean up + a brownfield site",
+      [
+        "The flats were built on a brownfield site.",
+        "Cleaning up the brownfield site took two summers."
+      ],
+      "ˈbraʊnfiːld saɪt",
+      1
+    ],
+    [
+      "greenfield site",
+      "khu đất chưa xây dựng",
+      "danh từ đếm được; develop + a greenfield site",
+      [
+        "Developers prefer a greenfield site to a cleared factory.",
+        "The hospital was placed on a greenfield site outside town."
+      ],
+      "ˈɡriːnfiːld saɪt",
+      1
+    ],
+    [
+      "civic pride",
+      "niềm tự hào của người dân thành phố",
+      "danh từ không đếm được; restore/a source of + civic pride",
+      [
+        "The restored baths became a source of civic pride.",
+        "Civic pride survived the closures better than the buildings did."
+      ],
+      "ˈsɪvɪk praɪd",
+      1
+    ],
+    [
+      "zoning",
+      "phân khu chức năng",
+      "danh từ không đếm được; strict/relax + zoning",
+      [
+        "Strict zoning separated homes from workshops.",
+        "Relaxed zoning let cafés open among the flats."
+      ],
+      "ˈzəʊnɪŋ",
+      0
+    ],
+    [
+      "land value",
+      "giá trị đất",
+      "danh từ đếm được hoặc không; land values + rise/capture + land value",
+      [
+        "Land values trebled once the line was announced.",
+        "The levy captures part of the land value created."
+      ],
+      "lænd ˈvæljuː",
+      1
+    ],
+    [
+      "master plan",
+      "quy hoạch tổng thể",
+      "danh từ đếm được; draw up/follow + a master plan",
+      [
+        "The master plan was drawn up before the floods.",
+        "Nothing in the quarter follows the master plan."
+      ],
+      "ˈmɑːstə plæn",
+      1
+    ],
+    [
+      "planning permission",
+      "giấy phép xây dựng",
+      "danh từ không đếm được; apply for/be refused + planning permission",
+      [
+        "They were refused planning permission twice.",
+        "Planning permission came with sixty conditions."
+      ],
+      "ˈplænɪŋ pəˈmɪʃn",
+      1
+    ],
+    [
+      "high-rise",
+      "nhà cao tầng",
+      "danh từ đếm được; a cluster of + high-rises",
+      [
+        "Six high-rises replaced the terraces.",
+        "The high-rise has no lift above the tenth floor."
+      ],
+      "haɪ raɪz",
+      0
+    ],
+    [
+      "skyline",
+      "đường chân trời thành phố",
+      "danh từ đếm được; dominate/alter + the skyline",
+      [
+        "One tower now dominates the skyline.",
+        "The skyline changed beyond recognition in a decade."
+      ],
+      "ˈskaɪlaɪn",
+      0
+    ],
+    [
+      "landmark",
+      "điểm mốc, công trình biểu tượng",
+      "danh từ đếm được; a famous/a listed + landmark",
+      [
+        "The water tower is the only landmark for miles.",
+        "The bridge became a landmark it was never meant to be."
+      ],
+      "ˈlændmɑːk",
+      0
+    ],
+    [
+      "pedestrian zone",
+      "khu phố đi bộ",
+      "danh từ đếm được; create/extend + a pedestrian zone",
+      [
+        "The pedestrian zone was extended to the cathedral.",
+        "Shops inside the pedestrian zone report higher footfall."
+      ],
+      "pəˈdestriən zəʊn",
+      1
+    ],
+    [
+      "public space",
+      "không gian công cộng",
+      "danh từ đếm được hoặc không; defend/privatise + public space",
+      [
+        "Benches were removed from every public space.",
+        "The square is the only real public space left."
+      ],
+      "ˈpʌblɪk speɪs",
+      1
+    ],
+    [
+      "civic centre",
+      "trung tâm hành chính",
+      "danh từ đếm được; a new/the + civic centre",
+      [
+        "The civic centre houses the registry and the library.",
+        "A concrete civic centre replaced the old arcade."
+      ],
+      "ˈsɪvɪk ˈsentə",
+      1
+    ],
+    [
+      "town hall",
+      "toà thị chính",
+      "danh từ đếm được; outside/meet at + the town hall",
+      [
+        "The protest filled the steps of the town hall.",
+        "Decisions are taken in the town hall, not the ward."
+      ],
+      "taʊn hɔːl",
+      1
+    ],
+    [
+      "market square",
+      "quảng trường chợ",
+      "danh từ đếm được; in/cross + the market square",
+      [
+        "Stalls fill the market square twice a week.",
+        "The market square doubles as a car park."
+      ],
+      "ˈmɑːkɪt skweə",
+      1
+    ],
+    [
+      "promenade",
+      "đường dạo ven biển hoặc ven sông",
+      "danh từ đếm được; walk along + the promenade",
+      [
+        "The promenade was rebuilt after the storm.",
+        "Families walk the promenade on Sunday evenings."
+      ],
+      "ˌprɒməˈnɑːd",
+      0
+    ],
+    [
+      "pocket park",
+      "công viên nhỏ xen trong phố",
+      "danh từ đếm được; create/a + pocket park",
+      [
+        "A pocket park replaced two parking bays.",
+        "Pocket parks cost little and are used all day."
+      ],
+      "ˈpɒkɪt pɑːk",
+      1
+    ],
+    [
+      "playground",
+      "sân chơi",
+      "danh từ đếm được; build/a fenced + playground",
+      [
+        "A playground replaced the gap site.",
+        "The nearest playground is a bus ride away."
+      ],
+      "ˈpleɪɡraʊnd",
+      0
+    ],
+    [
+      "allotment",
+      "mảnh đất cho thuê để trồng trọt",
+      "danh từ đếm được; rent/an + allotment",
+      [
+        "The allotments have a seven-year waiting list.",
+        "He rents an allotment behind the embankment."
+      ],
+      "əˈlɒtmənt",
+      0
+    ],
+    [
+      "street furniture",
+      "trang thiết bị đường phố",
+      "danh từ không đếm được; install/replace + street furniture",
+      [
+        "New street furniture arrived before the pavement was fixed.",
+        "Street furniture here is designed to stop people sitting."
+      ],
+      "striːt ˈfɜːnɪtʃə",
+      1
+    ],
+    [
+      "pavement",
+      "vỉa hè",
+      "danh từ đếm được; widen/block + the pavement",
+      [
+        "The pavement is too narrow for two pushchairs.",
+        "Parked vans block the pavement every morning."
+      ],
+      "ˈpeɪvmənt",
+      0
+    ],
+    [
+      "alley",
+      "con hẻm",
+      "danh từ đếm được; a narrow/a back + alley",
+      [
+        "The alley behind the shops smells of fryers.",
+        "Narrow alleys survive between the new blocks."
+      ],
+      "ˈæli",
+      0
+    ],
+    [
+      "boulevard",
+      "đại lộ có cây",
+      "danh từ đếm được; a tree-lined + boulevard",
+      [
+        "A tree-lined boulevard runs down to the river.",
+        "The boulevard was cut through the old quarter."
+      ],
+      "ˈbuːləvɑːd",
+      0
+    ],
+    [
+      "cul-de-sac",
+      "đường cụt",
+      "danh từ đếm được; live in/a quiet + cul-de-sac",
+      [
+        "They live in a cul-de-sac off the main road.",
+        "Children play safely in the cul-de-sac."
+      ],
+      "kʌl də sæk",
+      0
+    ],
+    [
+      "high street",
+      "phố buôn bán chính",
+      "danh từ đếm được; the high street + declines/revives",
+      [
+        "The high street lost its last bank in March.",
+        "A pedestrianised high street brought the cafés back."
+      ],
+      "haɪ striːt",
+      1
+    ],
+    [
+      "waterfront",
+      "khu ven sông, ven biển",
+      "danh từ đếm được; redevelop/along + the waterfront",
+      [
+        "The waterfront was derelict for thirty years.",
+        "Flats along the waterfront sold before completion."
+      ],
+      "ˈwɔːtəfrʌnt",
+      0
+    ],
+    [
+      "industrial estate",
+      "khu công nghiệp",
+      "danh từ đếm được; on/an + industrial estate",
+      [
+        "The workshop sits on an industrial estate by the bypass.",
+        "Half the industrial estate stands empty."
+      ],
+      "ɪnˈdʌstriəl ɪˈsteɪt",
+      1
+    ],
+    [
+      "business park",
+      "khu văn phòng tập trung",
+      "danh từ đếm được; a out-of-town + business park",
+      [
+        "The business park has nine hundred parking spaces and no café.",
+        "Offices moved to a business park and the centre emptied."
+      ],
+      "ˈbɪznəs pɑːk",
+      1
+    ],
+    [
+      "residential area",
+      "khu dân cư",
+      "danh từ đếm được; a quiet/a dense + residential area",
+      [
+        "Lorries are banned from the residential area at night.",
+        "The quarter is a purely residential area now."
+      ],
+      "ˌrezɪˈdenʃl ˈeəriə",
+      1
+    ],
+    [
+      "mixed-use development",
+      "dự án phức hợp",
+      "danh từ đếm được; a + mixed-use development",
+      [
+        "The mixed-use development puts flats above shops.",
+        "Mixed-use development keeps a street alive after six."
+      ],
+      "mɪkst juːs dɪˈveləpmənt",
+      1
+    ],
+    [
+      "population density",
+      "mật độ dân số",
+      "danh từ không đếm được; high/measure + population density",
+      [
+        "Population density here is twelve thousand per square kilometre.",
+        "High population density is not the same as overcrowding."
+      ],
+      "ˌpɒpjuˈleɪʃn ˈdensəti",
+      1
+    ],
+    [
+      "urban decay",
+      "sự xuống cấp đô thị",
+      "danh từ không đếm được; visible/reverse + urban decay",
+      [
+        "Urban decay is visible one street behind the parade.",
+        "Reversing urban decay needs jobs, not planters."
+      ],
+      "ˈɜːbən dɪˈkeɪ",
+      1
+    ],
+    [
+      "vacant lot",
+      "lô đất trống",
+      "danh từ đếm được; a fenced/use + a vacant lot",
+      [
+        "A vacant lot became a temporary garden.",
+        "Three vacant lots sit beside the station."
+      ],
+      "ˈveɪkənt lɒt",
+      1
+    ],
+    [
+      "street tree",
+      "cây xanh đường phố",
+      "danh từ đếm được; plant/fell + a street tree",
+      [
+        "Ninety street trees were planted along the parade.",
+        "Felling one street tree now needs a hearing."
+      ],
+      "striːt triː",
+      1
+    ],
+    [
+      "litter",
+      "rác vứt bừa bãi",
+      "danh từ không đếm được; drop/clear + litter",
+      [
+        "Litter collects wherever the bins were removed.",
+        "Volunteers clear litter from the towpath monthly."
+      ],
+      "ˈlɪtə",
+      0
+    ],
+    [
+      "graffiti",
+      "hình vẽ, chữ vẽ bậy trên tường",
+      "danh từ không đếm được; remove/cover sth in + graffiti",
+      [
+        "Graffiti covers every shutter on the lane.",
+        "Removing graffiti costs the council a fortune."
+      ],
+      "ɡrəˈfiːti",
+      0
+    ],
+    [
+      "street lighting",
+      "hệ thống đèn đường",
+      "danh từ không đếm được; install/dim + street lighting",
+      [
+        "Street lighting was dimmed after midnight to save money.",
+        "Better street lighting changed how women used the park."
+      ],
+      "striːt ˈlaɪtɪŋ",
+      1
+    ],
+    [
+      "storm drain",
+      "cống thoát nước mưa",
+      "danh từ đếm được; a blocked/clear + a storm drain",
+      [
+        "A blocked storm drain flooded the underpass.",
+        "Crews clear every storm drain before the rains."
+      ],
+      "stɔːm dreɪn",
+      1
+    ],
+    [
+      "sewer",
+      "cống thoát nước thải",
+      "danh từ đếm được; a blocked/rebuild + a sewer",
+      [
+        "The Victorian sewers still carry half the city.",
+        "A collapsed sewer closed the street for a month."
+      ],
+      "ˈsuːə",
+      0
+    ],
+    [
+      "water main",
+      "đường ống nước chính",
+      "danh từ đếm được; a burst + water main",
+      [
+        "A burst water main flooded the market.",
+        "The water main is replaced street by street."
+      ],
+      "ˈwɔːtə meɪn",
+      1
+    ],
+    [
+      "infrastructure",
+      "cơ sở hạ tầng",
+      "danh từ không đếm được; ageing/invest in + infrastructure",
+      [
+        "Ageing infrastructure fails in the first cold week.",
+        "The district grew faster than its infrastructure."
+      ],
+      "ˈɪnfrəstrʌktʃə",
+      0
+    ],
+    [
+      "amenities",
+      "tiện ích sinh hoạt",
+      "danh từ số nhiều; local/lack + amenities",
+      [
+        "The estate was built without local amenities.",
+        "Amenities here mean one shop and a postbox."
+      ],
+      "əˈmiːnətiz",
+      0
+    ],
+    [
+      "leisure centre",
+      "trung tâm thể thao giải trí",
+      "danh từ đếm được; a council/close + a leisure centre",
+      [
+        "The leisure centre closed for want of a boiler.",
+        "A new leisure centre opened beside the school."
+      ],
+      "ˈleʒə ˈsentə",
+      1
+    ],
+    [
+      "community centre",
+      "nhà văn hoá khu dân cư",
+      "danh từ đếm được; run/meet at + a community centre",
+      [
+        "The community centre runs on volunteers.",
+        "Classes moved to the community centre after the fire."
+      ],
+      "kəˈmjuːnəti ˈsentə",
+      1
+    ],
+    [
+      "city council",
+      "hội đồng thành phố",
+      "danh từ đếm được; the city council + approves/funds",
+      [
+        "The city council approved the plan at the third attempt.",
+        "City council budgets have fallen every year since 2011."
+      ],
+      "ˈsɪti ˈkaʊnsl",
+      1
+    ],
+    [
+      "local resident",
+      "người dân địa phương",
+      "danh từ đếm được; consult/local residents + object",
+      [
+        "Local residents objected to the height, not the use.",
+        "Nobody consulted local residents about the closure."
+      ],
+      "ˈləʊkl ˈrezɪdənt",
+      1
+    ],
+    [
+      "footfall",
+      "lượng khách qua lại",
+      "danh từ không đếm được; increase/measure + footfall",
+      [
+        "Footfall on the high street fell by a fifth.",
+        "Pedestrianisation increased footfall at once."
+      ],
+      "ˈfʊtfɔːl",
+      0
+    ],
+    [
+      "pedestrianisation",
+      "việc chuyển thành tuyến phố đi bộ",
+      "danh từ không đếm được; the pedestrianisation of + N",
+      [
+        "The pedestrianisation of the square divided traders.",
+        "Pedestrianisation was trialled for one summer."
+      ],
+      "pəˌdestriənaɪˈzeɪʃn",
+      0
+    ],
+    [
+      "skyscraper",
+      "nhà chọc trời",
+      "danh từ đếm được; build/a glass + skyscraper",
+      [
+        "A skyscraper rose where the brewery stood.",
+        "Skyscrapers cast the square into shade by three."
+      ],
+      "ˈskaɪskreɪpə",
+      0
+    ],
+    [
+      "liveability",
+      "mức độ đáng sống",
+      "danh từ không đếm được; improve/rank by + liveability",
+      [
+        "Liveability rankings ignore the price of rent.",
+        "Shade and seating improve liveability more than towers."
+      ],
+      "ˌlɪvəˈbɪləti",
+      0
+    ],
+    [
+      "walkability",
+      "mức độ thuận tiện cho đi bộ",
+      "danh từ không đếm được; improve/measure + walkability",
+      [
+        "Walkability decides whether children get to school alone.",
+        "The grid layout gives the quarter real walkability."
+      ],
+      "ˌwɔːkəˈbɪləti",
+      0
+    ],
+    [
+      "sense of community",
+      "tinh thần cộng đồng (cảm giác gắn bó)",
+      "danh từ không đếm được; a strong/lose + a sense of community",
+      [
+        "The flats kept a strong sense of community.",
+        "Demolition destroyed a sense of community that took decades to form."
+      ],
+      "sens ɒv kəˈmjuːnəti",
+      1
+    ],
+    [
+      "street life",
+      "nhịp sống đường phố",
+      "danh từ không đếm được; lively/kill + street life",
+      [
+        "Street life here continues until midnight.",
+        "A blank frontage kills street life for a hundred metres."
+      ],
+      "striːt laɪf",
+      1
+    ],
+    [
+      "overcrowding",
+      "tình trạng quá đông đúc",
+      "danh từ không đếm được; severe/relieve + overcrowding",
+      [
+        "Overcrowding in the old quarter is worst in summer.",
+        "A second line relieved overcrowding on the platforms."
+      ],
+      "ˌəʊvəˈkraʊdɪŋ",
+      0
+    ],
+    [
+      "urban heat island",
+      "đảo nhiệt đô thị",
+      "danh từ đếm được; the urban heat island + effect",
+      [
+        "The urban heat island keeps nights four degrees warmer.",
+        "Trees weaken the urban heat island effect."
+      ],
+      "ˈɜːbən hiːt ˈaɪlənd",
+      1
+    ],
+    [
+      "urbanise",
+      "đô thị hoá",
+      "urbanise; thường ở dạng bị động hoặc phân từ",
+      [
+        "The coast urbanised within a single generation.",
+        "Rapidly urbanising provinces need water first."
+      ],
+      "ˈɜːbənaɪz",
+      2
+    ],
+    [
+      "sprawl",
+      "lan rộng không kiểm soát",
+      "sprawl; sprawl across/along + N",
+      [
+        "The town sprawls along both banks.",
+        "Warehousing sprawls across the old orchards."
+      ],
+      "sprɔːl",
+      2
+    ],
+    [
+      "redevelop",
+      "cải tạo, xây dựng lại",
+      "redevelop + N; thường bị động",
+      [
+        "The gasworks site is being redeveloped.",
+        "They redeveloped the quarter without rehousing the tenants."
+      ],
+      "ˌriːdɪˈveləp",
+      2
+    ],
+    [
+      "regenerate",
+      "hồi sinh, tái thiết (khu vực)",
+      "regenerate + N; danh từ regeneration",
+      [
+        "Grants regenerated two streets and missed a third.",
+        "The waterfront was regenerated with public money."
+      ],
+      "rɪˈdʒenəreɪt",
+      2
+    ],
+    [
+      "demolish",
+      "phá dỡ",
+      "demolish + N; thường bị động",
+      [
+        "The blocks were demolished in 2004.",
+        "They demolished the market to widen the road."
+      ],
+      "dɪˈmɒlɪʃ",
+      2
+    ],
+    [
+      "renovate",
+      "cải tạo, tu sửa",
+      "renovate + N; danh từ renovation",
+      [
+        "The arcade was renovated shop by shop.",
+        "They renovated the baths rather than rebuild them."
+      ],
+      "ˈrenəveɪt",
+      2
+    ],
+    [
+      "refurbish",
+      "tân trang (bên trong)",
+      "refurbish + N; thường bị động",
+      [
+        "The library was refurbished over one summer.",
+        "They refurbished the flats but not the lifts."
+      ],
+      "ˌriːˈfɜːbɪʃ",
+      2
+    ],
+    [
+      "relocate",
+      "di dời",
+      "relocate + N + to + N",
+      [
+        "The abattoir was relocated to the edge of town.",
+        "Two hundred families were relocated before the works began."
+      ],
+      "ˌriːləʊˈkeɪt",
+      2
+    ],
+    [
+      "pedestrianise",
+      "chuyển thành tuyến phố đi bộ",
+      "pedestrianise + N; thường bị động",
+      [
+        "The lanes were pedestrianised in 1998.",
+        "They pedestrianised the square and trade rose."
+      ],
+      "pəˈdestriənaɪz",
+      2
+    ],
+    [
+      "revitalise",
+      "làm sống lại khu phố",
+      "revitalise + N",
+      [
+        "A single market revitalised the whole parade.",
+        "They revitalised the quarter without displacing anyone."
+      ],
+      "ˌriːˈvaɪtəlaɪz",
+      2
+    ],
+    [
+      "encroach",
+      "lấn chiếm (dần)",
+      "encroach on/upon + N",
+      [
+        "Warehouses encroached on the floodplain.",
+        "Building has encroached upon the common for years."
+      ],
+      "ɪnˈkrəʊtʃ",
+      2
+    ],
+    [
+      "urban",
+      "thuộc đô thị",
+      "urban + N (planning, poverty, growth)",
+      [
+        "Urban planning here answers to developers.",
+        "Urban growth followed the tramlines exactly."
+      ],
+      "ˈɜːbən",
+      3
+    ],
+    [
+      "suburban",
+      "thuộc vùng ngoại ô",
+      "suburban + N (street, sprawl, life)",
+      [
+        "Suburban streets were built for one car, not three.",
+        "He writes about suburban boredom convincingly."
+      ],
+      "səˈbɜːbən",
+      3
+    ],
+    [
+      "metropolitan",
+      "thuộc vùng đô thị lớn",
+      "metropolitan + N (area, authority)",
+      [
+        "The metropolitan area covers nine districts.",
+        "Metropolitan transport is run by one authority."
+      ],
+      "ˌmetrəˈpɒlɪtən",
+      3
+    ],
+    [
+      "densely populated",
+      "có mật độ dân cư cao",
+      "a densely populated + N (district, country)",
+      [
+        "The ward is the most densely populated in the region.",
+        "Densely populated areas lose their green space first."
+      ],
+      "ˈdensli ˈpɒpjuleɪtɪd",
+      4
+    ],
+    [
+      "neglected",
+      "bị bỏ mặc, thiếu chăm sóc",
+      "a neglected + N (frontage, square)",
+      [
+        "A neglected square sits behind the bus station.",
+        "The gardens looked neglected for a decade."
+      ],
+      "nɪˈɡlektɪd",
+      3
+    ],
+    [
+      "deprived",
+      "nghèo khó, thiếu thốn",
+      "a deprived + N (area, ward)",
+      [
+        "The most deprived wards have the fewest trees.",
+        "Deprived districts wait longest for repairs."
+      ],
+      "dɪˈpraɪvd",
+      3
+    ],
+    [
+      "bustling",
+      "nhộn nhịp",
+      "a bustling + N (market, street)",
+      [
+        "The lane is bustling by seven in the morning.",
+        "A bustling market anchors the whole quarter."
+      ],
+      "ˈbʌslɪŋ",
+      3
+    ],
+    [
+      "vibrant",
+      "sôi động, nhiều sức sống",
+      "a vibrant + N (district, street life)",
+      [
+        "Street life here is vibrant and unplanned.",
+        "The quarter stayed vibrant despite the rents."
+      ],
+      "ˈvaɪbrənt",
+      3
+    ],
+    [
+      "dilapidated",
+      "xuống cấp, đổ nát",
+      "a dilapidated + N (building, block)",
+      [
+        "A dilapidated cinema stands behind the bus station.",
+        "The dilapidated wing was closed to the public."
+      ],
+      "dɪˈlæpɪdeɪtɪd",
+      3
+    ],
+    [
+      "derelict",
+      "bỏ hoang, hoang phế",
+      "a derelict + N (site, warehouse)",
+      [
+        "The derelict warehouse became a climbing centre.",
+        "Two derelict pubs face each other on the corner."
+      ],
+      "ˈderəlɪkt",
+      3
+    ],
+    [
+      "overcrowded",
+      "quá chật chội",
+      "an overcrowded + N (flat, platform)",
+      [
+        "Overcrowded flats make quiet study impossible.",
+        "The platform is dangerously overcrowded at eight."
+      ],
+      "ˌəʊvəˈkraʊdɪd",
+      3
+    ],
+    [
+      "well-connected",
+      "có liên kết giao thông tốt",
+      "a well-connected + N (district, town)",
+      [
+        "The district is well-connected but has no shops.",
+        "Well-connected suburbs command the highest rents."
+      ],
+      "wel kəˈnektɪd",
+      3
+    ],
+    [
+      "sprawling",
+      "trải rộng lộn xộn",
+      "a sprawling + N (city, estate)",
+      [
+        "A sprawling estate was built on the old airfield.",
+        "The sprawling suburbs need four bus routes."
+      ],
+      "ˈsprɔːlɪŋ",
+      3
+    ],
+    [
+      "spring up",
+      "mọc lên nhanh chóng",
+      "spring up; không có tân ngữ",
+      [
+        "Cafés sprang up along the towpath.",
+        "Workshops spring up wherever rent is cheap."
+      ],
+      "sprɪŋ ʌp",
+      5
+    ],
+    [
+      "pull down",
+      "phá bỏ",
+      "pull down + N hoặc pull + N + down; tách được",
+      [
+        "They pulled down the arcade in a fortnight.",
+        "The council pulled the blocks down and built fewer homes."
+      ],
+      "pʊl daʊn",
+      5
+    ],
+    [
+      "do up",
+      "sửa sang lại",
+      "do up + N hoặc do + N + up; tách được",
+      [
+        "She did up a derelict cottage on the lane.",
+        "They are doing the old bath house up."
+      ],
+      "duː ʌp",
+      5
+    ],
+    [
+      "put up",
+      "dựng lên, xây lên",
+      "put up + N hoặc put + N + up; tách được",
+      [
+        "They put up two blocks on the cleared ground.",
+        "The council put a shelter up beside the stop."
+      ],
+      "pʊt ʌp",
+      5
+    ],
+    [
+      "knock down",
+      "đập bỏ",
+      "knock down + N hoặc knock + N + down; tách được",
+      [
+        "They knocked down the wall between the two squares.",
+        "The chimney was knocked down last spring."
+      ],
+      "nɒk daʊn",
+      5
+    ],
+    [
+      "board up",
+      "bịt kín bằng gỗ ván",
+      "board up + N hoặc board + N + up; tách được",
+      [
+        "Half the shops on the parade are boarded up.",
+        "They boarded the windows up after the closure."
+      ],
+      "bɔːd ʌp",
+      5
+    ],
+    [
+      "spill over",
+      "lan tràn sang",
+      "spill over into + N",
+      [
+        "The crowds spill over into the side streets.",
+        "Parking spills over into the terraces every match day."
+      ],
+      "spɪl ˈəʊvə",
+      5
+    ],
+    [
+      "fence off",
+      "rào chắn lại",
+      "fence off + N hoặc fence + N + off; tách được",
+      [
+        "The site was fenced off for nine years.",
+        "They fenced the gardens off at dusk."
+      ],
+      "fens ɒf",
+      5
+    ],
+    [
+      "the hustle and bustle",
+      "sự tấp nập ồn ào",
+      "the hustle and bustle of + N",
+      [
+        "She misses the hustle and bustle of the market.",
+        "The hustle and bustle stops abruptly at the canal."
+      ],
+      "ðə ˈhʌsl ænd ˈbʌsl",
+      6
+    ],
+    [
+      "a concrete jungle",
+      "rừng bê tông",
+      "be/become + a concrete jungle",
+      [
+        "The quarter became a concrete jungle in one decade.",
+        "Critics called the scheme a concrete jungle."
+      ],
+      "ə ˈkɒŋkriːt ˈdʒʌŋɡl",
+      6
+    ],
+    [
+      "a stone's throw away",
+      "rất gần",
+      "be + a stone's throw away from + N",
+      [
+        "The flats are a stone's throw away from the station.",
+        "A stone's throw away there is open water."
+      ],
+      "ə stəʊnz θrəʊ əˈweɪ",
+      6
+    ],
+    [
+      "the heart of the city",
+      "giữa lòng thành phố",
+      "in/at + the heart of the city",
+      [
+        "The gardens sit in the heart of the city.",
+        "The market was the heart of the city for four centuries."
+      ],
+      "ðə hɑːt ɒv ðə ˈsɪti",
+      6
+    ],
+    [
+      "a dormitory town",
+      "thị trấn ngủ (dân đi làm nơi khác)",
+      "be/become + a dormitory town",
+      [
+        "The place has become a dormitory town for the capital.",
+        "A dormitory town empties at half past seven."
+      ],
+      "ə ˈdɔːmɪtri taʊn",
+      1
+    ],
+    [
+      "night-time economy",
+      "kinh tế ban đêm",
+      "danh từ đếm được, thường số ít; manage/rely on + the night-time economy",
+      [
+        "The night-time economy employs two thousand people here.",
+        "Licensing shaped the night-time economy more than demand did."
+      ],
+      "naɪt taɪm ɪˈkɒnəmi",
+      1
+    ],
+    [
+      "public toilet",
+      "nhà vệ sinh công cộng",
+      "danh từ đếm được; close/the last + public toilet",
+      [
+        "The last public toilet closed in 2016.",
+        "Public toilets decide who can spend a day in town."
+      ],
+      "ˈpʌblɪk ˈtɔɪlət",
+      1
+    ],
+    [
+      "street cleaning",
+      "việc dọn vệ sinh đường phố",
+      "danh từ không đếm được; street cleaning + rota/crews",
+      [
+        "Street cleaning was cut to twice a week.",
+        "The street cleaning crews start before five."
+      ],
+      "striːt ˈkliːnɪŋ",
+      1
+    ],
+    [
+      "fly-tipping",
+      "việc đổ rác trái phép",
+      "danh từ không đếm được; tackle/report + fly-tipping",
+      [
+        "Fly-tipping blocks the lane behind the units.",
+        "Reporting fly-tipping now takes four clicks."
+      ],
+      "flaɪ ˈtɪpɪŋ",
+      0
+    ],
+    [
+      "antisocial behaviour",
+      "hành vi gây rối trật tự",
+      "danh từ không đếm được; report/tackle + antisocial behaviour",
+      [
+        "Antisocial behaviour is reported most on the two newest estates.",
+        "Lighting reduced antisocial behaviour at the underpass."
+      ],
+      "ˌæntiˈsəʊʃl bɪˈheɪvjə",
+      1
+    ],
+    [
+      "neighbourhood watch",
+      "tổ tự quản an ninh khu phố",
+      "danh từ đếm được; set up/join + a neighbourhood watch",
+      [
+        "A neighbourhood watch was set up after the break-ins.",
+        "The neighbourhood watch meets in the church hall."
+      ],
+      "ˈneɪbəhʊd wɒtʃ",
+      1
+    ],
+    [
+      "council tax",
+      "thuế địa phương theo nhà ở",
+      "danh từ không đếm được; pay/raise + council tax",
+      [
+        "Council tax rose for the ninth year running.",
+        "Empty properties pay double council tax here."
+      ],
+      "ˈkaʊnsl tæks",
+      1
+    ],
+    [
+      "courtyard",
+      "sân trong",
+      "danh từ đếm được; a shared/an enclosed + courtyard",
+      [
+        "Four flats share a single courtyard.",
+        "The courtyard is the only shade on the block."
+      ],
+      "ˈkɔːtjɑːd",
+      0
+    ],
+    [
+      "arcade",
+      "dãy phố có mái che",
+      "danh từ đếm được; a covered/a Victorian + arcade",
+      [
+        "The covered arcade kept its original tiling.",
+        "Jewellers have traded in the arcade since 1890."
+      ],
+      "ɑːˈkeɪd",
+      0
+    ],
+    [
+      "underpass",
+      "hầm chui, hầm đi bộ",
+      "danh từ đếm được; a dark/use + an underpass",
+      [
+        "The underpass floods whenever the drains back up.",
+        "Nobody uses the underpass after dark."
+      ],
+      "ˈʌndəpɑːs",
+      0
+    ],
+    [
+      "footbridge",
+      "cầu dành cho người đi bộ",
+      "danh từ đếm được; a new/cross + a footbridge",
+      [
+        "A footbridge replaced the level crossing.",
+        "The footbridge has no ramp at either end."
+      ],
+      "ˈfʊtbrɪdʒ",
+      0
+    ],
+    [
+      "canal",
+      "kênh đào",
+      "danh từ đếm được; along/restore + a canal",
+      [
+        "The canal was restored for leisure traffic.",
+        "Warehouses back directly onto the canal."
+      ],
+      "kəˈnæl",
+      0
+    ],
+    [
+      "towpath",
+      "đường mòn ven kênh",
+      "danh từ đếm được; walk/cycle along + the towpath",
+      [
+        "The towpath is the fastest route into town on foot.",
+        "Cyclists and walkers share a narrow towpath."
+      ],
+      "ˈtəʊpɑːθ",
+      0
+    ],
+    [
+      "embankment",
+      "bờ kè, nền đắp cao",
+      "danh từ đếm được; a railway/a river + embankment",
+      [
+        "Brambles cover the railway embankment.",
+        "The embankment was raised after the 1953 flood."
+      ],
+      "ɪmˈbæŋkmənt",
+      0
+    ],
+    [
+      "quay",
+      "bến cảng, cầu tàu",
+      "danh từ đếm được; along/moor at + the quay",
+      [
+        "Fishing boats still unload at the old quay.",
+        "The quay was rebuilt as a terrace of cafés."
+      ],
+      "kiː",
+      0
+    ],
+    [
+      "dockland",
+      "khu bến cảng",
+      "danh từ đếm được hoặc không; the former + docklands",
+      [
+        "The docklands stood derelict for twenty years.",
+        "Flats now fill the former docklands."
+      ],
+      "ˈdɒklənd",
+      0
+    ],
+    [
+      "heritage quarter",
+      "khu phố di sản",
+      "danh từ đếm được; designate/a + heritage quarter",
+      [
+        "The heritage quarter was designated in 1987.",
+        "Rents in the heritage quarter outstrip the rest of town."
+      ],
+      "ˈherɪtɪdʒ ˈkwɔːtə",
+      1
+    ],
+    [
+      "conservation area",
+      "khu vực bảo tồn kiến trúc",
+      "danh từ đếm được; be in/designate + a conservation area",
+      [
+        "Windows in a conservation area need consent.",
+        "The terraces were saved by conservation area status."
+      ],
+      "ˌkɒnsəˈveɪʃn ˈeəriə",
+      1
+    ],
+    [
+      "listed building",
+      "công trình được xếp hạng di tích",
+      "danh từ đếm được; a grade II + listed building",
+      [
+        "The baths are a listed building and still shut.",
+        "Altering a listed building takes two years of paperwork."
+      ],
+      "ˈlɪstɪd ˈbɪldɪŋ",
+      1
+    ],
+    [
+      "facade",
+      "mặt tiền công trình",
+      "danh từ đếm được; restore/retain + a facade",
+      [
+        "Only the facade was retained in the rebuild.",
+        "The brick facade hides a concrete frame."
+      ],
+      "fəˈsɑːd",
+      0
+    ],
+    [
+      "streetscape",
+      "diện mạo đường phố",
+      "danh từ đếm được; improve/a coherent + streetscape",
+      [
+        "The streetscape improved once the signage was reduced.",
+        "A coherent streetscape matters more than one landmark."
+      ],
+      "ˈstriːtskeɪp",
+      0
+    ],
+    [
+      "cityscape",
+      "toàn cảnh thành phố",
+      "danh từ đếm được; alter/paint + a cityscape",
+      [
+        "The cityscape is dominated by two chimneys.",
+        "He paints the same cityscape every winter."
+      ],
+      "ˈsɪtiskeɪp",
+      0
+    ],
+    [
+      "public art",
+      "nghệ thuật công cộng",
+      "danh từ không đếm được; commission/fund + public art",
+      [
+        "Public art was funded by a levy on the towers.",
+        "Public art here means one rusting sculpture."
+      ],
+      "ˈpʌblɪk ɑːt",
+      1
+    ],
+    [
+      "mural",
+      "bức tranh tường",
+      "danh từ đếm được; paint/a community + mural",
+      [
+        "A mural covers the gable end of the terrace.",
+        "The community mural was painted over by mistake."
+      ],
+      "ˈmjʊərəl",
+      0
+    ],
+    [
+      "fountain",
+      "vòi phun nước",
+      "danh từ đếm được; a drinking/switch off + a fountain",
+      [
+        "The fountain has been dry since the drought.",
+        "Children play in the fountain all August."
+      ],
+      "ˈfaʊntɪn",
+      0
+    ],
+    [
+      "statue",
+      "tượng",
+      "danh từ đếm được; erect/remove + a statue",
+      [
+        "The statue was moved to the museum garden.",
+        "A statue of the founder faces the station."
+      ],
+      "ˈstætʃuː",
+      0
+    ],
+    [
+      "clock tower",
+      "tháp đồng hồ",
+      "danh từ đếm được; a Victorian/restore + a clock tower",
+      [
+        "The clock tower kept poor time for forty years.",
+        "Restoring the clock tower cost more than the market roof."
+      ],
+      "klɒk ˈtaʊə",
+      1
+    ],
+    [
+      "bandstand",
+      "nhà bát giác biểu diễn trong công viên",
+      "danh từ đếm được; restore/play at + a bandstand",
+      [
+        "The bandstand hosts concerts on summer Sundays.",
+        "A derelict bandstand was rebuilt by volunteers."
+      ],
+      "ˈbændstænd",
+      0
+    ],
+    [
+      "cemetery",
+      "nghĩa trang",
+      "danh từ đếm được; a municipal/walk through + a cemetery",
+      [
+        "The municipal cemetery is the largest green space in the ward.",
+        "Paths through the cemetery are used as shortcuts."
+      ],
+      "ˈsemətri",
+      0
+    ],
+    [
+      "kiosk",
+      "ki-ốt, quầy nhỏ",
+      "danh từ đếm được; a newspaper/a ticket + kiosk",
+      [
+        "A flower kiosk has stood outside the station since the war.",
+        "The ticket kiosk closes at six."
+      ],
+      "ˈkiːɒsk",
+      0
+    ],
+    [
+      "manhole",
+      "hố ga",
+      "danh từ đếm được; a missing/lift + a manhole cover",
+      [
+        "A missing manhole cover closed the lane.",
+        "Crews lifted every manhole along the street."
+      ],
+      "ˈmænhəʊl",
+      0
+    ],
+    [
+      "scaffolding",
+      "giàn giáo",
+      "danh từ không đếm được; erect/be covered in + scaffolding",
+      [
+        "Scaffolding has covered the church for three years.",
+        "They erected scaffolding across the pavement."
+      ],
+      "ˈskæfəldɪŋ",
+      0
+    ],
+    [
+      "building site",
+      "công trường xây dựng",
+      "danh từ đếm được; on/fence + a building site",
+      [
+        "The building site has been idle since the funding collapsed.",
+        "Lorries leave the building site every ten minutes."
+      ],
+      "ˈbɪldɪŋ saɪt",
+      1
+    ],
+    [
+      "crane",
+      "cần cẩu",
+      "danh từ đếm được; a tower/dismantle + a crane",
+      [
+        "Nine cranes stood over the quarter that summer.",
+        "The tower crane came down in a single morning."
+      ],
+      "kreɪn",
+      0
+    ],
+    [
+      "hoarding",
+      "vách quây công trường, bảng quảng cáo lớn",
+      "danh từ đếm được; a painted/behind + a hoarding",
+      [
+        "The hoarding promises flats and a square.",
+        "Shops stayed open behind the hoarding."
+      ],
+      "ˈhɔːdɪŋ",
+      0
+    ],
+    [
+      "electoral ward",
+      "đơn vị bầu cử cấp phường",
+      "danh từ đếm được; an + electoral ward + returns",
+      [
+        "The electoral ward returns three councillors.",
+        "Two electoral wards were merged in the review."
+      ],
+      "ɪˈlektərəl wɔːd",
+      1
+    ],
+    [
+      "borough",
+      "quận trong thành phố lớn",
+      "danh từ đếm được; an outer/a London + borough",
+      [
+        "The borough runs its own schools.",
+        "Outer boroughs grew fastest after 2000."
+      ],
+      "ˈbʌrə",
+      0
+    ],
+    [
+      "district",
+      "khu vực, quận",
+      "danh từ đếm được; a historic/a business + district",
+      [
+        "The garment district survives in three streets.",
+        "Each district keeps its own market day."
+      ],
+      "ˈdɪstrɪkt",
+      0
+    ],
+    [
+      "neighbourhood",
+      "khu phố, láng giềng",
+      "danh từ đếm được; a quiet/a mixed + neighbourhood",
+      [
+        "The neighbourhood changed faster than the shops did.",
+        "She has lived in the same neighbourhood since 1974."
+      ],
+      "ˈneɪbəhʊd",
+      0
+    ],
+    [
+      "precinct",
+      "khu dành riêng (mua sắm, đi bộ)",
+      "danh từ đếm được; a shopping/a cathedral + precinct",
+      [
+        "The shopping precinct dates from the 1960s.",
+        "Cars are banned from the cathedral precinct."
+      ],
+      "ˈpriːsɪŋkt",
+      0
+    ],
+    [
+      "quarter",
+      "khu phố có đặc trưng riêng",
+      "danh từ đếm được; the old/a cultural + quarter",
+      [
+        "The old quarter kept its street pattern.",
+        "A cultural quarter was declared and then defunded."
+      ],
+      "ˈkwɔːtə",
+      0
+    ],
+    [
+      "urban fabric",
+      "kết cấu đô thị",
+      "danh từ không đếm được; tear/preserve + the urban fabric",
+      [
+        "The ring road tore the urban fabric in half.",
+        "Small plots preserve the urban fabric better than towers."
+      ],
+      "ˈɜːbən ˈfæbrɪk",
+      1
+    ],
+    [
+      "street plan",
+      "sơ đồ đường phố",
+      "danh từ đếm được; a medieval/follow + a street plan",
+      [
+        "The medieval street plan survives under the shopfronts.",
+        "The street plan was redrawn after the fire."
+      ],
+      "striːt plæn",
+      1
+    ],
+    [
+      "grid layout",
+      "quy hoạch ô bàn cờ",
+      "danh từ đếm được; a regular + grid layout",
+      [
+        "A grid layout makes the quarter easy to walk.",
+        "The grid layout was imposed on sloping ground."
+      ],
+      "ɡrɪd ˈleɪaʊt",
+      1
+    ],
+    [
+      "city limits",
+      "địa giới thành phố",
+      "danh từ số nhiều; inside/beyond + the city limits",
+      [
+        "The airport lies beyond the city limits.",
+        "Rents fall sharply outside the city limits."
+      ],
+      "ˈsɪti ˈlɪmɪts",
+      1
+    ],
+    [
+      "slum clearance",
+      "việc giải toả khu ổ chuột",
+      "danh từ không đếm được; a programme of + slum clearance",
+      [
+        "Slum clearance removed the courts and the community with them.",
+        "Slum clearance ran from 1956 to 1972."
+      ],
+      "slʌm ˈklɪərəns",
+      1
+    ],
+    [
+      "street vendor",
+      "người bán hàng rong",
+      "danh từ đếm được; license/a + street vendor",
+      [
+        "Street vendors were licensed rather than removed.",
+        "Three street vendors work the junction at dawn."
+      ],
+      "striːt ˈvendə",
+      1
+    ],
+    [
+      "noise complaint",
+      "đơn khiếu nại về tiếng ồn",
+      "danh từ đếm được; file/a + noise complaint",
+      [
+        "Noise complaints rose after the terrace opened.",
+        "She filed a noise complaint about the extractor fans."
+      ],
+      "nɔɪz kəmˈpleɪnt",
+      1
+    ],
+    [
+      "infill development",
+      "xây dựng xen cấy",
+      "danh từ đếm được hoặc không; approve + infill development",
+      [
+        "Infill development added forty homes without new roads.",
+        "Infill development is cheaper than extending the suburbs."
+      ],
+      "ˈɪnfɪl dɪˈveləpmənt",
+      1
+    ],
+    [
+      "vacancy rate",
+      "tỉ lệ mặt bằng trống",
+      "danh từ đếm được; a high/the + vacancy rate",
+      [
+        "The vacancy rate on the parade reached a fifth.",
+        "A falling vacancy rate is the first sign of recovery here."
+      ],
+      "ˈveɪkənsi reɪt",
+      1
+    ],
+    [
+      "rezone",
+      "điều chỉnh quy hoạch sử dụng đất",
+      "rezone + N + for + N; thường bị động",
+      [
+        "The yard was rezoned for housing.",
+        "They rezoned the strip and land values trebled."
+      ],
+      "ˌriːˈzəʊn",
+      2
+    ],
+    [
+      "gentrify",
+      "quý tộc hoá (khu phố)",
+      "gentrify + N; thường bị động",
+      [
+        "The lane was gentrified within five years.",
+        "Cheap studios gentrify a quarter before the developers arrive."
+      ],
+      "ˈdʒentrɪfaɪ",
+      2
+    ],
+    [
+      "displace",
+      "buộc phải di dời",
+      "displace + N; thường bị động",
+      [
+        "Four hundred tenants were displaced by the scheme.",
+        "Rising rents displace people quietly."
+      ],
+      "dɪsˈpleɪs",
+      2
+    ],
+    [
+      "rehouse",
+      "tái định cư",
+      "rehouse + sb; thường bị động",
+      [
+        "Families were rehoused on the far side of the city.",
+        "Nobody was rehoused within the same ward."
+      ],
+      "ˌriːˈhaʊz",
+      2
+    ],
+    [
+      "resurface",
+      "trải lại mặt đường",
+      "resurface + N; thường bị động",
+      [
+        "The lane was resurfaced after the gas works.",
+        "They resurface one street a year."
+      ],
+      "ˌriːˈsɜːfɪs",
+      2
+    ],
+    [
+      "landscape",
+      "tạo cảnh quan",
+      "landscape + N; thường bị động",
+      [
+        "The embankment was landscaped with native planting.",
+        "They landscaped the square and removed the benches."
+      ],
+      "ˈlændskeɪp",
+      2
+    ],
+    [
+      "overlook",
+      "nhìn ra, có tầm nhìn xuống",
+      "overlook + N",
+      [
+        "The flats overlook the canal basin.",
+        "Every window overlooks a wall."
+      ],
+      "ˌəʊvəˈlʊk",
+      2
+    ],
+    [
+      "repurpose",
+      "chuyển đổi công năng",
+      "repurpose + N + as/for + N",
+      [
+        "The mill was repurposed as a college.",
+        "They repurposed the depot for light industry."
+      ],
+      "ˌriːˈpɜːpəs",
+      2
+    ],
+    [
+      "designate",
+      "công nhận, xếp hạng chính thức",
+      "designate + N + as + N; thường bị động",
+      [
+        "The lanes were designated as a conservation area.",
+        "They designated the whole waterfront for housing."
+      ],
+      "ˈdezɪɡneɪt",
+      2
+    ],
+    [
+      "expand",
+      "mở rộng",
+      "expand; expand into + N",
+      [
+        "The town expanded along the valley floor.",
+        "The campus expanded into the former goods yard."
+      ],
+      "ɪkˈspænd",
+      2
+    ],
+    [
+      "leafy",
+      "nhiều cây xanh",
+      "a leafy + N (suburb, street)",
+      [
+        "Leafy suburbs record the lowest summer temperatures.",
+        "The street is leafy because the trees survived the widening."
+      ],
+      "ˈliːfi",
+      3
+    ],
+    [
+      "gritty",
+      "trần trụi, khắc nghiệt",
+      "a gritty + N (district, realism)",
+      [
+        "The novel is set in a gritty dockside district.",
+        "Visitors call it gritty; residents call it home."
+      ],
+      "ˈɡrɪti",
+      3
+    ],
+    [
+      "compact",
+      "nhỏ gọn (đô thị nén)",
+      "a compact + N (city, centre)",
+      [
+        "A compact city needs fewer buses.",
+        "The centre is compact enough to cross on foot."
+      ],
+      "kəmˈpækt",
+      3
+    ],
+    [
+      "low-rise",
+      "thấp tầng",
+      "low-rise + N (housing, block)",
+      [
+        "Low-rise housing replaced the two towers.",
+        "The quarter stayed low-rise by local agreement."
+      ],
+      "ləʊ raɪz",
+      3
+    ],
+    [
+      "high-density",
+      "mật độ cao",
+      "high-density + N (housing, development)",
+      [
+        "High-density housing need not mean high towers.",
+        "The plan is high-density and car-free."
+      ],
+      "haɪ ˈdensəti",
+      3
+    ],
+    [
+      "car-free",
+      "không có xe hơi",
+      "a car-free + N (street, zone, day)",
+      [
+        "One car-free day a month changed local opinion.",
+        "The new quarter is entirely car-free."
+      ],
+      "kɑː friː",
+      3
+    ],
+    [
+      "historic",
+      "có giá trị lịch sử",
+      "a historic + N (centre, building)",
+      [
+        "The historic centre is protected street by street.",
+        "Lorries were banned from the historic core."
+      ],
+      "hɪˈstɒrɪk",
+      3
+    ],
+    [
+      "unplanned",
+      "không theo quy hoạch",
+      "unplanned + N (growth, settlement)",
+      [
+        "Unplanned growth left whole districts without drains.",
+        "The quarter is unplanned and perfectly walkable."
+      ],
+      "ʌnˈplænd",
+      3
+    ],
+    [
+      "insanitary",
+      "mất vệ sinh",
+      "insanitary + N (conditions, housing)",
+      [
+        "Insanitary conditions persisted until the 1930s.",
+        "Inspectors closed two insanitary lodging houses."
+      ],
+      "ɪnˈsænɪtri",
+      3
+    ],
+    [
+      "shabby",
+      "cũ kĩ, tàn tạ",
+      "a shabby + N (parade, frontage)",
+      [
+        "A shabby frontage hides a working theatre.",
+        "The parade looks shabby but every unit is let."
+      ],
+      "ˈʃæbi",
+      3
+    ],
+    [
+      "picturesque",
+      "nên thơ, đẹp như tranh",
+      "a picturesque + N (lane, quarter)",
+      [
+        "The picturesque lanes were kept for the tourists.",
+        "A picturesque quarter can be an expensive place to live."
+      ],
+      "ˌpɪktʃəˈresk",
+      3
+    ],
+    [
+      "pedestrian-friendly",
+      "thân thiện với người đi bộ",
+      "a pedestrian-friendly + N (street, design)",
+      [
+        "Wider kerbs made the junction pedestrian-friendly.",
+        "A pedestrian-friendly layout cuts shop vacancies."
+      ],
+      "pəˈdestriən ˈfrendli",
+      3
+    ],
+    [
+      "move out",
+      "dọn đi khỏi khu vực",
+      "move out; move out of + N",
+      [
+        "Families moved out as the rents climbed.",
+        "Half the street has moved out since the sale."
+      ],
+      "muːv aʊt",
+      5
+    ],
+    [
+      "spread out",
+      "giãn rộng ra",
+      "spread out; không có tân ngữ",
+      [
+        "The town spread out along three roads.",
+        "Housing spread out faster than the bus routes."
+      ],
+      "spred aʊt",
+      5
+    ],
+    [
+      "pop up",
+      "xuất hiện tạm thời",
+      "pop up; danh từ a pop-up shop",
+      [
+        "Food stalls pop up in the empty units each winter.",
+        "A bookshop popped up in the old bank."
+      ],
+      "pɒp ʌp",
+      5
+    ],
+    [
+      "block off",
+      "chặn lối đi",
+      "block off + N hoặc block + N + off; tách được",
+      [
+        "The lane was blocked off during the works.",
+        "They blocked the alley off at both ends."
+      ],
+      "blɒk ɒf",
+      5
+    ],
+    [
+      "open up",
+      "khai thông, mở ra",
+      "open up + N hoặc open + N + up; tách được",
+      [
+        "The scheme opened up the riverside to the public.",
+        "Removing the wall opened the square up."
+      ],
+      "ˈəʊpən ʌp",
+      5
+    ],
+    [
+      "cordon off",
+      "phong toả (khu vực)",
+      "cordon off + N hoặc cordon + N + off; tách được",
+      [
+        "Police cordoned off the junction for two hours.",
+        "They cordoned the frontage off after the collapse."
+      ],
+      "ˈkɔːdn ɒf",
+      5
+    ],
+    [
+      "look out over",
+      "nhìn bao quát xuống",
+      "look out over + N; không tách được",
+      [
+        "The flats look out over the goods yard.",
+        "Her window looks out over the market square."
+      ],
+      "lʊk aʊt ˈəʊvə",
+      5
+    ],
+    [
+      "clear away",
+      "dọn sạch đi",
+      "clear away + N hoặc clear + N + away; tách được",
+      [
+        "Crews cleared away the rubble in a week.",
+        "They cleared the stalls away before the parade."
+      ],
+      "klɪə əˈweɪ",
+      5
+    ],
+    [
+      "put on the map",
+      "làm cho nổi tiếng",
+      "put + N + on the map",
+      [
+        "One festival put the town on the map.",
+        "The bridge put this district on the map at last."
+      ],
+      "pʊt ɒn ðə mæp",
+      6
+    ],
+    [
+      "the other side of the tracks",
+      "phía nghèo hơn của thành phố",
+      "from/on + the other side of the tracks",
+      [
+        "She grew up on the other side of the tracks.",
+        "The other side of the tracks waited longest for the bypass."
+      ],
+      "ðə ˈʌðə saɪd ɒv ðə træks",
+      6
+    ],
+    [
+      "on the doorstep",
+      "ngay sát nhà",
+      "be/have sth + on the doorstep",
+      [
+        "They have open country on the doorstep.",
+        "A motorway on the doorstep halved the house prices."
+      ],
+      "ɒn ðə ˈdɔːstep",
+      6
+    ],
+    [
+      "within walking distance",
+      "trong tầm đi bộ",
+      "be + within walking distance of + N",
+      [
+        "Everything is within walking distance of the square.",
+        "The school is within walking distance for most pupils."
+      ],
+      "wɪˈðɪn ˈwɔːkɪŋ ˈdɪstəns",
+      6
+    ],
+    [
+      "urban planner",
+      "nhà quy hoạch đô thị",
+      "danh từ đếm được; consult/a + urban planner",
+      [
+        "Urban planners were overruled by the committee.",
+        "The urban planner argued for smaller plots."
+      ],
+      "ˈɜːbən ˈplænə",
+      1
+    ],
+    [
+      "shopping centre",
+      "trung tâm mua sắm",
+      "danh từ đếm được; an out-of-town + shopping centre",
+      [
+        "An out-of-town shopping centre emptied the parade.",
+        "The shopping centre was built over the old market."
+      ],
+      "ˈʃɒpɪŋ ˈsentə",
+      1
+    ],
+    [
+      "refuse collection",
+      "việc thu gom rác",
+      "danh từ không đếm được; weekly + refuse collection",
+      [
+        "Refuse collection moved to fortnightly in 2018.",
+        "Narrow lanes make refuse collection slow and costly."
+      ],
+      "ˈrefjuːs kəˈlekʃn",
+      1
+    ],
+    [
+      "urban footprint",
+      "diện tích đô thị chiếm dụng",
+      "danh từ đếm được; expand/limit + the urban footprint",
+      [
+        "The urban footprint doubled while the population grew by a fifth.",
+        "Infill keeps the urban footprint stable."
+      ],
+      "ˈɜːbən ˈfʊtprɪnt",
+      1
+    ],
+    [
+      "street party",
+      "tiệc đường phố",
+      "danh từ đếm được; hold/a + street party",
+      [
+        "Neighbours held a street party when the lane was closed.",
+        "The street party needed a licence and two barriers."
+      ],
+      "striːt ˈpɑːti",
+      1
+    ],
+    [
+      "in the middle of nowhere",
+      "ở nơi hẻo lánh",
+      "be + in the middle of nowhere",
+      [
+        "The estate was built in the middle of nowhere.",
+        "A business park in the middle of nowhere needs car parks."
+      ],
+      "ɪn ðə ˈmɪdl ɒv ˈnəʊweə",
+      6
+    ]
+  ],
+  "translations": {
+    "Rapid urbanisation outran the water network.": "Đô thị hóa quá nhanh vượt quá sức mạng cấp nước.",
+    "Urbanisation slowed once the mills closed.": "Đô thị hóa chậm lại khi các nhà máy đóng cửa.",
+    "Urban sprawl swallowed four villages.": "Đô thị lan rộng đã nuốt mất bốn làng.",
+    "The green belt was drawn to contain urban sprawl.": "Vành đai xanh được vạch ra để chặn đô thị lan rộng.",
+    "Three megacities sit on the same delta.": "Ba siêu đô thị nằm trên cùng một vùng châu thổ.",
+    "A megacity cannot be governed from one office.": "Một siêu đô thị không thể điều hành từ một phòng làm việc.",
+    "The port grew into a metropolis in fifty years.": "Cảng này lớn lên thành một đại đô thị chỉ trong năm mươi năm.",
+    "Everything in the province is decided in the metropolis.": "Mọi việc trong tỉnh đều do đại đô thị quyết định.",
+    "Five towns have merged into one conurbation.": "Năm thị trấn đã gộp lại thành một vùng đô thị liền khối.",
+    "The conurbation stretches along the whole estuary.": "Vùng đô thị liền khối trải dài suốt cả cửa sông.",
+    "The city centre empties after seven in the evening.": "Trung tâm thành phố vắng người sau bảy giờ tối.",
+    "Reviving the city centre took a decade of small grants.": "Phải mất một thập niên với nhiều khoản tài trợ nhỏ mới làm trung tâm thành phố sống lại.",
+    "The central business district holds half the office space.": "Khu thương mại trung tâm chiếm một nửa diện tích văn phòng.",
+    "Nobody lives in the central business district.": "Không ai sống trong khu thương mại trung tâm.",
+    "Inner city schools lost a third of their pupils.": "Trường học ở khu nội thành cũ mất một phần ba số học sinh.",
+    "The inner city was rebuilt twice in one century.": "Khu nội thành cũ đã bị xây lại hai lần chỉ trong một thế kỷ.",
+    "They moved to a suburb for the garden.": "Họ dọn ra ngoại ô để có khoảnh sân.",
+    "The outer suburbs have no evening bus.": "Vùng ngoại ô xa không có chuyến xe buýt buổi tối.",
+    "The depot sits on the outskirts of town.": "Kho bãi nằm ở vùng rìa thị trấn.",
+    "Cheap land on the outskirts attracted the warehouses.": "Đất giá rẻ ở vùng rìa đã hút các nhà kho tới.",
+    "House prices in the commuter belt doubled.": "Giá nhà ở vành đai người đi làm tăng gấp đôi.",
+    "The commuter belt now reaches ninety kilometres out.": "Vành đai người đi làm nay vươn ra tới chín mươi cây số.",
+    "Three satellite towns were built after the war.": "Ba thị trấn vệ tinh được xây sau chiến tranh.",
+    "The satellite town has houses but no jobs.": "Thị trấn vệ tinh có nhà ở nhưng không có việc làm.",
+    "A shanty town grew along the railway embankment.": "Một khu nhà tạm bợ mọc lên dọc theo bờ đường sắt.",
+    "The shanty town was cleared without rehousing anyone.": "Khu nhà tạm bợ bị giải tỏa mà không ai được tái định cư.",
+    "Upgrading the informal settlement began with drainage.": "Việc nâng cấp khu định cư tự phát bắt đầu từ hệ thống tiêu nước.",
+    "A fifth of the city lives in informal settlements.": "Một phần năm dân thành phố sống trong các khu định cư tự phát.",
+    "Gentrification priced out the families who stayed through the bad years.": "Quá trình cao cấp hóa đã đẩy giá khiến những gia đình trụ lại qua thời khó không còn kham nổi.",
+    "The market resisted gentrification longer than the side streets.": "Khu chợ cầm cự trước làn sóng cao cấp hóa lâu hơn các con phố nhỏ.",
+    "Urban regeneration brought a cinema and little else.": "Chương trình chỉnh trang đô thị mang tới một rạp chiếu phim và chẳng mấy thứ khác.",
+    "The scheme is urban regeneration in name only.": "Chương trình này chỉ là chỉnh trang đô thị trên danh nghĩa.",
+    "The redevelopment of the docks took twenty years.": "Việc tái phát triển khu bến tàu mất hai mươi năm.",
+    "Redevelopment was approved despite four hundred objections.": "Dự án tái phát triển được chấp thuận dù có bốn trăm ý kiến phản đối.",
+    "Derelict land along the canal became allotments.": "Đất bỏ hoang dọc con kênh đã trở thành những vườn rau nhỏ.",
+    "Reclaiming derelict land costs more than building on fields.": "Khai hồi đất bỏ hoang tốn kém hơn là xây mới trên đồng ruộng.",
+    "The flats were built on a brownfield site.": "Các căn hộ được xây trên một khu đất công nghiệp cũ.",
+    "Cleaning up the brownfield site took two summers.": "Việc làm sạch khu đất công nghiệp cũ mất hai mùa hè.",
+    "Developers prefer a greenfield site to a cleared factory.": "Nhà phát triển thích đất chưa xây dựng hơn là một nhà máy đã phá dỡ.",
+    "The hospital was placed on a greenfield site outside town.": "Bệnh viện được đặt trên khu đất chưa xây dựng ở ngoài thị trấn.",
+    "The restored baths became a source of civic pride.": "Nhà tắm công cộng được phục dựng trở thành niềm tự hào của cộng đồng.",
+    "Civic pride survived the closures better than the buildings did.": "Niềm tự hào của cộng đồng trụ lại qua các đợt đóng cửa tốt hơn chính những công trình ấy.",
+    "Strict zoning separated homes from workshops.": "Quy hoạch phân khu nghiêm ngặt tách nhà ở khỏi xưởng sản xuất.",
+    "Relaxed zoning let cafés open among the flats.": "Quy hoạch phân khu nới lỏng cho phép quán cà phê mở giữa các khu căn hộ.",
+    "Land values trebled once the line was announced.": "Giá đất tăng gấp ba ngay khi tuyến đường được công bố.",
+    "The levy captures part of the land value created.": "Khoản phí này thu lại một phần giá trị đất đã được tạo ra.",
+    "The master plan was drawn up before the floods.": "Quy hoạch tổng thể được lập ra trước những đợt lũ.",
+    "Nothing in the quarter follows the master plan.": "Không có gì trong khu phố này đi theo quy hoạch tổng thể.",
+    "They were refused planning permission twice.": "Họ bị từ chối giấy phép xây dựng hai lần.",
+    "Planning permission came with sixty conditions.": "Giấy phép xây dựng kèm theo sáu mươi điều kiện.",
+    "Six high-rises replaced the terraces.": "Sáu khối cao tầng thay chỗ những dãy nhà liền kề.",
+    "The high-rise has no lift above the tenth floor.": "Khối cao tầng này không có thang máy lên quá tầng mười.",
+    "One tower now dominates the skyline.": "Một tòa tháp giờ áp đảo cả đường chân trời.",
+    "The skyline changed beyond recognition in a decade.": "Đường chân trời thay đổi tới mức không còn nhận ra, chỉ trong một thập niên.",
+    "The water tower is the only landmark for miles.": "Tháp nước là dấu mốc duy nhất trong bán kính nhiều cây số.",
+    "The bridge became a landmark it was never meant to be.": "Cây cầu trở thành một dấu mốc mà nó chưa bao giờ được định làm.",
+    "The pedestrian zone was extended to the cathedral.": "Khu phố đi bộ được mở rộng tới nhà thờ lớn.",
+    "Shops inside the pedestrian zone report higher footfall.": "Các tiệm trong khu phố đi bộ cho biết lượng khách qua lại cao hơn.",
+    "Benches were removed from every public space.": "Băng ghế bị dỡ khỏi mọi không gian công cộng.",
+    "The square is the only real public space left.": "Khu quảng trường là không gian công cộng thực sự duy nhất còn lại.",
+    "The civic centre houses the registry and the library.": "Trung tâm hành chính chứa cả phòng đăng ký và thư viện.",
+    "A concrete civic centre replaced the old arcade.": "Một trung tâm hành chính bằng bê tông thay chỗ dãy phố vòm cũ.",
+    "The protest filled the steps of the town hall.": "Cuộc biểu tình tràn kín bậc thang của tòa thị chính.",
+    "Decisions are taken in the town hall, not the ward.": "Các quyết định được đưa ra ở tòa thị chính, không phải ở phường.",
+    "Stalls fill the market square twice a week.": "Sạp hàng lấp kín khu chợ quảng trường hai lần mỗi tuần.",
+    "The market square doubles as a car park.": "Khu chợ quảng trường cũng kiêm luôn làm bãi đỗ xe.",
+    "The promenade was rebuilt after the storm.": "Con đường dạo ven biển được xây lại sau cơn bão.",
+    "Families walk the promenade on Sunday evenings.": "Các gia đình đi dạo trên con đường ven biển vào các tối Chủ nhật.",
+    "A pocket park replaced two parking bays.": "Một công viên nhỏ xíu thay chỗ hai ô đỗ xe.",
+    "Pocket parks cost little and are used all day.": "Công viên nhỏ xíu tốn ít mà được dùng suốt ngày.",
+    "A playground replaced the gap site.": "Một sân chơi thay chỗ khoảnh đất trống.",
+    "The nearest playground is a bus ride away.": "Sân chơi gần nhất cách cả một chuyến xe buýt.",
+    "The allotments have a seven-year waiting list.": "Các vườn rau nhỏ có danh sách chờ dài bảy năm.",
+    "He rents an allotment behind the embankment.": "Anh thuê một vườn rau nhỏ phía sau bờ kè.",
+    "New street furniture arrived before the pavement was fixed.": "Thiết bị đường phố mới được lắp trước cả khi vỉa hè được sửa.",
+    "Street furniture here is designed to stop people sitting.": "Thiết bị đường phố ở đây được thiết kế để người ta không ngồi được.",
+    "The pavement is too narrow for two pushchairs.": "Vỉa hè quá hẹp cho hai chiếc xe đẩy em bé.",
+    "Parked vans block the pavement every morning.": "Xe tải đỗ chắn kín vỉa hè mỗi sáng.",
+    "The alley behind the shops smells of fryers.": "Con hẻm sau mấy tiệm nồng mùi chảo chiên.",
+    "Narrow alleys survive between the new blocks.": "Những con hẻm hẹp vẫn sót lại giữa các khối nhà mới.",
+    "A tree-lined boulevard runs down to the river.": "Một đại lộ rợp cây chạy xuống tới bờ sông.",
+    "The boulevard was cut through the old quarter.": "Đại lộ được xẻ ngang qua khu phố cổ.",
+    "They live in a cul-de-sac off the main road.": "Họ sống trong một con đường cụt rẽ từ trục chính.",
+    "Children play safely in the cul-de-sac.": "Trẻ con chơi an toàn trong con đường cụt.",
+    "The high street lost its last bank in March.": "Khu phố buôn bán mất chi nhánh ngân hàng cuối cùng vào tháng Ba.",
+    "A pedestrianised high street brought the cafés back.": "Khu phố buôn bán chuyển thành phố đi bộ đã kéo các quán cà phê trở lại.",
+    "The waterfront was derelict for thirty years.": "Dải bờ nước bị bỏ hoang suốt ba mươi năm.",
+    "Flats along the waterfront sold before completion.": "Các căn hộ dọc bờ nước bán hết trước khi hoàn thiện.",
+    "The workshop sits on an industrial estate by the bypass.": "Xưởng nằm trong một khu công nghiệp cạnh đường tránh.",
+    "Half the industrial estate stands empty.": "Một nửa khu công nghiệp bỏ trống.",
+    "The business park has nine hundred parking spaces and no café.": "Khu văn phòng này có chín trăm chỗ đỗ xe mà không có quán cà phê nào.",
+    "Offices moved to a business park and the centre emptied.": "Văn phòng dọn ra khu văn phòng ngoại thành và trung tâm thì trống rỗng.",
+    "Lorries are banned from the residential area at night.": "Xe tải bị cấm vào khu dân cư vào ban đêm.",
+    "The quarter is a purely residential area now.": "Khu phố này nay là khu dân cư thuần túy.",
+    "The mixed-use development puts flats above shops.": "Khu phát triển đa công năng đặt căn hộ ở trên các tiệm buôn.",
+    "Mixed-use development keeps a street alive after six.": "Phát triển đa công năng giữ cho một con phố còn sống sau sáu giờ.",
+    "Population density here is twelve thousand per square kilometre.": "Mật độ dân số ở đây là mười hai nghìn người mỗi ki-lô-mét vuông.",
+    "High population density is not the same as overcrowding.": "Mật độ dân số cao không đồng nghĩa với chen chúc quá tải.",
+    "Urban decay is visible one street behind the parade.": "Sự xuống cấp đô thị hiện rõ ngay ở con phố phía sau dãy hàng.",
+    "Reversing urban decay needs jobs, not planters.": "Muốn đảo ngược sự xuống cấp đô thị thì cần việc làm, không phải mấy chậu cây.",
+    "A vacant lot became a temporary garden.": "Một lô đất trống trở thành khu vườn tạm.",
+    "Three vacant lots sit beside the station.": "Ba lô đất trống nằm cạnh nhà ga.",
+    "Ninety street trees were planted along the parade.": "Chín mươi cây xanh đường phố được trồng dọc dãy hàng.",
+    "Felling one street tree now needs a hearing.": "Giờ muốn đốn một cây xanh đường phố cũng phải qua một buổi điều trần.",
+    "Litter collects wherever the bins were removed.": "Rác dồn lại ở mọi nơi thùng rác bị dỡ đi.",
+    "Volunteers clear litter from the towpath monthly.": "Tình nguyện viên dọn rác trên đường mòn ven kênh mỗi tháng.",
+    "Graffiti covers every shutter on the lane.": "Hình vẽ phun sơn kín mọi cánh cửa cuốn trong con hẻm.",
+    "Removing graffiti costs the council a fortune.": "Việc xóa hình vẽ phun sơn khiến hội đồng tốn một khoản lớn.",
+    "Street lighting was dimmed after midnight to save money.": "Đèn đường bị giảm sáng sau nửa đêm để tiết kiệm.",
+    "Better street lighting changed how women used the park.": "Đèn đường tốt hơn đã thay đổi cách phụ nữ sử dụng công viên.",
+    "A blocked storm drain flooded the underpass.": "Một miệng thu nước mưa bị tắc làm ngập hầm đi bộ.",
+    "Crews clear every storm drain before the rains.": "Các tổ công nhân nạo vét mọi miệng thu nước mưa trước mùa mưa.",
+    "The Victorian sewers still carry half the city.": "Hệ thống cống thời Victoria vẫn đang gánh một nửa thành phố.",
+    "A collapsed sewer closed the street for a month.": "Một đoạn cống sụp làm con phố đóng cửa suốt một tháng.",
+    "A burst water main flooded the market.": "Một đường ống nước chính bị vỡ làm ngập khu chợ.",
+    "The water main is replaced street by street.": "Đường ống nước chính được thay dần từng phố một.",
+    "Ageing infrastructure fails in the first cold week.": "Hạ tầng già cỗi hỏng ngay trong tuần lạnh đầu tiên.",
+    "The district grew faster than its infrastructure.": "Quận này phát triển nhanh hơn hạ tầng của chính nó.",
+    "The estate was built without local amenities.": "Khu nhà được xây mà không có tiện ích nào ở gần.",
+    "Amenities here mean one shop and a postbox.": "Tiện ích ở đây nghĩa là một tiệm tạp hóa và một thùng thư.",
+    "The leisure centre closed for want of a boiler.": "Trung tâm thể thao đóng cửa chỉ vì thiếu một cái lò hơi.",
+    "A new leisure centre opened beside the school.": "Một trung tâm thể thao mới mở ngay cạnh trường.",
+    "The community centre runs on volunteers.": "Nhà văn hóa cộng đồng chạy được là nhờ tình nguyện viên.",
+    "Classes moved to the community centre after the fire.": "Các lớp học chuyển sang nhà văn hóa cộng đồng sau vụ cháy.",
+    "The city council approved the plan at the third attempt.": "Hội đồng thành phố thông qua kế hoạch ở lần đệ trình thứ ba.",
+    "City council budgets have fallen every year since 2011.": "Ngân sách hội đồng thành phố giảm năm nào cũng giảm từ năm 2011.",
+    "Local residents objected to the height, not the use.": "Người dân địa phương phản đối độ cao, chứ không phản đối công năng.",
+    "Nobody consulted local residents about the closure.": "Không ai hỏi ý kiến người dân địa phương về việc đóng cửa.",
+    "Footfall on the high street fell by a fifth.": "Lượng khách qua lại khu phố buôn bán giảm một phần năm.",
+    "Pedestrianisation increased footfall at once.": "Việc chuyển thành phố đi bộ làm lượng khách qua lại tăng ngay.",
+    "The pedestrianisation of the square divided traders.": "Việc chuyển quảng trường thành phố đi bộ đã chia rẽ giới buôn bán.",
+    "Pedestrianisation was trialled for one summer.": "Việc chuyển thành phố đi bộ được thử nghiệm trong một mùa hè.",
+    "A skyscraper rose where the brewery stood.": "Một tòa nhà chọc trời mọc lên nơi nhà máy bia từng đứng.",
+    "Skyscrapers cast the square into shade by three.": "Những tòa nhà chọc trời phủ bóng kín quảng trường từ ba giờ chiều.",
+    "Liveability rankings ignore the price of rent.": "Các bảng xếp hạng mức độ đáng sống bỏ qua giá thuê nhà.",
+    "Shade and seating improve liveability more than towers.": "Bóng mát và chỗ ngồi cải thiện mức độ đáng sống hơn là các tòa tháp.",
+    "Walkability decides whether children get to school alone.": "Mức độ thuận tiện cho người đi bộ quyết định việc trẻ có tự đi tới trường được hay không.",
+    "The grid layout gives the quarter real walkability.": "Cách bố cục dạng ô bàn cờ cho khu phố này độ thuận tiện thực sự cho người đi bộ.",
+    "The flats kept a strong sense of community.": "Khu căn hộ vẫn giữ được tình cảm cộng đồng bền chặt.",
+    "Demolition destroyed a sense of community that took decades to form.": "Việc phá dỡ đã phá luôn tình cảm cộng đồng phải mất mấy thập niên mới hình thành.",
+    "Street life here continues until midnight.": "Sinh hoạt đường phố ở đây kéo dài tới nửa đêm.",
+    "A blank frontage kills street life for a hundred metres.": "Một mặt tiền trống trơn giết chết sinh hoạt đường phố cả trăm mét.",
+    "Overcrowding in the old quarter is worst in summer.": "Tình trạng chen chúc quá tải ở khu phố cổ tệ nhất vào mùa hè.",
+    "A second line relieved overcrowding on the platforms.": "Một tuyến thứ hai đã giảm tải cho các sân ga.",
+    "The urban heat island keeps nights four degrees warmer.": "Hiệu ứng đảo nhiệt đô thị giữ cho đêm nóng hơn bốn độ.",
+    "Trees weaken the urban heat island effect.": "Cây xanh làm yếu đi hiệu ứng đảo nhiệt đô thị.",
+    "The coast urbanised within a single generation.": "Vùng duyên hải đã đô thị hóa chỉ trong một thế hệ.",
+    "Rapidly urbanising provinces need water first.": "Những tỉnh đang đô thị hóa nhanh cần nước trước tiên.",
+    "The town sprawls along both banks.": "Thị trấn lan dài theo cả hai bờ.",
+    "Warehousing sprawls across the old orchards.": "Hệ thống kho bãi lan rộng khắp những vườn cây ăn trái cũ.",
+    "The gasworks site is being redeveloped.": "Khu đất nhà máy khí than đang được tái phát triển.",
+    "They redeveloped the quarter without rehousing the tenants.": "Họ tái phát triển khu phố mà không tái định cư cho người thuê.",
+    "Grants regenerated two streets and missed a third.": "Các khoản tài trợ chỉnh trang được hai con phố và bỏ sót con thứ ba.",
+    "The waterfront was regenerated with public money.": "Dải bờ nước được chỉnh trang bằng tiền công.",
+    "The blocks were demolished in 2004.": "Các khối nhà bị phá dỡ năm 2004.",
+    "They demolished the market to widen the road.": "Họ phá khu chợ để mở rộng đường.",
+    "The arcade was renovated shop by shop.": "Dãy phố vòm được tu sửa từng tiệm một.",
+    "They renovated the baths rather than rebuild them.": "Họ tu sửa nhà tắm công cộng thay vì xây lại.",
+    "The library was refurbished over one summer.": "Thư viện được cải tạo trong một mùa hè.",
+    "They refurbished the flats but not the lifts.": "Họ cải tạo các căn hộ nhưng không cải tạo thang máy.",
+    "The abattoir was relocated to the edge of town.": "Lò mổ được di dời ra rìa thị trấn.",
+    "Two hundred families were relocated before the works began.": "Hai trăm gia đình được di dời trước khi công trình khởi công.",
+    "The lanes were pedestrianised in 1998.": "Những con hẻm được chuyển thành phố đi bộ năm 1998.",
+    "They pedestrianised the square and trade rose.": "Họ chuyển quảng trường thành phố đi bộ và việc buôn bán khá lên.",
+    "A single market revitalised the whole parade.": "Chỉ một khu chợ đã làm cả dãy hàng sống lại.",
+    "They revitalised the quarter without displacing anyone.": "Họ làm khu phố sống lại mà không phải di dời ai.",
+    "Warehouses encroached on the floodplain.": "Nhà kho xâm lấn vùng ngập lũ.",
+    "Building has encroached upon the common for years.": "Việc xây dựng đã xâm lấn khu đất công suốt nhiều năm.",
+    "Urban planning here answers to developers.": "Quy hoạch đô thị ở đây nghe theo nhà phát triển.",
+    "Urban growth followed the tramlines exactly.": "Đô thị phát triển bám sát y nguyên các tuyến tàu điện.",
+    "Suburban streets were built for one car, not three.": "Đường phố ngoại ô được xây cho một chiếc xe, không phải ba.",
+    "He writes about suburban boredom convincingly.": "Anh viết về sự nhàm chán ngoại ô rất thuyết phục.",
+    "The metropolitan area covers nine districts.": "Vùng đô thị bao gồm chín quận.",
+    "Metropolitan transport is run by one authority.": "Giao thông vùng đô thị do một cơ quan duy nhất điều hành.",
+    "The ward is the most densely populated in the region.": "Phường này có mật độ dân cư cao nhất vùng.",
+    "Densely populated areas lose their green space first.": "Những khu đông dân cư mất không gian xanh trước tiên.",
+    "A neglected square sits behind the bus station.": "Một quảng trường bị bỏ mặc nằm sau bến xe buýt.",
+    "The gardens looked neglected for a decade.": "Khu vườn trông bị bỏ mặc suốt một thập niên.",
+    "The most deprived wards have the fewest trees.": "Những phường thiếu thốn nhất lại có ít cây xanh nhất.",
+    "Deprived districts wait longest for repairs.": "Những quận thiếu thốn phải chờ sửa chữa lâu nhất.",
+    "The lane is bustling by seven in the morning.": "Con hẻm nhộn nhịp từ bảy giờ sáng.",
+    "A bustling market anchors the whole quarter.": "Một khu chợ nhộn nhịp làm điểm tựa cho cả khu phố.",
+    "Street life here is vibrant and unplanned.": "Sinh hoạt đường phố ở đây sôi động và không theo quy hoạch nào.",
+    "The quarter stayed vibrant despite the rents.": "Khu phố vẫn sôi động bất chấp giá thuê.",
+    "A dilapidated cinema stands behind the bus station.": "Một rạp chiếu phim mục nát đứng sau bến xe buýt.",
+    "The dilapidated wing was closed to the public.": "Cánh nhà mục nát bị đóng không cho công chúng vào.",
+    "The derelict warehouse became a climbing centre.": "Nhà kho bỏ hoang trở thành trung tâm leo núi trong nhà.",
+    "Two derelict pubs face each other on the corner.": "Hai quán rượu bỏ hoang nhìn nhau ở góc phố.",
+    "Overcrowded flats make quiet study impossible.": "Những căn hộ chen chúc khiến không thể học yên tĩnh.",
+    "The platform is dangerously overcrowded at eight.": "Sân ga chen chúc đến mức nguy hiểm vào lúc tám giờ.",
+    "The district is well-connected but has no shops.": "Quận này kết nối giao thông tốt nhưng không có tiệm buôn nào.",
+    "Well-connected suburbs command the highest rents.": "Những khu ngoại ô kết nối giao thông tốt có giá thuê cao nhất.",
+    "A sprawling estate was built on the old airfield.": "Một khu nhà trải rộng được xây trên sân bay cũ.",
+    "The sprawling suburbs need four bus routes.": "Những vùng ngoại ô trải rộng cần tới bốn tuyến xe buýt.",
+    "Cafés sprang up along the towpath.": "Các quán cà phê mọc lên dọc đường mòn ven kênh.",
+    "Workshops spring up wherever rent is cheap.": "Các xưởng nhỏ mọc lên ở bất cứ đâu tiền thuê còn rẻ.",
+    "They pulled down the arcade in a fortnight.": "Họ phá bỏ dãy phố vòm chỉ trong hai tuần.",
+    "The council pulled the blocks down and built fewer homes.": "Hội đồng phá bỏ các khối nhà rồi xây ít căn hơn trước.",
+    "She did up a derelict cottage on the lane.": "Cô tân trang một căn nhà nhỏ bỏ hoang trong hẻm.",
+    "They are doing the old bath house up.": "Họ đang tân trang lại nhà tắm công cộng cũ.",
+    "They put up two blocks on the cleared ground.": "Họ dựng hai khối nhà trên khoảnh đất đã giải tỏa.",
+    "The council put a shelter up beside the stop.": "Hội đồng dựng một mái che cạnh điểm dừng.",
+    "They knocked down the wall between the two squares.": "Họ đập bỏ bức tường giữa hai quảng trường.",
+    "The chimney was knocked down last spring.": "Ống khói bị đập bỏ mùa xuân năm ngoái.",
+    "Half the shops on the parade are boarded up.": "Một nửa số tiệm trên dãy hàng bị bịt kín bằng ván.",
+    "They boarded the windows up after the closure.": "Họ bịt kín các ô cửa bằng ván sau khi đóng cửa.",
+    "The crowds spill over into the side streets.": "Dòng người tràn sang các con phố nhỏ.",
+    "Parking spills over into the terraces every match day.": "Xe đỗ tràn vào các dãy nhà liền kề mỗi ngày có đấu.",
+    "The site was fenced off for nine years.": "Khu đất bị rào kín suốt chín năm.",
+    "They fenced the gardens off at dusk.": "Họ rào kín khu vườn khi trời tối.",
+    "She misses the hustle and bustle of the market.": "Cô nhớ cái tấp nập ồn ã của khu chợ.",
+    "The hustle and bustle stops abruptly at the canal.": "Sự tấp nập ồn ã dừng đột ngột ở con kênh.",
+    "The quarter became a concrete jungle in one decade.": "Khu phố biến thành một rừng bê tông chỉ trong một thập niên.",
+    "Critics called the scheme a concrete jungle.": "Giới phê bình gọi dự án này là một rừng bê tông.",
+    "The flats are a stone's throw away from the station.": "Khu căn hộ ch�� cách nhà ga vài bước chân.",
+    "A stone's throw away there is open water.": "Chỉ cách vài bước chân là có mặt nước thoáng.",
+    "The gardens sit in the heart of the city.": "Khu vườn nằm ngay giữa lòng thành phố.",
+    "The market was the heart of the city for four centuries.": "Khu chợ là trái tim của thành phố suốt bốn thế kỷ.",
+    "The place has become a dormitory town for the capital.": "Nơi này đã thành một thị trấn ngủ đêm của thủ đô.",
+    "A dormitory town empties at half past seven.": "Một thị trấn ngủ đêm thì vắng người từ bảy giờ rưỡi.",
+    "The night-time economy employs two thousand people here.": "Kinh tế đêm ở đây tạo việc làm cho hai nghìn người.",
+    "Licensing shaped the night-time economy more than demand did.": "Việc cấp phép định hình kinh tế đêm nhiều hơn cả nhu cầu.",
+    "The last public toilet closed in 2016.": "Nhà vệ sinh công cộng cuối cùng đóng cửa năm 2016.",
+    "Public toilets decide who can spend a day in town.": "Nhà vệ sinh công cộng quyết định ai có thể ở trong phố cả ngày.",
+    "Street cleaning was cut to twice a week.": "Việc quét đường bị giảm xuống hai lần mỗi tuần.",
+    "The street cleaning crews start before five.": "Các tổ quét đường bắt đầu từ trước năm giờ.",
+    "Fly-tipping blocks the lane behind the units.": "Việc đổ rác bừa bãi làm tắc con hẻm sau mấy căn nhà.",
+    "Reporting fly-tipping now takes four clicks.": "Giờ muốn báo việc đổ rác bừa bãi phải bấm tới bốn lần.",
+    "Antisocial behaviour is reported most on the two newest estates.": "Hành vi gây mất an ninh trật tự bị phản ánh nhiều nhất ở hai khu nhà mới nhất.",
+    "Lighting reduced antisocial behaviour at the underpass.": "Đèn chiếu sáng đã giảm hành vi gây mất an ninh trật tự ở hầm đi bộ.",
+    "A neighbourhood watch was set up after the break-ins.": "Một tổ tự quản khu phố được lập sau các vụ đột nhập.",
+    "The neighbourhood watch meets in the church hall.": "Tổ tự quản khu phố họp trong hội trường nhà thờ.",
+    "Council tax rose for the ninth year running.": "Thuế hội đồng tăng năm thứ chín liên tiếp.",
+    "Empty properties pay double council tax here.": "Nhà bỏ trống ở đây phải nộp thuế hội đồng gấp đôi.",
+    "Four flats share a single courtyard.": "Bốn căn hộ dùng chung một khoảng sân trong.",
+    "The courtyard is the only shade on the block.": "Khoảng sân trong là chỗ có bóng mát duy nhất của khối nhà.",
+    "The covered arcade kept its original tiling.": "Dãy phố vòm có mái che vẫn giữ lớp gạch lát nguyên bản.",
+    "Jewellers have traded in the arcade since 1890.": "Các tiệm kim hoàn buôn bán trong dãy phố vòm từ năm 1890.",
+    "The underpass floods whenever the drains back up.": "Hầm đi bộ bị ngập mỗi khi hệ thống tiêu nước ứ lên.",
+    "Nobody uses the underpass after dark.": "Không ai dùng hầm đi bộ sau khi trời tối.",
+    "A footbridge replaced the level crossing.": "Một cây cầu đi bộ thay cho chỗ giao cắt với đường sắt.",
+    "The footbridge has no ramp at either end.": "Cây cầu đi bộ không có đường dẫn dốc ở cả hai đầu.",
+    "The canal was restored for leisure traffic.": "Con kênh được phục hồi cho giao thông vui chơi.",
+    "Warehouses back directly onto the canal.": "Các nhà kho có mặt sau tiếp giáp thẳng với con kênh.",
+    "The towpath is the fastest route into town on foot.": "Đường mòn ven kênh là lối đi bộ nhanh nhất vào phố.",
+    "Cyclists and walkers share a narrow towpath.": "Người đạp xe và người đi bộ dùng chung một đường mòn ven kênh chật hẹp.",
+    "Brambles cover the railway embankment.": "Bụi mâm xôi phủ kín bờ kè đường sắt.",
+    "The embankment was raised after the 1953 flood.": "Bờ kè được đắp cao thêm sau trận lụt năm 1953.",
+    "Fishing boats still unload at the old quay.": "Thuyền cá vẫn dỡ hàng ở bến cũ.",
+    "The quay was rebuilt as a terrace of cafés.": "Bến cảng được xây lại thành một dãy quán cà phê.",
+    "The docklands stood derelict for twenty years.": "Khu bến tàu bỏ hoang suốt hai mươi năm.",
+    "Flats now fill the former docklands.": "Giờ các căn hộ lấp kín khu bến tàu cũ.",
+    "The heritage quarter was designated in 1987.": "Khu phố di sản được công nhận năm 1987.",
+    "Rents in the heritage quarter outstrip the rest of town.": "Giá thuê trong khu phố di sản vượt xa phần còn lại của thị trấn.",
+    "Windows in a conservation area need consent.": "Thay cửa sổ trong khu bảo tồn phải có chấp thuận.",
+    "The terraces were saved by conservation area status.": "Những dãy nhà liền kề được cứu nhờ vị thế khu bảo tồn.",
+    "The baths are a listed building and still shut.": "Nhà tắm công cộng là công trình được xếp hạng mà vẫn đang đóng cửa.",
+    "Altering a listed building takes two years of paperwork.": "Muốn thay đổi một công trình được xếp hạng phải mất hai năm giấy tờ.",
+    "Only the facade was retained in the rebuild.": "Trong lần xây lại, chỉ mặt tiền được giữ lại.",
+    "The brick facade hides a concrete frame.": "Mặt tiền gạch che một bộ khung bê tông.",
+    "The streetscape improved once the signage was reduced.": "Diện mạo đường phố khá lên hẳn khi bớt biển hiệu.",
+    "A coherent streetscape matters more than one landmark.": "Một diện mạo đường phố hài hòa quan trọng hơn một dấu mốc đơn lẻ.",
+    "The cityscape is dominated by two chimneys.": "Toàn cảnh thành phố bị hai cái ống khói áp đảo.",
+    "He paints the same cityscape every winter.": "Mùa đông nào anh cũng vẽ lại đúng toàn cảnh thành phố ấy.",
+    "Public art was funded by a levy on the towers.": "Nghệ thuật công cộng được cấp vốn từ một khoản phí đánh vào các tòa tháp.",
+    "Public art here means one rusting sculpture.": "Nghệ thuật công cộng ở đây nghĩa là một tác phẩm điêu khắc đang gỉ.",
+    "A mural covers the gable end of the terrace.": "Một bức bích họa phủ kín đầu hồi dãy nhà.",
+    "The community mural was painted over by mistake.": "Bức bích họa cộng đồng bị sơn phủ do nhầm lẫn.",
+    "The fountain has been dry since the drought.": "Vòi phun nước cạn khô từ đợt hạn.",
+    "Children play in the fountain all August.": "Trẻ con chơi trong vòi phun nước suốt tháng Tám.",
+    "The statue was moved to the museum garden.": "Pho tượng được chuyển sang khu vườn của viện bảo tàng.",
+    "A statue of the founder faces the station.": "Một pho tượng người sáng lập hướng mặt về phía nhà ga.",
+    "The clock tower kept poor time for forty years.": "Tháp đồng hồ chạy sai giờ suốt bốn mươi năm.",
+    "Restoring the clock tower cost more than the market roof.": "Việc phục dựng tháp đồng hồ tốn hơn cả phần mái khu chợ.",
+    "The bandstand hosts concerts on summer Sundays.": "Nhà bát giác biểu diễn tổ chức hòa nhạc vào các Chủ nhật mùa hè.",
+    "A derelict bandstand was rebuilt by volunteers.": "Một nhà bát giác biểu diễn bỏ hoang được tình nguyện viên xây lại.",
+    "The municipal cemetery is the largest green space in the ward.": "Nghĩa trang thành phố là không gian xanh lớn nhất trong phường.",
+    "Paths through the cemetery are used as shortcuts.": "Những lối đi băng qua nghĩa trang được dùng làm đường tắt.",
+    "A flower kiosk has stood outside the station since the war.": "Một quầy bán hoa đã đứng trước nhà ga từ thời chiến tranh.",
+    "The ticket kiosk closes at six.": "Quầy bán vé đóng lúc sáu giờ.",
+    "A missing manhole cover closed the lane.": "Một nắp hố ga bị mất đã làm con hẻm phải đóng.",
+    "Crews lifted every manhole along the street.": "Các tổ công nhân mở từng nắp hố ga dọc con phố.",
+    "Scaffolding has covered the church for three years.": "Giàn giáo che kín nhà thờ suốt ba năm.",
+    "They erected scaffolding across the pavement.": "Họ dựng giàn giáo chắn ngang vỉa hè.",
+    "The building site has been idle since the funding collapsed.": "Công trường im lìm từ khi nguồn vốn sụp đổ.",
+    "Lorries leave the building site every ten minutes.": "Cứ mười phút lại có một xe tải rời công trường.",
+    "Nine cranes stood over the quarter that summer.": "Mùa hè ấy có chín cần cẩu dựng trên khu phố.",
+    "The tower crane came down in a single morning.": "Chiếc cẩu tháp được hạ xuống chỉ trong một buổi sáng.",
+    "The hoarding promises flats and a square.": "Tấm che công trường hứa hẹn những căn hộ và một quảng trường.",
+    "Shops stayed open behind the hoarding.": "Các tiệm vẫn mở cửa phía sau tấm che công trường.",
+    "The electoral ward returns three councillors.": "Phường bầu cử này bầu ra ba nghị viên hội đồng.",
+    "Two electoral wards were merged in the review.": "Hai phường bầu cử được gộp lại trong lần rà soát.",
+    "The borough runs its own schools.": "Quận này tự quản lý các trường học của mình.",
+    "Outer boroughs grew fastest after 2000.": "Các quận ngoại vi phát triển nhanh nhất sau năm 2000.",
+    "The garment district survives in three streets.": "Khu may mặc còn sót lại ở ba con phố.",
+    "Each district keeps its own market day.": "Mỗi quận giữ ngày chợ riêng của mình.",
+    "The neighbourhood changed faster than the shops did.": "Khu phố thay đổi nhanh hơn cả các tiệm buôn.",
+    "She has lived in the same neighbourhood since 1974.": "Cô đã sống trong cùng một khu phố từ năm 1974.",
+    "The shopping precinct dates from the 1960s.": "Khu phố mua sắm có từ thập niên 1960.",
+    "Cars are banned from the cathedral precinct.": "Xe hơi bị cấm vào khuôn viên nhà thờ lớn.",
+    "The old quarter kept its street pattern.": "Khu phố cổ giữ được kiểu bố trí đường phố của mình.",
+    "A cultural quarter was declared and then defunded.": "Một khu phố văn hóa được tuyên bố rồi bị cắt vốn.",
+    "The ring road tore the urban fabric in half.": "Đường vành đai xé đôi kết cấu đô thị.",
+    "Small plots preserve the urban fabric better than towers.": "Những lô đất nhỏ bảo tồn kết cấu đô thị tốt hơn các tòa tháp.",
+    "The medieval street plan survives under the shopfronts.": "Sơ đồ đường phố thời trung cổ vẫn còn dưới các mặt tiền cửa hàng.",
+    "The street plan was redrawn after the fire.": "Sơ đồ đường phố được vạch lại sau vụ cháy.",
+    "A grid layout makes the quarter easy to walk.": "Bố cục dạng ô bàn cờ làm khu phố dễ đi bộ.",
+    "The grid layout was imposed on sloping ground.": "Bố cục dạng ô bàn cờ bị áp lên một nền đất dốc.",
+    "The airport lies beyond the city limits.": "Sân bay nằm ngoài địa giới thành phố.",
+    "Rents fall sharply outside the city limits.": "Giá thuê giảm mạnh ở ngoài địa giới thành phố.",
+    "Slum clearance removed the courts and the community with them.": "Việc giải tỏa khu nhà lụp xụp đã xóa đi những khoảng sân chung và xóa luôn cả cộng đồng ở đó.",
+    "Slum clearance ran from 1956 to 1972.": "Việc giải tỏa khu nhà lụp xụp kéo dài từ năm 1956 tới 1972.",
+    "Street vendors were licensed rather than removed.": "Người bán hàng rong được cấp phép chứ không bị dẹp.",
+    "Three street vendors work the junction at dawn.": "Ba người bán hàng rong buôn bán ở ngã tư từ lúc tinh mơ.",
+    "Noise complaints rose after the terrace opened.": "Số lượt phản ánh về tiếng ồn tăng sau khi sân thượng mở.",
+    "She filed a noise complaint about the extractor fans.": "Cô gửi đơn phản ánh tiếng ồn về mấy cái quạt hút.",
+    "Infill development added forty homes without new roads.": "Việc xây chèn trên đất trống đã thêm được bốn mươi căn nhà mà không cần làm đường mới.",
+    "Infill development is cheaper than extending the suburbs.": "Xây chèn trên đất trống rẻ hơn là mở rộng vùng ngoại ô.",
+    "The vacancy rate on the parade reached a fifth.": "Tỷ lệ mặt bằng trống trên dãy hàng lên tới một phần năm.",
+    "A falling vacancy rate is the first sign of recovery here.": "Tỷ lệ mặt bằng trống giảm là dấu hiệu phục hồi đầu tiên ở đây.",
+    "The yard was rezoned for housing.": "Khu sân bãi được chuyển mục đích sang làm nhà ở.",
+    "They rezoned the strip and land values trebled.": "Họ chuyển mục đích sử dụng dải đất ấy và giá đất tăng gấp ba.",
+    "The lane was gentrified within five years.": "Con hẻm bị cao cấp hóa chỉ trong năm năm.",
+    "Cheap studios gentrify a quarter before the developers arrive.": "Những xưởng vẽ giá rẻ làm một khu phố cao cấp lên trước khi các nhà phát triển kéo đến.",
+    "Four hundred tenants were displaced by the scheme.": "Bốn trăm người thuê nhà bị dời đi vì dự án này.",
+    "Rising rents displace people quietly.": "Giá thuê tăng đẩy người ta đi một cách âm thầm.",
+    "Families were rehoused on the far side of the city.": "Các gia đình được tái định cư ở phía bên kia thành phố.",
+    "Nobody was rehoused within the same ward.": "Không ai được tái định cư trong cùng phường.",
+    "The lane was resurfaced after the gas works.": "Con hẻm được rải lại mặt đường sau khi làm xong đường khí.",
+    "They resurface one street a year.": "Mỗi năm họ rải lại mặt đường được một con phố.",
+    "The embankment was landscaped with native planting.": "Bờ kè được tạo cảnh quan bằng cây bản địa.",
+    "They landscaped the square and removed the benches.": "Họ tạo cảnh quan cho quảng trường rồi dỡ hết băng ghế.",
+    "The flats overlook the canal basin.": "Các căn hộ nhìn ra bến kênh.",
+    "Every window overlooks a wall.": "Cửa sổ nào cũng nhìn ra một bức tường.",
+    "The mill was repurposed as a college.": "Nhà máy được chuyển đổi công năng thành một trường cao đẳng.",
+    "They repurposed the depot for light industry.": "Họ chuyển đổi công năng khu kho thành khu công nghiệp nhẹ.",
+    "The lanes were designated as a conservation area.": "Những con hẻm được xác định là khu bảo tồn.",
+    "They designated the whole waterfront for housing.": "Họ xác định toàn bộ dải bờ nước dành cho nhà ở.",
+    "The town expanded along the valley floor.": "Thị trấn mở rộng dọc theo lòng thung lũng.",
+    "The campus expanded into the former goods yard.": "Khu học xá mở rộng sang bãi hàng hóa cũ.",
+    "Leafy suburbs record the lowest summer temperatures.": "Những vùng ngoại ô rợp cây ghi nhận nhiệt độ mùa hè thấp nhất.",
+    "The street is leafy because the trees survived the widening.": "Con phố rợp cây vì cây sống sót qua lần mở rộng đường.",
+    "The novel is set in a gritty dockside district.": "Tiểu thuyết lấy bối cảnh một quận bến tàu thô ráp.",
+    "Visitors call it gritty; residents call it home.": "Khách tới gọi nơi này là thô ráp; dân ở đây gọi nó là nhà.",
+    "A compact city needs fewer buses.": "Một thành phố nén gọn thì cần ít xe buýt hơn.",
+    "The centre is compact enough to cross on foot.": "Trung tâm nhỏ gọn đủ để đi bộ băng qua.",
+    "Low-rise housing replaced the two towers.": "Nhà thấp tầng thay chỗ hai tòa tháp.",
+    "The quarter stayed low-rise by local agreement.": "Khu phố giữ được dáng thấp tầng nhờ thỏa thuận của người dân.",
+    "High-density housing need not mean high towers.": "Nhà ở mật độ cao không nhất thiết phải là tháp cao.",
+    "The plan is high-density and car-free.": "Bản quy hoạch này mật độ cao và không có xe hơi.",
+    "One car-free day a month changed local opinion.": "Một ngày không xe hơi mỗi tháng đã làm thay đổi ý kiến người dân.",
+    "The new quarter is entirely car-free.": "Khu phố mới hoàn toàn không có xe hơi.",
+    "The historic centre is protected street by street.": "Khu trung tâm lịch sử được bảo vệ từng con phố một.",
+    "Lorries were banned from the historic core.": "Xe tải bị cấm vào lõi lịch sử.",
+    "Unplanned growth left whole districts without drains.": "Phát triển không theo quy hoạch để cả những quận không có hệ thống tiêu nước.",
+    "The quarter is unplanned and perfectly walkable.": "Khu phố này không theo quy hoạch mà đi bộ lại rất thuận.",
+    "Insanitary conditions persisted until the 1930s.": "Điều kiện mất vệ sinh còn dai dẳng tới thập niên 1930.",
+    "Inspectors closed two insanitary lodging houses.": "Thanh tra đã đóng hai nhà trọ mất vệ sinh.",
+    "A shabby frontage hides a working theatre.": "Một mặt tiền tồi tàn che một nhà hát vẫn đang hoạt động.",
+    "The parade looks shabby but every unit is let.": "Dãy hàng trông tồi tàn nhưng căn nào cũng có người thuê.",
+    "The picturesque lanes were kept for the tourists.": "Những con hẻm nên thơ được giữ lại cho khách du lịch.",
+    "A picturesque quarter can be an expensive place to live.": "Một khu phố nên thơ có thể là nơi sống rất đắt đỏ.",
+    "Wider kerbs made the junction pedestrian-friendly.": "Bó vỉa rộng hơn làm ngã tư thân thiện với người đi bộ.",
+    "A pedestrian-friendly layout cuts shop vacancies.": "Một bố cục thân thiện với người đi bộ giúp giảm mặt bằng bỏ trống.",
+    "Families moved out as the rents climbed.": "Các gia đình dọn đi khi giá thuê leo lên.",
+    "Half the street has moved out since the sale.": "Một nửa con phố đã dọn đi từ sau vụ chuyển nhượng.",
+    "The town spread out along three roads.": "Thị trấn trải rộng ra dọc theo ba con đường.",
+    "Housing spread out faster than the bus routes.": "Nhà ở trải rộng nhanh hơn các tuyến xe buýt.",
+    "Food stalls pop up in the empty units each winter.": "Các sạp ăn mở tạm trong những mặt bằng trống mỗi mùa đông.",
+    "A bookshop popped up in the old bank.": "Một tiệm sách mở tạm trong ngôi nhà băng cũ.",
+    "The lane was blocked off during the works.": "Con hẻm bị chắn lại trong thời gian thi công.",
+    "They blocked the alley off at both ends.": "Họ chắn cả hai đầu con hẻm.",
+    "The scheme opened up the riverside to the public.": "Dự án đã mở lối cho công chúng ra bờ sông.",
+    "Removing the wall opened the square up.": "Việc dỡ bức tường đã làm quảng trường thoáng ra.",
+    "Police cordoned off the junction for two hours.": "Cảnh sát phong tỏa ngã tư trong hai tiếng.",
+    "They cordoned the frontage off after the collapse.": "Họ phong tỏa phần mặt tiền sau vụ sụp đổ.",
+    "The flats look out over the goods yard.": "Các căn hộ nhìn ra bãi hàng hóa.",
+    "Her window looks out over the market square.": "Cửa sổ của cô nhìn ra khu chợ quảng trường.",
+    "Crews cleared away the rubble in a week.": "Các tổ công nhân dọn sạch đống đổ nát trong một tuần.",
+    "They cleared the stalls away before the parade.": "Họ dọn các sạp hàng đi trước buổi diễu hành.",
+    "One festival put the town on the map.": "Chỉ một lễ hội đã đưa thị trấn lên bản đồ.",
+    "The bridge put this district on the map at last.": "Cây cầu cuối cùng cũng đưa quận này lên bản đồ.",
+    "She grew up on the other side of the tracks.": "Cô lớn lên ở phía bên kia đường ray.",
+    "The other side of the tracks waited longest for the bypass.": "Phía bên kia đường ray phải chờ đường tránh lâu nhất.",
+    "They have open country on the doorstep.": "Họ có cả vùng đồng quê thoáng đãng ngay trước cửa.",
+    "A motorway on the doorstep halved the house prices.": "Một đường cao tốc ngay trước cửa làm giá nhà giảm một nửa.",
+    "Everything is within walking distance of the square.": "Mọi thứ đều nằm trong tầm đi bộ từ quảng trường.",
+    "The school is within walking distance for most pupils.": "Trường học nằm trong tầm đi bộ với phần lớn học sinh.",
+    "Urban planners were overruled by the committee.": "Các nhà quy hoạch đô thị bị ủy ban gạt ý kiến.",
+    "The urban planner argued for smaller plots.": "Nhà quy hoạch đô thị đã tranh luận cho những lô đất nhỏ hơn.",
+    "An out-of-town shopping centre emptied the parade.": "Một trung tâm mua sắm ngoại thành đã làm trống cả dãy hàng.",
+    "The shopping centre was built over the old market.": "Trung tâm mua sắm được xây trên khu chợ cũ.",
+    "Refuse collection moved to fortnightly in 2018.": "Việc thu gom rác chuyển sang hai tuần một lần vào năm 2018.",
+    "Narrow lanes make refuse collection slow and costly.": "Những con hẻm hẹp làm việc thu gom rác chậm và tốn kém.",
+    "The urban footprint doubled while the population grew by a fifth.": "Diện tích chiếm đất của thành phố tăng gấp đôi trong khi dân số chỉ tăng một phần năm.",
+    "Infill keeps the urban footprint stable.": "Việc xây chèn giữ cho diện tích chiếm đất của thành phố không đổi.",
+    "Neighbours held a street party when the lane was closed.": "Láng giềng tổ chức tiệc đường phố khi con hẻm được đóng lại.",
+    "The street party needed a licence and two barriers.": "Buổi tiệc đường phố cần một giấy phép và hai dải chắn.",
+    "The estate was built in the middle of nowhere.": "Khu nhà được xây ở nơi đồng không mông quạnh.",
+    "A business park in the middle of nowhere needs car parks.": "Một khu văn phòng ở nơi đồng không mông quạnh thì cần bãi đỗ xe."
+  }
+}

@@ -1,0 +1,2231 @@
+{
+  "classes": [
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "scientific method",
+      "phương pháp khoa học",
+      "danh từ đếm được, thường số ít; follow/apply + the scientific method",
+      [
+        "The scientific method is a habit of doubting your own result.",
+        "They applied the scientific method to a question nobody had framed."
+      ],
+      "ˌsaɪənˈtɪfɪk ˈmeθəd",
+      0
+    ],
+    [
+      "hypothesis",
+      "giả thuyết",
+      "danh từ đếm được, số nhiều hypotheses; form/test + a hypothesis",
+      [
+        "The hypothesis survived nine rounds of testing.",
+        "She formed a hypothesis from one odd reading."
+      ],
+      "haɪˈpɒθəsɪs",
+      1
+    ],
+    [
+      "theory",
+      "lí thuyết",
+      "danh từ đếm được; propose/overturn + a theory",
+      [
+        "The theory explained everything except the timing.",
+        "One measurement overturned a theory held for a century."
+      ],
+      "ˈθɪəri",
+      1
+    ],
+    [
+      "experiment",
+      "thí nghiệm",
+      "danh từ đếm được; run/design + an experiment",
+      [
+        "The experiment ran for eleven months.",
+        "A badly designed experiment wastes a year."
+      ],
+      "ɪkˈsperɪmənt",
+      1
+    ],
+    [
+      "control group",
+      "nhóm đối chứng",
+      "danh từ đếm được; a + control group + receives",
+      [
+        "The control group received no treatment at all.",
+        "Without a control group the result means little."
+      ],
+      "kənˈtrəʊl ɡruːp",
+      0
+    ],
+    [
+      "variable",
+      "biến số",
+      "danh từ đếm được; isolate/a confounding + variable",
+      [
+        "One variable had been left uncontrolled.",
+        "They isolated each variable in turn."
+      ],
+      "ˈveəriəbl",
+      1
+    ],
+    [
+      "sample size",
+      "cỡ mẫu",
+      "danh từ đếm được; a small/increase + the sample size",
+      [
+        "The sample size was nine, which explains everything.",
+        "They increased the sample size and the effect disappeared."
+      ],
+      "ˈsɑːmpl saɪz",
+      0
+    ],
+    [
+      "findings",
+      "các kết quả nghiên cứu",
+      "danh từ số nhiều; publish/replicate + the findings",
+      [
+        "The findings were published two years after the work.",
+        "Nobody has replicated the findings since."
+      ],
+      "ˈfaɪndɪŋz",
+      1
+    ],
+    [
+      "evidence",
+      "bằng chứng",
+      "danh từ không đếm được; gather/weigh + evidence",
+      [
+        "The evidence points one way and the funding another.",
+        "They gathered evidence for nine field seasons."
+      ],
+      "ˈevɪdəns",
+      1
+    ],
+    [
+      "referee report",
+      "báo cáo phản biện",
+      "danh từ đếm được; receive/a + referee report",
+      [
+        "The referee report caught the arithmetic error.",
+        "Two referee reports contradicted each other."
+      ],
+      "ˌrefəˈriː rɪˈpɔːt",
+      0
+    ],
+    [
+      "replication",
+      "việc lặp lại nghiên cứu",
+      "danh từ không đếm được; attempt + replication",
+      [
+        "Replication is the least funded and most necessary work.",
+        "Two attempts at replication failed."
+      ],
+      "ˌreplɪˈkeɪʃn",
+      1
+    ],
+    [
+      "research paper",
+      "bài báo nghiên cứu",
+      "danh từ đếm được; write/submit + a research paper",
+      [
+        "The research paper runs to nine pages and four years of work.",
+        "They submitted the research paper to three journals."
+      ],
+      "rɪˈsɜːtʃ ˈpeɪpə",
+      0
+    ],
+    [
+      "journal article",
+      "bài báo đăng trên tạp chí",
+      "danh từ đếm được; publish/cite + a journal article",
+      [
+        "The journal article is behind a paywall nobody local can pass.",
+        "She cited the same journal article in every lecture."
+      ],
+      "ˈdʒɜːnl ˈɑːtɪkl",
+      0
+    ],
+    [
+      "impact factor",
+      "hệ số ảnh hưởng (của tạp chí)",
+      "danh từ đếm được; a high + impact factor",
+      [
+        "The journal has a high impact factor and a narrow readership.",
+        "Impact factor measures the journal, not the paper."
+      ],
+      "ˈɪmpækt ˈfæktə",
+      0
+    ],
+    [
+      "laboratory",
+      "phòng thí nghiệm",
+      "danh từ đếm được; work in/equip + a laboratory",
+      [
+        "The laboratory had one working fume cupboard.",
+        "She worked in the same laboratory for thirty years."
+      ],
+      "ləˈbɒrətri",
+      1
+    ],
+    [
+      "fieldwork",
+      "công tác thực địa",
+      "danh từ không đếm được; carry out/three seasons of + fieldwork",
+      [
+        "Fieldwork took three summers and produced one table.",
+        "Fieldwork in winter was abandoned after the first attempt."
+      ],
+      "ˈfiːldwɜːk",
+      1
+    ],
+    [
+      "specimen",
+      "mẫu vật",
+      "danh từ đếm được; collect/label + a specimen",
+      [
+        "Each specimen was labelled with the date and depth.",
+        "Nine thousand specimens sit in unopened drawers."
+      ],
+      "ˈspesɪmən",
+      1
+    ],
+    [
+      "microscope",
+      "kính hiển vi",
+      "danh từ đếm được; use/under + a microscope",
+      [
+        "Under the microscope the structure is obvious.",
+        "The microscope was donated by a retired dentist."
+      ],
+      "ˈmaɪkrəskəʊp",
+      1
+    ],
+    [
+      "telescope",
+      "kính viễn vọng",
+      "danh từ đếm được; build/point + a telescope",
+      [
+        "The telescope sees further than anything built before it.",
+        "They pointed the telescope at an empty patch of sky."
+      ],
+      "ˈtelɪskəʊp",
+      1
+    ],
+    [
+      "apparatus",
+      "bộ thiết bị thí nghiệm",
+      "danh từ không đếm được; set up/dismantle + apparatus",
+      [
+        "The apparatus took two days to set up.",
+        "Half the apparatus was built in the workshop."
+      ],
+      "ˌæpəˈreɪtəs",
+      1
+    ],
+    [
+      "measurement",
+      "phép đo, số đo",
+      "danh từ đếm được; take/repeat + a measurement",
+      [
+        "Every measurement was repeated three times.",
+        "One measurement contradicted the whole series."
+      ],
+      "ˈmeʒəmənt",
+      1
+    ],
+    [
+      "calibration",
+      "việc hiệu chuẩn",
+      "danh từ đếm được hoặc không; check/regular + calibration",
+      [
+        "The calibration had drifted over the winter.",
+        "Regular calibration is dull and non-negotiable."
+      ],
+      "ˌkælɪˈbreɪʃn",
+      1
+    ],
+    [
+      "accuracy",
+      "độ chính xác so với giá trị thật",
+      "danh từ không đếm được; improve/check + accuracy",
+      [
+        "Accuracy matters more than resolution here.",
+        "They improved accuracy by cooling the detector."
+      ],
+      "ˈækjərəsi",
+      1
+    ],
+    [
+      "precision",
+      "độ chụm của kết quả đo",
+      "danh từ không đếm được; high/improve + precision",
+      [
+        "High precision with poor accuracy fools everyone.",
+        "Precision improved tenfold with the new instrument."
+      ],
+      "prɪˈsɪʒn",
+      1
+    ],
+    [
+      "margin of error",
+      "biên độ sai số",
+      "danh từ đếm được; a + margin of error + of + số liệu",
+      [
+        "The margin of error is wider than the effect claimed.",
+        "They quoted the figure without any margin of error."
+      ],
+      "ˈmɑːdʒɪn ɒv ˈerə",
+      0
+    ],
+    [
+      "statistical significance",
+      "ý nghĩa thống kê",
+      "danh từ không đếm được; reach/claim + statistical significance",
+      [
+        "The result never reached statistical significance.",
+        "Statistical significance is not the same as importance."
+      ],
+      "stəˈtɪstɪkl sɪɡˈnɪfɪkəns",
+      0
+    ],
+    [
+      "correlation",
+      "mối tương quan",
+      "danh từ đếm được; find/a strong + correlation",
+      [
+        "They found a strong correlation and no mechanism.",
+        "The correlation held in four countries out of nine."
+      ],
+      "ˌkɒrəˈleɪʃn",
+      1
+    ],
+    [
+      "causation",
+      "quan hệ nhân quả",
+      "danh từ không đếm được; establish/infer + causation",
+      [
+        "Correlation was clear; causation was not.",
+        "Establishing causation required a controlled trial."
+      ],
+      "kɔːˈzeɪʃn",
+      1
+    ],
+    [
+      "bias",
+      "sai lệch, thiên lệch (trong nghiên cứu)",
+      "danh từ đếm được hoặc không; selection/publication + bias",
+      [
+        "Publication bias hides every negative result.",
+        "Selection bias explained most of the difference."
+      ],
+      "ˈbaɪəs",
+      1
+    ],
+    [
+      "breakthrough",
+      "bước đột phá",
+      "danh từ đếm được; a major/achieve + a breakthrough",
+      [
+        "The breakthrough came from a failed experiment.",
+        "They achieved the breakthrough with borrowed equipment."
+      ],
+      "ˈbreɪkθruː",
+      1
+    ],
+    [
+      "discovery",
+      "phát hiện",
+      "danh từ đếm được; make/announce + a discovery",
+      [
+        "The discovery was made by a student checking old data.",
+        "They announced the discovery before anyone had checked it."
+      ],
+      "dɪˈskʌvəri",
+      1
+    ],
+    [
+      "invention",
+      "phát minh",
+      "danh từ đếm được; an + invention + transforms",
+      [
+        "The invention was ignored for forty years.",
+        "One invention changed how the whole trade worked."
+      ],
+      "ɪnˈvenʃn",
+      1
+    ],
+    [
+      "research funding",
+      "kinh phí nghiên cứu",
+      "danh từ không đếm được; secure/cut + research funding",
+      [
+        "Research funding goes to safe questions.",
+        "Research funding was cut in the middle of the project."
+      ],
+      "rɪˈsɜːtʃ ˈfʌndɪŋ",
+      0
+    ],
+    [
+      "research institute",
+      "viện nghiên cứu",
+      "danh từ đếm được; found/a + research institute",
+      [
+        "The research institute employs ninety people.",
+        "A research institute was founded on one private legacy."
+      ],
+      "rɪˈsɜːtʃ ˈɪnstɪtjuːt",
+      0
+    ],
+    [
+      "researcher",
+      "nhà nghiên cứu",
+      "danh từ đếm được; an early-career + researcher",
+      [
+        "Early-career researchers hold the shortest contracts.",
+        "Two researchers shared one microscope."
+      ],
+      "rɪˈsɜːtʃə",
+      1
+    ],
+    [
+      "scientist",
+      "nhà khoa học",
+      "danh từ đếm được; a + scientist + argues/publishes",
+      [
+        "Nine scientists signed the letter.",
+        "The scientist refused to overstate the result."
+      ],
+      "ˈsaɪəntɪst",
+      1
+    ],
+    [
+      "physicist",
+      "nhà vật lí",
+      "danh từ đếm được; a theoretical + physicist",
+      [
+        "A theoretical physicist predicted the particle in 1964.",
+        "Two physicists shared the prize."
+      ],
+      "ˈfɪzɪsɪst",
+      1
+    ],
+    [
+      "chemist",
+      "nhà hoá học",
+      "danh từ đếm được; an industrial + chemist",
+      [
+        "An industrial chemist solved the problem in a week.",
+        "The chemist kept nine notebooks of failures."
+      ],
+      "ˈkemɪst",
+      1
+    ],
+    [
+      "biologist",
+      "nhà sinh học",
+      "danh từ đếm được; a marine/a + biologist + studies",
+      [
+        "The biologist counted the same colony for thirty years.",
+        "Two biologists disagreed about the classification."
+      ],
+      "baɪˈɒlədʒɪst",
+      1
+    ],
+    [
+      "geneticist",
+      "nhà di truyền học",
+      "danh từ đếm được; a + geneticist + sequences",
+      [
+        "The geneticist traced the line back nine generations.",
+        "Geneticists revised the family tree entirely."
+      ],
+      "dʒəˈnetɪsɪst",
+      1
+    ],
+    [
+      "astronomer",
+      "nhà thiên văn",
+      "danh từ đếm được; an amateur + astronomer",
+      [
+        "An amateur astronomer spotted the comet first.",
+        "Astronomers booked the telescope two years ahead."
+      ],
+      "əˈstrɒnəmə",
+      1
+    ],
+    [
+      "research field",
+      "lĩnh vực nghiên cứu",
+      "danh từ đếm được; a + research field + emerges",
+      [
+        "The research field barely existed in 1950.",
+        "Two research fields use the same word for different things."
+      ],
+      "rɪˈsɜːtʃ fiːld",
+      0
+    ],
+    [
+      "physics",
+      "vật lí học",
+      "danh từ không đếm được; study/particle + physics",
+      [
+        "Particle physics needs machines the size of a town.",
+        "She teaches physics to pupils who will never use it."
+      ],
+      "ˈfɪzɪks",
+      1
+    ],
+    [
+      "chemistry",
+      "hoá học",
+      "danh từ không đếm được; organic/study + chemistry",
+      [
+        "Organic chemistry defeated half the year group.",
+        "The chemistry of the soil explains the whole harvest."
+      ],
+      "ˈkemɪstri",
+      1
+    ],
+    [
+      "biology",
+      "sinh học",
+      "danh từ không đếm được; marine/study + biology",
+      [
+        "Biology here was taught from one shelf of textbooks.",
+        "Biology was the last subject to go quantitative."
+      ],
+      "baɪˈɒlədʒi",
+      1
+    ],
+    [
+      "genetics",
+      "di truyền học",
+      "danh từ không đếm được; study/human + genetics",
+      [
+        "Genetics answered a question history could not.",
+        "Human genetics advanced faster than the ethics did."
+      ],
+      "dʒəˈnetɪks",
+      1
+    ],
+    [
+      "genome",
+      "bộ gen",
+      "danh từ đếm được; sequence/the human + genome",
+      [
+        "The genome was sequenced in thirteen years and now takes a day.",
+        "Sequencing one genome cost a billion and now costs little."
+      ],
+      "ˈdʒiːnəʊm",
+      1
+    ],
+    [
+      "gene",
+      "gen",
+      "danh từ đếm được; a + gene + codes for + N",
+      [
+        "The gene codes for a single protein.",
+        "Nine genes influence the same trait."
+      ],
+      "dʒiːn",
+      1
+    ],
+    [
+      "chromosome",
+      "nhiễm sắc thể",
+      "danh từ đếm được; a + chromosome + carries",
+      [
+        "Each chromosome carries thousands of genes.",
+        "The extra chromosome explains the condition."
+      ],
+      "ˈkrəʊməsəʊm",
+      1
+    ],
+    [
+      "cell",
+      "tế bào",
+      "danh từ đếm được; a + cell + divides",
+      [
+        "The cell divides every twenty hours.",
+        "Nine cells were enough to start the culture."
+      ],
+      "sel",
+      1
+    ],
+    [
+      "molecule",
+      "phân tử",
+      "danh từ đếm được; a + molecule + binds",
+      [
+        "The molecule binds to one site only.",
+        "They modelled the molecule before synthesising it."
+      ],
+      "ˈmɒlɪkjuːl",
+      1
+    ],
+    [
+      "atom",
+      "nguyên tử",
+      "danh từ đếm được; an + atom + consists of + N",
+      [
+        "The atom is mostly empty space.",
+        "They counted atoms one layer at a time."
+      ],
+      "ˈætəm",
+      1
+    ],
+    [
+      "particle",
+      "hạt cơ bản",
+      "danh từ đếm được; detect/a subatomic + particle",
+      [
+        "The particle existed for a fraction of a second.",
+        "Detecting the particle took nine years."
+      ],
+      "ˈpɑːtɪkl",
+      1
+    ],
+    [
+      "element",
+      "nguyên tố",
+      "danh từ đếm được; a chemical/an + element + occurs",
+      [
+        "The element occurs naturally in two minerals.",
+        "Nine elements make up most of the crust."
+      ],
+      "ˈelɪmənt",
+      1
+    ],
+    [
+      "compound",
+      "hợp chất",
+      "danh từ đếm được; a chemical + compound + forms",
+      [
+        "The compound breaks down in sunlight.",
+        "They synthesised a compound nobody had made before."
+      ],
+      "ˈkɒmpaʊnd",
+      1
+    ],
+    [
+      "chemical reaction",
+      "phản ứng hoá học",
+      "danh từ đếm được; a + chemical reaction + occurs",
+      [
+        "The chemical reaction releases heat quickly.",
+        "One chemical reaction explains the whole smell."
+      ],
+      "ˈkemɪkl riˈækʃn",
+      0
+    ],
+    [
+      "catalyst",
+      "chất xúc tác",
+      "danh từ đếm được; act as/a + catalyst",
+      [
+        "The catalyst speeds the reaction without being consumed.",
+        "A cheaper catalyst made the process viable."
+      ],
+      "ˈkætəlɪst",
+      1
+    ],
+    [
+      "enzyme",
+      "enzim",
+      "danh từ đếm được; an + enzyme + breaks down + N",
+      [
+        "The enzyme breaks down starch in minutes.",
+        "Without the enzyme nothing happens at that temperature."
+      ],
+      "ˈenzaɪm",
+      1
+    ],
+    [
+      "microbe",
+      "vi sinh vật",
+      "danh từ đếm được; a + microbe + lives/thrives",
+      [
+        "The microbe lives in water near boiling point.",
+        "Microbes in the gut outnumber the body's own cells."
+      ],
+      "ˈmaɪkrəʊb",
+      1
+    ],
+    [
+      "evolution",
+      "quá trình tiến hoá",
+      "danh từ không đếm được; the + evolution of + N",
+      [
+        "The evolution of flight happened at least four times.",
+        "Evolution explains the structure and not the beauty."
+      ],
+      "ˌiːvəˈluːʃn",
+      1
+    ],
+    [
+      "natural selection",
+      "chọn lọc tự nhiên",
+      "danh từ không đếm được; by + natural selection",
+      [
+        "Resistance spread by natural selection within three seasons.",
+        "Natural selection acts on what already varies."
+      ],
+      "ˈnætʃrəl sɪˈlekʃən",
+      0
+    ],
+    [
+      "fossil",
+      "hoá thạch",
+      "danh từ đếm được; find/date + a fossil",
+      [
+        "The fossil was found in a road cutting.",
+        "Dating the fossil changed the whole sequence."
+      ],
+      "ˈfɒsl",
+      1
+    ],
+    [
+      "geology",
+      "địa chất học",
+      "danh từ không đếm được; the + geology of + N",
+      [
+        "The geology of the valley explains where the springs are.",
+        "Geology decided where every village was built."
+      ],
+      "dʒiˈɒlədʒi",
+      1
+    ],
+    [
+      "plate tectonics",
+      "thuyết kiến tạo mảng",
+      "danh từ không đếm được; plate tectonics + explains",
+      [
+        "Plate tectonics explains the whole mountain chain.",
+        "Plate tectonics was resisted for forty years."
+      ],
+      "pleɪt tekˈtɒnɪks",
+      0
+    ],
+    [
+      "seismic activity",
+      "hoạt động địa chấn",
+      "danh từ không đếm được; monitor/record + seismic activity",
+      [
+        "Seismic activity was recorded nine kilometres down.",
+        "They monitor seismic activity from three stations."
+      ],
+      "ˈsaɪzmɪk ækˈtɪvəti",
+      0
+    ],
+    [
+      "astronomy",
+      "thiên văn học",
+      "danh từ không đếm được; study/radio + astronomy",
+      [
+        "Radio astronomy began with surplus wartime equipment.",
+        "Astronomy is the oldest quantitative science."
+      ],
+      "əˈstrɒnəmi",
+      1
+    ],
+    [
+      "galaxy",
+      "thiên hà",
+      "danh từ đếm được; a spiral/a + galaxy + contains",
+      [
+        "The galaxy contains two hundred billion stars.",
+        "Nine galaxies appear in that single image."
+      ],
+      "ˈɡæləksi",
+      1
+    ],
+    [
+      "solar system",
+      "hệ mặt trời",
+      "danh từ đếm được, thường số ít; the + solar system + formed",
+      [
+        "The solar system formed from one collapsing cloud.",
+        "Nothing in the solar system is as still as it looks."
+      ],
+      "ˈsəʊlə ˈsɪstəm",
+      0
+    ],
+    [
+      "orbit",
+      "quỹ đạo",
+      "danh từ đếm được; enter/a low-earth + orbit",
+      [
+        "The satellite entered a low-earth orbit.",
+        "Its orbit decays by a kilometre a year."
+      ],
+      "ˈɔːbɪt",
+      1
+    ],
+    [
+      "space probe",
+      "tàu thăm dò không gian",
+      "danh từ đếm được; launch/a + space probe",
+      [
+        "The space probe is still transmitting after forty years.",
+        "A space probe reached the comet in 2014."
+      ],
+      "speɪs prəʊb",
+      0
+    ],
+    [
+      "space station",
+      "trạm không gian",
+      "danh từ đếm được; dock at/a + space station",
+      [
+        "The space station is crewed continuously.",
+        "Nine countries use the same space station."
+      ],
+      "speɪs ˈsteɪʃn",
+      0
+    ],
+    [
+      "astronaut",
+      "nhà du hành vũ trụ",
+      "danh từ đếm được; train/an + astronaut",
+      [
+        "The astronaut spent eleven months in orbit.",
+        "Astronauts train for nine years before a first flight."
+      ],
+      "ˈæstrənɔːt",
+      1
+    ],
+    [
+      "spacecraft",
+      "tàu vũ trụ",
+      "danh từ đếm được hoặc không; launch/a + spacecraft",
+      [
+        "The spacecraft used the planet's gravity to turn.",
+        "Two spacecraft were lost on the same mission."
+      ],
+      "ˈspeɪskrɑːft",
+      1
+    ],
+    [
+      "asteroid",
+      "tiểu hành tinh",
+      "danh từ đếm được; track/an + asteroid + passes",
+      [
+        "The asteroid passed closer than the moon.",
+        "They track nine thousand asteroids continuously."
+      ],
+      "ˈæstərɔɪd",
+      1
+    ],
+    [
+      "black hole",
+      "lỗ đen",
+      "danh từ đếm được; detect/a + black hole",
+      [
+        "A black hole sits at the centre of most galaxies.",
+        "They photographed the shadow of a black hole."
+      ],
+      "blæk həʊl",
+      0
+    ],
+    [
+      "light year",
+      "năm ánh sáng",
+      "danh từ đếm được; be + số + light years + away",
+      [
+        "The star is nine hundred light years away.",
+        "A light year measures distance, not time."
+      ],
+      "laɪt jɪə",
+      0
+    ],
+    [
+      "gravity",
+      "lực hấp dẫn, trọng lực",
+      "danh từ không đếm được; the force of + gravity",
+      [
+        "Gravity is the weakest force and the one that shapes everything.",
+        "Low gravity weakens bone within weeks."
+      ],
+      "ˈɡrævəti",
+      1
+    ],
+    [
+      "observatory",
+      "đài quan sát",
+      "danh từ đếm được; build/an + observatory",
+      [
+        "The observatory was built above the cloud layer.",
+        "An observatory needs darkness more than money."
+      ],
+      "əbˈzɜːvətri",
+      1
+    ],
+    [
+      "space exploration",
+      "thám hiểm không gian",
+      "danh từ không đếm được; fund + space exploration",
+      [
+        "Space exploration returned more to medicine than to mining.",
+        "Space exploration is cheapest when it is shared."
+      ],
+      "speɪs ˌekspləˈreɪʃn",
+      0
+    ],
+    [
+      "cosmic radiation",
+      "bức xạ vũ trụ",
+      "danh từ không đếm được; shield sb from + cosmic radiation",
+      [
+        "Cosmic radiation limits how long a crew can stay out.",
+        "Shielding against cosmic radiation adds weight nobody can launch."
+      ],
+      "ˈkɒzmɪk ˌreɪdiˈeɪʃn",
+      0
+    ],
+    [
+      "measure",
+      "đo lường",
+      "measure + N; measure sth in + N",
+      [
+        "They measured the drift in millimetres a year.",
+        "What cannot be measured still exists."
+      ],
+      "ˈmeʒə",
+      2
+    ],
+    [
+      "calculate",
+      "tính toán",
+      "calculate + N; danh từ calculation",
+      [
+        "She calculated the orbit by hand in 1961.",
+        "They calculated the dose from body weight."
+      ],
+      "ˈkælkjəleɪt",
+      2
+    ],
+    [
+      "analyse",
+      "phân tích",
+      "analyse + N; thường bị động",
+      [
+        "The samples were analysed in two laboratories.",
+        "They analysed nine years of readings in a fortnight."
+      ],
+      "ˈænəlaɪz",
+      2
+    ],
+    [
+      "hypothesise",
+      "đưa ra giả thuyết",
+      "hypothesise that + clause",
+      [
+        "They hypothesised that the gap was caused by the current.",
+        "He hypothesised a fourth source and then found it."
+      ],
+      "haɪˈpɒθəsaɪz",
+      2
+    ],
+    [
+      "prove",
+      "chứng minh",
+      "prove + N; prove that + clause",
+      [
+        "Nothing in the paper proves the mechanism.",
+        "They proved the opposite of what they set out to show."
+      ],
+      "pruːv",
+      2
+    ],
+    [
+      "disprove",
+      "bác bỏ",
+      "disprove + N; thường bị động",
+      [
+        "The theory was disproved by one careful survey.",
+        "A single counterexample disproves the rule."
+      ],
+      "dɪsˈpruːv",
+      2
+    ],
+    [
+      "replicate",
+      "lặp lại nghiên cứu để kiểm chứng",
+      "replicate + N; thường bị động",
+      [
+        "The result has never been replicated.",
+        "Two groups replicated the finding independently."
+      ],
+      "ˈreplɪkeɪt",
+      2
+    ],
+    [
+      "mimic",
+      "bắt chước, mô phỏng",
+      "mimic + N; thường bị động",
+      [
+        "The compound mimics the natural hormone.",
+        "They mimicked the flood conditions in a tank."
+      ],
+      "ˈmɪmɪk",
+      2
+    ],
+    [
+      "discover",
+      "phát hiện ra",
+      "discover + N; thường bị động",
+      [
+        "The species was discovered in a market, not a forest.",
+        "They discovered the error after publication."
+      ],
+      "dɪˈskʌvə",
+      2
+    ],
+    [
+      "isolate",
+      "phân lập, tách riêng",
+      "isolate + N; thường bị động",
+      [
+        "The compound was isolated from bark.",
+        "They isolated the effect by cooling the sample."
+      ],
+      "ˈaɪsəleɪt",
+      2
+    ],
+    [
+      "synthesise",
+      "tổng hợp",
+      "synthesise + N; thường bị động",
+      [
+        "The drug was synthesised in nine steps.",
+        "They synthesised the molecule and found a cheaper route."
+      ],
+      "ˈsɪnθəsaɪz",
+      2
+    ],
+    [
+      "classify",
+      "phân loại",
+      "classify + N + as + N; thường bị động",
+      [
+        "The specimen was classified as a new subspecies.",
+        "They classified every sample by depth."
+      ],
+      "ˈklæsɪfaɪ",
+      2
+    ],
+    [
+      "quantify",
+      "lượng hoá, đo bằng con số",
+      "quantify + N; thường bị động",
+      [
+        "The loss has never been quantified.",
+        "They quantified the effect for the first time."
+      ],
+      "ˈkwɒntɪfaɪ",
+      2
+    ],
+    [
+      "estimate",
+      "ước tính",
+      "estimate + N + at + N; thường bị động",
+      [
+        "The age was estimated at nine thousand years.",
+        "They estimated the population from nest counts."
+      ],
+      "ˈestɪmeɪt",
+      2
+    ],
+    [
+      "predict",
+      "dự đoán",
+      "predict + N; predict that + clause",
+      [
+        "The model predicted the surge within an hour.",
+        "Nobody predicted the second peak."
+      ],
+      "prɪˈdɪkt",
+      2
+    ],
+    [
+      "scientific",
+      "(thuộc về) khoa học",
+      "scientific + N (evidence, consensus)",
+      [
+        "Scientific consensus formed slowly and held.",
+        "The claim has no scientific basis at all."
+      ],
+      "ˌsaɪənˈtɪfɪk",
+      3
+    ],
+    [
+      "empirical",
+      "thực nghiệm (dựa trên quan sát)",
+      "empirical + N (evidence, study)",
+      [
+        "Empirical evidence contradicted the model twice.",
+        "The rule was empirical before anyone explained it."
+      ],
+      "ɪmˈpɪrɪkl",
+      3
+    ],
+    [
+      "theoretical",
+      "mang tính lí thuyết",
+      "theoretical + N (physics, model)",
+      [
+        "The objection is theoretical and still worth answering.",
+        "Theoretical work predicted the result by nine years."
+      ],
+      "ˌθɪəˈretɪkl",
+      3
+    ],
+    [
+      "experimental",
+      "mang tính thử nghiệm",
+      "experimental + N (design, treatment)",
+      [
+        "The experimental design had one obvious flaw.",
+        "Experimental results came in two years later."
+      ],
+      "ɪkˌsperɪˈmentl",
+      3
+    ],
+    [
+      "quantitative",
+      "định lượng",
+      "quantitative + N (data, method)",
+      [
+        "Quantitative data settled the argument.",
+        "Quantitative methods reached the discipline late."
+      ],
+      "ˈkwɒntɪtətɪv",
+      3
+    ],
+    [
+      "qualitative",
+      "định tính",
+      "qualitative + N (research, difference)",
+      [
+        "Qualitative interviews explained what the numbers hid.",
+        "The difference is qualitative, not one of degree."
+      ],
+      "ˈkwɒlɪtətɪv",
+      3
+    ],
+    [
+      "exacting",
+      "đòi hỏi độ chính xác cao",
+      "exacting + N (standard, procedure)",
+      [
+        "The procedure is exacting and desperately slow.",
+        "Exacting standards take the time nobody has."
+      ],
+      "ɪɡˈzæktɪŋ",
+      3
+    ],
+    [
+      "reproducible",
+      "có thể tái lập",
+      "be reproducible; a reproducible + N",
+      [
+        "The effect is reproducible in two laboratories.",
+        "Reproducible results are the only kind that count."
+      ],
+      "ˌriːprəˈdjuːsəbl",
+      3
+    ],
+    [
+      "inconclusive",
+      "chưa đi đến kết luận",
+      "be inconclusive; an inconclusive + N",
+      [
+        "The trial was inconclusive and was never repeated.",
+        "Nine studies produced inconclusive results."
+      ],
+      "ˌɪnkənˈkluːsɪv",
+      3
+    ],
+    [
+      "groundbreaking",
+      "mang tính đột phá",
+      "groundbreaking + N (work, study)",
+      [
+        "The groundbreaking paper was rejected twice first.",
+        "Groundbreaking work often looks dull at the time."
+      ],
+      "ˈɡraʊndbreɪkɪŋ",
+      3
+    ],
+    [
+      "peer-reviewed",
+      "đã qua phản biện",
+      "a peer-reviewed + N (journal, paper)",
+      [
+        "Only peer-reviewed work was accepted as evidence.",
+        "The claim has never appeared in a peer-reviewed journal."
+      ],
+      "pɪə rɪˈvjuːd",
+      3
+    ],
+    [
+      "hypothetical",
+      "mang tính giả định",
+      "a hypothetical + N (case, scenario)",
+      [
+        "The hypothetical case turned out to be real.",
+        "They modelled a hypothetical release of the gas."
+      ],
+      "ˌhaɪpəˈθetɪkl",
+      3
+    ],
+    [
+      "applied",
+      "ứng dụng",
+      "applied + N (research, science)",
+      [
+        "Applied research attracts money; basic research attracts prizes.",
+        "The institute does applied work for the water industry."
+      ],
+      "əˈplaɪd",
+      3
+    ],
+    [
+      "conduct",
+      "tiến hành nghiên cứu",
+      "conduct + N; thường bị động",
+      [
+        "They conducted the survey over two winters.",
+        "The tests were conducted in three laboratories."
+      ],
+      "kənˈdʌkt",
+      2
+    ],
+    [
+      "hit upon",
+      "chợt tìm ra",
+      "hit upon + N; không tách được",
+      [
+        "She hit upon a simpler explanation.",
+        "They hit upon the design by accident."
+      ],
+      "hɪt əˈpɒn",
+      4
+    ],
+    [
+      "build on",
+      "phát triển dựa trên",
+      "build on + N; không tách được",
+      [
+        "The work builds on measurements made in 1958.",
+        "They built on a method nobody had published."
+      ],
+      "bɪld ɒn",
+      4
+    ],
+    [
+      "narrow down",
+      "thu hẹp phạm vi",
+      "narrow down + N hoặc narrow + N + down; tách được",
+      [
+        "They narrowed the search down to nine sites.",
+        "The cause was narrowed down over two seasons."
+      ],
+      "ˈnærəʊ daʊn",
+      4
+    ],
+    [
+      "single out",
+      "tách riêng ra để xét",
+      "single out + N hoặc single + N + out; tách được",
+      [
+        "One gene was singled out for closer study.",
+        "They singled the outlier out and reran everything."
+      ],
+      "ˈsɪŋɡl aʊt",
+      4
+    ],
+    [
+      "point to",
+      "cho thấy, chỉ ra",
+      "point to + N; không tách được",
+      [
+        "The data point to a single source.",
+        "Everything points to contamination in the laboratory."
+      ],
+      "pɔɪnt tuː",
+      4
+    ],
+    [
+      "account for",
+      "giải thích được, chiếm tỉ lệ",
+      "account for + N; không tách được",
+      [
+        "Measurement error accounts for most of the spread.",
+        "Two factors account for ninety per cent of the variation."
+      ],
+      "əˈkaʊnt fɔː",
+      4
+    ],
+    [
+      "null hypothesis",
+      "giả thuyết không",
+      "danh từ đếm được; reject/fail to reject + the null hypothesis",
+      [
+        "The null hypothesis could not be rejected.",
+        "Stating the null hypothesis first disciplines the whole design."
+      ],
+      "nʌl haɪˈpɒθəsɪs",
+      0
+    ],
+    [
+      "laboratory technician",
+      "kĩ thuật viên phòng thí nghiệm",
+      "danh từ đếm được; a + laboratory technician + prepares",
+      [
+        "The laboratory technician prepared nine hundred slides.",
+        "Two laboratory technicians keep the whole building running."
+      ],
+      "ləˈbɒrətri tekˈnɪʃn",
+      0
+    ],
+    [
+      "research grant",
+      "khoản tài trợ nghiên cứu",
+      "danh từ đếm được; win/renew + a research grant",
+      [
+        "The research grant runs for three years.",
+        "They won a research grant at the fourth attempt."
+      ],
+      "rɪˈsɜːtʃ ɡrɑːnt",
+      0
+    ],
+    [
+      "trial and error",
+      "thử và sai",
+      "by/through + trial and error",
+      [
+        "The method was found by trial and error over nine years.",
+        "Trial and error is a method, not a failure of method."
+      ],
+      "ˈtraɪəl ænd ˈerə",
+      5
+    ],
+    [
+      "back to the drawing board",
+      "quay lại làm từ đầu",
+      "go + back to the drawing board",
+      [
+        "The result sent them back to the drawing board.",
+        "After the third failure it was back to the drawing board."
+      ],
+      "bæk tuː ðə ˈdrɔːɪŋ bɔːd",
+      5
+    ],
+    [
+      "a eureka moment",
+      "khoảnh khắc chợt hiểu ra",
+      "have + a eureka moment",
+      [
+        "The eureka moment came while washing up.",
+        "Real science has few eureka moments and many Tuesdays."
+      ],
+      "ə jʊəˈriːkə ˈməʊmənt",
+      5
+    ],
+    [
+      "stand up to scrutiny",
+      "đứng vững trước sự soi xét",
+      "stand up to scrutiny",
+      [
+        "The figures did not stand up to scrutiny.",
+        "Her method stood up to scrutiny from three reviewers."
+      ],
+      "stænd ʌp tuː ˈskruːtɪni",
+      5
+    ],
+    [
+      "a needle in a haystack",
+      "mò kim đáy bể",
+      "look for + a needle in a haystack",
+      [
+        "Finding the source was a needle in a haystack.",
+        "Without the catalogue it is a needle in a haystack."
+      ],
+      "ə ˈniːdl ɪn ə ˈheɪstæk",
+      5
+    ],
+    [
+      "in a nutshell",
+      "nói gọn lại",
+      "in a nutshell",
+      [
+        "In a nutshell, the sample was too small.",
+        "The argument in a nutshell is about timing."
+      ],
+      "ɪn ə ˈnʌtʃel",
+      5
+    ],
+    [
+      "bear fruit",
+      "đem lại kết quả",
+      "bear fruit",
+      [
+        "The collaboration bore fruit after nine years.",
+        "Patient funding bears fruit long after the minister has gone."
+      ],
+      "beə fruːt",
+      5
+    ],
+    [
+      "research question",
+      "câu hỏi nghiên cứu",
+      "danh từ đếm được; frame/narrow + a research question",
+      [
+        "The research question was narrowed three times.",
+        "A good research question can be answered with the money available."
+      ],
+      "rɪˈsɜːtʃ ˈkwestʃən",
+      0
+    ],
+    [
+      "research proposal",
+      "đề xuất nghiên cứu",
+      "danh từ đếm được; submit/reject + a research proposal",
+      [
+        "The research proposal was rejected twice before funding.",
+        "Writing the research proposal took longer than the pilot."
+      ],
+      "rɪˈsɜːtʃ prəˈpəʊzl",
+      0
+    ],
+    [
+      "ethics committee",
+      "hội đồng đạo đức nghiên cứu",
+      "danh từ đếm được; apply to/an + ethics committee",
+      [
+        "The ethics committee asked for nine changes.",
+        "No work with patients begins without an ethics committee."
+      ],
+      "ˈeθɪks kəˈmɪti",
+      0
+    ],
+    [
+      "ethical approval",
+      "sự chấp thuận về đạo đức nghiên cứu",
+      "danh từ không đếm được; obtain/await + ethical approval",
+      [
+        "Ethical approval took four months.",
+        "No fieldwork begins without ethical approval."
+      ],
+      "ˈeθɪkl əˈpruːvl",
+      0
+    ],
+    [
+      "funding body",
+      "cơ quan cấp kinh phí",
+      "danh từ đếm được; a + funding body + awards",
+      [
+        "The funding body favoured applied work that year.",
+        "Two funding bodies rejected the same application."
+      ],
+      "ˈfʌndɪŋ ˈbɒdi",
+      0
+    ],
+    [
+      "principal investigator",
+      "chủ nhiệm đề tài",
+      "danh từ đếm được; the + principal investigator + leads",
+      [
+        "The principal investigator never visited the field site.",
+        "A principal investigator holds the grant and the blame."
+      ],
+      "ˈprɪnsəpl ɪnˈvestɪɡeɪtə",
+      0
+    ],
+    [
+      "research assistant",
+      "trợ lí nghiên cứu",
+      "danh từ đếm được; employ/a + research assistant",
+      [
+        "The research assistant did most of the counting.",
+        "Two research assistants were paid from one grant."
+      ],
+      "rɪˈsɜːtʃ əˈsɪstənt",
+      0
+    ],
+    [
+      "conference paper",
+      "báo cáo tại hội nghị",
+      "danh từ đếm được; present/a + conference paper",
+      [
+        "The conference paper was never written up in full.",
+        "She presented the conference paper to nine people."
+      ],
+      "ˈkɒnfərəns ˈpeɪpə",
+      0
+    ],
+    [
+      "academic conference",
+      "hội nghị học thuật",
+      "danh từ đếm được; attend/host + an academic conference",
+      [
+        "The academic conference met every second year.",
+        "Nine countries sent delegates to the academic conference."
+      ],
+      "ˌækəˈdemɪk ˈkɒnfərəns",
+      0
+    ],
+    [
+      "preprint",
+      "bản thảo chưa qua phản biện",
+      "danh từ đếm được; post/cite + a preprint",
+      [
+        "The preprint was cited before it was reviewed.",
+        "They posted a preprint and the story ran that evening."
+      ],
+      "ˈpriːprɪnt",
+      1
+    ],
+    [
+      "open access",
+      "truy cập mở",
+      "danh từ không đếm được; publish + in open access",
+      [
+        "Open access shifted the cost from readers to authors.",
+        "The journal went open access in 2014."
+      ],
+      "ˈəʊpən ˈækses",
+      0
+    ],
+    [
+      "raw data",
+      "dữ liệu thô",
+      "danh từ không đếm được; release/request + raw data",
+      [
+        "The raw data was never released.",
+        "Raw data from the survey filled nine notebooks."
+      ],
+      "rɔː ˈdeɪtə",
+      0
+    ],
+    [
+      "data collection",
+      "việc thu thập dữ liệu",
+      "danh từ không đếm được; begin/standardise + data collection",
+      [
+        "Data collection ran for three summers.",
+        "Data collection methods changed halfway through."
+      ],
+      "ˈdeɪtə kəˈlekʃn",
+      0
+    ],
+    [
+      "field survey",
+      "cuộc khảo sát thực địa",
+      "danh từ đếm được; conduct/a + field survey",
+      [
+        "The field survey covered ninety kilometres of coast.",
+        "A field survey in winter found nothing at all."
+      ],
+      "fiːld ˈsɜːveɪ",
+      0
+    ],
+    [
+      "longitudinal study",
+      "nghiên cứu dọc (theo dõi dài hạn)",
+      "danh từ đếm được; a + longitudinal study + follows",
+      [
+        "The longitudinal study has followed the same children since 1970.",
+        "A longitudinal study costs little each year and everything in patience."
+      ],
+      "ˌlɒŋɡɪˈtjuːdɪnl ˈstʌdi",
+      0
+    ],
+    [
+      "meta-analysis",
+      "phân tích gộp",
+      "danh từ đếm được; conduct/a + meta-analysis",
+      [
+        "The meta-analysis pooled nine small trials.",
+        "A meta-analysis inherits every weakness of its inputs."
+      ],
+      "ˈmetə əˈnæləsɪs",
+      1
+    ],
+    [
+      "randomised trial",
+      "thử nghiệm ngẫu nhiên có đối chứng",
+      "danh từ đếm được; run/a + randomised trial",
+      [
+        "The randomised trial settled a thirty-year argument.",
+        "A randomised trial was impossible for ethical reasons."
+      ],
+      "ˈrændəmaɪzd ˈtraɪəl",
+      0
+    ],
+    [
+      "double-blind trial",
+      "thử nghiệm mù đôi",
+      "danh từ đếm được; a + double-blind trial + shows",
+      [
+        "The double-blind trial showed no effect at all.",
+        "In a double-blind trial neither side knows who received what."
+      ],
+      "ˈdʌbl blaɪnd ˈtraɪəl",
+      0
+    ],
+    [
+      "pilot study",
+      "nghiên cứu thí điểm",
+      "danh từ đếm được; run/a + pilot study",
+      [
+        "The pilot study used nine volunteers.",
+        "A pilot study saved them from a useless design."
+      ],
+      "ˈpaɪlət ˈstʌdi",
+      0
+    ],
+    [
+      "sampling method",
+      "phương pháp chọn mẫu",
+      "danh từ đếm được; a + sampling method + biases",
+      [
+        "The sampling method excluded anyone without a telephone.",
+        "They changed the sampling method and the result reversed."
+      ],
+      "ˈsɑːmplɪŋ ˈmeθəd",
+      0
+    ],
+    [
+      "standard deviation",
+      "độ lệch chuẩn",
+      "danh từ đếm được; calculate/a large + standard deviation",
+      [
+        "The standard deviation was larger than the mean.",
+        "They reported the mean and omitted the standard deviation."
+      ],
+      "ˈstændəd ˌdiːviˈeɪʃn",
+      0
+    ],
+    [
+      "confidence interval",
+      "khoảng tin cậy",
+      "danh từ đếm được; a wide/report + a confidence interval",
+      [
+        "The confidence interval includes zero.",
+        "A wide confidence interval is honest and unhelpful."
+      ],
+      "ˈkɒnfɪdəns ˈɪntəvl",
+      0
+    ],
+    [
+      "outlier",
+      "giá trị ngoại lai",
+      "danh từ đếm được; exclude/an + outlier",
+      [
+        "One outlier was excluded without explanation.",
+        "The outlier turned out to be the real finding."
+      ],
+      "ˈaʊtlaɪə",
+      1
+    ],
+    [
+      "anomaly",
+      "điểm bất thường",
+      "danh từ đếm được; investigate/an + anomaly",
+      [
+        "The anomaly appeared in every run.",
+        "They investigated the anomaly for two years."
+      ],
+      "əˈnɒməli",
+      1
+    ],
+    [
+      "null result",
+      "kết quả âm tính (không thấy hiệu ứng)",
+      "danh từ đếm được; publish/a + null result",
+      [
+        "Null results are rarely published and always useful.",
+        "The experiment produced a null result three times."
+      ],
+      "nʌl rɪˈzʌlt",
+      0
+    ],
+    [
+      "reproducibility crisis",
+      "khủng hoảng tái lập",
+      "danh từ đếm được, thường số ít; the + reproducibility crisis",
+      [
+        "The reproducibility crisis began with one large replication project.",
+        "The reproducibility crisis is a crisis of incentives."
+      ],
+      "ˌriːprədjuːsəˈbɪləti ˈkraɪsɪs",
+      0
+    ],
+    [
+      "scientific consensus",
+      "sự đồng thuận khoa học",
+      "danh từ không đếm được; reach/dispute + scientific consensus",
+      [
+        "Scientific consensus formed twenty years before the policy.",
+        "Disputing scientific consensus is cheap and effective."
+      ],
+      "ˌsaɪənˈtɪfɪk kənˈsensəs",
+      0
+    ],
+    [
+      "scientific literacy",
+      "trình độ hiểu biết khoa học",
+      "danh từ không đếm được; improve + scientific literacy",
+      [
+        "Scientific literacy means knowing what a sample is.",
+        "Scientific literacy improves fastest through argument, not lectures."
+      ],
+      "ˌsaɪənˈtɪfɪk ˈlɪtərəsi",
+      0
+    ],
+    [
+      "science communication",
+      "việc truyền thông khoa học",
+      "danh từ không đếm được; science communication + training",
+      [
+        "Science communication is treated as an afterthought.",
+        "Good science communication admits the uncertainty."
+      ],
+      "ˈsaɪəns kəˌmjuːnɪˈkeɪʃn",
+      0
+    ],
+    [
+      "public engagement",
+      "việc gắn kết với công chúng",
+      "danh từ không đếm được; public engagement + activities",
+      [
+        "Public engagement filled the laboratory with schoolchildren.",
+        "Public engagement is now written into every grant."
+      ],
+      "ˈpʌblɪk ɪnˈɡeɪdʒmənt",
+      0
+    ],
+    [
+      "research ethics",
+      "đạo đức nghiên cứu",
+      "danh từ không đếm được; research ethics + training/breach",
+      [
+        "Research ethics training is a morning and a form.",
+        "The case changed research ethics in the whole field."
+      ],
+      "rɪˈsɜːtʃ ˈeθɪks",
+      0
+    ],
+    [
+      "academic misconduct",
+      "vi phạm liêm chính học thuật",
+      "danh từ không đếm được; investigate + academic misconduct",
+      [
+        "The inquiry found academic misconduct in two papers.",
+        "Academic misconduct is usually found by a reader, not an auditor."
+      ],
+      "ˌækəˈdemɪk ˌmɪsˈkɒndʌkt",
+      0
+    ],
+    [
+      "data fabrication",
+      "việc nguỵ tạo dữ liệu",
+      "danh từ không đếm được; uncover + data fabrication",
+      [
+        "Data fabrication was uncovered by a graph that was too neat.",
+        "Data fabrication ended a thirty-year career."
+      ],
+      "ˈdeɪtə ˌfæbrɪˈkeɪʃn",
+      0
+    ],
+    [
+      "retracted paper",
+      "bài báo bị rút lại",
+      "danh từ đếm được; a + retracted paper + is still cited",
+      [
+        "The retracted paper is still cited every year.",
+        "Nine retracted papers came from the same laboratory."
+      ],
+      "rɪˈtræktɪd ˈpeɪpə",
+      0
+    ],
+    [
+      "laboratory notebook",
+      "sổ ghi thí nghiệm",
+      "danh từ đếm được; keep/a + laboratory notebook",
+      [
+        "The laboratory notebook settled who did the work.",
+        "She kept a laboratory notebook in pencil for forty years."
+      ],
+      "ləˈbɒrətri ˈnəʊtbʊk",
+      0
+    ],
+    [
+      "instrument",
+      "thiết bị đo",
+      "danh từ đếm được; build/an + instrument + records",
+      [
+        "The instrument records a reading every six seconds.",
+        "They built the instrument from parts of two others."
+      ],
+      "ˈɪnstrəmənt",
+      1
+    ],
+    [
+      "detector",
+      "máy dò, đầu dò",
+      "danh từ đếm được; a + detector + registers",
+      [
+        "The detector registered nine events in a year.",
+        "A colder detector sees fainter signals."
+      ],
+      "dɪˈtektə",
+      1
+    ],
+    [
+      "computer model",
+      "mô hình máy tính",
+      "danh từ đếm được; run/a + computer model",
+      [
+        "The computer model was run nine thousand times.",
+        "A computer model is only as honest as its assumptions."
+      ],
+      "kəmˈpjuːtə ˈmɒdl",
+      0
+    ],
+    [
+      "scale model",
+      "mô hình tỉ lệ",
+      "danh từ đếm được; build/test + a scale model",
+      [
+        "The scale model was tested in a water tank.",
+        "They built a scale model of the whole estuary."
+      ],
+      "skeɪl ˈmɒdl",
+      0
+    ],
+    [
+      "spin-out company",
+      "doanh nghiệp tách ra từ viện, trường",
+      "danh từ đếm được; found/a + spin-out company",
+      [
+        "The spin-out company employs eleven former students.",
+        "Two spin-out companies came from one laboratory."
+      ],
+      "spɪn aʊt ˈkʌmpəni",
+      0
+    ],
+    [
+      "validate",
+      "kiểm chứng tính đúng đắn",
+      "validate + N; thường bị động",
+      [
+        "The model was validated against nine years of records.",
+        "They validated the method before using it in the field."
+      ],
+      "ˈvælɪdeɪt",
+      2
+    ],
+    [
+      "calibrate",
+      "hiệu chuẩn",
+      "calibrate + N; thường bị động",
+      [
+        "The sensors are calibrated every fortnight.",
+        "They calibrated the instrument against a known standard."
+      ],
+      "ˈkælɪbreɪt",
+      2
+    ],
+    [
+      "dissect",
+      "mổ xẻ phân tích",
+      "dissect + N; thường bị động",
+      [
+        "The specimen was dissected under water.",
+        "They dissected the argument line by line."
+      ],
+      "dɪˈsekt",
+      2
+    ],
+    [
+      "extrapolate",
+      "ngoại suy",
+      "extrapolate + N + from + N",
+      [
+        "They extrapolated the trend from nine data points.",
+        "Extrapolating that far ahead is guesswork with arithmetic."
+      ],
+      "ɪkˈstræpəleɪt",
+      2
+    ],
+    [
+      "deduce",
+      "suy ra bằng lập luận",
+      "deduce + N + from + N",
+      [
+        "They deduced the structure from the diffraction pattern.",
+        "Nothing could be deduced from a single reading."
+      ],
+      "dɪˈdjuːs",
+      2
+    ],
+    [
+      "infer",
+      "suy luận",
+      "infer + N + from + N",
+      [
+        "Age was inferred from the growth rings.",
+        "They inferred the cause and could not prove it."
+      ],
+      "ɪnˈfɜː",
+      2
+    ],
+    [
+      "postulate",
+      "giả định, đặt giả thuyết",
+      "postulate + N; postulate that + clause",
+      [
+        "He postulated a second mechanism in 1937.",
+        "They postulated an unseen companion star."
+      ],
+      "ˈpɒstjʊleɪt",
+      2
+    ],
+    [
+      "refute",
+      "bác bỏ, phản bác",
+      "refute + N; thường bị động",
+      [
+        "The claim was refuted by the original author.",
+        "They refuted the model with one field measurement."
+      ],
+      "rɪˈfjuːt",
+      2
+    ],
+    [
+      "probe",
+      "thăm dò, xem xét sâu",
+      "probe + N; danh từ a probe",
+      [
+        "They probed the sediment to nine metres.",
+        "The committee probed the funding arrangements."
+      ],
+      "prəʊb",
+      2
+    ],
+    [
+      "trace",
+      "truy nguyên",
+      "trace + N + to/back to + N",
+      [
+        "The contamination was traced to one tank.",
+        "They traced the lineage back nine generations."
+      ],
+      "treɪs",
+      2
+    ],
+    [
+      "interdisciplinary",
+      "liên ngành",
+      "interdisciplinary + N (research, team)",
+      [
+        "The interdisciplinary team shared nothing but a corridor at first.",
+        "Interdisciplinary research is praised and rarely funded."
+      ],
+      "ˌɪntədɪsəˈplɪnəri",
+      3
+    ],
+    [
+      "speculative",
+      "mang tính phỏng đoán",
+      "speculative + N (claim, model)",
+      [
+        "The final section is openly speculative.",
+        "A speculative model is useful if it is labelled as one."
+      ],
+      "ˈspekjələtɪv",
+      3
+    ],
+    [
+      "provisional",
+      "tạm thời, chờ xác nhận",
+      "provisional + N (finding, figure)",
+      [
+        "The figures are provisional until the audit.",
+        "A provisional finding was reported as settled fact."
+      ],
+      "prəˈvɪʒənl",
+      3
+    ],
+    [
+      "robust",
+      "vững, đáng tin",
+      "a robust + N (result, method)",
+      [
+        "The result is robust to every reasonable assumption.",
+        "A robust method survives careless hands."
+      ],
+      "rəʊˈbʌst",
+      3
+    ],
+    [
+      "flawed",
+      "có khiếm khuyết",
+      "a flawed + N (study, design)",
+      [
+        "The study was flawed and widely quoted.",
+        "A flawed design cannot be rescued by statistics."
+      ],
+      "flɔːd",
+      3
+    ],
+    [
+      "systematic",
+      "có hệ thống",
+      "a systematic + N (review, error)",
+      [
+        "A systematic review found nine usable trials.",
+        "Systematic error affects every reading the same way."
+      ],
+      "ˌsɪstəˈmætɪk",
+      3
+    ],
+    [
+      "controlled",
+      "có đối chứng, có kiểm soát",
+      "a controlled + N (trial, condition)",
+      [
+        "Controlled conditions are impossible in a field.",
+        "The controlled trial took four years to arrange."
+      ],
+      "kənˈtrəʊld",
+      3
+    ],
+    [
+      "unproven",
+      "chưa được chứng minh",
+      "an unproven + N (claim, treatment)",
+      [
+        "The treatment remains unproven and widely sold.",
+        "An unproven claim was printed as a headline."
+      ],
+      "ʌnˈpruːvn",
+      3
+    ],
+    [
+      "measurable",
+      "có thể đo được",
+      "a measurable + N (effect, change)",
+      [
+        "The effect is real and barely measurable.",
+        "There was no measurable change in nine years."
+      ],
+      "ˈmeʒərəbl",
+      3
+    ],
+    [
+      "negligible",
+      "nhỏ đến mức bỏ qua được",
+      "be negligible; a negligible + N",
+      [
+        "The difference is negligible at this scale.",
+        "The dose was negligible compared with background levels."
+      ],
+      "ˈneɡlɪdʒəbl",
+      3
+    ],
+    [
+      "finite",
+      "hữu hạn",
+      "a finite + N (resource, sample)",
+      [
+        "The sample is finite and the questions are not.",
+        "Finite funding decided which site was studied."
+      ],
+      "ˈfaɪnaɪt",
+      3
+    ],
+    [
+      "plausible",
+      "có vẻ hợp lí",
+      "a plausible + N (explanation, mechanism)",
+      [
+        "The explanation is plausible and unverified.",
+        "Two plausible mechanisms remain in contention."
+      ],
+      "ˈplɔːzəbl",
+      3
+    ],
+    [
+      "set out",
+      "đặt ra mục tiêu làm gì",
+      "set out + to + V",
+      [
+        "They set out to disprove their own model.",
+        "She set out to count every nest on the island."
+      ],
+      "set aʊt",
+      4
+    ],
+    [
+      "zero in on",
+      "khoanh vùng, tập trung vào",
+      "zero in on + N; không tách được",
+      [
+        "They zeroed in on one stretch of the river.",
+        "The team zeroed in on a single enzyme."
+      ],
+      "ˈzɪərəʊ ɪn ɒn",
+      4
+    ],
+    [
+      "pin down",
+      "xác định chính xác",
+      "pin down + N hoặc pin + N + down; tách được",
+      [
+        "The date could not be pinned down closer than a century.",
+        "They pinned the source down to one outflow."
+      ],
+      "pɪn daʊn",
+      4
+    ],
+    [
+      "puzzle out",
+      "lần ra lời giải",
+      "puzzle out + N hoặc puzzle + N + out; tách được",
+      [
+        "They puzzled out the volume from three measurements.",
+        "She puzzled the sequence out over one winter."
+      ],
+      "ˈpʌzl aʊt",
+      4
+    ],
+    [
+      "sift through",
+      "sàng lọc, rà soát kĩ",
+      "sift through + N; không tách được",
+      [
+        "They sifted through nine thousand records.",
+        "She sifted through the archive for two winters."
+      ],
+      "sɪft θruː",
+      4
+    ],
+    [
+      "map out",
+      "lập bản đồ, vạch ra chi tiết",
+      "map out + N hoặc map + N + out; tách được",
+      [
+        "They mapped out the whole fault line.",
+        "The sequence was mapped out over four years."
+      ],
+      "mæp aʊt",
+      4
+    ],
+    [
+      "bear out",
+      "chứng minh là đúng, xác nhận",
+      "bear out + N hoặc bear + N + out; tách được",
+      [
+        "The field data bore out the prediction.",
+        "Nothing in the survey bears that claim out."
+      ],
+      "beə aʊt",
+      4
+    ],
+    [
+      "the jury is still out",
+      "vẫn chưa có kết luận",
+      "the jury is still out + on + N",
+      [
+        "The jury is still out on the long-term effect.",
+        "On that mechanism the jury is still out."
+      ],
+      "ðə ˈdʒʊəri ɪz stɪl aʊt",
+      5
+    ],
+    [
+      "a shot in the dark",
+      "sự đoán mò",
+      "be + a shot in the dark",
+      [
+        "The first attempt was a shot in the dark.",
+        "It was a shot in the dark that happened to work."
+      ],
+      "ə ʃɒt ɪn ðə dɑːk",
+      5
+    ],
+    [
+      "the acid test",
+      "thử thách quyết định",
+      "be + the acid test + of + N",
+      [
+        "Replication is the acid test of any finding.",
+        "The acid test comes when somebody else runs it."
+      ],
+      "ðə ˈæsɪd test",
+      5
+    ],
+    [
+      "go hand in hand",
+      "luôn đi cùng nhau",
+      "go hand in hand + with + N",
+      [
+        "Measurement and theory go hand in hand here.",
+        "Careful notes and good results go hand in hand."
+      ],
+      "ɡəʊ hænd ɪn hænd",
+      5
+    ],
+    [
+      "open to question",
+      "còn phải bàn",
+      "be + open to question",
+      [
+        "The interpretation is open to question.",
+        "Their sampling remains open to question."
+      ],
+      "ˈəʊpən tuː ˈkwestʃən",
+      5
+    ],
+    [
+      "a quantum leap",
+      "bước nhảy vọt",
+      "be/make + a quantum leap",
+      [
+        "The new detector was a quantum leap in sensitivity.",
+        "Sequencing made a quantum leap in a single decade."
+      ],
+      "ə ˈkwɒntəm liːp",
+      5
+    ]
+  ],
+  "translations": {}
+}

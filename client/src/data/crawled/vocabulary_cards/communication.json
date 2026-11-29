@@ -1,0 +1,2231 @@
+{
+  "classes": [
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "verbal communication",
+      "giao tiếp bằng lời",
+      "danh từ không đếm được; rely on + verbal communication",
+      [
+        "Verbal communication carries less of the meaning than people assume.",
+        "The job depends on verbal communication under pressure."
+      ],
+      "ˈvɜːbl kəˌmjuːnɪˈkeɪʃn",
+      0
+    ],
+    [
+      "non-verbal communication",
+      "giao tiếp không lời",
+      "danh từ không đếm được; non-verbal communication + conveys",
+      [
+        "Non-verbal communication conveys most of the attitude.",
+        "Non-verbal communication differs sharply between the two regions."
+      ],
+      "nɒn ˈvɜːbl kəˌmjuːnɪˈkeɪʃn",
+      0
+    ],
+    [
+      "body language",
+      "ngôn ngữ cơ thể",
+      "danh từ không đếm được; read/open + body language",
+      [
+        "Her body language said the opposite of her answer.",
+        "Reading body language is a skill, not a party trick."
+      ],
+      "ˈbɒdi ˈlæŋɡwɪdʒ",
+      0
+    ],
+    [
+      "facial expression",
+      "biểu cảm khuôn mặt",
+      "danh từ đếm được; a + facial expression + gives sth away",
+      [
+        "One facial expression ended the negotiation.",
+        "Facial expressions are read faster than words."
+      ],
+      "ˈfeɪʃl ɪkˈspreʃn",
+      0
+    ],
+    [
+      "eye contact",
+      "sự giao tiếp bằng mắt",
+      "danh từ không đếm được; make/avoid + eye contact",
+      [
+        "He avoided eye contact for the whole interview.",
+        "Eye contact means confidence in one culture and rudeness in another."
+      ],
+      "aɪ ˈkɒntækt",
+      0
+    ],
+    [
+      "gesture",
+      "cử chỉ",
+      "danh từ đếm được; make/a + gesture",
+      [
+        "One gesture replaced a whole sentence.",
+        "Gestures travel badly across borders."
+      ],
+      "ˈdʒestʃə",
+      1
+    ],
+    [
+      "tone of voice",
+      "giọng điệu",
+      "danh từ đếm được; a sharp/change + tone of voice",
+      [
+        "The tone of voice carried the whole message.",
+        "She changed her tone of voice and the room settled."
+      ],
+      "təʊn ɒv vɔɪs",
+      0
+    ],
+    [
+      "intonation",
+      "ngữ điệu",
+      "danh từ không đếm được; rising/falling + intonation",
+      [
+        "Rising intonation turns a statement into a question.",
+        "Intonation is the hardest thing to teach."
+      ],
+      "ˌɪntəˈneɪʃn",
+      1
+    ],
+    [
+      "pronunciation",
+      "cách phát âm",
+      "danh từ không đếm được; correct/work on + pronunciation",
+      [
+        "Her pronunciation is clearer than most native speakers'.",
+        "They work on pronunciation for ten minutes a lesson."
+      ],
+      "prəˌnʌnsiˈeɪʃn",
+      1
+    ],
+    [
+      "accent",
+      "chất giọng vùng miền",
+      "danh từ đếm được; a strong/lose + an accent",
+      [
+        "His accent moved two counties in forty years.",
+        "A strong accent was held against her at every interview."
+      ],
+      "ˈæksent",
+      1
+    ],
+    [
+      "dialect",
+      "phương ngữ",
+      "danh từ đếm được; speak/record + a dialect",
+      [
+        "The dialect survives in two valleys.",
+        "Nine dialect words were recorded from one speaker."
+      ],
+      "ˈdaɪəlekt",
+      1
+    ],
+    [
+      "mother tongue",
+      "tiếng mẹ đẻ",
+      "danh từ đếm được; speak/lose + a mother tongue",
+      [
+        "She lost her mother tongue by the age of twelve.",
+        "Teaching in the mother tongue improved the results immediately."
+      ],
+      "ˈmʌðə tʌŋ",
+      0
+    ],
+    [
+      "first language",
+      "ngôn ngữ thứ nhất",
+      "danh từ đếm được; a + first language + speaker",
+      [
+        "Nine first languages are spoken in that one class.",
+        "His first language is not the language of the paperwork."
+      ],
+      "fɜːst ˈlæŋɡwɪdʒ",
+      0
+    ],
+    [
+      "second language",
+      "ngôn ngữ thứ hai",
+      "danh từ đếm được; learn/a + second language",
+      [
+        "English is a second language for most of the staff.",
+        "Learning a second language after fifty is slow and possible."
+      ],
+      "ˈsekənd ˈlæŋɡwɪdʒ",
+      0
+    ],
+    [
+      "foreign language",
+      "ngoại ngữ",
+      "danh từ đếm được; study/a + foreign language",
+      [
+        "Foreign language teaching was cut in nine schools.",
+        "She studied two foreign languages and uses one."
+      ],
+      "ˈfɒrən ˈlæŋɡwɪdʒ",
+      0
+    ],
+    [
+      "bilingualism",
+      "tình trạng song ngữ",
+      "danh từ không đếm được; bilingualism + is the norm",
+      [
+        "Bilingualism is the norm in most of the world.",
+        "Bilingualism was discouraged in that generation of schools."
+      ],
+      "baɪˈlɪŋɡwəlɪzəm",
+      1
+    ],
+    [
+      "multilingualism",
+      "tình trạng đa ngữ",
+      "danh từ không đếm được; multilingualism + in a city",
+      [
+        "Multilingualism is the ordinary condition of that market.",
+        "Multilingualism costs a school nothing and gains it a great deal."
+      ],
+      "ˌmʌltiˈlɪŋɡwəlɪzəm",
+      1
+    ],
+    [
+      "lingua franca",
+      "ngôn ngữ chung để giao tiếp",
+      "danh từ đếm được, thường số ít; serve as + a lingua franca",
+      [
+        "English serves as a lingua franca in the whole industry.",
+        "A lingua franca belongs to nobody in the room."
+      ],
+      "ˈlɪŋɡwə ˈfræŋkə",
+      0
+    ],
+    [
+      "language barrier",
+      "rào cản ngôn ngữ",
+      "danh từ đếm được; overcome/face + a language barrier",
+      [
+        "The language barrier kept nine families from the service.",
+        "A language barrier is removed by one interpreter."
+      ],
+      "ˈlæŋɡwɪdʒ ˈbæriə",
+      0
+    ],
+    [
+      "interpreting",
+      "việc phiên dịch",
+      "danh từ không đếm được; simultaneous + interpreting",
+      [
+        "Simultaneous interpreting exhausts the interpreter in twenty minutes.",
+        "Interpreting was provided for two of the nine languages."
+      ],
+      "ɪnˈtɜːprɪtɪŋ",
+      1
+    ],
+    [
+      "fluency",
+      "sự lưu loát",
+      "danh từ không đếm được; develop/assess + fluency",
+      [
+        "Fluency came before accuracy for both of them.",
+        "They assess fluency by how little the listener works."
+      ],
+      "ˈfluːənsi",
+      1
+    ],
+    [
+      "proficiency",
+      "trình độ thông thạo",
+      "danh từ không đếm được; demonstrate/a + proficiency + test",
+      [
+        "The proficiency test decides the visa.",
+        "Proficiency in writing lagged behind speaking by a year."
+      ],
+      "prəˈfɪʃnsi",
+      1
+    ],
+    [
+      "vocabulary",
+      "vốn từ",
+      "đếm được hoặc không; build/an active + vocabulary",
+      [
+        "An active vocabulary of two thousand words carries most conversation.",
+        "She built her vocabulary from the radio."
+      ],
+      "vəˈkæbjələri",
+      1
+    ],
+    [
+      "grammar",
+      "ngữ pháp",
+      "danh từ không đếm được; teach/a point of + grammar",
+      [
+        "Grammar was taught as rules and remembered as reflexes.",
+        "One point of grammar changes the whole meaning."
+      ],
+      "ˈɡræmə",
+      1
+    ],
+    [
+      "slang",
+      "tiếng lóng",
+      "danh từ không đếm được; use/local + slang",
+      [
+        "Local slang dates a speaker within five years.",
+        "Slang moves faster than any dictionary."
+      ],
+      "slæŋ",
+      1
+    ],
+    [
+      "jargon",
+      "biệt ngữ chuyên môn",
+      "danh từ không đếm được; use/avoid + jargon",
+      [
+        "The leaflet is written in jargon nobody outside uses.",
+        "Jargon excludes as efficiently as a locked door."
+      ],
+      "ˈdʒɑːɡən",
+      1
+    ],
+    [
+      "register",
+      "ngữ vực (mức độ trang trọng)",
+      "danh từ đếm được; a formal/shift + register",
+      [
+        "The formal register of the letter frightened the reader.",
+        "She shifts register between the ward and the committee."
+      ],
+      "ˈredʒɪstə",
+      1
+    ],
+    [
+      "small talk",
+      "chuyện trò xã giao",
+      "danh từ không đếm được; make + small talk",
+      [
+        "Small talk is the hardest part in a second language.",
+        "He makes no small talk and everybody trusts him."
+      ],
+      "smɔːl tɔːk",
+      0
+    ],
+    [
+      "conversation",
+      "cuộc trò chuyện",
+      "danh từ đếm được; have/start + a conversation",
+      [
+        "The conversation lasted nine minutes and changed the policy.",
+        "She starts a conversation with anyone at a bus stop."
+      ],
+      "ˌkɒnvəˈseɪʃn",
+      1
+    ],
+    [
+      "dialogue",
+      "sự đối thoại",
+      "đếm được hoặc không; open/maintain + a dialogue",
+      [
+        "A dialogue was opened between the two unions.",
+        "They maintained a dialogue through nine difficult months."
+      ],
+      "ˈdaɪəlɒɡ",
+      1
+    ],
+    [
+      "discussion",
+      "sự thảo luận",
+      "danh từ đếm được; hold/a frank + discussion",
+      [
+        "The discussion was frank and went nowhere.",
+        "Nine discussions preceded one decision."
+      ],
+      "dɪˈskʌʃn",
+      1
+    ],
+    [
+      "public speaking",
+      "việc nói trước công chúng",
+      "danh từ không đếm được; fear/practise + public speaking",
+      [
+        "Public speaking terrified her until she had something to say.",
+        "Public speaking is taught in two lessons and learned in nine years."
+      ],
+      "ˈpʌblɪk ˈspiːkɪŋ",
+      0
+    ],
+    [
+      "speech",
+      "bài phát biểu",
+      "danh từ đếm được; give/draft + a speech",
+      [
+        "The speech lasted four minutes and is still quoted.",
+        "He drafted the speech nine times."
+      ],
+      "spiːtʃ",
+      1
+    ],
+    [
+      "miscommunication",
+      "sự hiểu lầm, truyền đạt sai",
+      "đếm được hoặc không; a + miscommunication + occurs",
+      [
+        "A miscommunication between two departments cost a week.",
+        "Most of it was miscommunication rather than disagreement."
+      ],
+      "ˌmɪskəmjuːnɪˈkeɪʃn",
+      1
+    ],
+    [
+      "constructive comment",
+      "nhận xét mang tính xây dựng",
+      "danh từ đếm được; give/receive + a constructive comment",
+      [
+        "Constructive comments are rarer than praise.",
+        "They gave their constructive comments in writing and in private."
+      ],
+      "kənˈstrʌktɪv ˈkɒment",
+      0
+    ],
+    [
+      "criticism",
+      "lời phê bình",
+      "đếm được hoặc không; accept/constructive + criticism",
+      [
+        "Constructive criticism improved the second draft.",
+        "She takes criticism better than compliments."
+      ],
+      "ˈkrɪtɪsɪzəm",
+      1
+    ],
+    [
+      "compliment",
+      "lời khen",
+      "danh từ đếm được; pay/receive + a compliment",
+      [
+        "He paid her a compliment she remembered for years.",
+        "A compliment in public is worth nine in private."
+      ],
+      "ˈkɒmplɪment",
+      1
+    ],
+    [
+      "gossip",
+      "chuyện ngồi lê đôi mách",
+      "danh từ không đếm được; spread/local + gossip",
+      [
+        "Local gossip knew before the official letter arrived.",
+        "Gossip in a small place is a form of record-keeping."
+      ],
+      "ˈɡɒsɪp",
+      1
+    ],
+    [
+      "handwritten letter",
+      "thư viết tay",
+      "danh từ đếm được; write/receive + a handwritten letter",
+      [
+        "A handwritten letter still arrives differently.",
+        "She wrote a handwritten letter to every family."
+      ],
+      "ˌhændˈrɪtn ˈletə",
+      0
+    ],
+    [
+      "phone call",
+      "cuộc gọi",
+      "danh từ đếm được; make/return + a phone call",
+      [
+        "One phone call settled what nine emails could not.",
+        "He returns every phone call the same day."
+      ],
+      "fəʊn kɔːl",
+      0
+    ],
+    [
+      "video call",
+      "cuộc gọi có hình ảnh",
+      "danh từ đếm được; make/a + video call",
+      [
+        "A video call replaced the monthly journey.",
+        "Video calls keep the grandparents in the room."
+      ],
+      "ˈvɪdiəʊ kɔːl",
+      0
+    ],
+    [
+      "voicemail",
+      "tin nhắn thoại",
+      "danh từ đếm được hoặc không; leave/check + voicemail",
+      [
+        "He left a voicemail nobody listened to for a week.",
+        "Her voicemail is full for most of the term."
+      ],
+      "ˈvɔɪsmeɪl",
+      1
+    ],
+    [
+      "text message",
+      "tin nhắn SMS",
+      "danh từ đếm được; send/a + text message",
+      [
+        "A text message is the only way to reach the night staff.",
+        "Nine text messages said less than one call."
+      ],
+      "tekst ˈmesɪdʒ",
+      0
+    ],
+    [
+      "group chat",
+      "nhóm trò chuyện",
+      "danh từ đếm được; a + group chat + organises",
+      [
+        "The street group chat organised the whole clean-up.",
+        "A group chat of ninety people decides nothing."
+      ],
+      "ɡruːp tʃæt",
+      0
+    ],
+    [
+      "sign language",
+      "ngôn ngữ kí hiệu",
+      "danh từ đếm được; use/learn + sign language",
+      [
+        "Sign language is a language, not a code for English.",
+        "Two staff learned sign language for one patient."
+      ],
+      "saɪn ˈlæŋɡwɪdʒ",
+      0
+    ],
+    [
+      "braille",
+      "chữ nổi (cho người khiếm thị)",
+      "danh từ không đếm được; read/in + braille",
+      [
+        "The menu is available in braille on request.",
+        "She reads braille faster than most people read print."
+      ],
+      "breɪl",
+      1
+    ],
+    [
+      "lip-reading",
+      "việc đọc khẩu hình",
+      "danh từ không đếm được; rely on + lip-reading",
+      [
+        "Masks removed lip-reading as an option overnight.",
+        "Lip-reading catches about a third of what is said."
+      ],
+      "lɪp ˈriːdɪŋ",
+      1
+    ],
+    [
+      "communicate",
+      "truyền đạt",
+      "communicate + N + to + sb",
+      [
+        "The decision was communicated by a notice on the door.",
+        "They communicate badly and work together perfectly."
+      ],
+      "kəˈmjuːnɪkeɪt",
+      2
+    ],
+    [
+      "converse",
+      "trò chuyện, trao đổi",
+      "converse with + sb + about + N",
+      [
+        "They conversed in two languages at once.",
+        "He conversed easily with anyone on any shift."
+      ],
+      "kənˈvɜːs",
+      2
+    ],
+    [
+      "chat",
+      "tán gẫu",
+      "chat; chat to/with + sb",
+      [
+        "They chatted for an hour about nothing of consequence.",
+        "She chats to every customer and remembers all of it."
+      ],
+      "tʃæt",
+      2
+    ],
+    [
+      "mumble",
+      "nói lúng búng",
+      "mumble; mumble + N",
+      [
+        "He mumbled the answer and had to repeat it.",
+        "Nobody heard the question; the speaker mumbled."
+      ],
+      "ˈmʌmbl",
+      2
+    ],
+    [
+      "mutter",
+      "lầm bầm",
+      "mutter; mutter + N",
+      [
+        "She muttered something about the paperwork.",
+        "He muttered a complaint and signed anyway."
+      ],
+      "ˈmʌtə",
+      2
+    ],
+    [
+      "whisper",
+      "thì thầm",
+      "whisper; whisper + N + to + sb",
+      [
+        "They whispered through the whole lecture.",
+        "She whispered the answer to the next desk."
+      ],
+      "ˈwɪspə",
+      2
+    ],
+    [
+      "shout",
+      "nói to, hét",
+      "shout; shout at + sb",
+      [
+        "Shouting across a workshop is normal and not rude.",
+        "He shouted at nobody in nine years."
+      ],
+      "ʃaʊt",
+      2
+    ],
+    [
+      "interrupt",
+      "ngắt lời",
+      "interrupt + sb; thường bị động",
+      [
+        "She was interrupted nine times in twenty minutes.",
+        "They interrupt each other constantly and cheerfully."
+      ],
+      "ˌɪntəˈrʌpt",
+      2
+    ],
+    [
+      "listen",
+      "lắng nghe",
+      "listen to + sb/N",
+      [
+        "Nobody listened to the night staff until the inspection.",
+        "She listens more than she speaks and misses nothing."
+      ],
+      "ˈlɪsn",
+      2
+    ],
+    [
+      "overhear",
+      "tình cờ nghe được",
+      "overhear + N; quá khứ overheard",
+      [
+        "He overheard the decision in a corridor.",
+        "They overheard enough to be worried."
+      ],
+      "ˌəʊvəˈhɪə",
+      2
+    ],
+    [
+      "eavesdrop",
+      "nghe lén",
+      "eavesdrop on + sb",
+      [
+        "She eavesdropped on the meeting from the next room.",
+        "Nobody needed to eavesdrop; the walls were thin."
+      ],
+      "ˈiːvzdrɒp",
+      2
+    ],
+    [
+      "clarify",
+      "làm rõ",
+      "clarify + N; thường bị động",
+      [
+        "One sentence clarified the whole instruction.",
+        "They clarified the rule after nine complaints."
+      ],
+      "ˈklærɪfaɪ",
+      2
+    ],
+    [
+      "restate",
+      "nói lại theo cách khác",
+      "restate + N; thường bị động",
+      [
+        "He restated the question for the whole room.",
+        "She restated the letter in words people could use."
+      ],
+      "ˌriːˈsteɪt",
+      2
+    ],
+    [
+      "condense",
+      "rút gọn, cô đọng",
+      "condense + N + into + N; thường bị động",
+      [
+        "The report was condensed into nine lines.",
+        "She condensed an hour of argument accurately."
+      ],
+      "kənˈdens",
+      2
+    ],
+    [
+      "elaborate",
+      "nói chi tiết thêm",
+      "elaborate on + N",
+      [
+        "He refused to elaborate on the figure.",
+        "She elaborated at length and said very little."
+      ],
+      "ɪˈlæbərət",
+      2
+    ],
+    [
+      "digress",
+      "nói lạc đề",
+      "digress; digress from + N",
+      [
+        "The speaker digressed for nine minutes.",
+        "He digresses and then lands exactly on the point."
+      ],
+      "daɪˈɡres",
+      2
+    ],
+    [
+      "persuade",
+      "thuyết phục",
+      "persuade + sb + to + V",
+      [
+        "They persuaded the council to keep one route.",
+        "She was persuaded by the figures, not the speech."
+      ],
+      "pəˈsweɪd",
+      2
+    ],
+    [
+      "convince",
+      "làm cho tin",
+      "convince + sb + of + N",
+      [
+        "The survey convinced nobody on the committee.",
+        "He convinced them in four sentences."
+      ],
+      "kənˈvɪns",
+      2
+    ],
+    [
+      "translate",
+      "dịch (sang ngôn ngữ khác)",
+      "translate + N + into + N; thường bị động",
+      [
+        "The leaflet was translated into nine languages badly.",
+        "She translates from two languages into one."
+      ],
+      "trænsˈleɪt",
+      2
+    ],
+    [
+      "stammer",
+      "nói lắp",
+      "stammer; danh từ a stammer",
+      [
+        "He stammered as a child and lectures now.",
+        "She stammered only on the telephone."
+      ],
+      "ˈstæmə",
+      2
+    ],
+    [
+      "voice",
+      "nói ra, bày tỏ",
+      "voice + N (a concern, an objection)",
+      [
+        "He voiced what the whole ward had been thinking.",
+        "The grievance was voiced clearly and ignored."
+      ],
+      "vɔɪs",
+      2
+    ],
+    [
+      "well-spoken",
+      "nói năng chuẩn mực",
+      "a well-spoken + N (speaker, applicant)",
+      [
+        "A well-spoken applicant was assumed to be competent.",
+        "She is well-spoken in her second language and shy in her first."
+      ],
+      "wel ˈspəʊkən",
+      3
+    ],
+    [
+      "inarticulate",
+      "ăn nói vụng về",
+      "be inarticulate; an inarticulate + N",
+      [
+        "He was inarticulate with rage and perfectly clear.",
+        "An inarticulate witness is not an unreliable one."
+      ],
+      "ˌɪnɑːˈtɪkjələt",
+      3
+    ],
+    [
+      "fluent",
+      "lưu loát",
+      "be fluent + in + N",
+      [
+        "She is fluent in three languages and modest about all of them.",
+        "He became fluent in a year of night classes."
+      ],
+      "ˈfluːənt",
+      3
+    ],
+    [
+      "eloquent",
+      "hùng hồn, lôi cuốn",
+      "an eloquent + N (speech, defence)",
+      [
+        "The most eloquent speech of the night came from a tenant.",
+        "An eloquent case was made and lost by one vote."
+      ],
+      "ˈeləkwənt",
+      3
+    ],
+    [
+      "concise",
+      "ngắn gọn",
+      "be concise; a concise + N",
+      [
+        "The report is concise and leaves nothing out.",
+        "Concise writing takes four drafts."
+      ],
+      "kənˈsaɪs",
+      3
+    ],
+    [
+      "verbose",
+      "dài dòng",
+      "be verbose; a verbose + N",
+      [
+        "The guidance is verbose and still unclear.",
+        "A verbose answer usually hides a thin one."
+      ],
+      "vɜːˈbəʊs",
+      3
+    ],
+    [
+      "blunt",
+      "thẳng thừng",
+      "be blunt; a blunt + N",
+      [
+        "He is blunt and never unkind.",
+        "A blunt refusal saved everyone three weeks."
+      ],
+      "blʌnt",
+      3
+    ],
+    [
+      "tactful",
+      "tế nhị",
+      "be tactful; a tactful + N",
+      [
+        "She was tactful about the error and clear about the fix.",
+        "A tactful reminder works better than a formal one."
+      ],
+      "ˈtæktfl",
+      3
+    ],
+    [
+      "tactless",
+      "thiếu tế nhị",
+      "be tactless; a tactless + N",
+      [
+        "The letter was tactless rather than hostile.",
+        "A tactless remark at the wrong hour started the dispute."
+      ],
+      "ˈtæktləs",
+      3
+    ],
+    [
+      "diplomatic",
+      "có cách nói khéo",
+      "be diplomatic; a diplomatic + N",
+      [
+        "The answer was diplomatic and told them nothing.",
+        "She is diplomatic with everyone except the suppliers."
+      ],
+      "ˌdɪpləˈmætɪk",
+      3
+    ],
+    [
+      "assertive",
+      "quyết đoán trong giao tiếp",
+      "be assertive; an assertive + N",
+      [
+        "Being assertive was taught on a one-day course.",
+        "An assertive request is not an aggressive one."
+      ],
+      "əˈsɜːtɪv",
+      3
+    ],
+    [
+      "persuasive",
+      "có sức thuyết phục",
+      "a persuasive + N (argument, case)",
+      [
+        "The persuasive part was the table of figures.",
+        "A persuasive case needs one fact and one example."
+      ],
+      "pəˈsweɪsɪv",
+      3
+    ],
+    [
+      "ambiguous",
+      "không rõ nghĩa",
+      "be ambiguous; an ambiguous + N",
+      [
+        "The wording is ambiguous and was meant to be.",
+        "An ambiguous instruction produces nine different actions."
+      ],
+      "æmˈbɪɡjuəs",
+      3
+    ],
+    [
+      "explicit",
+      "nói rõ ràng",
+      "be explicit + about + N",
+      [
+        "The letter was explicit about the deadline.",
+        "They were explicit about the risk and vague about the cost."
+      ],
+      "ɪkˈsplɪsɪt",
+      3
+    ],
+    [
+      "implicit",
+      "ngụ ý, hiểu ngầm",
+      "be implicit + in + N",
+      [
+        "The threat was implicit in the timing.",
+        "An implicit rule is harder to challenge than a written one."
+      ],
+      "ɪmˈplɪsɪt",
+      3
+    ],
+    [
+      "long-winded",
+      "nói lê thê",
+      "be long-winded; a long-winded + N",
+      [
+        "The explanation was long-winded and accurate.",
+        "A long-winded preamble lost half the room."
+      ],
+      "lɒŋ ˈwɪndɪd",
+      3
+    ],
+    [
+      "talkative",
+      "nói nhiều",
+      "be talkative; a talkative + N",
+      [
+        "He is talkative with strangers and silent at home.",
+        "A talkative neighbour is an information service."
+      ],
+      "ˈtɔːkətɪv",
+      3
+    ],
+    [
+      "outspoken",
+      "thẳng thắn, bộc trực",
+      "be outspoken + about + N",
+      [
+        "She was outspoken about the closures and lost the contract.",
+        "An outspoken member keeps a committee honest."
+      ],
+      "aʊtˈspəʊkən",
+      3
+    ],
+    [
+      "speak up",
+      "nói to hơn, lên tiếng",
+      "speak up; không có tân ngữ",
+      [
+        "Speak up; the room is noisy.",
+        "Nobody spoke up until the third meeting."
+      ],
+      "spiːk ʌp",
+      4
+    ],
+    [
+      "talk over",
+      "nói át lời (người khác)",
+      "talk over + sb hoặc talk + sb + over; tách được",
+      [
+        "He talked over her twice and apologised once.",
+        "They talk over each other and still agree."
+      ],
+      "tɔːk ˈəʊvə",
+      4
+    ],
+    [
+      "cut in",
+      "nói chen ngang",
+      "cut in; cut in on + sb",
+      [
+        "She cut in with one question that ended it.",
+        "He cut in on every answer."
+      ],
+      "kʌt ɪn",
+      4
+    ],
+    [
+      "butt in",
+      "xen ngang (bất lịch sự)",
+      "butt in; butt in on + N",
+      [
+        "A stranger butted in with the right advice.",
+        "He butted in before the sentence was finished."
+      ],
+      "bʌt ɪn",
+      4
+    ],
+    [
+      "get across",
+      "truyền đạt được",
+      "get + N + across; tách được",
+      [
+        "The point got across in the end.",
+        "She got the whole argument across in two minutes."
+      ],
+      "ɡet əˈkrɒs",
+      4
+    ],
+    [
+      "put across",
+      "trình bày cho người khác hiểu",
+      "put + N + across; tách được",
+      [
+        "He put the case across without raising his voice.",
+        "They put across a complicated idea with one diagram."
+      ],
+      "pʊt əˈkrɒs",
+      4
+    ],
+    [
+      "touch on",
+      "đề cập sơ qua",
+      "touch on + N; không tách được",
+      [
+        "The report touches on the cost and moves away.",
+        "She touched on the dispute and said nothing new."
+      ],
+      "tʌtʃ ɒn",
+      4
+    ],
+    [
+      "dwell on",
+      "cứ nói mãi, nghĩ mãi về",
+      "dwell on + N; không tách được",
+      [
+        "He dwelt on the error for nine minutes.",
+        "They dwell on the past and plan nothing."
+      ],
+      "dwel ɒn",
+      4
+    ],
+    [
+      "wrap up",
+      "kết lại",
+      "wrap up + N hoặc wrap + N + up; tách được",
+      [
+        "She wrapped up the meeting in two sentences.",
+        "They wrapped the discussion up before the hour."
+      ],
+      "ræp ʌp",
+      4
+    ],
+    [
+      "flag up",
+      "nêu lên để lưu ý",
+      "flag up + N hoặc flag + N + up; tách được",
+      [
+        "One member flagged up the missing figure.",
+        "She flagged the contradiction up politely."
+      ],
+      "flæɡ ʌp",
+      4
+    ],
+    [
+      "talk round",
+      "dần thuyết phục được",
+      "talk + sb + round; tách được",
+      [
+        "They talked him round over two evenings.",
+        "She was talked round by the figures."
+      ],
+      "tɔːk raʊnd",
+      4
+    ],
+    [
+      "hear out",
+      "nghe cho hết",
+      "hear + sb + out; tách được",
+      [
+        "The panel heard her out and ruled against her.",
+        "Hear him out before deciding."
+      ],
+      "hɪə aʊt",
+      4
+    ],
+    [
+      "interpreter",
+      "phiên dịch viên",
+      "danh từ đếm được; book/an + interpreter",
+      [
+        "An interpreter was booked for the hearing and never arrived.",
+        "The interpreter translated the question and the hesitation."
+      ],
+      "ɪnˈtɜːprɪtə",
+      1
+    ],
+    [
+      "translator",
+      "biên dịch viên",
+      "danh từ đếm được; a + translator + works",
+      [
+        "The translator worked from two languages into one.",
+        "A good translator is invisible in the result."
+      ],
+      "trænsˈleɪtə",
+      1
+    ],
+    [
+      "noticeboard",
+      "bảng thông báo",
+      "danh từ đếm được; pin sth on + a noticeboard",
+      [
+        "The decision appeared on the noticeboard and nowhere else.",
+        "Nine notices cover the board and nobody reads them."
+      ],
+      "ˈnəʊtɪsbɔːd",
+      1
+    ],
+    [
+      "public announcement",
+      "thông báo công khai",
+      "danh từ đếm được; make/a + public announcement",
+      [
+        "The public announcement came after the staff had guessed.",
+        "A public announcement was made over the station speakers."
+      ],
+      "ˈpʌblɪk əˈnaʊnsmənt",
+      0
+    ],
+    [
+      "language aptitude",
+      "khả năng học ngôn ngữ",
+      "danh từ không đếm được; test for + language aptitude",
+      [
+        "Language aptitude matters less than daily practice.",
+        "They tested for language aptitude and ignored the result."
+      ],
+      "ˈlæŋɡwɪdʒ ˈæptɪtjuːd",
+      0
+    ],
+    [
+      "icebreaker",
+      "hoạt động làm quen mở đầu",
+      "danh từ đếm được; use/an + icebreaker",
+      [
+        "The icebreaker was awkward and worked anyway.",
+        "One icebreaker turned nine strangers into a working group."
+      ],
+      "ˈaɪsbreɪkə",
+      1
+    ],
+    [
+      "plain-language summary",
+      "bản tóm tắt dễ hiểu",
+      "danh từ đếm được; provide + a plain-language summary",
+      [
+        "Every report now carries a plain-language summary.",
+        "The plain-language summary was read nine times more often."
+      ],
+      "pleɪn ˈlæŋɡwɪdʒ ˈsʌməri",
+      0
+    ],
+    [
+      "get to the point",
+      "vào thẳng vấn đề",
+      "get to the point",
+      [
+        "He takes nine minutes to get to the point.",
+        "Get to the point; the room has another meeting."
+      ],
+      "ɡet tuː ðə pɔɪnt",
+      5
+    ],
+    [
+      "beat about the bush",
+      "nói vòng vo",
+      "beat about the bush",
+      [
+        "They beat about the bush for half an hour.",
+        "Stop beating about the bush and name the figure."
+      ],
+      "biːt əˈbaʊt ðə bʊʃ",
+      5
+    ],
+    [
+      "speak one's mind",
+      "nói thẳng suy nghĩ",
+      "speak one's mind",
+      [
+        "She speaks her mind and is trusted for it.",
+        "He spoke his mind once and was not invited back."
+      ],
+      "spiːk wʌnz maɪnd",
+      5
+    ],
+    [
+      "a slip of the tongue",
+      "lỡ lời",
+      "be + a slip of the tongue",
+      [
+        "It was a slip of the tongue and ran for a week in the papers.",
+        "A slip of the tongue revealed the real figure."
+      ],
+      "ə slɪp ɒv ðə tʌŋ",
+      5
+    ],
+    [
+      "on the same wavelength",
+      "tâm đầu ý hợp",
+      "be + on the same wavelength",
+      [
+        "They were on the same wavelength from the first meeting.",
+        "The two departments are never on the same wavelength."
+      ],
+      "ɒn ðə seɪm ˈweɪvleŋθ",
+      5
+    ],
+    [
+      "at cross purposes",
+      "ông nói gà, bà nói vịt",
+      "be/talk + at cross purposes",
+      [
+        "They had been talking at cross purposes for an hour.",
+        "The two sides were at cross purposes about the dates."
+      ],
+      "æt krɒs ˈpɜːpəsɪz",
+      5
+    ],
+    [
+      "lost in translation",
+      "mất nghĩa khi dịch",
+      "be + lost in translation",
+      [
+        "The joke was lost in translation entirely.",
+        "Something was lost in translation between the two reports."
+      ],
+      "lɒst ɪn trænsˈleɪʃn",
+      5
+    ],
+    [
+      "break the ice",
+      "phá tan bầu không khí e dè",
+      "break the ice",
+      [
+        "One question about the weather broke the ice.",
+        "She broke the ice by admitting she was lost."
+      ],
+      "breɪk ðə aɪs",
+      5
+    ],
+    [
+      "in a word",
+      "nói tóm lại",
+      "in a word",
+      [
+        "In a word, the scheme failed.",
+        "In a word, yes, and the detail took an hour."
+      ],
+      "ɪn ə wɜːd",
+      5
+    ],
+    [
+      "have the last word",
+      "có tiếng nói cuối cùng",
+      "have the last word",
+      [
+        "He always has the last word and rarely the best one.",
+        "The committee had the last word and the tenants had the problem."
+      ],
+      "hæv ðə lɑːst wɜːd",
+      5
+    ],
+    [
+      "a figure of speech",
+      "lối nói tu từ",
+      "be + a figure of speech",
+      [
+        "It was a figure of speech and taken literally.",
+        "A figure of speech translated word for word becomes nonsense."
+      ],
+      "ə ˈfɪɡə ɒv spiːtʃ",
+      5
+    ],
+    [
+      "word of mouth",
+      "truyền miệng",
+      "by/through + word of mouth",
+      [
+        "The class filled by word of mouth alone.",
+        "Word of mouth reaches the people a leaflet never does."
+      ],
+      "wɜːd ɒv maʊθ",
+      5
+    ],
+    [
+      "put it bluntly",
+      "nói thẳng ra",
+      "to put it bluntly",
+      [
+        "To put it bluntly, the money has gone.",
+        "To put it bluntly, nobody read the report."
+      ],
+      "pʊt ɪt ˈblʌntli",
+      5
+    ],
+    [
+      "take the hint",
+      "hiểu ý mà làm theo",
+      "take the hint",
+      [
+        "He took the hint and withdrew the application.",
+        "Nobody took the hint until it was put in writing."
+      ],
+      "teɪk ðə hɪnt",
+      5
+    ],
+    [
+      "talk shop",
+      "bàn chuyện công việc ngoài giờ",
+      "talk shop",
+      [
+        "They talk shop for the whole hour.",
+        "No talking shop at the table, she said."
+      ],
+      "tɔːk ʃɒp",
+      5
+    ],
+    [
+      "a two-way conversation",
+      "cuộc trao đổi hai chiều",
+      "be + a two-way conversation",
+      [
+        "Consultation should be a two-way conversation.",
+        "It was never a two-way conversation; the decision was made."
+      ],
+      "ə tuː weɪ ˌkɒnvəˈseɪʃn",
+      5
+    ],
+    [
+      "language learning",
+      "việc học ngôn ngữ",
+      "danh từ không đếm được; language learning + at school",
+      [
+        "Language learning collapsed when it stopped being compulsory.",
+        "Language learning after forty is slower and more deliberate."
+      ],
+      "ˈlæŋɡwɪdʒ ˈlɜːnɪŋ",
+      0
+    ],
+    [
+      "language exchange",
+      "việc trao đổi ngôn ngữ",
+      "danh từ đếm được; do/a + language exchange",
+      [
+        "They do a language exchange over coffee every Thursday.",
+        "A language exchange costs nothing and works."
+      ],
+      "ˈlæŋɡwɪdʒ ɪksˈtʃeɪndʒ",
+      0
+    ],
+    [
+      "immersion programme",
+      "chương trình học đắm chìm trong ngôn ngữ",
+      "danh từ đếm được; an + immersion programme + runs",
+      [
+        "The immersion programme teaches every subject in the second language.",
+        "Nine schools run an immersion programme in that county."
+      ],
+      "ɪˈmɜːʃn ˈprəʊɡræm",
+      0
+    ],
+    [
+      "listening practice",
+      "việc luyện nghe",
+      "danh từ không đếm được; do + listening practice",
+      [
+        "Listening practice from the radio beat any textbook.",
+        "She does listening practice on the bus."
+      ],
+      "ˈlɪsənɪŋ ˈpræktɪs",
+      0
+    ],
+    [
+      "role play",
+      "bài tập nhập vai",
+      "danh từ đếm được hoặc không; do/a + role play",
+      [
+        "The role play prepared them for the awkward questions.",
+        "Role play feels absurd and works."
+      ],
+      "rəʊl pleɪ",
+      0
+    ],
+    [
+      "flashcard",
+      "thẻ ghi nhớ",
+      "danh từ đếm được; make/use + flashcards",
+      [
+        "Nine hundred flashcards sit in a shoebox.",
+        "She made flashcards from the day's conversation."
+      ],
+      "ˈflæʃkɑːd",
+      1
+    ],
+    [
+      "dictionary",
+      "từ điển",
+      "danh từ đếm được; consult/a bilingual + dictionary",
+      [
+        "A bilingual dictionary answers the question and hides the idiom.",
+        "He reads the dictionary for pleasure."
+      ],
+      "ˈdɪkʃənri",
+      1
+    ],
+    [
+      "thesaurus",
+      "từ điển từ đồng nghĩa",
+      "danh từ đếm được; use/a + thesaurus",
+      [
+        "A thesaurus used badly makes writing worse.",
+        "She keeps a thesaurus beside the typewriter still."
+      ],
+      "θɪˈsɔːrəs",
+      1
+    ],
+    [
+      "phrase",
+      "cụm từ",
+      "danh từ đếm được; learn/a set + phrase",
+      [
+        "A set phrase is remembered whole, not built.",
+        "Nine phrases will get you through a market."
+      ],
+      "freɪz",
+      1
+    ],
+    [
+      "clause",
+      "mệnh đề",
+      "danh từ đếm được; a relative/a subordinate + clause",
+      [
+        "A relative clause can carry the whole qualification.",
+        "The sentence has four clauses and no verb that matters."
+      ],
+      "klɔːz",
+      1
+    ],
+    [
+      "word order",
+      "thứ tự từ",
+      "danh từ không đếm được; word order + differs",
+      [
+        "Word order differs sharply between the two languages.",
+        "Word order carries the emphasis in English."
+      ],
+      "wɜːd ˈɔːdə",
+      0
+    ],
+    [
+      "spelling",
+      "chính tả",
+      "danh từ không đếm được; check/irregular + spelling",
+      [
+        "English spelling records a pronunciation nobody uses now.",
+        "Her spelling is faultless in her second language."
+      ],
+      "ˈspelɪŋ",
+      1
+    ],
+    [
+      "punctuation",
+      "dấu câu",
+      "danh từ không đếm được; punctuation + changes the meaning",
+      [
+        "One comma of punctuation changed the whole clause.",
+        "Punctuation is breathing written down."
+      ],
+      "ˌpʌŋktʃuˈeɪʃn",
+      1
+    ],
+    [
+      "handwriting",
+      "chữ viết tay",
+      "danh từ không đếm được; legible/read + handwriting",
+      [
+        "His handwriting defeated two secretaries.",
+        "Legible handwriting is a courtesy and a rarity."
+      ],
+      "ˈhændraɪtɪŋ",
+      1
+    ],
+    [
+      "minute-taking",
+      "việc ghi biên bản",
+      "danh từ không đếm được; minute-taking + at meetings",
+      [
+        "Careful minute-taking saved the whole case.",
+        "Minute-taking by hand is slower and remembered better."
+      ],
+      "ˈmɪnɪt ˈteɪkɪŋ",
+      1
+    ],
+    [
+      "shorthand",
+      "tốc kí",
+      "danh từ không đếm được; write/learn + shorthand",
+      [
+        "She learned shorthand in 1968 and still uses it.",
+        "Shorthand recorded the hearing word for word."
+      ],
+      "ˈʃɔːthænd",
+      1
+    ],
+    [
+      "verbatim record",
+      "bản ghi nguyên văn",
+      "danh từ đếm được; a + verbatim record + of + N",
+      [
+        "The verbatim record runs to nine hundred pages.",
+        "A verbatim record settles what was actually said."
+      ],
+      "vɜːˈbeɪtɪm rɪˈkɔːd",
+      0
+    ],
+    [
+      "captioning",
+      "việc tạo phụ đề",
+      "danh từ không đếm được; live + captioning",
+      [
+        "Live captioning made the lecture usable for nine students.",
+        "Automatic captioning mangles every proper name."
+      ],
+      "ˈkæpʃənɪŋ",
+      1
+    ],
+    [
+      "pronunciation guide",
+      "chỉ dẫn cách phát âm",
+      "danh từ đếm được; a + pronunciation guide + helps",
+      [
+        "The pronunciation guide uses the phonetic alphabet.",
+        "A pronunciation guide in brackets is worth nine repetitions."
+      ],
+      "prəˌnʌnsiˈeɪʃn ɡaɪd",
+      0
+    ],
+    [
+      "phonetic alphabet",
+      "bảng kí hiệu phiên âm",
+      "danh từ đếm được; learn/the + phonetic alphabet",
+      [
+        "The phonetic alphabet is learned in a week and used for life.",
+        "She annotates every new word with the phonetic alphabet."
+      ],
+      "fəˈnetɪk ˈælfəbet",
+      0
+    ],
+    [
+      "language policy",
+      "chính sách ngôn ngữ",
+      "danh từ đếm được hoặc không; a national + language policy",
+      [
+        "The language policy made two languages official.",
+        "Language policy decides which children feel at home."
+      ],
+      "ˈlæŋɡwɪdʒ ˈpɒləsi",
+      0
+    ],
+    [
+      "official language",
+      "ngôn ngữ chính thức",
+      "danh từ đếm được; an + official language + of + N",
+      [
+        "The country has two official languages and nine spoken ones.",
+        "Making it an official language changed every form."
+      ],
+      "əˈfɪʃl ˈlæŋɡwɪdʒ",
+      0
+    ],
+    [
+      "minority language",
+      "ngôn ngữ thiểu số",
+      "danh từ đếm được; protect/teach + a minority language",
+      [
+        "The minority language is taught in nine schools.",
+        "A minority language survives in the kitchen longest."
+      ],
+      "maɪˈnɒrəti ˈlæŋɡwɪdʒ",
+      0
+    ],
+    [
+      "language revival",
+      "việc hồi sinh ngôn ngữ",
+      "danh từ đếm được hoặc không; a + language revival + movement",
+      [
+        "The language revival began with one nursery.",
+        "Language revival takes a generation and a television channel."
+      ],
+      "ˈlæŋɡwɪdʒ rɪˈvaɪvl",
+      0
+    ],
+    [
+      "language loss",
+      "sự mai một ngôn ngữ",
+      "danh từ không đếm được; language loss + accelerates",
+      [
+        "Language loss accelerated after the school closed.",
+        "Language loss is complete when the jokes stop working."
+      ],
+      "ˈlæŋɡwɪdʒ lɒs",
+      0
+    ],
+    [
+      "loanword",
+      "từ mượn",
+      "danh từ đếm được; a + loanword + enters",
+      [
+        "Nine loanwords entered the trade from one language.",
+        "A loanword keeps its spelling and loses its sound."
+      ],
+      "ˈləʊnwɜːd",
+      1
+    ],
+    [
+      "false friend",
+      "từ trông giống mà khác nghĩa",
+      "danh từ đếm được; a + false friend + misleads",
+      [
+        "That word is a false friend and causes real confusion.",
+        "False friends catch out the advanced learner, not the beginner."
+      ],
+      "fɔːls frend",
+      0
+    ],
+    [
+      "metaphor",
+      "phép ẩn dụ",
+      "danh từ đếm được; use/a mixed + metaphor",
+      [
+        "The metaphor did more work than the argument.",
+        "A mixed metaphor makes the reader stop."
+      ],
+      "ˈmetəfə",
+      1
+    ],
+    [
+      "proverb",
+      "câu tục ngữ",
+      "danh từ đếm được; quote/a local + proverb",
+      [
+        "The proverb exists in both languages with different animals.",
+        "She quotes a proverb instead of giving advice."
+      ],
+      "ˈprɒvɜːb",
+      1
+    ],
+    [
+      "catchphrase",
+      "câu cửa miệng",
+      "danh từ đếm được; a + catchphrase + sticks",
+      [
+        "The catchphrase outlived the programme by thirty years.",
+        "A catchphrase saves the speaker from thinking."
+      ],
+      "ˈkætʃfreɪz",
+      1
+    ],
+    [
+      "acronym",
+      "từ viết tắt đọc liền",
+      "danh từ đếm được; use/an + acronym",
+      [
+        "The report uses nine acronyms and explains two.",
+        "An acronym excludes the reader who needs the report."
+      ],
+      "ˈækrənɪm",
+      1
+    ],
+    [
+      "abbreviation",
+      "dạng viết tắt",
+      "danh từ đếm được; an + abbreviation + stands for + N",
+      [
+        "The abbreviation stands for something nobody remembers.",
+        "Abbreviations save space and lose readers."
+      ],
+      "əˌbriːviˈeɪʃn",
+      1
+    ],
+    [
+      "euphemism",
+      "uyển ngữ",
+      "danh từ đếm được; use/a + euphemism + for + N",
+      [
+        "Restructuring is a euphemism for redundancy.",
+        "Nine euphemisms hid one simple decision."
+      ],
+      "ˈjuːfəmɪzəm",
+      1
+    ],
+    [
+      "understatement",
+      "cách nói nhẹ đi (so với thực tế)",
+      "danh từ đếm được; a masterly + understatement",
+      [
+        "Calling it inconvenient was an understatement.",
+        "Understatement is the local form of emphasis."
+      ],
+      "ˈʌndəsteɪtmənt",
+      1
+    ],
+    [
+      "exaggeration",
+      "sự nói phóng đại",
+      "đếm được hoặc không; a gross + exaggeration",
+      [
+        "The figure was a gross exaggeration and was repeated anyway.",
+        "Exaggeration costs a speaker their next audience."
+      ],
+      "ɪɡˌzædʒəˈreɪʃn",
+      1
+    ],
+    [
+      "anecdote",
+      "mẩu chuyện, giai thoại",
+      "danh từ đếm được; tell/an + anecdote",
+      [
+        "One anecdote carried more weight than the whole table.",
+        "She tells the same anecdote and improves it each year."
+      ],
+      "ˈænɪkdəʊt",
+      1
+    ],
+    [
+      "turn-taking",
+      "luân phiên lượt lời",
+      "danh từ không đếm được; turn-taking + in conversation",
+      [
+        "Turn-taking differs between the two cultures by about a second.",
+        "Turn-taking collapses on a bad telephone line."
+      ],
+      "tɜːn ˈteɪkɪŋ",
+      1
+    ],
+    [
+      "active listening",
+      "lắng nghe chủ động",
+      "danh từ không đếm được; practise + active listening",
+      [
+        "Active listening means checking what you heard.",
+        "Active listening is taught in a morning and practised for years."
+      ],
+      "ˈæktɪv ˈlɪsənɪŋ",
+      0
+    ],
+    [
+      "open question",
+      "câu hỏi mở",
+      "danh từ đếm được; ask + an open question",
+      [
+        "One open question produced nine minutes of useful answer.",
+        "Open questions take longer and find more."
+      ],
+      "ˈəʊpən ˈkwestʃən",
+      0
+    ],
+    [
+      "leading question",
+      "câu hỏi dẫn dắt (mớm ý)",
+      "danh từ đếm được; ask/avoid + a leading question",
+      [
+        "The survey was built on leading questions.",
+        "A leading question tells you what the asker wants."
+      ],
+      "ˈliːdɪŋ ˈkwestʃən",
+      0
+    ],
+    [
+      "enunciate",
+      "phát âm rành mạch",
+      "enunciate + N; enunciate clearly",
+      [
+        "She enunciates every syllable on the telephone.",
+        "He enunciated the address twice."
+      ],
+      "ɪˈnʌnsieɪt",
+      2
+    ],
+    [
+      "address",
+      "phát biểu trước, nói với",
+      "address + N (a meeting, an audience)",
+      [
+        "She addressed the meeting for four minutes.",
+        "He addressed the room in two languages."
+      ],
+      "əˈdres",
+      2
+    ],
+    [
+      "rephrase",
+      "diễn đạt lại cách khác",
+      "rephrase + N; thường bị động",
+      [
+        "The question was rephrased and answered at once.",
+        "She rephrased the warning into something people acted on."
+      ],
+      "ˌriːˈfreɪz",
+      2
+    ],
+    [
+      "stress",
+      "nhấn trọng âm, nhấn mạnh",
+      "stress + N; thường bị động",
+      [
+        "The second syllable is stressed in that word.",
+        "He stressed the deadline three times."
+      ],
+      "stres",
+      2
+    ],
+    [
+      "spell",
+      "đánh vần",
+      "spell + N; spell sth out",
+      [
+        "She spelled the name twice and it was still wrong.",
+        "Nobody spells that surname correctly first time."
+      ],
+      "spel",
+      2
+    ],
+    [
+      "pronounce",
+      "phát âm",
+      "pronounce + N; thường bị động",
+      [
+        "The place name is pronounced nothing like it is written.",
+        "He pronounces it the local way and is corrected by visitors."
+      ],
+      "prəˈnaʊns",
+      2
+    ],
+    [
+      "mispronounce",
+      "phát âm sai",
+      "mispronounce + N; thường bị động",
+      [
+        "Her name was mispronounced for nine years.",
+        "They mispronounced the word identically and cheerfully."
+      ],
+      "ˌmɪsprəˈnaʊns",
+      2
+    ],
+    [
+      "nod",
+      "gật đầu",
+      "nod; nod at + sb",
+      [
+        "He nodded and said nothing for an hour.",
+        "She nodded at the question and answered a different one."
+      ],
+      "nɒd",
+      2
+    ],
+    [
+      "greet",
+      "chào hỏi",
+      "greet + sb; thường bị động",
+      [
+        "They greet every customer by name.",
+        "She was greeted in her own language for the first time in years."
+      ],
+      "ɡriːt",
+      2
+    ],
+    [
+      "chatter",
+      "nói ríu rít, huyên thuyên",
+      "chatter; chatter about + N",
+      [
+        "The children chattered all the way home.",
+        "They chattered about nothing and settled the whole rota."
+      ],
+      "ˈtʃætə",
+      2
+    ],
+    [
+      "bilingual",
+      "song ngữ",
+      "a bilingual + N (child, school, sign)",
+      [
+        "Bilingual signs were put up in 1993.",
+        "A bilingual child translates for the whole family."
+      ],
+      "baɪˈlɪŋɡwəl",
+      3
+    ],
+    [
+      "monolingual",
+      "đơn ngữ",
+      "a monolingual + N (country, speaker)",
+      [
+        "A monolingual speaker underestimates how much work translation is.",
+        "The service was monolingual in a bilingual district."
+      ],
+      "ˌmɒnəʊˈlɪŋɡwəl",
+      3
+    ],
+    [
+      "idiomatic",
+      "tự nhiên như người bản ngữ",
+      "idiomatic + N (English, expression)",
+      [
+        "Her English is idiomatic and slightly dated.",
+        "An idiomatic expression rarely survives word-for-word translation."
+      ],
+      "ˌɪdiəˈmætɪk",
+      3
+    ],
+    [
+      "colloquial",
+      "thuộc khẩu ngữ",
+      "colloquial + N (speech, usage)",
+      [
+        "The colloquial form is shorter and warmer.",
+        "Colloquial usage changes faster than any grammar book."
+      ],
+      "kəˈləʊkwiəl",
+      3
+    ],
+    [
+      "formal",
+      "trang trọng",
+      "formal + N (letter, register)",
+      [
+        "A formal letter frightens more people than it informs.",
+        "The formal register was wrong for the audience."
+      ],
+      "ˈfɔːml",
+      3
+    ],
+    [
+      "informal",
+      "thân mật, không trang trọng",
+      "informal + N (chat, note)",
+      [
+        "An informal chat achieved what nine letters had not.",
+        "The informal note was the one everybody read."
+      ],
+      "ɪnˈfɔːml",
+      3
+    ],
+    [
+      "polite",
+      "lịch sự",
+      "be polite; a polite + N",
+      [
+        "The refusal was polite and absolute.",
+        "She is polite to everyone and firm with anyone."
+      ],
+      "pəˈlaɪt",
+      3
+    ],
+    [
+      "impolite",
+      "bất lịch sự",
+      "be impolite; an impolite + N",
+      [
+        "Interrupting is impolite in one culture and normal in another.",
+        "The reply was impolite rather than hostile."
+      ],
+      "ˌɪmpəˈlaɪt",
+      3
+    ],
+    [
+      "incomprehensible",
+      "không thể hiểu được",
+      "be incomprehensible + to + sb",
+      [
+        "The form is incomprehensible to the people who must fill it in.",
+        "His explanation was incomprehensible and well meant."
+      ],
+      "ɪnˌkɒmprɪˈhensəbl",
+      3
+    ],
+    [
+      "soft-spoken",
+      "nói nhẹ nhàng",
+      "a soft-spoken + N (speaker, man)",
+      [
+        "A soft-spoken chair kept the meeting in order.",
+        "She is soft-spoken and never ignored."
+      ],
+      "sɒft ˈspəʊkən",
+      3
+    ],
+    [
+      "go on about",
+      "kể lể dài dòng về",
+      "go on about + N; không tách được",
+      [
+        "He goes on about the parking at every meeting.",
+        "They went on about the detail and missed the decision."
+      ],
+      "ɡəʊ ɒn əˈbaʊt",
+      4
+    ],
+    [
+      "shut up",
+      "im mồm, câm miệng",
+      "shut up; không có tân ngữ",
+      [
+        "Nobody told the room to shut up; it simply went quiet.",
+        "He shut up the moment the figures appeared."
+      ],
+      "ʃʌt ʌp",
+      4
+    ],
+    [
+      "pipe up",
+      "chợt lên tiếng",
+      "pipe up; không có tân ngữ",
+      [
+        "A student piped up with the right objection.",
+        "Somebody piped up from the back of the hall."
+      ],
+      "paɪp ʌp",
+      4
+    ],
+    [
+      "blurt out",
+      "buột miệng nói ra",
+      "blurt out + N hoặc blurt + N + out; tách được",
+      [
+        "He blurted out the figure before the embargo lifted.",
+        "She blurted the news out and regretted it."
+      ],
+      "blɜːt aʊt",
+      4
+    ],
+    [
+      "trail off",
+      "nói nhỏ dần rồi tắt",
+      "trail off; không có tân ngữ",
+      [
+        "His sentence trailed off into nothing.",
+        "The explanation trailed off when the question came."
+      ],
+      "treɪl ɒf",
+      4
+    ],
+    [
+      "spell out",
+      "nói rõ từng điểm",
+      "spell out + N hoặc spell + N + out; tách được",
+      [
+        "The letter spells out exactly what happens next.",
+        "She spelled the consequences out in four lines."
+      ],
+      "spel aʊt",
+      4
+    ],
+    [
+      "write down",
+      "ghi lại",
+      "write down + N hoặc write + N + down; tách được",
+      [
+        "Write down the reference before you ring.",
+        "He wrote every instruction down and still followed none."
+      ],
+      "raɪt daʊn",
+      4
+    ],
+    [
+      "read out",
+      "đọc to lên",
+      "read out + N hoặc read + N + out; tách được",
+      [
+        "The names were read out in the hall.",
+        "She read the letter out to the whole room."
+      ],
+      "riːd aʊt",
+      4
+    ],
+    [
+      "call back",
+      "gọi lại",
+      "call back; call + sb + back; tách được",
+      [
+        "Nobody called back for nine days.",
+        "He called her back within the hour."
+      ],
+      "kɔːl bæk",
+      4
+    ],
+    [
+      "mince one's words",
+      "nói giảm nói tránh",
+      "not mince one's words",
+      [
+        "She does not mince her words at a hearing.",
+        "He minced no words about the state of the roof."
+      ],
+      "mɪns wʌnz wɜːdz",
+      5
+    ],
+    [
+      "hold one's tongue",
+      "nín nhịn, giữ im lặng",
+      "hold one's tongue",
+      [
+        "He held his tongue for nine years.",
+        "She held her tongue until the vote was taken."
+      ],
+      "həʊld wʌnz tʌŋ",
+      5
+    ],
+    [
+      "drop a hint",
+      "nói bóng gió",
+      "drop a hint + about + N",
+      [
+        "He dropped a hint about the closure in March.",
+        "She dropped enough hints to fill a report."
+      ],
+      "drɒp ə hɪnt",
+      5
+    ],
+    [
+      "the wrong end of the stick",
+      "cách hiểu sai lệch",
+      "get + the wrong end of the stick",
+      [
+        "The committee got the wrong end of the stick entirely.",
+        "He had the wrong end of the stick and acted on it."
+      ],
+      "ðə rɒŋ end ɒv ðə stɪk",
+      5
+    ],
+    [
+      "speak volumes",
+      "nói lên rất nhiều điều",
+      "speak volumes + about + N",
+      [
+        "The empty chairs spoke volumes.",
+        "Her silence spoke volumes about the decision."
+      ],
+      "spiːk ˈvɒljuːmz",
+      5
+    ],
+    [
+      "a war of words",
+      "cuộc đấu khẩu",
+      "a war of words + between + N",
+      [
+        "A war of words ran for nine weeks in the local paper.",
+        "The war of words ended when the money ran out."
+      ],
+      "ə wɔː ɒv wɜːdz",
+      5
+    ],
+    [
+      "say one's piece",
+      "nói hết ý mình",
+      "say one's piece",
+      [
+        "She said her piece and left.",
+        "Everyone was allowed to say their piece first."
+      ],
+      "seɪ wʌnz piːs",
+      5
+    ],
+    [
+      "have a word with",
+      "nói riêng một chút với",
+      "have a word with + sb",
+      [
+        "He had a word with the supervisor and the shift changed.",
+        "She had a quiet word with both of them."
+      ],
+      "hæv ə wɜːd wɪð",
+      5
+    ],
+    [
+      "in plain English",
+      "nói nôm na là",
+      "in plain English",
+      [
+        "In plain English, the service is closing.",
+        "The guidance was rewritten in plain English."
+      ],
+      "ɪn pleɪn ˈɪŋɡlɪʃ",
+      5
+    ],
+    [
+      "take at face value",
+      "tin theo bề ngoài",
+      "take + N + at face value",
+      [
+        "They took the statement at face value and were disappointed.",
+        "She takes nothing at face value now."
+      ],
+      "teɪk æt feɪs ˈvæljuː",
+      5
+    ]
+  ],
+  "translations": {}
+}

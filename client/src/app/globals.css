@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html[data-text-size="s"] {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+  html[data-text-size="m"] {
+    font-size: 15.5px;
+    line-height: 1.65;
+  }
+  html[data-text-size="l"] {
+    font-size: 17px;
+    line-height: 1.7;
+  }
+
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    background-color: #F7F4EF;
+    color: #1A2332;
+    letter-spacing: -0.011em;
+  }
+
+  .dark body {
+    background-color: #0E141E;
+    color: #EAE6DF;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', 'Be Vietnam Pro', sans-serif;
+    letter-spacing: -0.025em;
+    line-height: 1.22;
+  }
+}
+
+/* English Learning Utility Components */
+@layer components {
+  /* Phonetic IPA transcript badge */
+  .ipa-badge {
+    @apply font-mono text-[13px] tracking-wide text-accent-700 dark:text-accent-200 bg-accent-50 dark:bg-accent-700/20 px-2.5 py-0.5 rounded-md border border-accent-200 dark:border-accent-700/30 inline-flex items-center gap-1;
+  }
+
+  /* Warm Editorial Card */
+  .card-editorial {
+    @apply bg-white dark:bg-[#141D2B] border border-editorial-sand dark:border-editorial-sandDark rounded-2xl shadow-editorial transition-all;
+  }
+}
+
+/* Sound wave animation for audio playback */
+@keyframes soundwave {
+  0%, 100% { height: 4px; }
+  50% { height: 16px; }
+}
+
+.soundwave-bar {
+  animation: soundwave 0.8s ease-in-out infinite;
+}
+.soundwave-bar:nth-child(2) { animation-delay: 0.12s; }
+.soundwave-bar:nth-child(3) { animation-delay: 0.24s; }
+.soundwave-bar:nth-child(4) { animation-delay: 0.36s; }
+
+/* Custom clean scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}

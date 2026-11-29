@@ -1,0 +1,2634 @@
+{
+  "classes": [
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "public transport",
+      "giao thông công cộng",
+      "danh từ không đếm được; use/subsidise + public transport",
+      [
+        "Public transport carries two thirds of commuters here.",
+        "Public transport outside the city stops at seven."
+      ],
+      "ˈpʌblɪk ˈtrænspɔːt",
+      0
+    ],
+    [
+      "mass transit",
+      "hệ thống vận tải khối lượng lớn",
+      "danh từ không đếm được; build/a mass transit + system",
+      [
+        "Mass transit was promised in three successive manifestos.",
+        "The mass transit system opened eleven years late."
+      ],
+      "mæs ˈtrænzɪt",
+      0
+    ],
+    [
+      "metro system",
+      "hệ thống tàu điện ngầm",
+      "danh từ đếm được; extend/build + a metro system",
+      [
+        "The metro system runs on four lines.",
+        "Extending the metro system cost double the estimate."
+      ],
+      "ˈmetrəʊ ˈsɪstəm",
+      0
+    ],
+    [
+      "underground",
+      "tàu điện ngầm",
+      "danh từ đếm được, thường số ít; take/on + the underground",
+      [
+        "She takes the underground two stops.",
+        "The underground closes before the night shift ends."
+      ],
+      "ˈʌndəɡraʊnd",
+      1
+    ],
+    [
+      "tram",
+      "tàu điện mặt đất",
+      "danh từ đếm được; catch/a + tram",
+      [
+        "Trams returned to the city in 2004.",
+        "The tram runs every six minutes."
+      ],
+      "træm",
+      1
+    ],
+    [
+      "light rail",
+      "đường sắt nhẹ",
+      "danh từ không đếm được; a light rail + line/scheme",
+      [
+        "A light rail line replaced the bus corridor.",
+        "Light rail suits medium-sized cities best."
+      ],
+      "laɪt reɪl",
+      0
+    ],
+    [
+      "commuter train",
+      "tàu ngoại ô (chở người đi làm)",
+      "danh từ đếm được; catch/a packed + commuter train",
+      [
+        "The commuter train is standing room only by the third stop.",
+        "Commuter trains run half-hourly off-peak."
+      ],
+      "kəˈmjuːtə treɪn",
+      0
+    ],
+    [
+      "high-speed rail",
+      "đường sắt cao tốc",
+      "danh từ không đếm được; build/a high-speed rail + link",
+      [
+        "High-speed rail cut the journey to two hours.",
+        "The high-speed rail link bypasses every town between."
+      ],
+      "haɪ spiːd reɪl",
+      0
+    ],
+    [
+      "intercity service",
+      "tuyến tàu liên tỉnh",
+      "danh từ đếm được; run/an + intercity service",
+      [
+        "The intercity service calls at four stations only.",
+        "Intercity services were cut to hourly."
+      ],
+      "ˌɪntəˈsɪti ˈsɜːvɪs",
+      0
+    ],
+    [
+      "bus route",
+      "tuyến xe buýt",
+      "danh từ đếm được; withdraw/reinstate + a bus route",
+      [
+        "The bus route was withdrawn without consultation.",
+        "Two bus routes cross at the market."
+      ],
+      "bʌs ruːt",
+      0
+    ],
+    [
+      "coach",
+      "xe khách đường dài",
+      "danh từ đếm được; take/a long-distance + coach",
+      [
+        "The overnight coach is cheaper than any train.",
+        "Coaches leave from the back of the station."
+      ],
+      "kəʊtʃ",
+      1
+    ],
+    [
+      "ferry",
+      "phà",
+      "danh từ đếm được; take/a car + ferry",
+      [
+        "The ferry crosses in twenty minutes.",
+        "A car ferry serves the island twice a day."
+      ],
+      "ˈferi",
+      1
+    ],
+    [
+      "cable car",
+      "cáp treo",
+      "danh từ đếm được; ride/a + cable car",
+      [
+        "A cable car carries workers up the valley side.",
+        "The cable car stops in high wind."
+      ],
+      "ˈkeɪbl kɑː",
+      0
+    ],
+    [
+      "taxi rank",
+      "điểm đỗ taxi",
+      "danh từ đếm được; wait at/a + taxi rank",
+      [
+        "The taxi rank is empty after midnight.",
+        "A second taxi rank opened beside the terminal."
+      ],
+      "ˈtæksi ræŋk",
+      0
+    ],
+    [
+      "ride-hailing",
+      "gọi xe công nghệ",
+      "danh từ không đếm được; a ride-hailing + app/service",
+      [
+        "Ride-hailing halved the number of licensed cabs.",
+        "The ride-hailing app sets its own fares."
+      ],
+      "raɪd ˈheɪlɪŋ",
+      1
+    ],
+    [
+      "car sharing",
+      "việc dùng chung xe",
+      "danh từ không đếm được; join/a car sharing + scheme",
+      [
+        "Car sharing replaced the second family car.",
+        "The car sharing scheme has nine vehicles."
+      ],
+      "kɑː ˈʃeərɪŋ",
+      0
+    ],
+    [
+      "cycle hire",
+      "dịch vụ thuê xe đạp",
+      "danh từ không đếm được; a cycle hire + scheme/dock",
+      [
+        "The cycle hire scheme reached the outer wards last.",
+        "Cycle hire is free for the first half hour."
+      ],
+      "ˈsaɪkl ˈhaɪə",
+      0
+    ],
+    [
+      "e-bike",
+      "xe đạp điện",
+      "danh từ đếm được; ride/buy + an e-bike",
+      [
+        "An e-bike flattens every hill in the city.",
+        "E-bikes made the delivery round possible."
+      ],
+      "iː baɪk",
+      1
+    ],
+    [
+      "moped",
+      "xe máy nhỏ",
+      "danh từ đếm được; ride/a + moped",
+      [
+        "Mopeds fill the lanes at lunchtime.",
+        "He delivers on a moped in all weathers."
+      ],
+      "ˈməʊped",
+      1
+    ],
+    [
+      "articulated lorry",
+      "xe đầu kéo",
+      "danh từ đếm được; an + articulated lorry + delivers",
+      [
+        "Articulated lorries cannot turn into the lane.",
+        "An articulated lorry blocked the junction for an hour."
+      ],
+      "ɑːˈtɪkjuleɪtɪd ˈlɒri",
+      0
+    ],
+    [
+      "freight train",
+      "tàu chở hàng",
+      "danh từ đếm được; a + freight train + runs/carries",
+      [
+        "Freight trains run through the station at night.",
+        "One freight train replaces forty lorries."
+      ],
+      "freɪt treɪn",
+      0
+    ],
+    [
+      "container ship",
+      "tàu container",
+      "danh từ đếm được; load/a + container ship",
+      [
+        "The container ship waited six days for a berth.",
+        "Container ships grew faster than the ports."
+      ],
+      "kənˈteɪnə ʃɪp",
+      0
+    ],
+    [
+      "budget airline",
+      "hãng hàng không giá rẻ",
+      "danh từ đếm được; fly with/a + budget airline",
+      [
+        "A budget airline opened the route in 2003.",
+        "Budget airlines charge for every bag."
+      ],
+      "ˈbʌdʒɪt ˈeəlaɪn",
+      0
+    ],
+    [
+      "road network",
+      "mạng lưới đường bộ",
+      "danh từ đếm được; maintain/expand + a road network",
+      [
+        "The road network was built for half this traffic.",
+        "Maintaining the road network costs more than building it."
+      ],
+      "rəʊd ˈnetwɜːk",
+      0
+    ],
+    [
+      "motorway",
+      "đường cao tốc",
+      "danh từ đếm được; join/widen + a motorway",
+      [
+        "The motorway was widened to six lanes.",
+        "Two motorways meet north of the city."
+      ],
+      "ˈməʊtəweɪ",
+      1,
+      "Anh-Anh; Anh-Mỹ gọi là highway hoặc freeway."
+    ],
+    [
+      "dual carriageway",
+      "đường hai chiều có dải phân cách",
+      "danh từ đếm được; a + dual carriageway + runs",
+      [
+        "A dual carriageway separates the estate from the shops.",
+        "The road becomes a dual carriageway after the bridge."
+      ],
+      "ˈdjuːəl ˈkærɪdʒweɪ",
+      0
+    ],
+    [
+      "ring road",
+      "đường vành đai",
+      "danh từ đếm được; build/an inner + ring road",
+      [
+        "The inner ring road cut three districts in half.",
+        "A ring road removed lorries from the centre."
+      ],
+      "rɪŋ rəʊd",
+      0
+    ],
+    [
+      "bypass",
+      "đường tránh",
+      "danh từ đếm được; build/open + a bypass",
+      [
+        "The bypass took the traffic and the trade.",
+        "A bypass opened in 1996 and the high street emptied."
+      ],
+      "ˈbaɪpɑːs",
+      1
+    ],
+    [
+      "slip road",
+      "đường dẫn ra vào cao tốc",
+      "danh từ đếm được; join/leave by + a slip road",
+      [
+        "The slip road backs up every evening.",
+        "Lorries queue on the slip road for the terminal."
+      ],
+      "slɪp rəʊd",
+      0
+    ],
+    [
+      "junction",
+      "nút giao, giao lộ",
+      "danh từ đếm được; a busy/redesign + a junction",
+      [
+        "The junction has been redesigned twice.",
+        "Four roads meet at the junction with no signals."
+      ],
+      "ˈdʒʌŋkʃn",
+      1
+    ],
+    [
+      "roundabout",
+      "bùng binh, vòng xuyến",
+      "danh từ đếm được; a mini/approach + a roundabout",
+      [
+        "A mini roundabout replaced the signals.",
+        "The roundabout carries forty thousand vehicles a day."
+      ],
+      "ˈraʊndəbaʊt",
+      1
+    ],
+    [
+      "flyover",
+      "cầu vượt",
+      "danh từ đếm được; build/demolish + a flyover",
+      [
+        "The flyover was demolished after forty years.",
+        "A flyover carries the road over the railway."
+      ],
+      "ˈflaɪəʊvə",
+      1
+    ],
+    [
+      "toll road",
+      "đường thu phí",
+      "danh từ đếm được; use/build + a toll road",
+      [
+        "The toll road stays empty while the old route jams.",
+        "Toll roads are rare in this country."
+      ],
+      "təʊl rəʊd",
+      0
+    ],
+    [
+      "hard shoulder",
+      "làn dừng khẩn cấp",
+      "danh từ đếm được, thường số ít; stop on + the hard shoulder",
+      [
+        "The hard shoulder was converted into a running lane.",
+        "Breaking down without a hard shoulder is dangerous."
+      ],
+      "hɑːd ˈʃəʊldə",
+      0
+    ],
+    [
+      "lay-by",
+      "chỗ đỗ tạm ven đường",
+      "danh từ đếm được; pull into + a lay-by",
+      [
+        "Lorry drivers sleep in the lay-by all week.",
+        "He pulled into a lay-by to check the map."
+      ],
+      "leɪ baɪ",
+      1
+    ],
+    [
+      "central reservation",
+      "dải phân cách giữa",
+      "danh từ đếm được; cross/a + central reservation",
+      [
+        "Planting on the central reservation hides the headlights.",
+        "The barrier runs along the central reservation."
+      ],
+      "ˈsentrəl ˌrezəˈveɪʃn",
+      0
+    ],
+    [
+      "cycle lane",
+      "làn xe đạp",
+      "danh từ đếm được; a segregated + cycle lane",
+      [
+        "A segregated cycle lane doubled the number of riders.",
+        "The cycle lane disappears at the junction."
+      ],
+      "ˈsaɪkl leɪn",
+      0
+    ],
+    [
+      "bus lane",
+      "làn xe buýt",
+      "danh từ đếm được; enforce/a + bus lane",
+      [
+        "The bus lane cut journey times by nine minutes.",
+        "Cameras enforce the bus lane at peak hours."
+      ],
+      "bʌs leɪn",
+      0
+    ],
+    [
+      "bus shelter",
+      "nhà chờ xe buýt",
+      "danh từ đếm được; a + bus shelter + with seating",
+      [
+        "The bus shelter has no seat and no timetable.",
+        "A new bus shelter was installed outside the clinic."
+      ],
+      "bʌs ˈʃeltə",
+      0
+    ],
+    [
+      "bus station",
+      "bến xe buýt",
+      "danh từ đếm được; at/rebuild + a bus station",
+      [
+        "The bus station was rebuilt behind the shopping centre.",
+        "Coaches and local buses share one bus station."
+      ],
+      "bʌs ˈsteɪʃn",
+      0
+    ],
+    [
+      "railway station",
+      "nhà ga xe lửa",
+      "danh từ đếm được; at/reopen + a railway station",
+      [
+        "The railway station reopened after thirty years.",
+        "Every railway station on the branch is unstaffed."
+      ],
+      "ˈreɪlweɪ ˈsteɪʃn",
+      0
+    ],
+    [
+      "station platform",
+      "sân ga",
+      "danh từ đếm được; lengthen/wait on + a station platform",
+      [
+        "The station platform is too short for twelve carriages.",
+        "Passengers crowd the station platform before the barriers open."
+      ],
+      "ˈsteɪʃn ˈplætfɔːm",
+      0
+    ],
+    [
+      "level crossing",
+      "đường ngang (giao cắt đường sắt)",
+      "danh từ đếm được; close/an automatic + level crossing",
+      [
+        "The level crossing is shut for eight minutes each hour.",
+        "A new footbridge took pedestrians over the level crossing."
+      ],
+      "ˈlevl ˈkrɒsɪŋ",
+      0
+    ],
+    [
+      "terminus",
+      "điểm cuối tuyến",
+      "danh từ đếm được; the + terminus + of a line",
+      [
+        "The terminus is a shed and a turning circle.",
+        "Buses wait ten minutes at the terminus."
+      ],
+      "ˈtɜːmɪnəs",
+      1
+    ],
+    [
+      "interchange",
+      "điểm trung chuyển",
+      "danh từ đếm được; a transport + interchange",
+      [
+        "The interchange links three bus routes and the tram.",
+        "A single interchange serves the whole district."
+      ],
+      "ˈɪntətʃeɪndʒ",
+      1
+    ],
+    [
+      "runway",
+      "đường băng",
+      "danh từ đếm được; extend/a second + runway",
+      [
+        "A second runway was refused twice.",
+        "The runway is too short for long-haul aircraft."
+      ],
+      "ˈrʌnweɪ",
+      1
+    ],
+    [
+      "terminal building",
+      "nhà ga sân bay",
+      "danh từ đếm được; a new + terminal building",
+      [
+        "The terminal building handles nine million passengers.",
+        "A temporary terminal building served the airport for years."
+      ],
+      "ˈtɜːmɪnl ˈbɪldɪŋ",
+      0
+    ],
+    [
+      "container terminal",
+      "cảng container",
+      "danh từ đếm được; a deep-water + container terminal",
+      [
+        "The container terminal works around the clock.",
+        "A deep-water container terminal opened downstream."
+      ],
+      "kənˈteɪnə ˈtɜːmɪnl",
+      0
+    ],
+    [
+      "harbour",
+      "cảng nhỏ, bến thuyền",
+      "danh từ đếm được; a fishing/dredge + a harbour",
+      [
+        "The harbour silts up every winter.",
+        "Only three boats still work out of the harbour."
+      ],
+      "ˈhɑːbə",
+      1
+    ],
+    [
+      "multi-storey car park",
+      "bãi đỗ xe nhiều tầng",
+      "danh từ đếm được; a + multi-storey car park",
+      [
+        "The multi-storey car park is half empty on weekdays.",
+        "They demolished the multi-storey car park for flats."
+      ],
+      "ˈmʌlti ˈstɔːri kɑː pɑːk",
+      0
+    ],
+    [
+      "park and ride",
+      "bãi đỗ xe trung chuyển (gửi xe, đi buýt)",
+      "danh từ đếm được hoặc không; use/a + park and ride",
+      [
+        "The park and ride takes nine hundred cars.",
+        "Park and ride works only with a frequent bus."
+      ],
+      "pɑːk ænd raɪd",
+      0
+    ],
+    [
+      "charging point",
+      "trụ sạc xe điện",
+      "danh từ đếm được; install/a + charging point",
+      [
+        "Charging points were installed along the parade.",
+        "One charging point serves forty flats."
+      ],
+      "ˈtʃɑːdʒɪŋ pɔɪnt",
+      0
+    ],
+    [
+      "petrol station",
+      "trạm xăng",
+      "danh từ đếm được; a + petrol station + closes",
+      [
+        "The last petrol station in the valley closed in 2019.",
+        "Petrol stations now sell more coffee than fuel."
+      ],
+      "ˈpetrəl ˈsteɪʃn",
+      0
+    ],
+    [
+      "service station",
+      "trạm dừng nghỉ trên cao tốc",
+      "danh từ đếm được; stop at/a motorway + service station",
+      [
+        "The service station is the only stop for sixty kilometres.",
+        "Drivers rest at the service station by law."
+      ],
+      "ˈsɜːvɪs ˈsteɪʃn",
+      0
+    ],
+    [
+      "traffic congestion",
+      "tình trạng ùn tắc giao thông",
+      "danh từ không đếm được; ease/severe + traffic congestion",
+      [
+        "Traffic congestion costs the city four hours a worker each week.",
+        "The bypass eased traffic congestion for a decade."
+      ],
+      "ˈtræfɪk kənˈdʒestʃən",
+      0
+    ],
+    [
+      "traffic jam",
+      "tắc đường, kẹt xe",
+      "danh từ đếm được; be stuck in + a traffic jam",
+      [
+        "A traffic jam stretched back to the tunnel.",
+        "She sat in a traffic jam for ninety minutes."
+      ],
+      "ˈtræfɪk dʒæm",
+      0
+    ],
+    [
+      "gridlock",
+      "tình trạng tắc cứng",
+      "danh từ không đếm được; cause/complete + gridlock",
+      [
+        "One breakdown caused gridlock across the centre.",
+        "The match brings gridlock every other Saturday."
+      ],
+      "ˈɡrɪdlɒk",
+      1
+    ],
+    [
+      "tailback",
+      "dòng xe ùn dài",
+      "danh từ đếm được; a + tailback + of + N",
+      [
+        "A tailback of lorries reached the port gates.",
+        "The tailback cleared only after midnight."
+      ],
+      "ˈteɪlbæk",
+      1
+    ],
+    [
+      "rush hour",
+      "giờ cao điểm",
+      "danh từ đếm được; in/avoid + the rush hour",
+      [
+        "The rush hour now lasts three hours.",
+        "She leaves early to avoid the rush hour."
+      ],
+      "rʌʃ ˈaʊə",
+      0
+    ],
+    [
+      "peak time",
+      "khung giờ cao điểm",
+      "danh từ đếm được hoặc không; at/travel at + peak time",
+      [
+        "Fares double at peak time.",
+        "Peak time services run every four minutes."
+      ],
+      "piːk taɪm",
+      0
+    ],
+    [
+      "off-peak",
+      "ngoài giờ cao điểm",
+      "off-peak + N (fare, service, travel)",
+      [
+        "Off-peak fares are half the price.",
+        "Off-peak services drop to one an hour."
+      ],
+      "ɒf piːk",
+      2
+    ],
+    [
+      "traffic calming",
+      "biện pháp giảm tốc phương tiện",
+      "danh từ không đếm được; introduce + traffic calming",
+      [
+        "Traffic calming cut speeds on the school route.",
+        "Residents asked for traffic calming for eleven years."
+      ],
+      "ˈtræfɪk ˈkɑːmɪŋ",
+      0
+    ],
+    [
+      "speed bump",
+      "gờ giảm tốc",
+      "danh từ đếm được; install/a + speed bump",
+      [
+        "Speed bumps were installed along the terrace.",
+        "Buses dislike speed bumps more than cars do."
+      ],
+      "spiːd bʌmp",
+      0
+    ],
+    [
+      "speed limit",
+      "giới hạn tốc độ",
+      "danh từ đếm được; lower/exceed + the speed limit",
+      [
+        "The speed limit was lowered to thirty.",
+        "He exceeded the speed limit by a wide margin."
+      ],
+      "spiːd ˈlɪmɪt",
+      0
+    ],
+    [
+      "speed camera",
+      "máy bắn tốc độ",
+      "danh từ đếm được; install/an average + speed camera",
+      [
+        "Average speed cameras cover the whole roadworks.",
+        "The speed camera caught nine hundred drivers in a month."
+      ],
+      "spiːd ˈkæmrə",
+      0
+    ],
+    [
+      "traffic light",
+      "đèn giao thông",
+      "danh từ đếm được; jump/wait at + the traffic lights",
+      [
+        "The traffic lights failed in the power cut.",
+        "He jumped the traffic lights and hit the kerb."
+      ],
+      "ˈtræfɪk laɪt",
+      0
+    ],
+    [
+      "pedestrian crossing",
+      "vạch sang đường",
+      "danh từ đếm được; use/a + pedestrian crossing",
+      [
+        "A pedestrian crossing was added after the accident.",
+        "The nearest pedestrian crossing is three hundred metres away."
+      ],
+      "pəˈdestriən ˈkrɒsɪŋ",
+      0
+    ],
+    [
+      "one-way street",
+      "đường một chiều",
+      "danh từ đếm được; a + one-way street + system",
+      [
+        "The one-way street system confuses every visitor.",
+        "Two lanes became a one-way street in 1988."
+      ],
+      "wʌn weɪ striːt",
+      0
+    ],
+    [
+      "road sign",
+      "biển báo giao thông",
+      "danh từ đếm được; a clear/miss + a road sign",
+      [
+        "The road sign is hidden by a hedge.",
+        "Road signs were replaced in both languages."
+      ],
+      "rəʊd saɪn",
+      0
+    ],
+    [
+      "right of way",
+      "quyền đi trước",
+      "danh từ đếm được hoặc không; have/give + right of way",
+      [
+        "Cyclists have right of way on the shared path.",
+        "Nobody here gives right of way at the roundabout."
+      ],
+      "raɪt ɒv weɪ",
+      0
+    ],
+    [
+      "traffic flow",
+      "luồng giao thông",
+      "danh từ không đếm được; improve/monitor + traffic flow",
+      [
+        "Signals were retimed to improve traffic flow.",
+        "Traffic flow is monitored from one control room."
+      ],
+      "ˈtræfɪk fləʊ",
+      0
+    ],
+    [
+      "traffic volume",
+      "lưu lượng xe",
+      "danh từ đếm được hoặc không; rising/measure + traffic volume",
+      [
+        "Traffic volume doubled after the bridge opened.",
+        "They measure traffic volume for a fortnight each spring."
+      ],
+      "ˈtræfɪk ˈvɒljuːm",
+      0
+    ],
+    [
+      "bottleneck",
+      "điểm nghẽn, nút thắt cổ chai",
+      "danh từ đếm được; a notorious/remove + a bottleneck",
+      [
+        "The bridge is the worst bottleneck in the county.",
+        "Removing one bottleneck created another downstream."
+      ],
+      "ˈbɒtlnek",
+      1
+    ],
+    [
+      "diversion",
+      "đường vòng tạm (phân luồng)",
+      "danh từ đếm được; follow/a signed + diversion",
+      [
+        "The diversion adds eleven kilometres.",
+        "Follow the signed diversion through the village."
+      ],
+      "daɪˈvɜːʃn",
+      1
+    ],
+    [
+      "roadworks",
+      "việc thi công sửa đường",
+      "danh từ số nhiều; because of/overnight + roadworks",
+      [
+        "Roadworks closed the lane for nine weeks.",
+        "Overnight roadworks reduce the disruption."
+      ],
+      "ˈrəʊdwɜːks",
+      1
+    ],
+    [
+      "congestion charge",
+      "phí chống ùn tắc (vào nội đô)",
+      "danh từ đếm được; pay/introduce + a congestion charge",
+      [
+        "The congestion charge cut traffic by a fifth.",
+        "Delivery firms pay the congestion charge daily."
+      ],
+      "kənˈdʒestʃən tʃɑːdʒ",
+      0
+    ],
+    [
+      "road pricing",
+      "thu phí sử dụng đường bộ",
+      "danh từ không đếm được; introduce/oppose + road pricing",
+      [
+        "Road pricing is fairer and politically impossible.",
+        "Two cities trialled road pricing and abandoned it."
+      ],
+      "rəʊd ˈpraɪsɪŋ",
+      0
+    ],
+    [
+      "parking restriction",
+      "quy định hạn chế đỗ xe",
+      "danh từ đếm được; enforce/a + parking restriction",
+      [
+        "Parking restrictions apply until half past six.",
+        "Nobody enforces the parking restriction on match days."
+      ],
+      "ˈpɑːkɪŋ rɪˈstrɪkʃn",
+      0
+    ],
+    [
+      "parking meter",
+      "máy thu phí đỗ xe",
+      "danh từ đếm được; feed/a + parking meter",
+      [
+        "The parking meters take no coins now.",
+        "Every parking meter on the street was vandalised."
+      ],
+      "ˈpɑːkɪŋ ˈmiːtə",
+      0
+    ],
+    [
+      "tow truck",
+      "xe cứu hộ",
+      "danh từ đếm được; call/a + tow truck",
+      [
+        "A tow truck removed the van within the hour.",
+        "They waited two hours for a tow truck."
+      ],
+      "təʊ trʌk",
+      0
+    ],
+    [
+      "fare",
+      "giá vé",
+      "danh từ đếm được; raise/a single + fare",
+      [
+        "Fares rose above inflation for nine years.",
+        "The single fare costs more than the daily cap."
+      ],
+      "feə",
+      1
+    ],
+    [
+      "season ticket",
+      "vé tháng, vé dài hạn",
+      "danh từ đếm được; buy/renew + a season ticket",
+      [
+        "The season ticket costs a month of her salary.",
+        "Season tickets are no longer worth it for part-time staff."
+      ],
+      "ˈsiːzn ˈtɪkɪt",
+      0
+    ],
+    [
+      "return ticket",
+      "vé khứ hồi",
+      "danh từ đếm được; buy/a day + return ticket",
+      [
+        "A return ticket is barely dearer than a single.",
+        "Return tickets are invalid before nine."
+      ],
+      "rɪˈtɜːn ˈtɪkɪt",
+      0
+    ],
+    [
+      "travelcard",
+      "thẻ đi lại nhiều tuyến",
+      "danh từ đếm được; a weekly/use + a travelcard",
+      [
+        "The weekly travelcard covers four zones.",
+        "One travelcard works on buses, trams and trains."
+      ],
+      "ˈtrævlkɑːd",
+      1
+    ],
+    [
+      "concessionary fare",
+      "giá vé ưu đãi",
+      "danh từ đếm được; a + concessionary fare + for pensioners",
+      [
+        "Concessionary fares apply after half past nine.",
+        "Students lost their concessionary fare in the review."
+      ],
+      "kənˈseʃənri feə",
+      0
+    ],
+    [
+      "ticket barrier",
+      "cửa soát vé",
+      "danh từ đếm được; pass through + a ticket barrier",
+      [
+        "The ticket barriers jam whenever it rains.",
+        "Ticket barriers were installed at every suburban stop."
+      ],
+      "ˈtɪkɪt ˈbæriə",
+      0
+    ],
+    [
+      "timetable",
+      "lịch chạy tàu xe",
+      "danh từ đếm được; publish/a revised + timetable",
+      [
+        "The revised timetable dropped two evening services.",
+        "Nobody at the stop had seen the new timetable."
+      ],
+      "ˈtaɪmteɪbl",
+      1,
+      "Anh-Anh; Anh-Mỹ quen dùng schedule."
+    ],
+    [
+      "departure board",
+      "bảng thông báo khởi hành",
+      "danh từ đếm được; check/the + departure board",
+      [
+        "The departure board showed delays on every line.",
+        "Passengers watch the departure board rather than the clock."
+      ],
+      "dɪˈpɑːtʃə bɔːd",
+      0
+    ],
+    [
+      "cancellation",
+      "việc huỷ chuyến",
+      "danh từ đếm được; a last-minute + cancellation",
+      [
+        "Cancellations rose through the whole winter.",
+        "A last-minute cancellation left eighty people on the platform."
+      ],
+      "ˌkænsəˈleɪʃən",
+      1
+    ],
+    [
+      "connection",
+      "chuyến nối tiếp",
+      "danh từ đếm được; miss/a tight + connection",
+      [
+        "She missed the connection by four minutes.",
+        "The connection at the junction is timed badly."
+      ],
+      "kəˈnekʃn",
+      1
+    ],
+    [
+      "journey time",
+      "thời gian hành trình",
+      "danh từ đếm được; cut/reliable + journey time",
+      [
+        "The upgrade cut journey times by a quarter.",
+        "Journey time matters less than reliability to most riders."
+      ],
+      "ˈdʒɜːni taɪm",
+      0
+    ],
+    [
+      "punctuality",
+      "tính đúng giờ",
+      "danh từ không đếm được; improve/measure + punctuality",
+      [
+        "Punctuality fell below eighty per cent.",
+        "They measure punctuality at the terminus only."
+      ],
+      "ˌpʌŋktʃuˈæləti",
+      1
+    ],
+    [
+      "reliability",
+      "độ tin cậy của dịch vụ",
+      "danh từ không đếm được; improve/poor + reliability",
+      [
+        "Poor reliability drives people back to their cars.",
+        "Reliability improved once the fleet was replaced."
+      ],
+      "rɪˌlaɪəˈbɪləti",
+      1
+    ],
+    [
+      "frequency",
+      "tần suất chuyến",
+      "danh từ đếm được hoặc không; increase/the + frequency of + N",
+      [
+        "The frequency of the service halved after the subsidy ended.",
+        "Increasing frequency attracts more riders than cutting fares."
+      ],
+      "ˈfriːkwənsi",
+      1
+    ],
+    [
+      "capacity",
+      "năng lực chuyên chở",
+      "danh từ không đếm được; add/exceed + capacity",
+      [
+        "Longer trains added capacity without new track.",
+        "The line runs beyond its designed capacity."
+      ],
+      "kəˈpæsəti",
+      1
+    ],
+    [
+      "standing room",
+      "chỗ đứng trên xe",
+      "danh từ không đếm được; standing room + only",
+      [
+        "It is standing room only after the second stop.",
+        "Standing room was never meant for a fifty-minute ride."
+      ],
+      "ˈstændɪŋ ruːm",
+      0
+    ],
+    [
+      "carriage",
+      "toa tàu",
+      "danh từ đếm được; a crowded/add + a carriage",
+      [
+        "Two carriages were taken out of service.",
+        "The rear carriage is always emptier."
+      ],
+      "ˈkærɪdʒ",
+      1
+    ],
+    [
+      "seat reservation",
+      "chỗ ngồi đặt trước",
+      "danh từ đếm được; make/a + seat reservation",
+      [
+        "Seat reservations are free on this route.",
+        "Her seat reservation had been given to someone else."
+      ],
+      "siːt ˌrezəˈveɪʃn",
+      0
+    ],
+    [
+      "road safety",
+      "an toàn đường bộ",
+      "danh từ không đếm được; improve/a road safety + campaign",
+      [
+        "Road safety improved with every lower limit.",
+        "The road safety campaign targeted rural lanes."
+      ],
+      "rəʊd ˈseɪfti",
+      0
+    ],
+    [
+      "accident blackspot",
+      "điểm đen tai nạn",
+      "danh từ đếm được; an + accident blackspot",
+      [
+        "The bend is a known accident blackspot.",
+        "Three accident blackspots were redesigned last year."
+      ],
+      "ˈæksɪdənt ˈblækspɒt",
+      0
+    ],
+    [
+      "collision",
+      "vụ va chạm",
+      "danh từ đếm được; a head-on + collision",
+      [
+        "A head-on collision closed the road for hours.",
+        "Collisions fell after the junction was simplified."
+      ],
+      "kəˈlɪʒn",
+      1
+    ],
+    [
+      "pile-up",
+      "vụ tai nạn liên hoàn",
+      "danh từ đếm được; a motorway + pile-up",
+      [
+        "Fog caused a nine-vehicle pile-up.",
+        "The pile-up involved two lorries and a coach."
+      ],
+      "paɪl ʌp",
+      1
+    ],
+    [
+      "seat belt",
+      "dây an toàn",
+      "danh từ đếm được; wear/fasten + a seat belt",
+      [
+        "Seat belts became compulsory in the back in 1991.",
+        "He was fined for not wearing a seat belt."
+      ],
+      "siːt belt",
+      0
+    ],
+    [
+      "crash helmet",
+      "mũ bảo hiểm",
+      "danh từ đếm được; wear/a + crash helmet",
+      [
+        "A crash helmet is required on every moped.",
+        "The crash helmet saved his life on the bend."
+      ],
+      "kræʃ ˈhelmɪt",
+      0
+    ],
+    [
+      "breakdown",
+      "sự hỏng xe giữa đường",
+      "danh từ đếm được; a + breakdown + on the hard shoulder",
+      [
+        "One breakdown blocked the tunnel for an hour.",
+        "Breakdown cover costs less than a single tow."
+      ],
+      "ˈbreɪkdaʊn",
+      1
+    ],
+    [
+      "puncture",
+      "chỗ thủng lốp",
+      "danh từ đếm được; get/repair + a puncture",
+      [
+        "She repaired the puncture at the roadside.",
+        "Two punctures in one week ended his deliveries."
+      ],
+      "ˈpʌŋktʃə",
+      1
+    ],
+    [
+      "driving licence",
+      "giấy phép lái xe",
+      "danh từ đếm được; hold/lose + a driving licence",
+      [
+        "He lost his driving licence for a year.",
+        "A provisional driving licence allows supervised practice only."
+      ],
+      "ˈdraɪvɪŋ ˈlaɪsns",
+      0
+    ],
+    [
+      "learner driver",
+      "người tập lái",
+      "danh từ đếm được; a + learner driver + practises",
+      [
+        "Learner drivers practise in the empty retail park.",
+        "A learner driver must display the plates."
+      ],
+      "ˈlɜːnə ˈdraɪvə",
+      0
+    ],
+    [
+      "driving test",
+      "kì thi sát hạch lái xe",
+      "danh từ đếm được; pass/fail + a driving test",
+      [
+        "She passed her driving test at the third attempt.",
+        "The driving test now includes a hazard section."
+      ],
+      "ˈdraɪvɪŋ test",
+      0
+    ],
+    [
+      "highway code",
+      "luật giao thông đường bộ",
+      "danh từ đếm được, thường số ít; know/revise + the highway code",
+      [
+        "The highway code was revised to protect cyclists.",
+        "Nobody reads the highway code twice."
+      ],
+      "ˈhaɪweɪ kəʊd",
+      0
+    ],
+    [
+      "speeding fine",
+      "tiền phạt chạy quá tốc độ",
+      "danh từ đếm được; receive/pay + a speeding fine",
+      [
+        "The speeding fine arrived three weeks later.",
+        "Speeding fines fund the camera partnership."
+      ],
+      "ˈspiːdɪŋ faɪn",
+      0
+    ],
+    [
+      "penalty points",
+      "điểm trừ giấy phép lái xe",
+      "danh từ số nhiều; get/accumulate + penalty points",
+      [
+        "Twelve penalty points mean an automatic ban.",
+        "He already had six penalty points."
+      ],
+      "ˈpenəlti pɔɪnts",
+      0
+    ],
+    [
+      "breath test",
+      "kiểm tra nồng độ cồn",
+      "danh từ đếm được; carry out/fail + a breath test",
+      [
+        "Officers carried out breath tests at the junction.",
+        "He failed the breath test at eight in the morning."
+      ],
+      "breθ test",
+      0
+    ],
+    [
+      "board",
+      "lên tàu, lên xe",
+      "board + N (a train, a plane)",
+      [
+        "Passengers board from the front door only.",
+        "They boarded the ferry in driving rain."
+      ],
+      "bɔːd",
+      3
+    ],
+    [
+      "alight",
+      "xuống tàu, xuống xe",
+      "alight; alight at + N",
+      [
+        "Alight at the second stop for the hospital.",
+        "Please alight here for the market."
+      ],
+      "əˈlaɪt",
+      3
+    ],
+    [
+      "overtake",
+      "vượt xe khác",
+      "overtake + N; quá khứ overtook, overtaken",
+      [
+        "He overtook on a blind bend.",
+        "Lorries overtake each other for twelve kilometres."
+      ],
+      "ˌəʊvəˈteɪk",
+      3
+    ],
+    [
+      "brake",
+      "phanh, thắng",
+      "brake; brake hard",
+      [
+        "She braked hard and stopped short of the kerb.",
+        "The driver braked for a dog in the road."
+      ],
+      "breɪk",
+      3
+    ],
+    [
+      "accelerate",
+      "tăng tốc",
+      "accelerate; accelerate away",
+      [
+        "The bus accelerates before every gap in the traffic.",
+        "He accelerated out of the junction."
+      ],
+      "əkˈseləreɪt",
+      3
+    ],
+    [
+      "skid",
+      "trượt bánh",
+      "skid; skid on + N",
+      [
+        "The van skidded on black ice.",
+        "Tyres skid on the painted markings when wet."
+      ],
+      "skɪd",
+      3
+    ],
+    [
+      "reverse",
+      "lùi xe",
+      "reverse; reverse into + N",
+      [
+        "Lorries reverse into the yard across the pavement.",
+        "She reversed carefully out of the space."
+      ],
+      "rɪˈvɜːs",
+      3
+    ],
+    [
+      "divert",
+      "chuyển hướng",
+      "divert + N + via/around + N; thường bị động",
+      [
+        "Buses were diverted around the market.",
+        "They diverted the flight to a regional airport."
+      ],
+      "daɪˈvɜːt",
+      3
+    ],
+    [
+      "refuel",
+      "nạp thêm nhiên liệu",
+      "refuel; refuel + N",
+      [
+        "The aircraft refuels on the outbound leg.",
+        "Drivers refuel before joining the motorway."
+      ],
+      "ˌriːˈfjuːəl",
+      3
+    ],
+    [
+      "haul",
+      "chuyên chở hàng nặng",
+      "haul + N; danh từ haulage",
+      [
+        "Lorries haul aggregate from the quarry all night.",
+        "One barge hauls what thirty lorries would."
+      ],
+      "hɔːl",
+      3
+    ],
+    [
+      "signal",
+      "ra tín hiệu chuyển hướng",
+      "signal; signal + before + N",
+      [
+        "He turned without signalling.",
+        "Cyclists signal with an outstretched arm."
+      ],
+      "ˈsɪɡnəl",
+      3
+    ],
+    [
+      "cycle",
+      "đi xe đạp",
+      "cycle; cycle to + N",
+      [
+        "She cycles to work along the river.",
+        "Fewer children cycle to school than in 1980."
+      ],
+      "ˈsaɪkl",
+      3
+    ],
+    [
+      "ride",
+      "đi, lái (xe máy, xe đạp)",
+      "ride + N (a bike, a moped)",
+      [
+        "He rides a moped between deliveries.",
+        "Nobody rides along that road twice."
+      ],
+      "raɪd",
+      3
+    ],
+    [
+      "park",
+      "đỗ xe",
+      "park; park + N + in/on + N",
+      [
+        "Vans park on the pavement every morning.",
+        "She parked at the edge and walked in."
+      ],
+      "pɑːk",
+      3
+    ],
+    [
+      "dock",
+      "cập bến",
+      "dock; dock at + N",
+      [
+        "The ferry docks at half past six.",
+        "Cruise ships dock downstream of the bridge."
+      ],
+      "dɒk",
+      3
+    ],
+    [
+      "reinstate",
+      "khôi phục lại tuyến dịch vụ",
+      "reinstate + N; thường bị động",
+      [
+        "The evening service was reinstated after the petition.",
+        "They reinstated two stops the review had removed."
+      ],
+      "ˌriːɪnˈsteɪt",
+      3
+    ],
+    [
+      "electrify",
+      "điện khí hoá (đường sắt)",
+      "electrify + N; thường bị động",
+      [
+        "The line was electrified as far as the junction.",
+        "Electrifying the branch was cancelled twice."
+      ],
+      "ɪˈlektrɪfaɪ",
+      3
+    ],
+    [
+      "strand",
+      "làm mắc kẹt",
+      "strand + sb; thường bị động",
+      [
+        "Four hundred passengers were stranded overnight.",
+        "The strike stranded lorries at the port."
+      ],
+      "strænd",
+      3
+    ],
+    [
+      "tailgate",
+      "đi sát đuôi xe trước",
+      "tailgate + N",
+      [
+        "Drivers tailgate through the whole tunnel.",
+        "He tailgated the van for three kilometres."
+      ],
+      "ˈteɪlɡeɪt",
+      3
+    ],
+    [
+      "punctual",
+      "đúng giờ",
+      "be punctual; a punctual + N (service)",
+      [
+        "The service is punctual outside the peak.",
+        "Punctual buses are rarer than frequent ones."
+      ],
+      "ˈpʌŋktʃuəl",
+      2
+    ],
+    [
+      "reliable",
+      "đáng tin cậy (vận hành ổn định)",
+      "a reliable + N (service, link)",
+      [
+        "A reliable hourly bus beats an erratic half-hourly one.",
+        "The link has never been reliable in winter."
+      ],
+      "rɪˈlaɪəbl",
+      2
+    ],
+    [
+      "frequent",
+      "thường xuyên, dày chuyến",
+      "frequent + N (service, stops)",
+      [
+        "Frequent stops make the route slow.",
+        "A frequent service removes the need for a timetable."
+      ],
+      "ˈfriːkwənt",
+      2
+    ],
+    [
+      "non-stop",
+      "không dừng dọc đường",
+      "a non-stop + N (service, flight)",
+      [
+        "The non-stop service saves eighteen minutes.",
+        "There is one non-stop flight a day."
+      ],
+      "nɒn stɒp",
+      2
+    ],
+    [
+      "direct",
+      "đi thẳng, không đổi chuyến",
+      "a direct + N (train, route)",
+      [
+        "The direct train was withdrawn in May.",
+        "No direct route connects the two valleys."
+      ],
+      "daɪˈrekt",
+      2
+    ],
+    [
+      "driverless",
+      "không người lái",
+      "a driverless + N (train, vehicle)",
+      [
+        "Driverless trains run on the shuttle line.",
+        "A driverless shuttle was trialled on the campus."
+      ],
+      "ˈdraɪvələs",
+      2
+    ],
+    [
+      "electrified",
+      "đã điện khí hoá",
+      "an electrified + N (line, route)",
+      [
+        "Only a third of the network is electrified.",
+        "Electrified lines need no diesel at all."
+      ],
+      "ɪˈlektrɪfaɪd",
+      2
+    ],
+    [
+      "roadworthy",
+      "đủ điều kiện lưu hành",
+      "be roadworthy; a roadworthy + N",
+      [
+        "The van was declared roadworthy with three advisories.",
+        "Half the fleet is barely roadworthy."
+      ],
+      "ˈrəʊdwɜːði",
+      2
+    ],
+    [
+      "step-free",
+      "không có bậc, dễ tiếp cận",
+      "step-free + N (access, route)",
+      [
+        "Step-free access exists at nine stations out of forty.",
+        "A step-free route avoids the footbridge entirely."
+      ],
+      "step friː",
+      2
+    ],
+    [
+      "congested",
+      "bị tắc nghẽn",
+      "a congested + N (road, junction)",
+      [
+        "The bridge is congested from seven until ten.",
+        "Congested approaches delay every bus on the corridor."
+      ],
+      "kənˈdʒestɪd",
+      2
+    ],
+    [
+      "gridlocked",
+      "tắc cứng",
+      "be gridlocked; a gridlocked + N",
+      [
+        "The centre was gridlocked for three hours.",
+        "A gridlocked ring road traps the ambulances too."
+      ],
+      "ˈɡrɪdlɒkt",
+      2
+    ],
+    [
+      "long-haul",
+      "đường dài",
+      "a long-haul + N (flight, route)",
+      [
+        "Long-haul flights left from the older terminal.",
+        "The long-haul route was dropped in the downturn."
+      ],
+      "lɒŋ hɔːl",
+      2
+    ],
+    [
+      "inbound",
+      "chiều vào trung tâm",
+      "inbound + N (traffic, service)",
+      [
+        "Inbound traffic queues from the roundabout.",
+        "The inbound platform is the longer one."
+      ],
+      "ˈɪnbaʊnd",
+      2
+    ],
+    [
+      "oncoming",
+      "(đi) ngược chiều",
+      "oncoming + N (traffic, vehicle)",
+      [
+        "He pulled out into oncoming traffic.",
+        "Oncoming headlights blind drivers on that stretch."
+      ],
+      "ˈɒnkʌmɪŋ",
+      2
+    ],
+    [
+      "set off",
+      "khởi hành",
+      "set off; set off for + N",
+      [
+        "They set off before the tunnel closed.",
+        "She sets off at five to beat the queue."
+      ],
+      "set ɒf",
+      4
+    ],
+    [
+      "pull over",
+      "tấp (xe) vào lề",
+      "pull over; không có tân ngữ",
+      [
+        "The driver pulled over to let the ambulance past.",
+        "He pulled over twice to check the load."
+      ],
+      "pʊl ˈəʊvə",
+      4
+    ],
+    [
+      "pull in",
+      "tấp vào (lề, bến)",
+      "pull in; pull into + N",
+      [
+        "The coach pulled in beside the shelter.",
+        "She pulled in to answer the phone."
+      ],
+      "pʊl ɪn",
+      4
+    ],
+    [
+      "break down",
+      "hỏng giữa đường",
+      "break down; không có tân ngữ",
+      [
+        "The van broke down in the tunnel.",
+        "Two buses broke down on the same hill."
+      ],
+      "breɪk daʊn",
+      4
+    ],
+    [
+      "hold up",
+      "làm chậm trễ",
+      "hold up + N hoặc hold + N + up; tách được",
+      [
+        "An overturned lorry held up traffic all morning.",
+        "The works held the whole corridor up."
+      ],
+      "həʊld ʌp",
+      4
+    ],
+    [
+      "drop off",
+      "cho xuống xe, đưa đến",
+      "drop off + N hoặc drop + N + off; tách được",
+      [
+        "Parents drop off at the school gate.",
+        "He dropped the parcels off before the rush."
+      ],
+      "drɒp ɒf",
+      4
+    ],
+    [
+      "get on",
+      "lên xe",
+      "get on + N hoặc get on; tách được khi không có tân ngữ",
+      [
+        "Twenty people got on at the market.",
+        "She got on the wrong bus twice."
+      ],
+      "ɡet ɒn",
+      4
+    ],
+    [
+      "get off",
+      "xuống xe",
+      "get off + N; get off at + N",
+      [
+        "Get off at the stop after the bridge.",
+        "He got off two stops early to walk."
+      ],
+      "ɡet ɒf",
+      4
+    ],
+    [
+      "see off",
+      "đưa tiễn",
+      "see off + N hoặc see + N + off; tách được",
+      [
+        "They saw her off at the coach station.",
+        "He saw the family off and went back to work."
+      ],
+      "siː ɒf",
+      4
+    ],
+    [
+      "speed up",
+      "tăng tốc, làm nhanh hơn",
+      "speed up; speed up + N",
+      [
+        "Retimed signals sped up the whole route.",
+        "Traffic speeds up where the camera ends."
+      ],
+      "spiːd ʌp",
+      4
+    ],
+    [
+      "slow down",
+      "chậm lại",
+      "slow down; slow + N + down",
+      [
+        "Drivers slow down only for the humps.",
+        "The narrowing slows traffic down by design."
+      ],
+      "sləʊ daʊn",
+      4
+    ],
+    [
+      "turn back",
+      "quay trở lại",
+      "turn back; không có tân ngữ",
+      [
+        "The ferry turned back in the swell.",
+        "They turned back when the pass closed."
+      ],
+      "tɜːn bæk",
+      4
+    ],
+    [
+      "flag down",
+      "vẫy xe dừng lại",
+      "flag down + N hoặc flag + N + down; tách được",
+      [
+        "She flagged down a passing taxi.",
+        "He flagged the lorry down for a jump start."
+      ],
+      "flæɡ daʊn",
+      4
+    ],
+    [
+      "double back",
+      "quay ngược lại",
+      "double back; double back on + N",
+      [
+        "The diversion makes you double back three kilometres.",
+        "He doubled back to the junction."
+      ],
+      "ˈdʌbl bæk",
+      4
+    ],
+    [
+      "traffic warden",
+      "nhân viên kiểm soát đỗ xe",
+      "danh từ đếm được; a + traffic warden + issues",
+      [
+        "A traffic warden works the parade twice a day.",
+        "Traffic wardens issue ninety tickets a week here."
+      ],
+      "ˈtræfɪk ˈwɔːdn",
+      0
+    ],
+    [
+      "bus pass",
+      "thẻ đi xe buýt",
+      "danh từ đếm được; use/a free + bus pass",
+      [
+        "The free bus pass starts at sixty-six.",
+        "Her bus pass is worth more than her pension rise."
+      ],
+      "bʌs pɑːs",
+      0
+    ],
+    [
+      "fare dodging",
+      "trốn vé",
+      "danh từ không đếm được; tackle/fine sb for + fare dodging",
+      [
+        "Fare dodging costs the operator millions.",
+        "Barriers reduced fare dodging on the suburban lines."
+      ],
+      "feə ˈdɒdʒɪŋ",
+      0
+    ],
+    [
+      "cycling infrastructure",
+      "hạ tầng cho xe đạp",
+      "danh từ không đếm được; invest in + cycling infrastructure",
+      [
+        "Cycling infrastructure here is a line of paint.",
+        "Serious cycling infrastructure needs road space, not signs."
+      ],
+      "ˈsaɪklɪŋ ˈɪnfrəstrʌktʃə",
+      0
+    ],
+    [
+      "pavement parking",
+      "việc đỗ xe lên vỉa hè",
+      "danh từ không đếm được; ban/tackle + pavement parking",
+      [
+        "Pavement parking was banned across the city.",
+        "Pavement parking traps anyone using a wheelchair."
+      ],
+      "ˈpeɪvmənt ˈpɑːkɪŋ",
+      0
+    ],
+    [
+      "air traffic control",
+      "kiểm soát không lưu",
+      "danh từ không đếm được; air traffic control + delays",
+      [
+        "Air traffic control delays affected every departure.",
+        "Air traffic control is staffed around the clock."
+      ],
+      "eə ˈtræfɪk kənˈtrəʊl",
+      0
+    ],
+    [
+      "flight path",
+      "đường bay",
+      "danh từ đếm được; live under + a flight path",
+      [
+        "The estate sits directly under the flight path.",
+        "Changing the flight path moved the noise elsewhere."
+      ],
+      "flaɪt pɑːθ",
+      0
+    ],
+    [
+      "freight corridor",
+      "hành lang vận tải hàng hoá",
+      "danh từ đếm được; a dedicated + freight corridor",
+      [
+        "A dedicated freight corridor keeps lorries off the valley road.",
+        "The freight corridor runs beside the old canal."
+      ],
+      "freɪt ˈkɒrɪdɔː",
+      0
+    ],
+    [
+      "logistics hub",
+      "trung tâm trung chuyển hàng hoá",
+      "danh từ đếm được; build/a + logistics hub",
+      [
+        "A logistics hub opened beside the junction.",
+        "The logistics hub employs four hundred people on shifts."
+      ],
+      "ləˈdʒɪstɪks hʌb",
+      0
+    ],
+    [
+      "last-mile delivery",
+      "giao hàng chặng cuối",
+      "danh từ không đếm được; last-mile delivery + costs",
+      [
+        "Last-mile delivery costs more than the shipping.",
+        "Cargo bikes handle last-mile delivery in the old quarter."
+      ],
+      "lɑːst maɪl dɪˈlɪvəri",
+      0
+    ],
+    [
+      "fuel efficiency",
+      "mức tiết kiệm nhiên liệu",
+      "danh từ không đếm được; improve/poor + fuel efficiency",
+      [
+        "Fuel efficiency improved while vehicles grew heavier.",
+        "Poor fuel efficiency ruins the economics of the route."
+      ],
+      "ˈfjuːəl ɪˈfɪʃnsi",
+      0
+    ],
+    [
+      "hybrid vehicle",
+      "xe lai (chạy xăng và điện)",
+      "danh từ đếm được; a + hybrid vehicle + runs",
+      [
+        "Hybrid vehicles make sense for stop-start routes.",
+        "The depot replaced nine buses with hybrid vehicles."
+      ],
+      "ˈhaɪbrɪd ˈviːəkl",
+      0
+    ],
+    [
+      "electric vehicle",
+      "xe điện",
+      "danh từ đếm được; charge/an + electric vehicle",
+      [
+        "Electric vehicles need somewhere to charge overnight.",
+        "The fleet is a third electric vehicles now."
+      ],
+      "ɪˈlektrɪk ˈviːəkl",
+      0
+    ],
+    [
+      "autonomous vehicle",
+      "xe tự hành",
+      "danh từ đếm được; trial/an + autonomous vehicle",
+      [
+        "Autonomous vehicles were trialled on one closed route.",
+        "An autonomous vehicle still needs an attendant here."
+      ],
+      "ɔːˈtɒnəməs ˈviːəkl",
+      0
+    ],
+    [
+      "scrappage scheme",
+      "chương trình đổi xe cũ",
+      "danh từ đếm được; a + scrappage scheme + offers",
+      [
+        "The scrappage scheme removed nine thousand old diesels.",
+        "A scrappage scheme helps buyers, not the poorest drivers."
+      ],
+      "ˈskræpɪdʒ skiːm",
+      0
+    ],
+    [
+      "vehicle tax",
+      "thuế phương tiện",
+      "danh từ không đếm được; pay/band + vehicle tax",
+      [
+        "Vehicle tax is banded by emissions.",
+        "She pays no vehicle tax on the smaller engine."
+      ],
+      "ˈviːəkl tæks",
+      0
+    ],
+    [
+      "driving ban",
+      "lệnh tước bằng lái",
+      "danh từ đếm được; receive/a two-year + driving ban",
+      [
+        "He received a two-year driving ban.",
+        "A driving ban ends most delivery careers."
+      ],
+      "ˈdraɪvɪŋ bæn",
+      0
+    ],
+    [
+      "shuttle bus",
+      "xe buýt trung chuyển",
+      "danh từ đếm được; run/a + shuttle bus",
+      [
+        "A shuttle bus links the car park to the terminal.",
+        "The shuttle bus runs every eight minutes."
+      ],
+      "ˈʃʌtl bʌs",
+      0
+    ],
+    [
+      "night bus",
+      "xe buýt đêm",
+      "danh từ đếm được; catch/a + night bus",
+      [
+        "The night bus is the only way home after one.",
+        "Night buses were cut on four routes."
+      ],
+      "naɪt bʌs",
+      0
+    ],
+    [
+      "school run",
+      "việc đưa đón con đi học",
+      "danh từ đếm được, thường số ít; do/the + school run",
+      [
+        "The school run adds a fifth to morning traffic.",
+        "She does the school run before her shift."
+      ],
+      "skuːl rʌn",
+      0
+    ],
+    [
+      "car dependency",
+      "sự phụ thuộc vào xe hơi",
+      "danh từ không đếm được; reduce/entrench + car dependency",
+      [
+        "Out-of-town building entrenched car dependency.",
+        "Reducing car dependency starts with the bus, not the bike."
+      ],
+      "kɑː dɪˈpendənsi",
+      0
+    ],
+    [
+      "modal shift",
+      "sự chuyển đổi phương thức đi lại",
+      "danh từ không đếm được; achieve + a modal shift",
+      [
+        "A modal shift of five per cent would clear the bridge.",
+        "Fares alone will not produce a modal shift."
+      ],
+      "ˈməʊdl ʃɪft",
+      0
+    ],
+    [
+      "active travel",
+      "giao thông chủ động (đi bộ, xe đạp)",
+      "danh từ không đếm được; promote/fund + active travel",
+      [
+        "Active travel funding bought paint and little else.",
+        "Active travel means walking and cycling, not electric cars."
+      ],
+      "ˈæktɪv ˈtrævl",
+      0
+    ],
+    [
+      "mobility",
+      "khả năng di chuyển",
+      "danh từ không đếm được; limited/improve + mobility",
+      [
+        "Passengers with limited mobility avoid that station.",
+        "Mobility matters most to people who cannot drive."
+      ],
+      "məʊˈbɪləti",
+      1
+    ],
+    [
+      "wheelchair access",
+      "lối tiếp cận cho xe lăn",
+      "danh từ không đếm được; provide/lack + wheelchair access",
+      [
+        "Only two platforms have wheelchair access.",
+        "Wheelchair access was added to the front door alone."
+      ],
+      "ˈwiːltʃeə ˈækses",
+      0
+    ],
+    [
+      "travel disruption",
+      "tình trạng gián đoạn đi lại",
+      "danh từ không đếm được; cause/severe + travel disruption",
+      [
+        "The storm caused travel disruption for three days.",
+        "Travel disruption was worst on the branch lines."
+      ],
+      "ˈtrævl dɪsˈrʌpʃn",
+      0
+    ],
+    [
+      "hitchhiking",
+      "việc đi nhờ xe",
+      "danh từ không đếm được; hitchhiking + has declined",
+      [
+        "Hitchhiking has almost disappeared from the main roads.",
+        "Hitchhiking was ordinary in the 1970s."
+      ],
+      "ˈhɪtʃhaɪkɪŋ",
+      1
+    ],
+    [
+      "motorist",
+      "người lái xe hơi",
+      "danh từ đếm được; a + motorist + complains/is fined",
+      [
+        "Motorists objected to the whole scheme.",
+        "Two motorists were fined on the first morning."
+      ],
+      "ˈməʊtərɪst",
+      1
+    ],
+    [
+      "cyclist",
+      "người đi xe đạp",
+      "danh từ đếm được; a + cyclist + rides",
+      [
+        "Cyclists use the towpath to avoid the junction.",
+        "Three cyclists were injured on that bend last year."
+      ],
+      "ˈsaɪklɪst",
+      1
+    ],
+    [
+      "pedestrian",
+      "người đi bộ",
+      "danh từ đếm được; a + pedestrian + crosses",
+      [
+        "Pedestrians wait ninety seconds for a green signal.",
+        "A pedestrian was struck at the crossing."
+      ],
+      "pəˈdestriən",
+      1
+    ],
+    [
+      "haulage",
+      "ngành vận tải hàng hoá",
+      "danh từ không đếm được; road/the + haulage + industry",
+      [
+        "Road haulage depends on cheap diesel.",
+        "The haulage industry cannot find drivers."
+      ],
+      "ˈhɔːlɪdʒ",
+      1
+    ],
+    [
+      "dashcam",
+      "camera hành trình",
+      "danh từ đếm được; fit/a + dashcam",
+      [
+        "The dashcam footage settled the claim.",
+        "Every cab in the fleet has a dashcam."
+      ],
+      "ˈdæʃkæm",
+      1
+    ],
+    [
+      "number plate",
+      "biển số xe",
+      "danh từ đếm được; read/a false + number plate",
+      [
+        "Cameras read the number plate at both ends.",
+        "The van carried a false number plate."
+      ],
+      "ˈnʌmbə pleɪt",
+      0
+    ],
+    [
+      "fleet",
+      "đội xe",
+      "danh từ đếm được; renew/a + fleet of + N",
+      [
+        "The fleet is replaced every twelve years.",
+        "A fleet of ninety buses serves the whole county."
+      ],
+      "fliːt",
+      1
+    ],
+    [
+      "hit the road",
+      "lên đường (bắt đầu chuyến đi)",
+      "hit the road",
+      [
+        "They hit the road before first light.",
+        "Drivers hit the road again as soon as the pass reopened."
+      ],
+      "hɪt ðə rəʊd",
+      5
+    ],
+    [
+      "in the fast lane",
+      "trong nhịp sống hối hả",
+      "live/be + in the fast lane",
+      [
+        "He spent a decade in the fast lane and retired early.",
+        "Life in the fast lane suits nobody for long."
+      ],
+      "ɪn ðə fɑːst leɪn",
+      5
+    ],
+    [
+      "miss the boat",
+      "để mất cơ hội",
+      "miss the boat",
+      [
+        "The city missed the boat on light rail twice.",
+        "They missed the boat and bought the fleet too late."
+      ],
+      "mɪs ðə bəʊt",
+      5
+    ],
+    [
+      "bumper to bumper",
+      "xe nối đuôi sát nhau",
+      "be + bumper to bumper",
+      [
+        "Traffic was bumper to bumper from the tunnel.",
+        "The approach is bumper to bumper every evening."
+      ],
+      "ˈbʌmpə tuː ˈbʌmpə",
+      5
+    ],
+    [
+      "on the move",
+      "liên tục di chuyển",
+      "be + on the move",
+      [
+        "Delivery riders are on the move for nine hours.",
+        "She is on the move between three sites every day."
+      ],
+      "ɒn ðə muːv",
+      5
+    ],
+    [
+      "go off the rails",
+      "đi chệch hướng, hỏng việc",
+      "go off the rails",
+      [
+        "The upgrade went off the rails in its second year.",
+        "The scheme went off the rails when the funding moved."
+      ],
+      "ɡəʊ ɒf ðə reɪlz",
+      5
+    ]
+  ],
+  "translations": {
+    "Public transport carries two thirds of commuters here.": "Giao thông công cộng ở đây chở hai phần ba số người đi làm.",
+    "Public transport outside the city stops at seven.": "Giao thông công cộng ngoài thành phố dừng hoạt động lúc bảy giờ.",
+    "Mass transit was promised in three successive manifestos.": "Hệ thống vận tải khối lớn được hứa trong ba bản cương lĩnh liên tiếp.",
+    "The mass transit system opened eleven years late.": "Hệ thống vận tải khối lớn khai trương trễ mười một năm.",
+    "The metro system runs on four lines.": "Hệ thống tàu điện ngầm chạy trên bốn tuyến.",
+    "Extending the metro system cost double the estimate.": "Việc mở rộng hệ thống tàu điện ngầm tốn gấp đôi dự toán.",
+    "She takes the underground two stops.": "Cô đi tàu điện ngầm hai chặng.",
+    "The underground closes before the night shift ends.": "Tàu điện ngầm đóng cửa trước khi kíp đêm tan.",
+    "Trams returned to the city in 2004.": "Tàu điện mặt đất trở lại thành phố vào năm 2004.",
+    "The tram runs every six minutes.": "Tàu điện mặt đất chạy sáu phút một chuyến.",
+    "A light rail line replaced the bus corridor.": "Một tuyến đường sắt nhẹ thay cho hành lang xe buýt.",
+    "Light rail suits medium-sized cities best.": "Đường sắt nhẹ phù hợp nhất với các thành phố quy mô trung bình.",
+    "The commuter train is standing room only by the third stop.": "Tàu ngoại ô hết chỗ ngồi từ chặng thứ ba.",
+    "Commuter trains run half-hourly off-peak.": "Tàu ngoại ô chạy nửa tiếng một chuyến vào giờ thấp điểm.",
+    "High-speed rail cut the journey to two hours.": "Đường sắt cao tốc rút hành trình xuống còn hai tiếng.",
+    "The high-speed rail link bypasses every town between.": "Tuyến đường sắt cao tốc đi tránh mọi thị trấn ở giữa.",
+    "The intercity service calls at four stations only.": "Chuyến liên tỉnh chỉ ghé bốn nhà ga.",
+    "Intercity services were cut to hourly.": "Các chuyến liên tỉnh bị giảm xuống còn một tiếng một chuyến.",
+    "The bus route was withdrawn without consultation.": "Tuyến xe buýt bị bỏ mà không hỏi ý kiến ai.",
+    "Two bus routes cross at the market.": "Hai tuyến xe buýt giao nhau ở khu chợ.",
+    "The overnight coach is cheaper than any train.": "Xe khách đêm rẻ hơn mọi chuyến tàu.",
+    "Coaches leave from the back of the station.": "Xe khách khởi hành từ phía sau nhà ga.",
+    "The ferry crosses in twenty minutes.": "Phà qua sông mất hai mươi phút.",
+    "A car ferry serves the island twice a day.": "Một chuyến phà chở xe phục vụ đảo hai lần mỗi ngày.",
+    "A cable car carries workers up the valley side.": "Một tuyến cáp treo đưa công nhân lên sườn thung lũng.",
+    "The cable car stops in high wind.": "Cáp treo dừng hoạt động khi gió lớn.",
+    "The taxi rank is empty after midnight.": "Điểm đón taxi trống trơn sau nửa đêm.",
+    "A second taxi rank opened beside the terminal.": "Một điểm đón taxi thứ hai mở ngay cạnh nhà ga.",
+    "Ride-hailing halved the number of licensed cabs.": "Dịch vụ gọi xe làm số taxi có giấy phép giảm một nửa.",
+    "The ride-hailing app sets its own fares.": "Ứng dụng gọi xe tự định ra giá cước.",
+    "Car sharing replaced the second family car.": "Việc dùng xe chung đã thay cho chiếc xe thứ hai của gia đình.",
+    "The car sharing scheme has nine vehicles.": "Chương trình dùng xe chung có chín chiếc.",
+    "The cycle hire scheme reached the outer wards last.": "Chương trình thuê xe đạp tới các phường ngoại vi muộn nhất.",
+    "Cycle hire is free for the first half hour.": "Thuê xe đạp miễn phí trong nửa giờ đầu.",
+    "An e-bike flattens every hill in the city.": "Một chiếc xe đạp điện làm phẳng mọi con dốc trong thành phố.",
+    "E-bikes made the delivery round possible.": "Xe đạp điện đã giúp vòng giao hàng trở nên khả thi.",
+    "Mopeds fill the lanes at lunchtime.": "Xe máy đầy các con hẻm vào giờ trưa.",
+    "He delivers on a moped in all weathers.": "Anh giao hàng bằng xe máy trong mọi kiểu thời tiết.",
+    "Articulated lorries cannot turn into the lane.": "Xe tải đầu kéo không rẽ nổi vào con hẻm.",
+    "An articulated lorry blocked the junction for an hour.": "Một chiếc xe tải đầu kéo chắn ngã tư suốt một tiếng.",
+    "Freight trains run through the station at night.": "Tàu chở hàng chạy qua nhà ga vào ban đêm.",
+    "One freight train replaces forty lorries.": "Một đoàn tàu chở hàng thay được bốn mươi chiếc xe tải.",
+    "The container ship waited six days for a berth.": "Tàu chở công-ten-nơ chờ sáu ngày mới có chỗ cập bến.",
+    "Container ships grew faster than the ports.": "Tàu chở công-ten-nơ lớn lên nhanh hơn các cảng.",
+    "A budget airline opened the route in 2003.": "Một hãng bay giá rẻ mở tuyến này vào năm 2003.",
+    "Budget airlines charge for every bag.": "Các hãng bay giá rẻ tính phí từng kiện hành lý.",
+    "The road network was built for half this traffic.": "Mạng đường bộ được xây cho một nửa lượng xe này.",
+    "Maintaining the road network costs more than building it.": "Bảo trì mạng đường bộ tốn kém hơn cả việc xây nó.",
+    "The motorway was widened to six lanes.": "Đường cao tốc được mở rộng lên sáu làn.",
+    "Two motorways meet north of the city.": "Hai đường cao tốc gặp nhau ở phía bắc thành phố.",
+    "A dual carriageway separates the estate from the shops.": "Một tuyến đường đôi tách khu nhà ở khỏi các tiệm buôn.",
+    "The road becomes a dual carriageway after the bridge.": "Con đường trở thành đường đôi sau khi qua cầu.",
+    "The inner ring road cut three districts in half.": "Đường vành đai trong xé ba quận ra làm đôi.",
+    "A ring road removed lorries from the centre.": "Một đường vành đai đã đưa xe tải ra khỏi trung tâm.",
+    "The bypass took the traffic and the trade.": "Đường tránh lấy đi cả dòng xe và cả việc buôn bán.",
+    "A bypass opened in 1996 and the high street emptied.": "Một đường tránh mở năm 1996 và khu phố buôn bán thì trống rỗng.",
+    "The slip road backs up every evening.": "Nhánh đường dẫn ùn tắc mỗi buổi tối.",
+    "Lorries queue on the slip road for the terminal.": "Xe tải xếp hàng trên nhánh đường dẫn vào nhà ga.",
+    "The junction has been redesigned twice.": "Ngã tư đã được thiết kế lại hai lần.",
+    "Four roads meet at the junction with no signals.": "Bốn con đường gặp nhau ở ngã tư mà không có đèn tín hiệu.",
+    "A mini roundabout replaced the signals.": "Một bùng binh nhỏ thay cho đèn tín hiệu.",
+    "The roundabout carries forty thousand vehicles a day.": "Bùng binh này đón bốn mươi nghìn lượt xe mỗi ngày.",
+    "The flyover was demolished after forty years.": "Cầu cạn bị phá dỡ sau bốn mươi năm.",
+    "A flyover carries the road over the railway.": "Một cầu cạn đưa con đường vượt qua đường sắt.",
+    "The toll road stays empty while the old route jams.": "Đường thu phí vắng tanh trong khi tuyến cũ thì tắc nghẽn.",
+    "Toll roads are rare in this country.": "Đường thu phí là chuyện hiếm ở nước này.",
+    "The hard shoulder was converted into a running lane.": "Làn dừng khẩn cấp được chuyển thành một làn chạy.",
+    "Breaking down without a hard shoulder is dangerous.": "Hỏng xe mà không có làn dừng khẩn cấp thì rất nguy hiểm.",
+    "Lorry drivers sleep in the lay-by all week.": "Tài xế xe tải ngủ ở điểm dừng ven đường suốt cả tuần.",
+    "He pulled into a lay-by to check the map.": "Anh tạt vào điểm dừng ven đường để xem lại bản đồ.",
+    "Planting on the central reservation hides the headlights.": "Cây trồng ở dải phân cách giữa che bớt ánh đèn pha.",
+    "The barrier runs along the central reservation.": "Dải hộ lan chạy dọc dải phân cách giữa.",
+    "A segregated cycle lane doubled the number of riders.": "Một làn xe đạp có phân cách riêng đã làm số người đạp xe tăng gấp đôi.",
+    "The cycle lane disappears at the junction.": "Làn xe đạp biến mất ngay ở ngã tư.",
+    "The bus lane cut journey times by nine minutes.": "Làn xe buýt riêng rút thời gian hành trình xuống chín phút.",
+    "Cameras enforce the bus lane at peak hours.": "Máy quay giám sát làn xe buýt riêng vào giờ cao điểm.",
+    "The bus shelter has no seat and no timetable.": "M��i che điểm dừng xe buýt không có chỗ ngồi cũng không có bảng giờ.",
+    "A new bus shelter was installed outside the clinic.": "Một mái che điểm dừng xe buýt mới được lắp trước phòng khám.",
+    "The bus station was rebuilt behind the shopping centre.": "Bến xe buýt được xây lại phía sau trung tâm mua sắm.",
+    "Coaches and local buses share one bus station.": "Xe khách và xe buýt nội thành dùng chung một bến xe.",
+    "The railway station reopened after thirty years.": "Nhà ga xe lửa mở lại sau ba mươi năm.",
+    "Every railway station on the branch is unstaffed.": "Mọi nhà ga trên tuyến nhánh đều không có nhân viên.",
+    "The station platform is too short for twelve carriages.": "Sân ga quá ngắn cho đoàn tàu mười hai toa.",
+    "Passengers crowd the station platform before the barriers open.": "Hành khách chen chật sân ga trước khi mở cửa soát vé.",
+    "The level crossing is shut for eight minutes each hour.": "Chỗ giao cắt với đường sắt đóng tám phút mỗi giờ.",
+    "A new footbridge took pedestrians over the level crossing.": "Một cây cầu đi bộ mới đưa người đi bộ qua chỗ giao cắt với đường sắt.",
+    "The terminus is a shed and a turning circle.": "Bến cuối chỉ là một nhà mái tôn và một vòng quay đầu.",
+    "Buses wait ten minutes at the terminus.": "Xe buýt chờ mười phút ở bến cuối.",
+    "The interchange links three bus routes and the tram.": "Điểm trung chuyển nối ba tuyến xe buýt và tàu điện.",
+    "A single interchange serves the whole district.": "Chỉ một điểm trung chuyển phục vụ cả quận.",
+    "A second runway was refused twice.": "Đường bay thứ hai bị từ chối hai lần.",
+    "The runway is too short for long-haul aircraft.": "Đường bay quá ngắn cho máy bay chặng dài.",
+    "The terminal building handles nine million passengers.": "Nhà ga hành khách đón chín triệu lượt khách.",
+    "A temporary terminal building served the airport for years.": "Một nhà ga hành khách tạm phục vụ sân bay suốt nhiều năm.",
+    "The container terminal works around the clock.": "Bến công-ten-nơ hoạt động suốt ngày đêm.",
+    "A deep-water container terminal opened downstream.": "Một bến công-ten-nơ nước sâu mở ở phía hạ lưu.",
+    "The harbour silts up every winter.": "Bến cảng bị bồi lấp mỗi mùa đông.",
+    "Only three boats still work out of the harbour.": "Chỉ còn ba chiếc thuyền còn ra khơi từ bến cảng này.",
+    "The multi-storey car park is half empty on weekdays.": "Bãi đỗ xe nhiều tầng vắng một nửa vào ngày thường.",
+    "They demolished the multi-storey car park for flats.": "Họ phá bãi đỗ xe nhiều tầng để làm căn hộ.",
+    "The park and ride takes nine hundred cars.": "Bãi đỗ xe chuyển tiếp chứa được chín trăm chiếc.",
+    "Park and ride works only with a frequent bus.": "Bãi đỗ xe chuyển tiếp chỉ hiệu quả khi có xe buýt chạy dày chuyến.",
+    "Charging points were installed along the parade.": "Các trụ sạc được lắp dọc dãy hàng.",
+    "One charging point serves forty flats.": "Một trụ sạc phục vụ bốn mươi căn hộ.",
+    "The last petrol station in the valley closed in 2019.": "Cây xăng cuối cùng trong thung lũng đóng cửa năm 2019.",
+    "Petrol stations now sell more coffee than fuel.": "Cây xăng giờ bán cà phê nhiều hơn bán xăng dầu.",
+    "The service station is the only stop for sixty kilometres.": "Trạm dừng nghỉ là điểm dừng duy nhất trong sáu mươi cây số.",
+    "Drivers rest at the service station by law.": "Theo luật, tài xế phải nghỉ ở trạm dừng nghỉ.",
+    "Traffic congestion costs the city four hours a worker each week.": "Tắc nghẽn giao thông làm thành phố mất bốn giờ mỗi người lao động mỗi tuần.",
+    "The bypass eased traffic congestion for a decade.": "Đường tránh giảm được tắc nghẽn giao thông trong một thập niên.",
+    "A traffic jam stretched back to the tunnel.": "Dòng xe tắc kéo dài ngược tới tận hầm đường bộ.",
+    "She sat in a traffic jam for ninety minutes.": "Cô ngồi trong đám tắc đường suốt chín mươi phút.",
+    "One breakdown caused gridlock across the centre.": "Chỉ một xe hỏng đã làm tê liệt giao thông khắp trung tâm.",
+    "The match brings gridlock every other Saturday.": "Trận đấu gây tê liệt giao thông cứ cách một thứ Bảy một lần.",
+    "A tailback of lorries reached the port gates.": "Hàng xe tải nối dài tới tận cổng cảng.",
+    "The tailback cleared only after midnight.": "Hàng xe nối dài chỉ giải tỏa được sau nửa đêm.",
+    "The rush hour now lasts three hours.": "Giờ cao điểm nay kéo dài tới ba tiếng.",
+    "She leaves early to avoid the rush hour.": "Cô đi sớm để tránh giờ cao điểm.",
+    "Fares double at peak time.": "Giá vé tăng gấp đôi vào giờ cao điểm.",
+    "Peak time services run every four minutes.": "Các chuyến giờ cao điểm chạy bốn phút một lần.",
+    "Off-peak fares are half the price.": "Giá vé giờ thấp điểm chỉ bằng một nửa.",
+    "Off-peak services drop to one an hour.": "Các chuyến giờ thấp điểm giảm còn một tiếng một chuyến.",
+    "Traffic calming cut speeds on the school route.": "Các biện pháp hạn chế tốc độ đã giảm tốc độ xe trên đường tới trường.",
+    "Residents asked for traffic calming for eleven years.": "Người dân xin các biện pháp hạn chế tốc độ suốt mười một năm.",
+    "Speed bumps were installed along the terrace.": "Các gồ giảm tốc được lắp dọc dãy nhà liền kề.",
+    "Buses dislike speed bumps more than cars do.": "Xe buýt ghét gồ giảm tốc hơn cả xe hơi.",
+    "The speed limit was lowered to thirty.": "Giới hạn tốc độ được hạ xuống ba mươi.",
+    "He exceeded the speed limit by a wide margin.": "Anh vượt giới hạn tốc độ rất xa.",
+    "Average speed cameras cover the whole roadworks.": "Máy đo tốc độ trung bình bao quát toàn bộ đoạn đang thi công.",
+    "The speed camera caught nine hundred drivers in a month.": "Máy đo tốc độ bắt được chín trăm tài xế chỉ trong một tháng.",
+    "The traffic lights failed in the power cut.": "Đèn tín hiệu mất tác dụng trong lúc cúp điện.",
+    "He jumped the traffic lights and hit the kerb.": "Anh vượt đèn tín hiệu và đâm vào bó vỉa.",
+    "A pedestrian crossing was added after the accident.": "Một vạch sang đường được thêm vào sau vụ tai nạn.",
+    "The nearest pedestrian crossing is three hundred metres away.": "Vạch sang đường gần nhất cách tới ba trăm mét.",
+    "The one-way street system confuses every visitor.": "Hệ thống đường một chiều làm khách lạ nào cũng rối.",
+    "Two lanes became a one-way street in 1988.": "Hai làn đường trở thành đường một chiều vào năm 1988.",
+    "The road sign is hidden by a hedge.": "Biển báo đường bộ bị hàng rào cây che mất.",
+    "Road signs were replaced in both languages.": "Biển báo đường bộ được thay bằng cả hai thứ tiếng.",
+    "Cyclists have right of way on the shared path.": "Người đạp xe được ưu tiên đi trước trên đường dùng chung.",
+    "Nobody here gives right of way at the roundabout.": "Ở đây không ai nhường đường ở bùng binh.",
+    "Signals were retimed to improve traffic flow.": "Đèn tín hiệu được định lại thời gian để dòng xe lưu thông tốt hơn.",
+    "Traffic flow is monitored from one control room.": "Dòng xe lưu thông được theo dõi từ một phòng điều khiển duy nhất.",
+    "Traffic volume doubled after the bridge opened.": "Lưu lượng xe tăng gấp đôi sau khi cầu khánh thành.",
+    "They measure traffic volume for a fortnight each spring.": "Mỗi mùa xuân họ đo lưu lượng xe trong hai tuần.",
+    "The bridge is the worst bottleneck in the county.": "Cây cầu là điểm nghẽn tệ nhất của cả hạt.",
+    "Removing one bottleneck created another downstream.": "Dỡ được một điểm nghẽn thì tạo ra một điểm nghẽn khác ở phía dưới.",
+    "The diversion adds eleven kilometres.": "Lối đi vòng dài thêm mười một cây số.",
+    "Follow the signed diversion through the village.": "Hãy đi theo lối vòng có biển chỉ dẫn qua làng.",
+    "Roadworks closed the lane for nine weeks.": "Công trình đường bộ làm đóng làn suốt chín tuần.",
+    "Overnight roadworks reduce the disruption.": "Thi công đường bộ vào ban đêm giúp giảm xáo trộn.",
+    "The congestion charge cut traffic by a fifth.": "Phí chống tắc nghẽn làm lượng xe giảm một phần năm.",
+    "Delivery firms pay the congestion charge daily.": "Các công ty giao hàng nộp phí chống tắc nghẽn hằng ngày.",
+    "Road pricing is fairer and politically impossible.": "Thu phí theo đường đi thì công bằng hơn mà bất khả thi về chính trị.",
+    "Two cities trialled road pricing and abandoned it.": "Hai thành phố đã thử thu phí theo đường đi rồi bỏ.",
+    "Parking restrictions apply until half past six.": "Quy định hạn chế đỗ xe áp dụng tới sáu giờ rưỡi.",
+    "Nobody enforces the parking restriction on match days.": "Không ai thực thi quy định hạn chế đỗ xe vào những ngày có đấu.",
+    "The parking meters take no coins now.": "Máy thu phí đỗ xe giờ không nhận tiền xu nữa.",
+    "Every parking meter on the street was vandalised.": "Mọi máy thu phí đỗ xe trên phố đều bị đập phá.",
+    "A tow truck removed the van within the hour.": "Xe cứu hộ kéo chiếc xe tải đi chỉ trong một tiếng.",
+    "They waited two hours for a tow truck.": "Họ chờ xe cứu hộ tới hai tiếng.",
+    "Fares rose above inflation for nine years.": "Giá vé tăng cao hơn lạm phát suốt chín năm.",
+    "The single fare costs more than the daily cap.": "Vé lượt còn đắt hơn cả mức trần cả ngày.",
+    "The season ticket costs a month of her salary.": "Vé tháng tốn cả một tháng lương của cô.",
+    "Season tickets are no longer worth it for part-time staff.": "Vé tháng không còn đáng tiền với nhân viên làm bán thời gian.",
+    "A return ticket is barely dearer than a single.": "Vé khứ hồi chỉ nhích hơn vé một lượt chút ít.",
+    "Return tickets are invalid before nine.": "Vé khứ hồi không dùng được trước chín giờ.",
+    "The weekly travelcard covers four zones.": "Vé đi lại tuần bao bốn vùng.",
+    "One travelcard works on buses, trams and trains.": "Chỉ một tấm vé đi lại dùng được cho xe buýt, tàu điện và tàu hỏa.",
+    "Concessionary fares apply after half past nine.": "Giá vé ưu đãi áp dụng sau chín giờ rưỡi.",
+    "Students lost their concessionary fare in the review.": "Sinh viên mất giá vé ưu đãi trong lần rà soát.",
+    "The ticket barriers jam whenever it rains.": "Cửa soát vé kẹt mỗi khi trời mưa.",
+    "Ticket barriers were installed at every suburban stop.": "Cửa soát vé được lắp ở mọi điểm dừng ngoại ô.",
+    "The revised timetable dropped two evening services.": "Bảng giờ sửa đổi đã bỏ hai chuyến buổi tối.",
+    "Nobody at the stop had seen the new timetable.": "Không ai ở điểm dừng từng thấy bảng giờ mới.",
+    "The departure board showed delays on every line.": "Bảng thông báo khởi hành hiện trễ chuyến trên mọi tuyến.",
+    "Passengers watch the departure board rather than the clock.": "Hành khách theo dõi bảng khởi hành chứ không theo đồng hồ.",
+    "Cancellations rose through the whole winter.": "Số chuyến bị hủy tăng suốt cả mùa đông.",
+    "A last-minute cancellation left eighty people on the platform.": "Một lần hủy chuyến vào phút chót để tám mươi người lại trên sân ga.",
+    "She missed the connection by four minutes.": "Cô trễ chuyến nối tiếp chỉ bốn phút.",
+    "The connection at the junction is timed badly.": "Chuyến nối tiếp ở ga giao nhau được xếp giờ rất tệ.",
+    "The upgrade cut journey times by a quarter.": "Việc nâng cấp rút thời gian hành trình xuống một phần tư.",
+    "Journey time matters less than reliability to most riders.": "Với phần lớn khách, thời gian hành trình ít quan trọng hơn độ tin cậy.",
+    "Punctuality fell below eighty per cent.": "Tỷ lệ đúng giờ tụt xuống dưới tám mươi phần trăm.",
+    "They measure punctuality at the terminus only.": "Họ chỉ đo tỷ lệ đúng giờ ở bến cuối.",
+    "Poor reliability drives people back to their cars.": "Độ tin cậy kém đẩy người ta trở lại với xe riêng.",
+    "Reliability improved once the fleet was replaced.": "Độ tin cậy khá lên khi đoàn xe được thay mới.",
+    "The frequency of the service halved after the subsidy ended.": "Tần suất chạy giảm một nửa sau khi hết trợ cấp.",
+    "Increasing frequency attracts more riders than cutting fares.": "Tăng tần suất chạy hút thêm khách tốt hơn là giảm giá vé.",
+    "Longer trains added capacity without new track.": "Đoàn tàu dài hơn đã tăng năng lực mà không cần thêm đường ray.",
+    "The line runs beyond its designed capacity.": "Tuyến này đang chạy vượt năng lực thiết kế.",
+    "It is standing room only after the second stop.": "Từ chặng thứ hai trở đi chỉ còn chỗ đứng.",
+    "Standing room was never meant for a fifty-minute ride.": "Chỗ đứng chưa bao giờ được tính cho một chuyến đi năm mươi phút.",
+    "Two carriages were taken out of service.": "Hai toa đã bị đưa ra khỏi vận hành.",
+    "The rear carriage is always emptier.": "Toa cuối luôn vắng hơn.",
+    "Seat reservations are free on this route.": "Việc giữ chỗ ngồi trên tuyến này là miễn phí.",
+    "Her seat reservation had been given to someone else.": "Chỗ cô giữ đã bị xếp cho người khác.",
+    "Road safety improved with every lower limit.": "An toàn giao thông khá lên theo từng lần hạ giới hạn tốc độ.",
+    "The road safety campaign targeted rural lanes.": "Chiến dịch an toàn giao thông nhắm vào các con đường nông thôn.",
+    "The bend is a known accident blackspot.": "Khúc quanh này là một điểm đen tai nạn đã được biết.",
+    "Three accident blackspots were redesigned last year.": "Ba điểm đen tai nạn được thiết kế lại năm ngoái.",
+    "A head-on collision closed the road for hours.": "Một vụ đâm trực diện làm đóng đường suốt nhiều giờ.",
+    "Collisions fell after the junction was simplified.": "Số vụ va chạm giảm sau khi ngã tư được làm đơn giản hơn.",
+    "Fog caused a nine-vehicle pile-up.": "Sương mù gây ra vụ dồn toa chín xe.",
+    "The pile-up involved two lorries and a coach.": "Vụ dồn toa có hai xe tải và một xe khách.",
+    "Seat belts became compulsory in the back in 1991.": "Dây an toàn trở thành bắt buộc ở hàng ghế sau từ năm 1991.",
+    "He was fined for not wearing a seat belt.": "Anh bị phạt vì không cài dây an toàn.",
+    "A crash helmet is required on every moped.": "Mũ b���o hiểm là bắt buộc với mọi xe máy.",
+    "The crash helmet saved his life on the bend.": "Chiếc mũ bảo hiểm đã cứu mạng anh ở khúc quanh.",
+    "One breakdown blocked the tunnel for an hour.": "Chỉ một xe hỏng đã chắn hầm đường bộ suốt một tiếng.",
+    "Breakdown cover costs less than a single tow.": "Phí bảo hiểm cứu hộ còn rẻ hơn một lần kéo xe.",
+    "She repaired the puncture at the roadside.": "Cô vá chỗ xẹp lốp ngay bên lề đường.",
+    "Two punctures in one week ended his deliveries.": "Hai lần xẹp lốp trong một tuần đã kết thúc việc giao hàng của anh.",
+    "He lost his driving licence for a year.": "Anh bị tước giấy phép lái xe một năm.",
+    "A provisional driving licence allows supervised practice only.": "Giấy phép lái xe tạm chỉ cho phép tập lái có người kèm.",
+    "Learner drivers practise in the empty retail park.": "Người học lái tập trong bãi đỗ khu mua sắm vắng.",
+    "A learner driver must display the plates.": "Người học lái phải treo biển báo.",
+    "She passed her driving test at the third attempt.": "Cô đậu bài thi lái xe ở lần thi thứ ba.",
+    "The driving test now includes a hazard section.": "Bài thi lái xe nay có thêm phần nhận diện nguy hiểm.",
+    "The highway code was revised to protect cyclists.": "Bộ luật giao thông được sửa để bảo vệ người đạp xe.",
+    "Nobody reads the highway code twice.": "Chẳng ai đọc bộ luật giao thông lần thứ hai.",
+    "The speeding fine arrived three weeks later.": "Giấy phạt quá tốc độ tới ba tuần sau đó.",
+    "Speeding fines fund the camera partnership.": "Tiền phạt quá tốc độ cấp vốn cho chương trình máy đo tốc độ.",
+    "Twelve penalty points mean an automatic ban.": "Mười hai điểm trừ nghĩa là bị cấm lái tự động.",
+    "He already had six penalty points.": "Anh đã có sẵn sáu điểm trừ.",
+    "Officers carried out breath tests at the junction.": "Cảnh sát đo nồng độ cồn ở ngã tư.",
+    "He failed the breath test at eight in the morning.": "Anh không qua được đo nồng độ cồn lúc tám giờ sáng.",
+    "Passengers board from the front door only.": "Hành khách chỉ lên xe bằng cửa trước.",
+    "They boarded the ferry in driving rain.": "Họ lên phà trong cơn mưa xối xả.",
+    "Alight at the second stop for the hospital.": "Xuống ở chặng thứ hai nếu đi bệnh viện.",
+    "Please alight here for the market.": "Xin xuống ở đây để đi chợ.",
+    "He overtook on a blind bend.": "Anh vượt ở một khúc quanh không thấy đường.",
+    "Lorries overtake each other for twelve kilometres.": "Xe tải vượt nhau suốt mười hai cây số.",
+    "She braked hard and stopped short of the kerb.": "Cô đạp phanh gấp và dừng lại ngay trước bó vỉa.",
+    "The driver braked for a dog in the road.": "Người lái phanh lại vì một con chó trên đường.",
+    "The bus accelerates before every gap in the traffic.": "Xe buýt tăng tốc mỗi khi thấy khe trống trong dòng xe.",
+    "He accelerated out of the junction.": "Anh tăng tốc ra khỏi ngã tư.",
+    "The van skidded on black ice.": "Chiếc xe tải trượt bánh trên lớp băng mỏng.",
+    "Tyres skid on the painted markings when wet.": "Lốp xe trượt trên vạch kẻ sơn khi trời ẩm.",
+    "Lorries reverse into the yard across the pavement.": "Xe tải lùi vào sân, băng qua cả vỉa hè.",
+    "She reversed carefully out of the space.": "Cô lùi ra khỏi chỗ đỗ một cách cẩn thận.",
+    "Buses were diverted around the market.": "Xe buýt được chuyển hướng đi vòng khu chợ.",
+    "They diverted the flight to a regional airport.": "Họ chuyển hướng chuyến bay sang một sân bay vùng.",
+    "The aircraft refuels on the outbound leg.": "Máy bay tiếp nhiên liệu ở chặng bay đi.",
+    "Drivers refuel before joining the motorway.": "Tài xế tiếp nhiên liệu trước khi nhập vào đường cao tốc.",
+    "Lorries haul aggregate from the quarry all night.": "Xe tải chở đá từ mỏ khai thác suốt đêm.",
+    "One barge hauls what thirty lorries would.": "Một chiếc sà lan chở được khối lượng bằng ba mươi xe tải.",
+    "He turned without signalling.": "Anh rẽ mà không bật tín hiệu.",
+    "Cyclists signal with an outstretched arm.": "Người đạp xe ra tín hiệu bằng cách duỗi thẳng tay.",
+    "She cycles to work along the river.": "Cô đạp xe đi làm dọc bờ sông.",
+    "Fewer children cycle to school than in 1980.": "Số trẻ đạp xe tới trường ít hơn thời năm 1980.",
+    "He rides a moped between deliveries.": "Anh đi xe máy giữa các lượt giao hàng.",
+    "Nobody rides along that road twice.": "Chẳng ai đi lại trên con đường ấy lần thứ hai.",
+    "Vans park on the pavement every morning.": "Xe tải nhỏ đỗ trên vỉa hè mỗi sáng.",
+    "She parked at the edge and walked in.": "Cô đỗ xe ở mé ngoài rồi đi bộ vào.",
+    "The ferry docks at half past six.": "Phà cập bến vào sáu giờ rưỡi.",
+    "Cruise ships dock downstream of the bridge.": "Tàu du lịch cập bến ở hạ lưu cây cầu.",
+    "The evening service was reinstated after the petition.": "Chuyến buổi tối được phục hồi sau lá đơn kiến nghị.",
+    "They reinstated two stops the review had removed.": "Họ phục hồi hai điểm dừng mà lần rà soát đã bỏ.",
+    "The line was electrified as far as the junction.": "Tuyến được điện khí hóa tới ga giao nhau.",
+    "Electrifying the branch was cancelled twice.": "Việc điện khí hóa tuyến nhánh bị hủy hai lần.",
+    "Four hundred passengers were stranded overnight.": "Bốn trăm hành khách bị mắc lại qua đêm.",
+    "The strike stranded lorries at the port.": "Cuộc đình công làm xe tải mắc lại ở cảng.",
+    "Drivers tailgate through the whole tunnel.": "Tài xế bám sát đuôi nhau suốt cả hầm đường bộ.",
+    "He tailgated the van for three kilometres.": "Anh bám sát đuôi chiếc xe tải suốt ba cây số.",
+    "The service is punctual outside the peak.": "Chuyến xe đúng giờ vào ngoài khung cao điểm.",
+    "Punctual buses are rarer than frequent ones.": "Xe buýt đúng giờ còn hiếm hơn xe buýt chạy dày chuyến.",
+    "A reliable hourly bus beats an erratic half-hourly one.": "Một chuyến xe buýt mỗi giờ mà đáng tin còn hơn nửa giờ một chuyến mà thất thường.",
+    "The link has never been reliable in winter.": "Tuyến nối này chưa bao giờ đáng tin vào mùa đông.",
+    "Frequent stops make the route slow.": "Dừng nhiều chặng làm tuyến đi chậm.",
+    "A frequent service removes the need for a timetable.": "Một chuyến chạy dày chuyến thì khỏi cần bảng giờ.",
+    "The non-stop service saves eighteen minutes.": "Chuyến chạy suốt tiết kiệm được mười tám phút.",
+    "There is one non-stop flight a day.": "Mỗi ngày có một chuyến bay thẳng.",
+    "The direct train was withdrawn in May.": "Chuyến tàu trực tiếp bị bỏ vào tháng Năm.",
+    "No direct route connects the two valleys.": "Không có tuyến trực tiếp nào nối hai thung lũng.",
+    "Driverless trains run on the shuttle line.": "Tàu không người lái chạy trên tuyến con thoi.",
+    "A driverless shuttle was trialled on the campus.": "Một xe con thoi không người lái được thử nghiệm trong khu học xá.",
+    "Only a third of the network is electrified.": "Chỉ một phần ba mạng đường sắt được điện khí hóa.",
+    "Electrified lines need no diesel at all.": "Các tuyến đã điện khí hóa thì không cần dầu diesel chút nào.",
+    "The van was declared roadworthy with three advisories.": "Chiếc xe được công nhận đủ điều kiện lưu hành kèm ba khuyến cáo.",
+    "Half the fleet is barely roadworthy.": "Một nửa đoàn xe chỉ vừa đủ điều kiện lưu hành.",
+    "Step-free access exists at nine stations out of forty.": "Lối đi không bậc thang chỉ có ở chín trong bốn mươi nhà ga.",
+    "A step-free route avoids the footbridge entirely.": "Một lối không bậc thang giúp tránh hẳn cây cầu đi bộ.",
+    "The bridge is congested from seven until ten.": "Cây cầu đông kín xe từ bảy giờ tới mười giờ.",
+    "Congested approaches delay every bus on the corridor.": "Các đường dẫn đông kín làm trễ mọi chuyến xe buýt trên hành lang này.",
+    "The centre was gridlocked for three hours.": "Trung tâm bị tê liệt giao thông suốt ba tiếng.",
+    "A gridlocked ring road traps the ambulances too.": "Một đường vành đai tê liệt thì nhốt luôn cả xe cứu thương.",
+    "Long-haul flights left from the older terminal.": "Các chuyến bay chặng dài khởi hành từ nhà ga cũ hơn.",
+    "The long-haul route was dropped in the downturn.": "Tuyến chặng dài bị bỏ trong đợt suy giảm kinh tế.",
+    "Inbound traffic queues from the roundabout.": "Dòng xe hướng vào thành phố xếp hàng từ bùng binh.",
+    "The inbound platform is the longer one.": "Sân ga hướng vào thành phố là sân dài hơn.",
+    "He pulled out into oncoming traffic.": "Anh lấn ra giữa dòng xe đi ngược chiều.",
+    "Oncoming headlights blind drivers on that stretch.": "Đèn pha xe ngược chiều làm tài xế lóa mắt ở đoạn đường ấy.",
+    "They set off before the tunnel closed.": "Họ xuất phát trước khi hầm đường bộ đóng.",
+    "She sets off at five to beat the queue.": "Cô xuất phát lúc năm giờ để tránh đám xếp hàng.",
+    "The driver pulled over to let the ambulance past.": "Người lái dạt xe sang lề để nhường xe cứu thương vượt qua.",
+    "He pulled over twice to check the load.": "Anh dạt xe vào lề hai lần để kiểm tra hàng.",
+    "The coach pulled in beside the shelter.": "Xe khách đỗ lại cạnh mái che điểm dừng.",
+    "She pulled in to answer the phone.": "Cô đỗ lại vào lề để nghe điện thoại.",
+    "The van broke down in the tunnel.": "Chiếc xe tải hỏng giữa hầm đường bộ.",
+    "Two buses broke down on the same hill.": "Hai xe buýt hỏng trên cùng một con dốc.",
+    "An overturned lorry held up traffic all morning.": "Một xe tải lật đã làm nghẽn giao thông suốt cả buổi sáng.",
+    "The works held the whole corridor up.": "Công trình làm nghẽn cả hành lang giao thông.",
+    "Parents drop off at the school gate.": "Phụ huynh cho con xuống ở cổng trường.",
+    "He dropped the parcels off before the rush.": "Anh bỏ các kiện hàng xuống trước giờ cao điểm.",
+    "Twenty people got on at the market.": "Hai mươi người lên xe ở khu chợ.",
+    "She got on the wrong bus twice.": "Cô lên lầm xe buýt hai lần.",
+    "Get off at the stop after the bridge.": "Xuống ở điểm dừng sau cây cầu.",
+    "He got off two stops early to walk.": "Anh xuống sớm hai chặng để đi bộ.",
+    "They saw her off at the coach station.": "Họ ra bến xe khách tiễn cô.",
+    "He saw the family off and went back to work.": "Anh tiễn gia đình rồi trở lại làm việc.",
+    "Retimed signals sped up the whole route.": "Đèn tín hiệu định lại giờ đã làm cả tuyến nhanh lên.",
+    "Traffic speeds up where the camera ends.": "Dòng xe tăng tốc ngay ở chỗ hết tầm máy đo tốc độ.",
+    "Drivers slow down only for the humps.": "Tài xế chỉ giảm tốc ở mấy cái gồ.",
+    "The narrowing slows traffic down by design.": "Việc thu hẹp đường có chủ ý làm dòng xe chậm lại.",
+    "The ferry turned back in the swell.": "Phà quay đầu trở lại vì sóng lớn.",
+    "They turned back when the pass closed.": "Họ quay trở lại khi đèo bị đóng.",
+    "She flagged down a passing taxi.": "Cô vẫy một chiếc taxi đang chạy ngang.",
+    "He flagged the lorry down for a jump start.": "Anh vẫy chiếc xe tải lại để nhờ kích bình điện.",
+    "The diversion makes you double back three kilometres.": "Lối đi vòng khiến bạn phải quay ngược lại ba cây số.",
+    "He doubled back to the junction.": "Anh quay ngược lại ngã tư.",
+    "A traffic warden works the parade twice a day.": "Một nhân viên kiểm soát giao thông đi tuần dãy hàng hai lần mỗi ngày.",
+    "Traffic wardens issue ninety tickets a week here.": "Nhân viên kiểm soát giao thông ở đây xuất chín mươi phiếu phạt mỗi tuần.",
+    "The free bus pass starts at sixty-six.": "Thẻ xe buýt miễn phí bắt đầu từ sáu mươi sáu tuổi.",
+    "Her bus pass is worth more than her pension rise.": "Thẻ xe buýt của cô còn đáng hơn khoản tăng lương hưu.",
+    "Fare dodging costs the operator millions.": "Việc đi lậu vé làm nhà vận hành mất hàng triệu.",
+    "Barriers reduced fare dodging on the suburban lines.": "Cửa soát vé đã giảm việc đi lậu vé trên các tuyến ngoại ô.",
+    "Cycling infrastructure here is a line of paint.": "Hạ tầng cho xe đạp ở đây chỉ là một vạch sơn.",
+    "Serious cycling infrastructure needs road space, not signs.": "Hạ tầng cho xe đạp nghiêm túc cần diện tích mặt đường, không cần biển báo.",
+    "Pavement parking was banned across the city.": "Việc đỗ xe trên vỉa hè bị cấm khắp thành phố.",
+    "Pavement parking traps anyone using a wheelchair.": "Đỗ xe trên vỉa hè làm bí đường mọi người dùng xe lăn.",
+    "Air traffic control delays affected every departure.": "Việc trễ của kiểm soát không lưu ảnh hưởng tới mọi chuyến khởi hành.",
+    "Air traffic control is staffed around the clock.": "Kiểm soát không lưu có nhân viên trực suốt ngày đêm.",
+    "The estate sits directly under the flight path.": "Khu nhà nằm ngay bên dưới đường bay.",
+    "Changing the flight path moved the noise elsewhere.": "Việc đổi đường bay chỉ chuyển tiếng ồn sang chỗ khác.",
+    "A dedicated freight corridor keeps lorries off the valley road.": "Một hành lang vận tải hàng riêng giữ xe tải khỏi con đường thung lũng.",
+    "The freight corridor runs beside the old canal.": "Hành lang vận tải hàng chạy sát con kênh cũ.",
+    "A logistics hub opened beside the junction.": "Một trung tâm hậu cần mở ngay cạnh ngã tư.",
+    "The logistics hub employs four hundred people on shifts.": "Trung tâm hậu cần tạo việc làm theo kíp cho bốn trăm người.",
+    "Last-mile delivery costs more than the shipping.": "Chặng giao hàng cuối tốn kém hơn cả phần vận chuyển.",
+    "Cargo bikes handle last-mile delivery in the old quarter.": "Xe đạp thùng đảm nhiệm chặng giao hàng cuối ở khu phố cổ.",
+    "Fuel efficiency improved while vehicles grew heavier.": "Hiệu suất tiêu thụ nhiên liệu khá lên trong khi xe thì nặng dần.",
+    "Poor fuel efficiency ruins the economics of the route.": "Hiệu suất nhiên liệu kém làm hỏng cả bài toán kinh tế của tuyến đường.",
+    "Hybrid vehicles make sense for stop-start routes.": "Xe hỗn hợp hợp lý cho những tuyến chạy dừng liên tục.",
+    "The depot replaced nine buses with hybrid vehicles.": "Khu xe đã thay chín chiếc xe buýt bằng xe hỗn hợp.",
+    "Electric vehicles need somewhere to charge overnight.": "Xe điện cần có chỗ để sạc qua đêm.",
+    "The fleet is a third electric vehicles now.": "Giờ một phần ba đoàn xe là xe điện.",
+    "Autonomous vehicles were trialled on one closed route.": "Xe tự hành được thử nghiệm trên một tuyến đã đóng.",
+    "An autonomous vehicle still needs an attendant here.": "Xe tự hành ở đây vẫn cần một người đi kèm.",
+    "The scrappage scheme removed nine thousand old diesels.": "Chương trình thải xe cũ đã loại chín nghìn xe diesel cũ.",
+    "A scrappage scheme helps buyers, not the poorest drivers.": "Chương trình thải xe cũ giúp người mua xe, không giúp những tài xế nghèo nhất.",
+    "Vehicle tax is banded by emissions.": "Thuế phương tiện được chia bậc theo mức phát thải.",
+    "She pays no vehicle tax on the smaller engine.": "Cô không phải nộp thuế phương tiện với loại động cơ nhỏ hơn.",
+    "He received a two-year driving ban.": "Anh bị cấm lái xe hai năm.",
+    "A driving ban ends most delivery careers.": "Một lệnh cấm lái xe chấm dứt phần lớn các nghề giao hàng.",
+    "A shuttle bus links the car park to the terminal.": "Một tuyến xe con thoi nối bãi đỗ xe với nhà ga.",
+    "The shuttle bus runs every eight minutes.": "Xe con thoi chạy tám phút một chuyến.",
+    "The night bus is the only way home after one.": "Xe buýt đêm là cách duy nhất về nhà sau một giờ sáng.",
+    "Night buses were cut on four routes.": "Xe buýt đêm bị cắt trên bốn tuyến.",
+    "The school run adds a fifth to morning traffic.": "Việc đưa con đi học làm lượng xe buổi sáng tăng thêm một phần năm.",
+    "She does the school run before her shift.": "Cô đưa con đi học trước giờ vào kíp.",
+    "Out-of-town building entrenched car dependency.": "Việc xây dựng ở ngoại thành đã khắc sâu sự phụ thuộc vào xe hơi.",
+    "Reducing car dependency starts with the bus, not the bike.": "Muốn giảm phụ thuộc vào xe hơi thì bắt đầu từ xe buýt, không phải xe đạp.",
+    "A modal shift of five per cent would clear the bridge.": "Chỉ cần năm phần trăm chuyển đổi phương thức đi lại là cây cầu sẽ thông.",
+    "Fares alone will not produce a modal shift.": "Riêng giá vé sẽ không tạo ra sự chuyển đổi phương thức đi lại.",
+    "Active travel funding bought paint and little else.": "Kinh phí cho đi lại chủ động chỉ mua được sơn vạch và chẳng mấy thứ khác.",
+    "Active travel means walking and cycling, not electric cars.": "Đi lại chủ động nghĩa là đi bộ và đạp xe, không phải xe điện.",
+    "Passengers with limited mobility avoid that station.": "Hành khách hạn chế khả năng di chuyển thường tránh nhà ga đó.",
+    "Mobility matters most to people who cannot drive.": "Khả năng di chuyển quan trọng nhất với những người không thể lái xe.",
+    "Only two platforms have wheelchair access.": "Chỉ hai sân ga có lối cho xe lăn.",
+    "Wheelchair access was added to the front door alone.": "Lối cho xe lăn chỉ được làm ở cửa trước.",
+    "The storm caused travel disruption for three days.": "Cơn bão gây xáo trộn đi lại suốt ba ngày.",
+    "Travel disruption was worst on the branch lines.": "Xáo trộn đi lại tệ nhất ở các tuyến nhánh.",
+    "Hitchhiking has almost disappeared from the main roads.": "Việc đi xe nhờ gần như biến mất khỏi các trục đường chính.",
+    "Hitchhiking was ordinary in the 1970s.": "Đi xe nhờ là chuyện bình thường trong thập niên 1970.",
+    "Motorists objected to the whole scheme.": "Giới lái xe phản đối toàn bộ dự án.",
+    "Two motorists were fined on the first morning.": "Hai người lái xe bị phạt ngay sáng đầu tiên.",
+    "Cyclists use the towpath to avoid the junction.": "Người đạp xe dùng đường mòn ven kênh để tránh ngã tư.",
+    "Three cyclists were injured on that bend last year.": "Ba người đạp xe bị thương ở khúc quanh ấy năm ngoái.",
+    "Pedestrians wait ninety seconds for a green signal.": "Người đi bộ chờ chín mươi giây mới có đèn xanh.",
+    "A pedestrian was struck at the crossing.": "Một người đi bộ bị đâm ở vạch sang đường.",
+    "Road haulage depends on cheap diesel.": "Vận tải đường bộ phụ thuộc vào dầu diesel giá rẻ.",
+    "The haulage industry cannot find drivers.": "Ngành vận tải đường bộ không tìm được tài xế.",
+    "The dashcam footage settled the claim.": "Đoạn phim từ máy quay hành trình đã giải quyết xong vụ khiếu nại.",
+    "Every cab in the fleet has a dashcam.": "Mọi xe trong đoàn đều có máy quay hành trình.",
+    "Cameras read the number plate at both ends.": "Máy quay đọc biển số xe ở cả hai đầu.",
+    "The van carried a false number plate.": "Chiếc xe tải mang biển số giả.",
+    "The fleet is replaced every twelve years.": "Đoàn xe được thay mới mười hai năm một lần.",
+    "A fleet of ninety buses serves the whole county.": "Một đoàn chín mươi xe buýt phục vụ cả hạt.",
+    "They hit the road before first light.": "Họ lên đường trước khi trời hé sáng.",
+    "Drivers hit the road again as soon as the pass reopened.": "Tài xế lại lên đường ngay khi đèo mở lại.",
+    "He spent a decade in the fast lane and retired early.": "Anh sống mười năm ở làn đua rồi về hưu sớm.",
+    "Life in the fast lane suits nobody for long.": "Cuộc sống ở làn đua không phù hợp với ai được lâu.",
+    "The city missed the boat on light rail twice.": "Thành phố để trôi mất cơ hội làm đường sắt nhẹ tới hai lần.",
+    "They missed the boat and bought the fleet too late.": "Họ để trôi mất cơ hội và mua đoàn xe quá muộn.",
+    "Traffic was bumper to bumper from the tunnel.": "Xe nối sát đuôi nhau từ tận hầm đường bộ.",
+    "The approach is bumper to bumper every evening.": "Đoạn đường dẫn nối đuôi sát nhau mỗi buổi tối.",
+    "Delivery riders are on the move for nine hours.": "Người giao hàng di chuyển liên tục suốt chín tiếng.",
+    "She is on the move between three sites every day.": "Cô di chuyển qua lại giữa ba cơ sở mỗi ngày.",
+    "The upgrade went off the rails in its second year.": "Việc nâng cấp trật khỏi đường ray ngay năm thứ hai.",
+    "The scheme went off the rails when the funding moved.": "Dự án trật khỏi đường ray khi nguồn vốn được chuyển đi."
+  }
+}

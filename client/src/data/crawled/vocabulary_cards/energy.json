@@ -1,0 +1,2231 @@
+{
+  "classes": [
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "energy supply",
+      "nguồn cung năng lượng",
+      "danh từ không đếm được; secure/disrupt + energy supply",
+      [
+        "The energy supply was disrupted for nine days.",
+        "Securing the energy supply shaped the whole foreign policy."
+      ],
+      "ˈenədʒi səˈplaɪ",
+      0
+    ],
+    [
+      "energy demand",
+      "nhu cầu năng lượng",
+      "danh từ không đếm được; energy demand + peaks/falls",
+      [
+        "Energy demand peaks at six in the evening.",
+        "Energy demand fell for the first time in a decade."
+      ],
+      "ˈenədʒi dɪˈmɑːnd",
+      0
+    ],
+    [
+      "energy mix",
+      "cơ cấu nguồn năng lượng",
+      "danh từ đếm được, thường số ít; the + energy mix + shifts",
+      [
+        "Coal still accounts for a third of the energy mix.",
+        "The energy mix changed faster than the grid could follow."
+      ],
+      "ˈenədʒi mɪks",
+      0
+    ],
+    [
+      "energy security",
+      "an ninh năng lượng",
+      "danh từ không đếm được; energy security + concerns",
+      [
+        "Energy security became the only argument that mattered.",
+        "Energy security means more than one supplier."
+      ],
+      "ˈenədʒi sɪˈkjʊərəti",
+      0
+    ],
+    [
+      "energy policy",
+      "chính sách năng lượng",
+      "danh từ đếm được hoặc không; set/reverse + energy policy",
+      [
+        "Energy policy was rewritten three times in five years.",
+        "Energy policy here is written for the next election."
+      ],
+      "ˈenədʒi ˈpɒləsi",
+      0
+    ],
+    [
+      "fuel switching",
+      "việc chuyển đổi loại nhiên liệu",
+      "danh từ không đếm được; fuel switching + from + N + to + N",
+      [
+        "Fuel switching from coal to gas halved the emissions.",
+        "Fuel switching will take thirty years and two generations."
+      ],
+      "ˈfjuːəl ˈswɪtʃɪŋ",
+      0
+    ],
+    [
+      "efficiency standard",
+      "tiêu chuẩn hiệu suất",
+      "danh từ đếm được; set/tighten + an efficiency standard",
+      [
+        "Efficiency standards removed the worst appliances from sale.",
+        "Tightening the efficiency standard cut demand by a sixth."
+      ],
+      "ɪˈfɪʃnsi ˈstændəd",
+      0
+    ],
+    [
+      "household consumption",
+      "lượng tiêu thụ của hộ gia đình",
+      "danh từ không đếm được; household consumption + falls",
+      [
+        "Household consumption fell with the price rise.",
+        "Household consumption per person is twice the European average."
+      ],
+      "ˈhaʊshəʊld kənˈsʌmpʃn",
+      0
+    ],
+    [
+      "primary energy",
+      "năng lượng sơ cấp",
+      "danh từ không đếm được; primary energy + supply",
+      [
+        "Primary energy includes what is lost in generation.",
+        "Primary energy demand understates how efficient the system is."
+      ],
+      "ˈpraɪməri ˈenədʒi",
+      0
+    ],
+    [
+      "power station",
+      "nhà máy điện",
+      "danh từ đếm được; build/close + a power station",
+      [
+        "The power station closed after forty-one years.",
+        "A single power station lit the whole county."
+      ],
+      "ˈpaʊə ˈsteɪʃn",
+      0
+    ],
+    [
+      "coal-fired power station",
+      "nhà máy nhiệt điện than",
+      "danh từ đếm được; a + coal-fired power station + closes",
+      [
+        "The last coal-fired power station shut in 2024.",
+        "Two coal-fired power stations were kept on standby."
+      ],
+      "kəʊl ˈfaɪəd ˈpaʊə ˈsteɪʃn",
+      0
+    ],
+    [
+      "gas-fired plant",
+      "nhà máy điện khí",
+      "danh từ đếm được; a + gas-fired plant + runs",
+      [
+        "The gas-fired plant runs only at peak times.",
+        "A gas-fired plant can start in minutes."
+      ],
+      "ɡæs ˈfaɪəd plɑːnt",
+      0
+    ],
+    [
+      "nuclear generation",
+      "phát điện bằng hạt nhân",
+      "danh từ không đếm được; rely on/phase out + nuclear generation",
+      [
+        "Nuclear generation supplies a fifth of the electricity.",
+        "Nuclear generation divides every environmental movement."
+      ],
+      "ˈnjuːkliə ˌdʒenəˈreɪʃn",
+      0
+    ],
+    [
+      "nuclear reactor",
+      "lò phản ứng hạt nhân",
+      "danh từ đếm được; a + nuclear reactor + operates",
+      [
+        "The nuclear reactor has operated since 1976.",
+        "Two nuclear reactors share one turbine hall."
+      ],
+      "ˈnjuːkliə riˈæktə",
+      0
+    ],
+    [
+      "spent fuel",
+      "nhiên liệu hạt nhân đã qua sử dụng",
+      "danh từ không đếm được; store + spent fuel",
+      [
+        "Spent fuel is stored on site for want of anywhere else.",
+        "Nobody has solved the spent fuel question."
+      ],
+      "spent ˈfjuːəl",
+      0
+    ],
+    [
+      "radioactive waste",
+      "chất thải phóng xạ",
+      "danh từ không đếm được; bury/low-level + radioactive waste",
+      [
+        "Low-level radioactive waste fills nine hundred drums.",
+        "Radioactive waste outlives every institution that made it."
+      ],
+      "ˌreɪdiəʊˈæktɪv weɪst",
+      0
+    ],
+    [
+      "decommissioning",
+      "việc ngừng vận hành và tháo dỡ",
+      "danh từ không đếm được; the + decommissioning + of + N",
+      [
+        "Decommissioning the site will take sixty years.",
+        "Decommissioning costs more than construction did."
+      ],
+      "ˌdiːkəˈmɪʃənɪŋ",
+      1
+    ],
+    [
+      "hydroelectric dam",
+      "đập thuỷ điện",
+      "danh từ đếm được; build/a + hydroelectric dam",
+      [
+        "The hydroelectric dam flooded two valleys.",
+        "A hydroelectric dam built in 1938 still supplies the town."
+      ],
+      "ˌhaɪdrəʊɪˈlektrɪk dæm",
+      0
+    ],
+    [
+      "pumped storage",
+      "thuỷ điện tích năng",
+      "danh từ không đếm được; a + pumped storage + scheme",
+      [
+        "The pumped storage scheme acts as a battery for the whole grid.",
+        "Pumped storage pumps water uphill when power is cheap."
+      ],
+      "pʌmpt ˈstɔːrɪdʒ",
+      0
+    ],
+    [
+      "tidal power",
+      "điện thuỷ triều",
+      "danh từ không đếm được; harness + tidal power",
+      [
+        "Tidal power is predictable, which solar is not.",
+        "Harnessing tidal power needs a very particular coastline."
+      ],
+      "ˈtaɪdl ˈpaʊə",
+      0
+    ],
+    [
+      "wave power",
+      "điện sóng biển",
+      "danh từ không đếm được; develop + wave power",
+      [
+        "Wave power has been nine years from commercial for forty years.",
+        "Wave power devices break before they pay."
+      ],
+      "weɪv ˈpaʊə",
+      0
+    ],
+    [
+      "geothermal energy",
+      "năng lượng địa nhiệt",
+      "danh từ không đếm được; use + geothermal energy",
+      [
+        "Geothermal energy heats nine thousand homes in that city.",
+        "Geothermal energy needs the right geology, not the right policy."
+      ],
+      "ˌdʒiːəʊˈθɜːml ˈenədʒi",
+      0
+    ],
+    [
+      "biomass",
+      "sinh khối dùng làm nhiên liệu",
+      "danh từ không đếm được; burn + biomass",
+      [
+        "The station was converted to burn biomass.",
+        "Biomass counts as renewable and arrives by ship."
+      ],
+      "ˈbaɪəʊmæs",
+      1
+    ],
+    [
+      "biofuel",
+      "nhiên liệu sinh học",
+      "danh từ đếm được hoặc không; blend/produce + biofuel",
+      [
+        "Biofuel is blended into every litre of diesel.",
+        "Biofuel competes with food for the same land."
+      ],
+      "ˈbaɪəʊfjuːəl",
+      1
+    ],
+    [
+      "wind turbine",
+      "tuốc bin gió",
+      "danh từ đếm được; erect/a + wind turbine",
+      [
+        "The wind turbine pays for the village hall.",
+        "Nine wind turbines stand along the ridge."
+      ],
+      "wɪnd ˈtɜːbaɪn",
+      0
+    ],
+    [
+      "offshore wind farm",
+      "trang trại điện gió ngoài khơi",
+      "danh từ đếm được; build/an + offshore wind farm",
+      [
+        "The offshore wind farm powers two hundred thousand homes.",
+        "An offshore wind farm needs a port to build it."
+      ],
+      "ˌɒfˈʃɔː wɪnd fɑːm",
+      0
+    ],
+    [
+      "onshore wind",
+      "điện gió trên bờ",
+      "danh từ không đếm được; onshore wind + is cheapest",
+      [
+        "Onshore wind is the cheapest generation available here.",
+        "Onshore wind was blocked by planning rules for a decade."
+      ],
+      "ˌɒnˈʃɔː wɪnd",
+      0
+    ],
+    [
+      "solar panel",
+      "tấm pin mặt trời",
+      "danh từ đếm được; install/a + solar panel",
+      [
+        "Solar panels cover nine hundred roofs on that estate.",
+        "A solar panel pays for itself in seven years."
+      ],
+      "ˈsəʊlə ˈpænl",
+      0
+    ],
+    [
+      "solar farm",
+      "trang trại điện mặt trời",
+      "danh từ đếm được; build/a + solar farm",
+      [
+        "The solar farm occupies forty hectares of poor land.",
+        "A solar farm and grazing can share the same field."
+      ],
+      "ˈsəʊlə fɑːm",
+      0
+    ],
+    [
+      "photovoltaic cell",
+      "tế bào quang điện",
+      "danh từ đếm được; a + photovoltaic cell + converts",
+      [
+        "The photovoltaic cell converts a fifth of the light that reaches it.",
+        "Photovoltaic cells have fallen in price tenfold."
+      ],
+      "ˌfəʊtəʊvɒlˈteɪɪk sel",
+      0
+    ],
+    [
+      "battery storage",
+      "lưu trữ điện bằng pin",
+      "danh từ không đếm được; install + battery storage",
+      [
+        "Battery storage smooths the evening peak.",
+        "Battery storage beside the substation cost nine million."
+      ],
+      "ˈbætri ˈstɔːrɪdʒ",
+      0
+    ],
+    [
+      "national grid",
+      "lưới điện quốc gia",
+      "danh từ đếm được, thường số ít; the + national grid + balances",
+      [
+        "The national grid balances supply second by second.",
+        "Connecting to the national grid took four years."
+      ],
+      "ˈnæʃnəl ɡrɪd",
+      0
+    ],
+    [
+      "transmission line",
+      "đường dây truyền tải điện",
+      "danh từ đếm được; a + transmission line + carries",
+      [
+        "The transmission line carries power three hundred kilometres.",
+        "Two transmission lines cross the moor."
+      ],
+      "trænzˈmɪʃn laɪn",
+      0
+    ],
+    [
+      "pylon",
+      "cột điện cao thế",
+      "danh từ đếm được; erect/a + pylon",
+      [
+        "The pylons were opposed by every parish on the route.",
+        "Nine pylons cross the valley floor."
+      ],
+      "ˈpaɪlɒn",
+      1
+    ],
+    [
+      "substation",
+      "trạm biến áp",
+      "danh từ đếm được; a + substation + feeds",
+      [
+        "The substation feeds the whole industrial estate.",
+        "A flooded substation blacked out four districts."
+      ],
+      "ˈsʌbsteɪʃn",
+      1
+    ],
+    [
+      "distribution network",
+      "lưới điện phân phối",
+      "danh từ đếm được; the + distribution network + ages",
+      [
+        "The distribution network dates from the 1960s.",
+        "Upgrading the distribution network is unglamorous and essential."
+      ],
+      "ˌdɪstrɪˈbjuːʃn ˈnetwɜːk",
+      0
+    ],
+    [
+      "interconnector",
+      "đường dây liên kết lưới điện",
+      "danh từ đếm được; build/an + interconnector",
+      [
+        "The interconnector imports power under the sea.",
+        "A second interconnector halved the price spikes."
+      ],
+      "ˌɪntəkəˈnektə",
+      1
+    ],
+    [
+      "blackout",
+      "mất điện diện rộng",
+      "danh từ đếm được; cause/a + blackout",
+      [
+        "The blackout lasted nine hours.",
+        "One fault caused a blackout across two counties."
+      ],
+      "ˈblækaʊt",
+      1
+    ],
+    [
+      "power cut",
+      "sự cúp điện, mất điện",
+      "danh từ đếm được; a + power cut + hits",
+      [
+        "A power cut hit the whole street at six.",
+        "Power cuts were routine in that decade."
+      ],
+      "ˈpaʊə kʌt",
+      0
+    ],
+    [
+      "load shedding",
+      "việc cắt điện luân phiên",
+      "danh từ không đếm được; introduce + load shedding",
+      [
+        "Load shedding ran for three hours a day.",
+        "Load shedding protects the grid and punishes everyone equally."
+      ],
+      "ləʊd ˈʃedɪŋ",
+      0
+    ],
+    [
+      "peak demand",
+      "phụ tải đỉnh (giờ cao điểm)",
+      "danh từ không đếm được; meet/shift + peak demand",
+      [
+        "Peak demand arrives with the evening meal.",
+        "Shifting peak demand is cheaper than building capacity."
+      ],
+      "piːk dɪˈmɑːnd",
+      0
+    ],
+    [
+      "baseload",
+      "phụ tải nền",
+      "danh từ không đếm được; provide + baseload",
+      [
+        "Nuclear plants provide baseload and cannot follow demand.",
+        "Baseload is a less useful idea than it was."
+      ],
+      "ˈbeɪsləʊd",
+      1
+    ],
+    [
+      "capacity margin",
+      "mức dự phòng công suất",
+      "danh từ đếm được; a thin + capacity margin",
+      [
+        "The capacity margin fell below five per cent.",
+        "A thin capacity margin makes every cold snap a crisis."
+      ],
+      "kəˈpæsəti ˈmɑːdʒɪn",
+      0
+    ],
+    [
+      "smart meter",
+      "công tơ thông minh",
+      "danh từ đếm được; install/a + smart meter",
+      [
+        "The smart meter shows the cost by the hour.",
+        "Nine million smart meters were installed in four years."
+      ],
+      "smɑːt ˈmiːtə",
+      0
+    ],
+    [
+      "smart grid",
+      "lưới điện thông minh",
+      "danh từ đếm được; build/a + smart grid",
+      [
+        "A smart grid shifts demand instead of adding supply.",
+        "The smart grid depends on data nobody wants to share."
+      ],
+      "smɑːt ɡrɪd",
+      0
+    ],
+    [
+      "feed-in tariff",
+      "giá mua điện ưu đãi từ hộ dân",
+      "danh từ đếm được; a + feed-in tariff + pays",
+      [
+        "The feed-in tariff paid households for every unit exported.",
+        "Cutting the feed-in tariff halved installations overnight."
+      ],
+      "fiːd ɪn ˈtærɪf",
+      0
+    ],
+    [
+      "electricity tariff",
+      "biểu giá điện",
+      "danh từ đếm được; switch/a fixed + electricity tariff",
+      [
+        "A fixed electricity tariff protects you until it ends.",
+        "Nine electricity tariffs differ by a few pence."
+      ],
+      "ɪˌlekˈtrɪsəti ˈtærɪf",
+      0
+    ],
+    [
+      "standing charge",
+      "phí cố định hằng ngày",
+      "danh từ đếm được; pay/a + standing charge",
+      [
+        "The standing charge is paid whether you use anything or not.",
+        "A high standing charge punishes the lowest users."
+      ],
+      "ˈstændɪŋ tʃɑːdʒ",
+      0
+    ],
+    [
+      "unit rate",
+      "đơn giá mỗi số điện",
+      "danh từ đếm được; the + unit rate + rises",
+      [
+        "The unit rate doubled within a year.",
+        "A lower unit rate with a higher standing charge suits heavy users."
+      ],
+      "ˈjuːnɪt reɪt",
+      0
+    ],
+    [
+      "prepayment meter",
+      "công tơ trả trước",
+      "danh từ đếm được; be on + a prepayment meter",
+      [
+        "Households on a prepayment meter pay the highest rates.",
+        "A prepayment meter cuts off without a letter."
+      ],
+      "ˌpriːˈpeɪmənt ˈmiːtə",
+      0
+    ],
+    [
+      "fuel poverty",
+      "nghèo năng lượng",
+      "danh từ không đếm được; be in/tackle + fuel poverty",
+      [
+        "A quarter of households here are in fuel poverty.",
+        "Fuel poverty is a housing problem as much as an income one."
+      ],
+      "ˈfjuːəl ˈpɒvəti",
+      0
+    ],
+    [
+      "energy bill",
+      "hoá đơn năng lượng",
+      "danh từ đếm được; pay/a + energy bill + rises",
+      [
+        "The energy bill trebled in eighteen months.",
+        "Energy bills decided how warm the back room was."
+      ],
+      "ˈenədʒi bɪl",
+      0
+    ],
+    [
+      "winter fuel payment",
+      "khoản trợ cấp sưởi mùa đông",
+      "danh từ đếm được; receive + a winter fuel payment",
+      [
+        "The winter fuel payment covers one month of gas.",
+        "Winter fuel payments were restricted to the poorest."
+      ],
+      "ˈwɪntə ˈfjuːəl ˈpeɪmənt",
+      0
+    ],
+    [
+      "energy supplier",
+      "nhà cung cấp năng lượng",
+      "danh từ đếm được; switch/an + energy supplier",
+      [
+        "Nine energy suppliers failed in one winter.",
+        "Switching energy supplier saves less than it did."
+      ],
+      "ˈenədʒi səˈplaɪə",
+      0
+    ],
+    [
+      "energy regulator",
+      "cơ quan điều tiết năng lượng",
+      "danh từ đếm được; the + energy regulator + caps",
+      [
+        "The energy regulator capped the standing charge.",
+        "The energy regulator was criticised by every side."
+      ],
+      "ˈenədʒi ˈreɡjəleɪtə",
+      0
+    ],
+    [
+      "price cap",
+      "mức giá trần",
+      "danh từ đếm được; set/raise + a price cap",
+      [
+        "The price cap rose by eighty per cent in a year.",
+        "A price cap delays the pain rather than removing it."
+      ],
+      "praɪs kæp",
+      0
+    ],
+    [
+      "wholesale gas price",
+      "giá bán buôn khí đốt",
+      "danh từ đếm được; the + wholesale gas price + spikes",
+      [
+        "The wholesale gas price set every retail bill.",
+        "Wholesale gas prices fell long before the bills did."
+      ],
+      "ˈhəʊlseɪl ɡæs praɪs",
+      0
+    ],
+    [
+      "oil price",
+      "giá dầu",
+      "danh từ đếm được; the + oil price + collapses",
+      [
+        "The oil price collapsed in a single quarter.",
+        "A high oil price funds the whole budget there."
+      ],
+      "ɔɪl praɪs",
+      0
+    ],
+    [
+      "oil field",
+      "mỏ dầu",
+      "danh từ đếm được; develop/a + oil field",
+      [
+        "The oil field has been in decline since 2004.",
+        "Developing an oil field takes nine years."
+      ],
+      "ɔɪl fiːld",
+      0
+    ],
+    [
+      "gas field",
+      "mỏ khí",
+      "danh từ đếm được; a + gas field + supplies",
+      [
+        "The gas field supplied a third of national demand.",
+        "Two gas fields were abandoned as uneconomic."
+      ],
+      "ɡæs fiːld",
+      0
+    ],
+    [
+      "offshore platform",
+      "giàn khai thác ngoài khơi",
+      "danh từ đếm được; an + offshore platform + operates",
+      [
+        "The offshore platform houses a hundred and twenty workers.",
+        "Nine offshore platforms await decommissioning."
+      ],
+      "ˌɒfˈʃɔː ˈplætfɔːm",
+      0
+    ],
+    [
+      "refinery",
+      "nhà máy lọc dầu",
+      "danh từ đếm được; a + refinery + processes",
+      [
+        "The refinery processes nine million tonnes a year.",
+        "Closing the refinery ended two thousand jobs."
+      ],
+      "rɪˈfaɪnəri",
+      1
+    ],
+    [
+      "pipeline",
+      "đường ống dẫn",
+      "danh từ đếm được; lay/a + pipeline + carries",
+      [
+        "The pipeline carries gas two thousand kilometres.",
+        "Laying the pipeline crossed four countries and nine lawsuits."
+      ],
+      "ˈpaɪplaɪn",
+      1
+    ],
+    [
+      "liquefied natural gas",
+      "khí thiên nhiên hoá lỏng",
+      "danh từ không đếm được, viết tắt LNG; import + liquefied natural gas",
+      [
+        "Liquefied natural gas arrives by tanker and needs a terminal.",
+        "They switched to liquefied natural gas within a year."
+      ],
+      "ˈlɪkwɪfaɪd ˈnætʃrəl ɡæs",
+      0
+    ],
+    [
+      "coal mine",
+      "mỏ than",
+      "danh từ đếm được; sink/close + a coal mine",
+      [
+        "The coal mine closed in 1993 and the town with it.",
+        "Nine coal mines worked the same seam."
+      ],
+      "kəʊl maɪn",
+      0
+    ],
+    [
+      "colliery",
+      "khu mỏ than",
+      "danh từ đếm được; a + colliery + employs",
+      [
+        "The colliery employed four thousand men.",
+        "Two collieries shared one washery."
+      ],
+      "ˈkɒliəri",
+      1
+    ],
+    [
+      "open-cast mine",
+      "mỏ lộ thiên",
+      "danh từ đếm được; an + open-cast mine + extends",
+      [
+        "The open-cast mine swallowed two farms.",
+        "An open-cast mine is cheaper and far more visible."
+      ],
+      "ˈəʊpən kɑːst maɪn",
+      0
+    ],
+    [
+      "fracking",
+      "việc nứt vỉa thuỷ lực",
+      "danh từ không đếm được; ban/allow + fracking",
+      [
+        "Fracking was banned after the tremors.",
+        "Fracking changed the gas price on another continent."
+      ],
+      "ˈfrækɪŋ",
+      1
+    ],
+    [
+      "shale gas",
+      "khí đá phiến",
+      "danh từ không đếm được; extract + shale gas",
+      [
+        "Shale gas made that country an exporter.",
+        "Extracting shale gas needs water and consent."
+      ],
+      "ʃeɪl ɡæs",
+      0
+    ],
+    [
+      "drilling rig",
+      "giàn khoan",
+      "danh từ đếm được; a + drilling rig + operates",
+      [
+        "The drilling rig was towed out in sections.",
+        "Two drilling rigs stood idle for a year."
+      ],
+      "ˈdrɪlɪŋ rɪɡ",
+      0
+    ],
+    [
+      "loft insulation",
+      "lớp cách nhiệt mái",
+      "danh từ không đếm được; install + loft insulation",
+      [
+        "Loft insulation pays for itself in two winters.",
+        "They installed loft insulation and the bills fell by a sixth."
+      ],
+      "lɒft ˌɪnsjuˈleɪʃn",
+      0
+    ],
+    [
+      "cavity wall insulation",
+      "cách nhiệt tường hai lớp",
+      "danh từ không đếm được; fit + cavity wall insulation",
+      [
+        "Cavity wall insulation was fitted free under the scheme.",
+        "Badly fitted cavity wall insulation causes damp."
+      ],
+      "ˈkævəti wɔːl ˌɪnsjuˈleɪʃn",
+      0
+    ],
+    [
+      "double glazing",
+      "cửa kính hai lớp",
+      "danh từ không đếm được; install + double glazing",
+      [
+        "Double glazing cut the noise as much as the heat loss.",
+        "Double glazing in a solid-wall house is only half the job."
+      ],
+      "ˈdʌbl ˈɡleɪzɪŋ",
+      0
+    ],
+    [
+      "draught proofing",
+      "việc bịt kín chống gió lùa",
+      "danh từ không đếm được; do + draught proofing",
+      [
+        "Draught proofing costs very little and works immediately.",
+        "They did the draught proofing themselves in a weekend."
+      ],
+      "drɑːft ˈpruːfɪŋ",
+      0
+    ],
+    [
+      "heat pump",
+      "bơm nhiệt",
+      "danh từ đếm được; install/an air-source + heat pump",
+      [
+        "An air-source heat pump replaced the oil boiler.",
+        "A heat pump needs a well-insulated house to make sense."
+      ],
+      "hiːt pʌmp",
+      0
+    ],
+    [
+      "district heating",
+      "cấp nhiệt tập trung",
+      "danh từ không đếm được; a + district heating + network",
+      [
+        "District heating serves nine hundred flats from one plant.",
+        "District heating is common there and rare here."
+      ],
+      "ˈdɪstrɪkt ˈhiːtɪŋ",
+      0
+    ],
+    [
+      "condensing boiler",
+      "lò hơi ngưng tụ",
+      "danh từ đếm được; fit/a + condensing boiler",
+      [
+        "A condensing boiler recovers heat from the flue gases.",
+        "They fitted a condensing boiler and kept the old radiators."
+      ],
+      "kənˈdensɪŋ ˈbɔɪlə",
+      0
+    ],
+    [
+      "thermostat",
+      "bộ điều nhiệt",
+      "danh từ đếm được; set/turn down + a thermostat",
+      [
+        "Turning the thermostat down by one degree saves a tenth.",
+        "The thermostat is in the coldest room in the house."
+      ],
+      "ˈθɜːməstæt",
+      1
+    ],
+    [
+      "appliance label",
+      "nhãn năng lượng (thiết bị gia dụng)",
+      "danh từ đếm được; an + appliance label + rates",
+      [
+        "The appliance label rates the machine from A to G.",
+        "Appliance labels changed how refrigerators were designed."
+      ],
+      "əˈplaɪəns ˈleɪbl",
+      0
+    ],
+    [
+      "retrofit",
+      "việc cải tạo tiết kiệm năng lượng",
+      "danh từ đếm được; a deep + retrofit",
+      [
+        "A deep retrofit cut the heating demand by three quarters.",
+        "Retrofit of the whole stock would take forty years."
+      ],
+      "ˈretrəʊfɪt",
+      1
+    ],
+    [
+      "generate",
+      "phát điện, tạo ra",
+      "generate + N; danh từ generation",
+      [
+        "The turbines generate enough for nine thousand homes.",
+        "Electricity is generated and lost in the same second."
+      ],
+      "ˈdʒenəreɪt",
+      2
+    ],
+    [
+      "wire up",
+      "đi dây điện, đấu điện",
+      "wire up + N hoặc wire + N + up; tách được",
+      [
+        "The whole terrace was wired up in 1948.",
+        "They wired the workshop up for three phases."
+      ],
+      "ˈwaɪə ʌp",
+      3
+    ],
+    [
+      "distribute",
+      "phân phối",
+      "distribute + N; thường bị động",
+      [
+        "Electricity is distributed at low voltage to each street.",
+        "They distribute gas through nine thousand kilometres of pipe."
+      ],
+      "dɪˈstrɪbjuːt",
+      2
+    ],
+    [
+      "stockpile",
+      "tích trữ dự phòng",
+      "stockpile + N; thường bị động",
+      [
+        "Coal was stockpiled beside the boiler house.",
+        "They stockpiled nine weeks of fuel before winter."
+      ],
+      "ˈstɒkpaɪl",
+      2
+    ],
+    [
+      "consume",
+      "tiêu thụ",
+      "consume + N; danh từ consumption",
+      [
+        "The building consumes four times what it should.",
+        "They consume less electricity than they did in 1990."
+      ],
+      "kənˈsjuːm",
+      2
+    ],
+    [
+      "economise",
+      "tiết kiệm, dè sẻn",
+      "economise; economise on + N",
+      [
+        "They economised on heating by closing two rooms.",
+        "Economising on fuel is dull and effective."
+      ],
+      "ɪˈkɒnəmaɪz",
+      2
+    ],
+    [
+      "insulate",
+      "cách nhiệt",
+      "insulate + N; thường bị động",
+      [
+        "The roof was insulated in one afternoon.",
+        "They insulated the walls from inside."
+      ],
+      "ˈɪnsjuleɪt",
+      2
+    ],
+    [
+      "decarbonise",
+      "khử carbon (giảm phát thải)",
+      "decarbonise + N; thường bị động",
+      [
+        "Decarbonising heat is harder than decarbonising power.",
+        "They decarbonised the grid and left the buildings."
+      ],
+      "diːˈkɑːbənaɪz",
+      2
+    ],
+    [
+      "drill",
+      "khoan",
+      "drill + N; drill for + N",
+      [
+        "They drilled for gas nine kilometres offshore.",
+        "The well was drilled and capped the same season."
+      ],
+      "drɪl",
+      2
+    ],
+    [
+      "extract",
+      "khai thác, chiết xuất",
+      "extract + N + from + N",
+      [
+        "Coal was extracted here for two centuries.",
+        "They extract lithium from the brine."
+      ],
+      "ɪkˈstrækt",
+      2
+    ],
+    [
+      "refine",
+      "lọc, tinh chế",
+      "refine + N; thường bị động",
+      [
+        "The crude is refined on the coast.",
+        "They refine nine grades from the same barrel."
+      ],
+      "rɪˈfaɪn",
+      2
+    ],
+    [
+      "burn",
+      "đốt",
+      "burn + N; thường bị động",
+      [
+        "The plant burns waste wood from the whole region.",
+        "Nothing is burned on site any more."
+      ],
+      "bɜːn",
+      2
+    ],
+    [
+      "ration",
+      "phân phối theo định mức",
+      "ration + N; thường bị động",
+      [
+        "Fuel was rationed for three winters.",
+        "They rationed hot water to two hours a day."
+      ],
+      "ˈræʃn",
+      2
+    ],
+    [
+      "fuel-poor",
+      "thuộc diện nghèo năng lượng",
+      "a fuel-poor + N (household, area)",
+      [
+        "Fuel-poor households spend a tenth of their income on heating.",
+        "Fuel-poor areas have the worst insulated homes."
+      ],
+      "ˈfjuːəl pɔː",
+      4
+    ],
+    [
+      "grid-independent",
+      "không cần dựa vào lưới điện",
+      "a grid-independent + N (farm, system)",
+      [
+        "The farm is grid-independent from May to September.",
+        "No city can be grid-independent in winter."
+      ],
+      "ɡrɪd ˌɪndɪˈpendənt",
+      4
+    ],
+    [
+      "energy-efficient",
+      "tiết kiệm năng lượng",
+      "an energy-efficient + N (home, appliance)",
+      [
+        "An energy-efficient home is cheap to run and dear to build.",
+        "Energy-efficient appliances cut a third of the bill."
+      ],
+      "ˈenədʒi ɪˈfɪʃnt",
+      4
+    ],
+    [
+      "fuel-dependent",
+      "phụ thuộc vào một loại nhiên liệu",
+      "a fuel-dependent + N (economy, plant)",
+      [
+        "A fuel-dependent economy cannot absorb a price shock.",
+        "The plant is fuel-dependent on a single pipeline."
+      ],
+      "ˈfjuːəl dɪˈpendənt",
+      4
+    ],
+    [
+      "intermittent",
+      "không liên tục",
+      "intermittent + N (supply, generation)",
+      [
+        "Intermittent generation needs storage or interconnection.",
+        "The supply is intermittent and the demand is not."
+      ],
+      "ˌɪntəˈmɪtənt",
+      4
+    ],
+    [
+      "off-grid",
+      "không nối lưới",
+      "be/live + off-grid",
+      [
+        "The farm has been off-grid since 1998.",
+        "Off-grid households pay more for less reliable power."
+      ],
+      "ɒf ɡrɪd",
+      4
+    ],
+    [
+      "grid-connected",
+      "đã nối lưới",
+      "a grid-connected + N (system, installation)",
+      [
+        "A grid-connected system exports whatever is not used.",
+        "Nine grid-connected sites feed the same substation."
+      ],
+      "ɡrɪd kəˈnektɪd",
+      4
+    ],
+    [
+      "well-insulated",
+      "cách nhiệt tốt",
+      "a well-insulated + N (house, loft)",
+      [
+        "A well-insulated house needs very little heating.",
+        "Well-insulated walls make a heat pump viable."
+      ],
+      "wel ˈɪnsjuleɪtɪd",
+      4
+    ],
+    [
+      "turn off",
+      "tắt nguồn",
+      "turn off + N hoặc turn + N + off; tách được",
+      [
+        "They turn off at the socket, not the standby light.",
+        "Turn the lights off in the rooms nobody uses."
+      ],
+      "tɜːn ɒf",
+      3
+    ],
+    [
+      "turn down",
+      "vặn nhỏ, giảm xuống",
+      "turn down + N hoặc turn + N + down; tách được",
+      [
+        "They turned down the heating and wore jumpers.",
+        "Turn the thermostat down one degree and leave it."
+      ],
+      "tɜːn daʊn",
+      3
+    ],
+    [
+      "run on",
+      "chạy bằng (nhiên liệu)",
+      "run on + N; không tách được",
+      [
+        "The boiler runs on oil delivered by tanker.",
+        "Buses here run on compressed gas."
+      ],
+      "rʌn ɒn",
+      3
+    ],
+    [
+      "cut off",
+      "ngắt nguồn cung",
+      "cut off + N hoặc cut + N + off; tách được",
+      [
+        "The supply was cut off for three days.",
+        "They cut nine households off in one week."
+      ],
+      "kʌt ɒf",
+      3
+    ],
+    [
+      "wean off",
+      "dần thoát khỏi sự phụ thuộc",
+      "wean + sb/sth + off + N; tách được",
+      [
+        "The grid was weaned off coal over fifteen years.",
+        "They weaned the works off oil in three stages."
+      ],
+      "wiːn ɒf",
+      3
+    ],
+    [
+      "hook up",
+      "đấu nối (vào hệ thống)",
+      "hook up + N hoặc hook + N + up; tách được",
+      [
+        "The village was hooked up to the grid in 1952.",
+        "They hooked the panels up to the meter themselves."
+      ],
+      "hʊk ʌp",
+      3
+    ],
+    [
+      "radiate",
+      "toả ra, bức xạ",
+      "radiate + N; danh từ radiation",
+      [
+        "The old bulbs radiated more heat than light.",
+        "The stone wall radiates warmth into the evening."
+      ],
+      "ˈreɪdieɪt",
+      2
+    ],
+    [
+      "burn through",
+      "tiêu hết rất nhanh",
+      "burn through + N; không tách được",
+      [
+        "They burned through the oil before the delivery arrived.",
+        "The fan heater burned through the credit in two days."
+      ],
+      "bɜːn θruː",
+      3
+    ],
+    [
+      "energy saving",
+      "việc tiết kiệm năng lượng",
+      "danh từ không đếm được; energy saving + measures",
+      [
+        "Energy saving measures cost less than a single tariff rise.",
+        "Energy saving in this block starts with the stairwell lights."
+      ],
+      "ˈenədʒi ˈseɪvɪŋ",
+      0
+    ],
+    [
+      "heating season",
+      "mùa sưởi ấm",
+      "danh từ đếm được; the + heating season + begins",
+      [
+        "The heating season begins in October and ends in April.",
+        "A long heating season doubles the annual bill."
+      ],
+      "ˈhiːtɪŋ ˈsiːzn",
+      0
+    ],
+    [
+      "thermal comfort",
+      "tiện nghi nhiệt",
+      "danh từ không đếm được; achieve + thermal comfort",
+      [
+        "Thermal comfort depends on draughts as much as temperature.",
+        "They achieved thermal comfort at two degrees lower."
+      ],
+      "ˈθɜːml ˈkʌmfət",
+      0
+    ],
+    [
+      "demand response",
+      "điều chỉnh phụ tải điện",
+      "danh từ không đếm được; use + demand response",
+      [
+        "Demand response paid factories to stop for an hour.",
+        "Demand response is cheaper than any new plant."
+      ],
+      "dɪˈmɑːnd rɪˈspɒns",
+      0
+    ],
+    [
+      "off-peak electricity",
+      "điện giờ thấp điểm",
+      "danh từ không đếm được; use + off-peak electricity",
+      [
+        "Off-peak electricity heats the water overnight.",
+        "Off-peak electricity costs a third of the daytime rate."
+      ],
+      "ɒf piːk ɪˌlekˈtrɪsəti",
+      0
+    ],
+    [
+      "capacity auction",
+      "đấu giá công suất dự phòng",
+      "danh từ đếm được; hold/win + a capacity auction",
+      [
+        "The capacity auction paid old plants to stay available.",
+        "Nine batteries won contracts in the capacity auction."
+      ],
+      "kəˈpæsəti ˈɔːkʃn",
+      0
+    ],
+    [
+      "coal phase-out",
+      "loại bỏ dần than đá",
+      "danh từ đếm được, thường số ít; announce + a coal phase-out",
+      [
+        "The coal phase-out was completed nine years early.",
+        "A coal phase-out needs a plan for the coalfields."
+      ],
+      "kəʊl feɪz aʊt",
+      0
+    ],
+    [
+      "keep the lights on",
+      "bảo đảm cấp điện liên tục",
+      "keep the lights on",
+      [
+        "Keeping the lights on is the regulator's first duty.",
+        "Two old plants were paid simply to keep the lights on."
+      ],
+      "kiːp ðə laɪts ɒn",
+      5
+    ],
+    [
+      "in the pipeline",
+      "đang trong kế hoạch",
+      "be + in the pipeline",
+      [
+        "Nine wind projects are in the pipeline.",
+        "The connection has been in the pipeline since 2019."
+      ],
+      "ɪn ðə ˈpaɪplaɪn",
+      5
+    ],
+    [
+      "run out of steam",
+      "mất đà, hết hơi",
+      "run out of steam",
+      [
+        "The retrofit programme ran out of steam after two years.",
+        "The campaign ran out of steam when the grant ended."
+      ],
+      "rʌn aʊt ɒv stiːm",
+      5
+    ],
+    [
+      "on tap",
+      "có sẵn dùng ngay",
+      "be + on tap",
+      [
+        "Cheap power on tap shaped the whole industry.",
+        "Heat on tap is a very recent arrangement."
+      ],
+      "ɒn tæp",
+      5
+    ],
+    [
+      "at full tilt",
+      "chạy hết công suất",
+      "run/work + at full tilt",
+      [
+        "The plant ran at full tilt through the cold snap.",
+        "Two turbines worked at full tilt for nine days."
+      ],
+      "æt fʊl tɪlt",
+      5
+    ],
+    [
+      "a drain on resources",
+      "gánh nặng hao tổn nguồn lực",
+      "be + a drain on resources",
+      [
+        "The old boiler was a drain on resources for a decade.",
+        "Standby power is a quiet drain on resources."
+      ],
+      "ə dreɪn ɒn rɪˈzɔːsɪz",
+      5
+    ],
+    [
+      "electricity generation",
+      "việc sản xuất điện",
+      "danh từ không đếm được; electricity generation + rises/falls",
+      [
+        "Electricity generation from coal fell to almost nothing.",
+        "Electricity generation here is a third renewable."
+      ],
+      "ɪˌlekˈtrɪsəti ˌdʒenəˈreɪʃn",
+      0
+    ],
+    [
+      "voltage",
+      "điện áp",
+      "danh từ đếm được hoặc không; high/low + voltage",
+      [
+        "High voltage reduces the losses over distance.",
+        "The voltage drops at the end of the line."
+      ],
+      "ˈvəʊltɪdʒ",
+      1
+    ],
+    [
+      "kilowatt hour",
+      "kilôoát giờ (số điện)",
+      "danh từ đếm được; cost per + kilowatt hour",
+      [
+        "The price per kilowatt hour trebled in eighteen months.",
+        "A kilowatt hour boils nine kettles."
+      ],
+      "ˈkɪləwɒt ˈaʊə",
+      0
+    ],
+    [
+      "megawatt",
+      "mêgaoát (một triệu oát)",
+      "danh từ đếm được; a + megawatt + of capacity",
+      [
+        "The farm adds nine hundred megawatts of capacity.",
+        "One megawatt supplies roughly a thousand homes here."
+      ],
+      "ˈmeɡəwɒt",
+      1
+    ],
+    [
+      "installed capacity",
+      "công suất lắp đặt",
+      "danh từ không đếm được; installed capacity + reaches",
+      [
+        "Installed capacity doubled in six years.",
+        "Installed capacity is not the same as output."
+      ],
+      "ɪnˈstɔːld kəˈpæsəti",
+      0
+    ],
+    [
+      "turbine",
+      "tuốc bin",
+      "danh từ đếm được; a + turbine + spins",
+      [
+        "The turbine spins at a constant speed.",
+        "Two turbines were taken out for maintenance."
+      ],
+      "ˈtɜːbaɪn",
+      1
+    ],
+    [
+      "generator",
+      "máy phát điện",
+      "danh từ đếm được; a backup + generator",
+      [
+        "The backup generator failed within an hour.",
+        "A diesel generator runs the whole clinic."
+      ],
+      "ˈdʒenəreɪtə",
+      1
+    ],
+    [
+      "transformer",
+      "máy biến áp",
+      "danh từ đếm được; a + transformer + steps down",
+      [
+        "The transformer steps the voltage down for the street.",
+        "A failed transformer blacked out nine hundred homes."
+      ],
+      "trænsˈfɔːmə",
+      1
+    ],
+    [
+      "circuit",
+      "mạch điện",
+      "danh từ đếm được; a + circuit + trips",
+      [
+        "The lighting circuit is separate from the sockets.",
+        "Nine circuits run from one board."
+      ],
+      "ˈsɜːkɪt",
+      1
+    ],
+    [
+      "fuse box",
+      "hộp cầu chì",
+      "danh từ đếm được; a + fuse box + in the hallway",
+      [
+        "The fuse box is under the stairs and unlabelled.",
+        "They replaced the fuse box during the rewiring."
+      ],
+      "fjuːz bɒks",
+      0
+    ],
+    [
+      "socket",
+      "ổ cắm điện",
+      "danh từ đếm được; a double + socket",
+      [
+        "The room has one double socket and nine devices.",
+        "They added sockets in every room."
+      ],
+      "ˈsɒkɪt",
+      1
+    ],
+    [
+      "light bulb",
+      "bóng đèn",
+      "danh từ đếm được; change/a + light bulb",
+      [
+        "Light bulbs now last nine years instead of one.",
+        "Replacing every light bulb cut the bill measurably."
+      ],
+      "laɪt bʌlb",
+      0
+    ],
+    [
+      "appliance",
+      "thiết bị gia dụng",
+      "danh từ đếm được; a kitchen + appliance",
+      [
+        "The oldest appliance uses more than the rest together.",
+        "Nine appliances sit on standby overnight."
+      ],
+      "əˈplaɪəns",
+      1
+    ],
+    [
+      "standby power",
+      "điện tiêu thụ ở chế độ chờ",
+      "danh từ không đếm được; standby power + consumption",
+      [
+        "Standby power accounts for a twentieth of the bill.",
+        "Standby power is invisible and constant."
+      ],
+      "ˈstændbaɪ ˈpaʊə",
+      0
+    ],
+    [
+      "insulation",
+      "lớp cách nhiệt",
+      "danh từ không đếm được; install/poor + insulation",
+      [
+        "Poor insulation wastes whatever heat you buy.",
+        "Insulation was installed in the roof and not the walls."
+      ],
+      "ˌɪnsjuˈleɪʃn",
+      1
+    ],
+    [
+      "heat loss",
+      "sự thất thoát nhiệt",
+      "danh từ không đếm được; reduce/measure + heat loss",
+      [
+        "Most heat loss goes through the roof and the windows.",
+        "They measured heat loss with a thermal camera."
+      ],
+      "hiːt lɒs",
+      0
+    ],
+    [
+      "ventilation",
+      "sự thông gió",
+      "danh từ không đếm được; adequate/improve + ventilation",
+      [
+        "Adequate ventilation prevents the damp that insulation can cause.",
+        "Ventilation was blocked up to save heat."
+      ],
+      "ˌventɪˈleɪʃn",
+      1
+    ],
+    [
+      "air leakage",
+      "sự rò rỉ không khí",
+      "danh từ không đếm được; reduce/test for + air leakage",
+      [
+        "Air leakage around the frames was the main fault.",
+        "They tested for air leakage before plastering."
+      ],
+      "eə ˈliːkɪdʒ",
+      0
+    ],
+    [
+      "solar water heating",
+      "hệ thống nước nóng năng lượng mặt trời",
+      "danh từ không đếm được; install + solar water heating",
+      [
+        "Solar water heating covers most of the summer demand.",
+        "Solar water heating is simpler than photovoltaics."
+      ],
+      "ˈsəʊlə ˈwɔːtə ˈhiːtɪŋ",
+      0
+    ],
+    [
+      "immersion heater",
+      "bình nóng lạnh (thanh đốt điện)",
+      "danh từ đếm được; switch on/an + immersion heater",
+      [
+        "The immersion heater is the most expensive way to heat water.",
+        "They left the immersion heater on for a fortnight."
+      ],
+      "ɪˈmɜːʃn ˈhiːtə",
+      0
+    ],
+    [
+      "radiator",
+      "bộ tản nhiệt sưởi ấm",
+      "danh từ đếm được; bleed/a + radiator",
+      [
+        "Two radiators were never connected properly.",
+        "Bleeding the radiators restored the upstairs heat."
+      ],
+      "ˈreɪdieɪtə",
+      1
+    ],
+    [
+      "underfloor heating",
+      "sưởi dưới sàn",
+      "danh từ không đếm được; install + underfloor heating",
+      [
+        "Underfloor heating suits a heat pump far better than radiators.",
+        "They laid underfloor heating in the extension only."
+      ],
+      "ˈʌndəflɔː ˈhiːtɪŋ",
+      0
+    ],
+    [
+      "wood burner",
+      "lò sưởi đốt củi",
+      "danh từ đếm được; install/a + wood burner",
+      [
+        "A wood burner heats the whole ground floor.",
+        "Wood burners were restricted in the city."
+      ],
+      "wʊd ˈbɜːnə",
+      0
+    ],
+    [
+      "open fire",
+      "lò sưởi kiểu hở",
+      "danh từ đếm được; light/an + open fire",
+      [
+        "An open fire sends nine tenths of the heat up the chimney.",
+        "They lit an open fire only at Christmas."
+      ],
+      "ˈəʊpən ˈfaɪə",
+      0
+    ],
+    [
+      "chimney",
+      "ống khói",
+      "danh từ đếm được; sweep/a + chimney",
+      [
+        "The chimney is swept every September.",
+        "Nine chimneys were capped when the heating went in."
+      ],
+      "ˈtʃɪmni",
+      1
+    ],
+    [
+      "flue",
+      "ống dẫn khói",
+      "danh từ đếm được; line/a blocked + flue",
+      [
+        "The flue was lined during the refit.",
+        "A blocked flue is a serious danger."
+      ],
+      "fluː",
+      1
+    ],
+    [
+      "fuel cost",
+      "chi phí nhiên liệu",
+      "danh từ đếm được; fuel costs + rise/dominate",
+      [
+        "Fuel costs dominate the whole operating budget.",
+        "Fuel costs doubled while the fares were frozen."
+      ],
+      "ˈfjuːəl kɒst",
+      0
+    ],
+    [
+      "fuel delivery",
+      "việc giao nhiên liệu",
+      "danh từ đếm được; order/a + fuel delivery",
+      [
+        "The fuel delivery comes three times a winter.",
+        "A minimum fuel delivery is five hundred litres."
+      ],
+      "ˈfjuːəl dɪˈlɪvəri",
+      0
+    ],
+    [
+      "diesel generator",
+      "máy phát điện chạy dầu",
+      "danh từ đếm được; run/a + diesel generator",
+      [
+        "The island ran on a diesel generator until 2011.",
+        "Two diesel generators back up the hospital."
+      ],
+      "ˈdiːzl ˈdʒenəreɪtə",
+      0
+    ],
+    [
+      "grid connection",
+      "việc đấu nối lưới điện",
+      "danh từ đếm được; apply for/await + a grid connection",
+      [
+        "The grid connection was quoted at nine years away.",
+        "Projects wait longer for a grid connection than for planning."
+      ],
+      "ɡrɪd kəˈnekʃn",
+      0
+    ],
+    [
+      "grid upgrade",
+      "việc nâng cấp lưới điện",
+      "danh từ đếm được; fund/a + grid upgrade",
+      [
+        "The grid upgrade will cost more than the wind farms.",
+        "A grid upgrade is invisible until it is absent."
+      ],
+      "ɡrɪd ˈʌpɡreɪd",
+      0
+    ],
+    [
+      "community energy",
+      "năng lượng do cộng đồng làm chủ",
+      "danh từ không đếm được; a + community energy + project",
+      [
+        "The community energy project owns two turbines.",
+        "Community energy keeps the revenue in the village."
+      ],
+      "kəˈmjuːnəti ˈenədʒi",
+      0
+    ],
+    [
+      "energy cooperative",
+      "hợp tác xã năng lượng",
+      "danh từ đếm được; form/join + an energy cooperative",
+      [
+        "Nine hundred households joined the energy cooperative.",
+        "The energy cooperative pays a small dividend."
+      ],
+      "ˈenədʒi kəʊˈɒpərətɪv",
+      0
+    ],
+    [
+      "microgeneration",
+      "phát điện quy mô nhỏ",
+      "danh từ không đếm được; microgeneration + at household level",
+      [
+        "Microgeneration supplies a tenth of what the street uses.",
+        "Microgeneration needs an export arrangement to pay."
+      ],
+      "ˌmaɪkrəʊdʒenəˈreɪʃn",
+      1
+    ],
+    [
+      "export payment",
+      "tiền bán điện dư lên lưới",
+      "danh từ đếm được; receive + an export payment",
+      [
+        "The export payment is a quarter of the import price.",
+        "Export payments made the panels worth installing."
+      ],
+      "ˈekspɔːt ˈpeɪmənt",
+      0
+    ],
+    [
+      "carbon price",
+      "giá phát thải CO2",
+      "danh từ đếm được; set/raise + a carbon price",
+      [
+        "The carbon price closed the coal plants faster than any law.",
+        "A low carbon price changes nothing."
+      ],
+      "ˈkɑːbən praɪs",
+      0
+    ],
+    [
+      "contract for difference",
+      "hợp đồng sai khác (bù chênh lệch giá)",
+      "danh từ đếm được; award + a contract for difference",
+      [
+        "The contract for difference guarantees a price for fifteen years.",
+        "Nine projects won a contract for difference in that round."
+      ],
+      "ˈkɒntrækt fɔː ˈdɪfrəns",
+      0
+    ],
+    [
+      "energy audit",
+      "cuộc kiểm toán năng lượng",
+      "danh từ đếm được; carry out/an + energy audit",
+      [
+        "The energy audit found nine easy savings.",
+        "An energy audit costs less than one winter of waste."
+      ],
+      "ˈenədʒi ˈɔːdɪt",
+      0
+    ],
+    [
+      "energy assessor",
+      "chuyên viên đánh giá hiệu quả năng lượng",
+      "danh từ đếm được; an + energy assessor + inspects",
+      [
+        "The energy assessor spent forty minutes in the house.",
+        "Energy assessors rate the building, not the household."
+      ],
+      "ˈenədʒi əˈsesə",
+      0
+    ],
+    [
+      "just transition",
+      "chuyển đổi công bằng",
+      "danh từ đếm được, thường số ít; demand + a just transition",
+      [
+        "A just transition means retraining before closure.",
+        "Nobody planned a just transition for the coalfields."
+      ],
+      "dʒʌst trænˈzɪʃn",
+      0
+    ],
+    [
+      "switch",
+      "chuyển sang, đổi",
+      "switch to + N; switch + N",
+      [
+        "They switched supplier twice in one year.",
+        "She switched to a fixed tariff in time."
+      ],
+      "swɪtʃ",
+      2
+    ],
+    [
+      "reinforce",
+      "gia cố, tăng cường",
+      "reinforce + N; thường bị động",
+      [
+        "The local network was reinforced last summer.",
+        "They reinforced the cable before the heat pumps went in."
+      ],
+      "ˌriːɪnˈfɔːs",
+      2
+    ],
+    [
+      "waste",
+      "lãng phí, làm thất thoát",
+      "waste + N; thường bị động",
+      [
+        "Nine tenths of the heat is wasted in that boiler.",
+        "They waste nothing and still pay too much."
+      ],
+      "weɪst",
+      2
+    ],
+    [
+      "heat",
+      "làm nóng, sưởi",
+      "heat + N; thường bị động",
+      [
+        "The flat is heated by two old convectors.",
+        "They heat one room and close the rest."
+      ],
+      "hiːt",
+      2
+    ],
+    [
+      "power",
+      "cấp năng lượng cho",
+      "power + N; thường bị động",
+      [
+        "The pump is powered by a single panel.",
+        "Nine hundred homes are powered from that ridge."
+      ],
+      "ˈpaʊə",
+      2
+    ],
+    [
+      "fuel",
+      "cấp nhiên liệu cho; thúc đẩy",
+      "fuel + N; thường bị động",
+      [
+        "The boiler is fuelled by wood chip.",
+        "Cheap gas fuelled the whole expansion."
+      ],
+      "ˈfjuːəl",
+      2
+    ],
+    [
+      "vent",
+      "xả (khí) ra ngoài",
+      "vent + N; thường bị động",
+      [
+        "The gas is vented through the roof.",
+        "Heat was vented straight into the yard."
+      ],
+      "vent",
+      2
+    ],
+    [
+      "escape",
+      "thoát ra ngoài",
+      "escape; escape from + N",
+      [
+        "Gas escaped from a joint under the pavement.",
+        "Heat escapes at every junction in that system."
+      ],
+      "ɪˈskeɪp",
+      2
+    ],
+    [
+      "harness",
+      "khai thác, tận dụng",
+      "harness + N; thường bị động",
+      [
+        "The river was harnessed in 1904.",
+        "They harness the tide twice a day."
+      ],
+      "ˈhɑːnɪs",
+      2
+    ],
+    [
+      "fossil-fuelled",
+      "dùng nhiên liệu hoá thạch",
+      "a fossil-fuelled + N (plant, economy)",
+      [
+        "Two fossil-fuelled plants remain on standby.",
+        "A fossil-fuelled economy cannot be rebuilt in a decade."
+      ],
+      "ˈfɒsl ˈfjuːəld",
+      4
+    ],
+    [
+      "nuclear-powered",
+      "dùng năng lượng hạt nhân",
+      "a nuclear-powered + N (station, vessel)",
+      [
+        "A nuclear-powered station supplies the baseload.",
+        "Nuclear-powered vessels refuel once a decade."
+      ],
+      "ˈnjuːkliə ˈpaʊəd",
+      4
+    ],
+    [
+      "solar-powered",
+      "chạy bằng điện mặt trời",
+      "a solar-powered + N (pump, light)",
+      [
+        "Solar-powered lights were installed along the path.",
+        "A solar-powered pump waters nine fields."
+      ],
+      "ˈsəʊlə ˈpaʊəd",
+      4
+    ],
+    [
+      "mains-powered",
+      "dùng điện lưới",
+      "a mains-powered + N (device, alarm)",
+      [
+        "Mains-powered alarms are wired into the lighting circuit.",
+        "The device is mains-powered with a battery backup."
+      ],
+      "meɪnz ˈpaʊəd",
+      4
+    ],
+    [
+      "battery-powered",
+      "dùng pin",
+      "a battery-powered + N (tool, lamp)",
+      [
+        "Battery-powered tools replaced the whole generator.",
+        "A battery-powered lamp lasted the entire power cut."
+      ],
+      "ˈbætri ˈpaʊəd",
+      4
+    ],
+    [
+      "airtight",
+      "kín khí",
+      "an airtight + N (building, seal)",
+      [
+        "An airtight building needs mechanical ventilation.",
+        "The seal is airtight and the frame is not."
+      ],
+      "ˈeətaɪt",
+      4
+    ],
+    [
+      "energy-hungry",
+      "ngốn nhiều năng lượng",
+      "an energy-hungry + N (process, building)",
+      [
+        "The data hall is the most energy-hungry building in the city.",
+        "Energy-hungry processes moved to where power was cheap."
+      ],
+      "ˈenədʒi ˈhʌŋɡri",
+      4
+    ],
+    [
+      "weather-dependent",
+      "phụ thuộc thời tiết",
+      "weather-dependent + N (generation, output)",
+      [
+        "Weather-dependent generation needs storage or interconnection.",
+        "Weather-dependent output is predictable in aggregate."
+      ],
+      "ˈweðə dɪˈpendənt",
+      4
+    ],
+    [
+      "wasteful",
+      "lãng phí, phung phí",
+      "wasteful + N (practice, design)",
+      [
+        "The design is wasteful in an obvious and expensive way.",
+        "Wasteful habits survive while energy is cheap."
+      ],
+      "ˈweɪstfl",
+      4
+    ],
+    [
+      "metered",
+      "đo đếm bằng công tơ",
+      "metered + N (supply, heating)",
+      [
+        "Metered heating changed how the block behaved.",
+        "The supply is metered at the boundary."
+      ],
+      "ˈmiːtəd",
+      4
+    ],
+    [
+      "crank up",
+      "vặn to, tăng mạnh",
+      "crank up + N hoặc crank + N + up; tách được",
+      [
+        "They cranked up the heating for one visitor.",
+        "The station cranked output up during the cold snap."
+      ],
+      "kræŋk ʌp",
+      3
+    ],
+    [
+      "switch on",
+      "bật lên",
+      "switch on + N hoặc switch + N + on; tách được",
+      [
+        "They switched on the second boiler in January.",
+        "Nobody switches the immersion heater on in summer."
+      ],
+      "swɪtʃ ɒn",
+      3
+    ],
+    [
+      "wear out",
+      "hao mòn, mòn hỏng",
+      "wear out; wear + N + out; tách được",
+      [
+        "The pump wore out after nine winters.",
+        "They wore the bearings out in one season."
+      ],
+      "weə aʊt",
+      3
+    ],
+    [
+      "pack up",
+      "hỏng hẳn, ngừng hoạt động",
+      "pack up; không có tân ngữ",
+      [
+        "The boiler packed up on the coldest night.",
+        "Two generators packed up within a month."
+      ],
+      "pæk ʌp",
+      3
+    ],
+    [
+      "warm through",
+      "làm ấm đều",
+      "warm through + N hoặc warm + N + through; tách được",
+      [
+        "The house takes two hours to warm through.",
+        "They warm the room through before the baby is bathed."
+      ],
+      "wɔːm θruː",
+      3
+    ],
+    [
+      "seal off",
+      "bịt kín, ngăn lại",
+      "seal off + N hoặc seal + N + off; tách được",
+      [
+        "They sealed off the unused chimney.",
+        "The cellar was sealed off to stop the draught."
+      ],
+      "siːl ɒf",
+      3
+    ],
+    [
+      "trip out",
+      "nhảy cầu dao",
+      "trip out; không có tân ngữ",
+      [
+        "The circuit trips out whenever both heaters run.",
+        "The whole board tripped out in the storm."
+      ],
+      "trɪp aʊt",
+      3
+    ],
+    [
+      "fit out",
+      "trang bị, lắp đặt thiết bị",
+      "fit out + N hoặc fit + N + out; tách được",
+      [
+        "The flat was fitted out with low-energy lighting throughout.",
+        "They fitted the loft out as a workshop."
+      ],
+      "fɪt aʊt",
+      3
+    ],
+    [
+      "run off",
+      "lấy điện từ (nguồn nào)",
+      "run off + N; không tách được",
+      [
+        "The lights run off a single battery.",
+        "The whole workshop runs off one panel in summer."
+      ],
+      "rʌn ɒf",
+      3
+    ],
+    [
+      "burn the candle at both ends",
+      "làm việc quá sức, vắt kiệt sức lực",
+      "burn the candle at both ends",
+      [
+        "He burned the candle at both ends for nine months.",
+        "Burning the candle at both ends caught up with her."
+      ],
+      "bɜːn ðə ˈkændl æt bəʊθ endz",
+      5
+    ],
+    [
+      "keep the home fires burning",
+      "giữ gìn tổ ấm khi người thân vắng nhà",
+      "keep the home fires burning",
+      [
+        "One wood burner kept the home fires burning that winter.",
+        "She kept the home fires burning on a prepayment meter."
+      ],
+      "kiːp ðə həʊm ˈfaɪəz ˈbɜːnɪŋ",
+      5
+    ],
+    [
+      "add fuel to the fire",
+      "đổ thêm dầu vào lửa",
+      "add fuel to the fire",
+      [
+        "The price rise added fuel to the fire.",
+        "Blaming the households added fuel to the fire."
+      ],
+      "æd ˈfjuːəl tuː ðə ˈfaɪə",
+      5
+    ],
+    [
+      "a false economy",
+      "tiết kiệm mà hoá tốn kém",
+      "be + a false economy",
+      [
+        "Buying the cheapest boiler was a false economy.",
+        "Skipping the insulation is a false economy."
+      ],
+      "ə fɔːls ɪˈkɒnəmi",
+      5
+    ],
+    [
+      "out of action",
+      "không hoạt động được",
+      "be/put sth + out of action",
+      [
+        "The turbine was out of action for nine weeks.",
+        "One storm put the whole line out of action."
+      ],
+      "aʊt ɒv ˈækʃn",
+      5
+    ],
+    [
+      "up and running",
+      "đi vào hoạt động ổn định",
+      "be/get sth + up and running",
+      [
+        "The system was up and running by the evening.",
+        "They got the generator up and running in minutes."
+      ],
+      "ʌp ænd ˈrʌnɪŋ",
+      5
+    ],
+    [
+      "back to square one",
+      "trở lại vạch xuất phát",
+      "be + back to square one",
+      [
+        "The refusal put the scheme back to square one.",
+        "After the survey they were back to square one."
+      ],
+      "bæk tuː skweə wʌn",
+      5
+    ],
+    [
+      "under one's own steam",
+      "tự thân vận động",
+      "do sth + under one's own steam",
+      [
+        "They insulated the house under their own steam.",
+        "The cooperative got going under its own steam."
+      ],
+      "ˈʌndə wʌnz əʊn stiːm",
+      5
+    ],
+    [
+      "a stopgap measure",
+      "giải pháp tạm thời",
+      "be + a stopgap measure",
+      [
+        "The subsidy was a stopgap measure that lasted nine years.",
+        "Keeping the old plant open is a stopgap measure."
+      ],
+      "ə ˈstɒpɡæp ˈmeʒə",
+      5
+    ],
+    [
+      "bite the bullet",
+      "cắn răng chấp nhận",
+      "bite the bullet",
+      [
+        "They bit the bullet and replaced the whole system.",
+        "The council bit the bullet and borrowed."
+      ],
+      "baɪt ðə ˈbʊlɪt",
+      5
+    ]
+  ],
+  "translations": {}
+}

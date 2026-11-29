@@ -1,0 +1,2632 @@
+{
+  "classes": [
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "crime rate",
+      "tỉ lệ tội phạm",
+      "danh từ đếm được; a falling/the + crime rate",
+      [
+        "The crime rate fell for nine years running.",
+        "A low crime rate hides what goes unreported."
+      ],
+      "kraɪm reɪt",
+      0
+    ],
+    [
+      "petty crime",
+      "tội phạm vặt",
+      "danh từ không đếm được; tackle/a rise in + petty crime",
+      [
+        "Petty crime rose after the youth centre closed.",
+        "Petty crime takes most of the officers' time."
+      ],
+      "ˈpeti kraɪm",
+      0
+    ],
+    [
+      "violent crime",
+      "tội phạm bạo lực",
+      "danh từ không đếm được; violent crime + falls/rises",
+      [
+        "Violent crime is concentrated in two wards.",
+        "Violent crime halved between 1995 and 2015."
+      ],
+      "ˈvaɪələnt kraɪm",
+      0
+    ],
+    [
+      "organised crime",
+      "tội phạm có tổ chức",
+      "danh từ không đếm được; tackle/infiltrate + organised crime",
+      [
+        "Organised crime moved into waste disposal.",
+        "Tackling organised crime needs more than arrests."
+      ],
+      "ˈɔːɡənaɪzd kraɪm",
+      0
+    ],
+    [
+      "white-collar crime",
+      "tội phạm cổ cồn trắng",
+      "danh từ không đếm được; prosecute + white-collar crime",
+      [
+        "White-collar crime is rarely punished with prison.",
+        "White-collar crime costs more than burglary ever did."
+      ],
+      "waɪt ˈkɒlə kraɪm",
+      0
+    ],
+    [
+      "burglary",
+      "vụ trộm đột nhập",
+      "danh từ đếm được; report/a + burglary",
+      [
+        "Burglaries fell once the alleys were gated.",
+        "The burglary was reported three days later."
+      ],
+      "ˈbɜːɡləri",
+      1
+    ],
+    [
+      "robbery",
+      "vụ cướp",
+      "danh từ đếm được; an armed + robbery",
+      [
+        "An armed robbery closed the branch for a week.",
+        "Two robberies took place on the same street."
+      ],
+      "ˈrɒbəri",
+      1
+    ],
+    [
+      "theft",
+      "hành vi trộm cắp",
+      "đếm được hoặc không; report/petty + theft",
+      [
+        "Bicycle theft is the commonest crime here.",
+        "Theft from vehicles rose sharply in June."
+      ],
+      "θeft",
+      1
+    ],
+    [
+      "shoplifting",
+      "trộm cắp hàng trong cửa hàng",
+      "danh từ không đếm được; tackle/be caught + shoplifting",
+      [
+        "Shoplifting rose with the cost of food.",
+        "The shop reports shoplifting only above a set value."
+      ],
+      "ˈʃɒplɪftɪŋ",
+      1
+    ],
+    [
+      "pickpocketing",
+      "hành vi móc túi",
+      "danh từ không đếm được; pickpocketing + is common",
+      [
+        "Pickpocketing is common at the terminus.",
+        "Signs warn visitors about pickpocketing."
+      ],
+      "ˈpɪkpɒkɪtɪŋ",
+      1
+    ],
+    [
+      "mugging",
+      "vụ cướp giật trên phố",
+      "danh từ đếm được; a + mugging + takes place",
+      [
+        "Two muggings were reported near the underpass.",
+        "The mugging happened in full daylight."
+      ],
+      "ˈmʌɡɪŋ",
+      1
+    ],
+    [
+      "vandalism",
+      "hành vi phá hoại tài sản",
+      "danh từ không đếm được; mindless/tackle + vandalism",
+      [
+        "Vandalism costs the school a boiler every winter.",
+        "Lighting reduced vandalism in the car park."
+      ],
+      "ˈvændəlɪzəm",
+      1
+    ],
+    [
+      "arson",
+      "hành vi cố ý phóng hoả",
+      "danh từ không đếm được; commit/suspect + arson",
+      [
+        "The fire was treated as arson from the start.",
+        "Arson destroyed the empty mill."
+      ],
+      "ˈɑːsn",
+      1
+    ],
+    [
+      "assault",
+      "hành vi hành hung",
+      "danh từ đếm được hoặc không; common/be charged with + assault",
+      [
+        "Assaults on staff rose during the dispute.",
+        "He was charged with assault and released on bail."
+      ],
+      "əˈsɔːlt",
+      1
+    ],
+    [
+      "grievous bodily harm",
+      "cố ý gây thương tích nghiêm trọng",
+      "danh từ không đếm được; cause/be charged with + grievous bodily harm",
+      [
+        "He was convicted of grievous bodily harm.",
+        "The charge was reduced from grievous bodily harm."
+      ],
+      "ˈɡriːvəs ˈbɒdɪli hɑːm",
+      0
+    ],
+    [
+      "murder",
+      "tội giết người có chủ ý",
+      "đếm được hoặc không; commit/be convicted of + murder",
+      [
+        "The murder remained unsolved for thirty years.",
+        "She was convicted of murder on circumstantial evidence."
+      ],
+      "ˈmɜːdə",
+      1
+    ],
+    [
+      "manslaughter",
+      "tội ngộ sát",
+      "danh từ không đếm được; be convicted of + manslaughter",
+      [
+        "The jury returned a verdict of manslaughter.",
+        "Manslaughter carries no fixed sentence."
+      ],
+      "ˈmænslɔːtə",
+      1
+    ],
+    [
+      "homicide",
+      "vụ giết người",
+      "đếm được hoặc không; the + homicide + rate",
+      [
+        "The homicide rate is the lowest since records began.",
+        "Two homicides in one weekend shocked the district."
+      ],
+      "ˈhɒmɪsaɪd",
+      1
+    ],
+    [
+      "kidnapping",
+      "hành vi bắt cóc",
+      "danh từ đếm được hoặc không; a + kidnapping + takes place",
+      [
+        "The kidnapping was reported within an hour.",
+        "Kidnapping for ransom is almost unknown here."
+      ],
+      "ˈkɪdnæpɪŋ",
+      1
+    ],
+    [
+      "blackmail",
+      "tống tiền (doạ tiết lộ bí mật)",
+      "danh từ không đếm được; attempt/be charged with + blackmail",
+      [
+        "The letters amounted to blackmail.",
+        "Blackmail is hard to prove without a recording."
+      ],
+      "ˈblækmeɪl",
+      1
+    ],
+    [
+      "extortion",
+      "hành vi cưỡng đoạt tài sản",
+      "danh từ không đếm được; practise/be jailed for + extortion",
+      [
+        "Market traders paid to avoid extortion.",
+        "Two men were jailed for extortion."
+      ],
+      "ɪkˈstɔːʃn",
+      1
+    ],
+    [
+      "bribery",
+      "hành vi hối lộ",
+      "danh từ không đếm được; bribery + and corruption",
+      [
+        "Bribery was routine in the licensing office.",
+        "The firm was fined for bribery abroad."
+      ],
+      "ˈbraɪbəri",
+      1
+    ],
+    [
+      "corruption",
+      "tình trạng tham nhũng",
+      "danh từ không đếm được; root out/endemic + corruption",
+      [
+        "Corruption in procurement cost the city two schools.",
+        "Rooting out corruption outlasted three mayors."
+      ],
+      "kəˈrʌpʃn",
+      1
+    ],
+    [
+      "fraud",
+      "hành vi lừa đảo, gian lận",
+      "đếm được hoặc không; commit/investigate + fraud",
+      [
+        "The benefit fraud ran for four years.",
+        "Fraud is investigated by a specialist unit."
+      ],
+      "frɔːd",
+      1
+    ],
+    [
+      "embezzlement",
+      "hành vi biển thủ",
+      "danh từ không đếm được; be convicted of + embezzlement",
+      [
+        "The treasurer was convicted of embezzlement.",
+        "Embezzlement was uncovered during a routine audit."
+      ],
+      "ɪmˈbezlmənt",
+      1
+    ],
+    [
+      "money laundering",
+      "hành vi rửa tiền",
+      "danh từ không đếm được; investigate/be charged with + money laundering",
+      [
+        "Money laundering passed through nine small accounts.",
+        "The casino was fined over money laundering checks."
+      ],
+      "ˈmʌni ˈlɔːndərɪŋ",
+      0
+    ],
+    [
+      "counterfeiting",
+      "làm tiền giả, hàng giả",
+      "danh từ không đếm được; tackle + counterfeiting",
+      [
+        "Counterfeiting of medicines is the gravest kind.",
+        "Counterfeiting moved from markets to parcels."
+      ],
+      "ˈkaʊntəfɪtɪŋ",
+      1
+    ],
+    [
+      "forgery",
+      "sự giả mạo (giấy tờ, chữ kí)",
+      "đếm được hoặc không; be charged with + forgery",
+      [
+        "The signature was a clumsy forgery.",
+        "He was charged with forgery of the permits."
+      ],
+      "ˈfɔːdʒəri",
+      1
+    ],
+    [
+      "smuggling",
+      "hành vi buôn lậu",
+      "danh từ không đếm được; fuel/tobacco + smuggling",
+      [
+        "Tobacco smuggling followed every duty rise.",
+        "Smuggling across the estuary is centuries old."
+      ],
+      "ˈsmʌɡlɪŋ",
+      1
+    ],
+    [
+      "drug trafficking",
+      "hành vi buôn ma tuý",
+      "danh từ không đếm được; be jailed for + drug trafficking",
+      [
+        "Drug trafficking carries the longest sentences here.",
+        "The port is a known route for drug trafficking."
+      ],
+      "drʌɡ ˈtræfɪkɪŋ",
+      0
+    ],
+    [
+      "human trafficking",
+      "hành vi buôn người",
+      "danh từ không đếm được; combat/a victim of + human trafficking",
+      [
+        "Human trafficking was uncovered at two car washes.",
+        "Victims of human trafficking need shelter before statements."
+      ],
+      "ˈhjuːmən ˈtræfɪkɪŋ",
+      0
+    ],
+    [
+      "looting",
+      "hành vi hôi của",
+      "danh từ không đếm được; widespread + looting",
+      [
+        "Looting followed the power cut.",
+        "Shopkeepers boarded up against looting."
+      ],
+      "ˈluːtɪŋ",
+      1
+    ],
+    [
+      "rioting",
+      "hành vi gây bạo loạn",
+      "danh từ không đếm được; rioting + breaks out",
+      [
+        "Rioting broke out after the verdict.",
+        "Rioting lasted two nights and emptied the parade."
+      ],
+      "ˈraɪətɪŋ",
+      1
+    ],
+    [
+      "hate crime",
+      "tội ác do thù ghét",
+      "danh từ đếm được; report/record + a hate crime",
+      [
+        "Hate crime reports doubled in a decade.",
+        "The attack was recorded as a hate crime."
+      ],
+      "heɪt kraɪm",
+      0
+    ],
+    [
+      "domestic abuse",
+      "bạo lực gia đình",
+      "danh từ không đếm được; report/flee + domestic abuse",
+      [
+        "Domestic abuse is the least reported crime of all.",
+        "She fled domestic abuse with two children."
+      ],
+      "dəˈmestɪk əˈbjuːs",
+      0
+    ],
+    [
+      "stalking",
+      "hành vi đeo bám, rình rập",
+      "danh từ không đếm được; report/be convicted of + stalking",
+      [
+        "Stalking became a separate offence in 2012.",
+        "She reported the stalking eleven times."
+      ],
+      "ˈstɔːkɪŋ",
+      1
+    ],
+    [
+      "benefit fraud",
+      "gian lận trợ cấp",
+      "danh từ không đếm được; investigate/be charged with + benefit fraud",
+      [
+        "Benefit fraud is a fraction of the sum unclaimed.",
+        "She was charged with benefit fraud over nine months."
+      ],
+      "ˈbenɪfɪt frɔːd",
+      0
+    ],
+    [
+      "insider trading",
+      "giao dịch nội gián",
+      "danh từ không đếm được; be prosecuted for + insider trading",
+      [
+        "Two brokers were prosecuted for insider trading.",
+        "Insider trading is detected by pattern, not by confession."
+      ],
+      "ɪnˈsaɪdə ˈtreɪdɪŋ",
+      0
+    ],
+    [
+      "hit and run",
+      "vụ gây tai nạn rồi bỏ chạy",
+      "danh từ đếm được; a + hit and run",
+      [
+        "The hit and run was caught on a dashcam.",
+        "A hit and run leaves no insurance to claim on."
+      ],
+      "hɪt ænd rʌn",
+      0
+    ],
+    [
+      "drink-driving",
+      "lái xe khi có nồng độ cồn",
+      "danh từ không đếm được; be convicted of + drink-driving",
+      [
+        "Drink-driving convictions fell by half.",
+        "He lost his job after a drink-driving charge."
+      ],
+      "drɪŋk ˈdraɪvɪŋ",
+      1
+    ],
+    [
+      "trespassing",
+      "hành vi xâm nhập trái phép",
+      "danh từ không đếm được; warn sb about + trespassing",
+      [
+        "Trespassing on the line kills someone every year.",
+        "Signs warn against trespassing on the site."
+      ],
+      "ˈtrespəsɪŋ",
+      1
+    ],
+    [
+      "police force",
+      "lực lượng cảnh sát",
+      "danh từ đếm được; a local/the + police force",
+      [
+        "The police force lost a fifth of its officers.",
+        "Two police forces share one control room."
+      ],
+      "pəˈliːs fɔːs",
+      0
+    ],
+    [
+      "police officer",
+      "cảnh sát viên",
+      "danh từ đếm được; a + police officer + patrols",
+      [
+        "Two police officers cover the whole district at night.",
+        "A police officer took the statement at the door."
+      ],
+      "pəˈliːs ˈɒfɪsə",
+      0
+    ],
+    [
+      "detective",
+      "điều tra viên",
+      "danh từ đếm được; a + detective + investigates",
+      [
+        "Detectives reopened the case after the letter.",
+        "A detective interviewed every neighbour."
+      ],
+      "dɪˈtektɪv",
+      1
+    ],
+    [
+      "beat patrol",
+      "tuần tra địa bàn",
+      "danh từ đếm được hoặc không; on/return to + beat patrol",
+      [
+        "Beat patrols returned to the estate in 2019.",
+        "Officers on beat patrol know every shopkeeper."
+      ],
+      "biːt pəˈtrəʊl",
+      0
+    ],
+    [
+      "community policing",
+      "mô hình cảnh sát cộng đồng",
+      "danh từ không đếm được; invest in + community policing",
+      [
+        "Community policing depends on officers staying put.",
+        "Community policing was cut to pay for response teams."
+      ],
+      "kəˈmjuːnəti pəˈliːsɪŋ",
+      0
+    ],
+    [
+      "crime prevention",
+      "công tác phòng ngừa tội phạm",
+      "danh từ không đếm được; a crime prevention + scheme",
+      [
+        "Crime prevention here means better locks and lighting.",
+        "The crime prevention officer visits every new tenant."
+      ],
+      "kraɪm prɪˈvenʃn",
+      0
+    ],
+    [
+      "undercover operation",
+      "hoạt động điều tra bí mật",
+      "danh từ đếm được; mount/an + undercover operation",
+      [
+        "An undercover operation ran for nine months.",
+        "The undercover operation collapsed when a file leaked."
+      ],
+      "ˌʌndəˈkʌvə ˌɒpəˈreɪʃn",
+      0
+    ],
+    [
+      "CCTV camera",
+      "camera an ninh",
+      "danh từ đếm được; install/a + CCTV camera",
+      [
+        "A CCTV camera covers both entrances.",
+        "CCTV cameras were installed after the third break-in."
+      ],
+      "ˌsiːsiːtiːˈviː ˈkæmrə",
+      0
+    ],
+    [
+      "stop and search",
+      "việc chặn và khám xét",
+      "danh từ không đếm được; use/the use of + stop and search",
+      [
+        "Stop and search was used unevenly across the wards.",
+        "Stop and search damages trust faster than it finds knives."
+      ],
+      "stɒp ænd sɜːtʃ",
+      0
+    ],
+    [
+      "arrest",
+      "việc bắt giữ",
+      "danh từ đếm được; make/be under + arrest",
+      [
+        "Nine arrests were made that night.",
+        "He was under arrest within the hour."
+      ],
+      "əˈrest",
+      1
+    ],
+    [
+      "custody",
+      "việc tạm giữ",
+      "danh từ không đếm được; be held in/police + custody",
+      [
+        "She was held in custody overnight.",
+        "Deaths in police custody are investigated separately."
+      ],
+      "ˈkʌstədi",
+      1
+    ],
+    [
+      "interrogation",
+      "việc hỏi cung",
+      "danh từ đếm được hoặc không; under + interrogation",
+      [
+        "The interrogation lasted six hours.",
+        "Statements made under interrogation were thrown out."
+      ],
+      "ɪnˌterəˈɡeɪʃn",
+      1
+    ],
+    [
+      "caution",
+      "lời cảnh cáo chính thức (của cảnh sát)",
+      "danh từ đếm được; give/receive + a caution",
+      [
+        "He received a caution rather than a charge.",
+        "The officer read him the caution twice."
+      ],
+      "ˈkɔːʃən",
+      1
+    ],
+    [
+      "suspect",
+      "nghi phạm",
+      "danh từ đếm được; a prime/question + a suspect",
+      [
+        "Three suspects were questioned and released.",
+        "The prime suspect had left the country."
+      ],
+      "səˈspekt",
+      1
+    ],
+    [
+      "witness",
+      "người làm chứng",
+      "danh từ đếm được; a key/call + a witness",
+      [
+        "No witness would give a statement.",
+        "The key witness changed her account."
+      ],
+      "ˈwɪtnəs",
+      1
+    ],
+    [
+      "crime scene",
+      "hiện trường vụ án",
+      "danh từ đếm được; seal off/a + crime scene",
+      [
+        "The crime scene was sealed off for two days.",
+        "Rain had ruined the crime scene by morning."
+      ],
+      "kraɪm siːn",
+      0
+    ],
+    [
+      "forensic evidence",
+      "chứng cứ pháp y",
+      "danh từ không đếm được; gather/rely on + forensic evidence",
+      [
+        "Forensic evidence linked the two burglaries.",
+        "The conviction rested on forensic evidence alone."
+      ],
+      "fəˈrenzɪk ˈevɪdəns",
+      0
+    ],
+    [
+      "fingerprint",
+      "dấu vân tay",
+      "danh từ đếm được; take/match + a fingerprint",
+      [
+        "A fingerprint on the frame identified him.",
+        "Fingerprints were taken from every surface."
+      ],
+      "ˈfɪŋɡəprɪnt",
+      1
+    ],
+    [
+      "DNA evidence",
+      "chứng cứ ADN",
+      "danh từ không đếm được; DNA evidence + cleared/convicted",
+      [
+        "DNA evidence cleared him after nineteen years.",
+        "DNA evidence changed how old cases are reviewed."
+      ],
+      "ˌdiːenˈeɪ ˈevɪdəns",
+      0
+    ],
+    [
+      "alibi",
+      "chứng cứ ngoại phạm",
+      "danh từ đếm được; have/check + an alibi",
+      [
+        "His alibi held up under checking.",
+        "She had no alibi for that evening."
+      ],
+      "ˈæləbaɪ",
+      1
+    ],
+    [
+      "motive",
+      "động cơ gây án",
+      "danh từ đếm được; establish/a clear + motive",
+      [
+        "The prosecution could establish no motive.",
+        "Money was the obvious motive."
+      ],
+      "ˈməʊtɪv",
+      1
+    ],
+    [
+      "search warrant",
+      "lệnh khám xét",
+      "danh từ đếm được; obtain/execute + a search warrant",
+      [
+        "Officers obtained a search warrant that evening.",
+        "The search warrant covered the yard as well."
+      ],
+      "sɜːtʃ ˈwɒrənt",
+      0
+    ],
+    [
+      "raid",
+      "cuộc đột kích",
+      "danh từ đếm được; carry out/a dawn + raid",
+      [
+        "A dawn raid recovered most of the stock.",
+        "The raid followed six weeks of surveillance."
+      ],
+      "reɪd",
+      1
+    ],
+    [
+      "manhunt",
+      "cuộc truy bắt",
+      "danh từ đếm được; launch/a nationwide + manhunt",
+      [
+        "A nationwide manhunt lasted nine days.",
+        "The manhunt ended at a ferry terminal."
+      ],
+      "ˈmænhʌnt",
+      1
+    ],
+    [
+      "crackdown",
+      "đợt truy quét, trấn áp",
+      "danh từ đếm được; a + crackdown + on + N",
+      [
+        "A crackdown on unlicensed cabs began in May.",
+        "The crackdown moved the problem to the next district."
+      ],
+      "ˈkrækdaʊn",
+      1
+    ],
+    [
+      "criminal justice system",
+      "hệ thống tư pháp hình sự",
+      "danh từ đếm được, thường số ít; reform + the criminal justice system",
+      [
+        "The criminal justice system is years behind on cases.",
+        "Reforming the criminal justice system needs more than money."
+      ],
+      "ˈkrɪmɪnl ˈdʒʌstɪs ˈsɪstəm",
+      0
+    ],
+    [
+      "magistrate",
+      "thẩm phán toà cấp thấp",
+      "danh từ đếm được; appear before + a magistrate",
+      [
+        "He appeared before a magistrate the next morning.",
+        "Magistrates hear nine cases in ten."
+      ],
+      "ˈmædʒɪstreɪt",
+      1
+    ],
+    [
+      "jury",
+      "bồi thẩm đoàn",
+      "danh từ đếm được; a + jury + returns/is discharged",
+      [
+        "The jury was discharged after four days.",
+        "A jury of twelve reached no agreement."
+      ],
+      "ˈdʒʊəri",
+      1
+    ],
+    [
+      "barrister",
+      "luật sư tranh tụng",
+      "danh từ đếm được; instruct/a defence + barrister",
+      [
+        "The defence barrister questioned the timeline.",
+        "She instructed a barrister on the morning of the trial."
+      ],
+      "ˈbærɪstə",
+      1
+    ],
+    [
+      "solicitor",
+      "luật sư tư vấn",
+      "danh từ đếm được; see/a duty + solicitor",
+      [
+        "The duty solicitor arrived after midnight.",
+        "Her solicitor advised her to say nothing."
+      ],
+      "səˈlɪsɪtə",
+      1
+    ],
+    [
+      "defendant",
+      "bị cáo",
+      "danh từ đếm được; the + defendant + pleads",
+      [
+        "The defendant denied every charge.",
+        "Two defendants appeared in the same hearing."
+      ],
+      "dɪˈfendənt",
+      1
+    ],
+    [
+      "prosecution",
+      "bên công tố",
+      "danh từ đếm được hoặc không; the + prosecution + argues",
+      [
+        "The prosecution called nine witnesses.",
+        "The prosecution dropped two of the charges."
+      ],
+      "ˌprɒsɪˈkjuːʃn",
+      1
+    ],
+    [
+      "plea",
+      "lời nhận tội hay không nhận tội",
+      "danh từ đếm được; enter/change + a plea",
+      [
+        "He entered a plea of not guilty.",
+        "She changed her plea on the second day."
+      ],
+      "pliː",
+      1
+    ],
+    [
+      "verdict",
+      "phán quyết (có tội hay vô tội)",
+      "danh từ đếm được; return/a unanimous + verdict",
+      [
+        "The jury returned a unanimous verdict.",
+        "The verdict surprised both legal teams."
+      ],
+      "ˈvɜːdɪkt",
+      1
+    ],
+    [
+      "conviction",
+      "việc bị kết án",
+      "danh từ đếm được; secure/quash + a conviction",
+      [
+        "The conviction was quashed on appeal.",
+        "He has two previous convictions for theft."
+      ],
+      "kənˈvɪkʃn",
+      1
+    ],
+    [
+      "acquittal",
+      "việc được tuyên vô tội",
+      "danh từ đếm được; secure/an + acquittal",
+      [
+        "The acquittal came after three weeks of evidence.",
+        "An acquittal does not restore a reputation."
+      ],
+      "əˈkwɪtl",
+      1
+    ],
+    [
+      "appeal",
+      "việc kháng án",
+      "danh từ đếm được; lodge/win + an appeal",
+      [
+        "The appeal was lodged within the time limit.",
+        "She won her appeal eleven years later."
+      ],
+      "əˈpiːl",
+      1
+    ],
+    [
+      "trial",
+      "phiên xét xử",
+      "danh từ đếm được; stand/a fair + trial",
+      [
+        "The trial lasted five weeks.",
+        "He stood trial twice for the same offence."
+      ],
+      "ˈtraɪəl",
+      1
+    ],
+    [
+      "testimony",
+      "lời khai tại toà",
+      "đếm được hoặc không; give/expert + testimony",
+      [
+        "Her testimony was the turning point.",
+        "Expert testimony contradicted the first report."
+      ],
+      "ˈtestɪməni",
+      1
+    ],
+    [
+      "cross-examination",
+      "thẩm vấn chéo",
+      "đếm được hoặc không; under + cross-examination",
+      [
+        "The account collapsed under cross-examination.",
+        "Cross-examination took the whole afternoon."
+      ],
+      "krɒs ɪɡˌzæmɪˈneɪʃn",
+      1
+    ],
+    [
+      "miscarriage of justice",
+      "án oan, oan sai",
+      "danh từ đếm được; a grave + miscarriage of justice",
+      [
+        "The case is a textbook miscarriage of justice.",
+        "Two miscarriages of justice came from the same unit."
+      ],
+      "ˈmɪskærɪdʒ ɒv ˈdʒʌstɪs",
+      0
+    ],
+    [
+      "sentence",
+      "bản án",
+      "danh từ đếm được; pass/serve + a sentence",
+      [
+        "The judge passed a six-year sentence.",
+        "He served half the sentence before release."
+      ],
+      "ˈsentəns",
+      1
+    ],
+    [
+      "community service",
+      "hình phạt lao động công ích",
+      "danh từ không đếm được; be given/do + community service",
+      [
+        "He was given two hundred hours of community service.",
+        "Community service repaired the very wall he damaged."
+      ],
+      "kəˈmjuːnəti ˈsɜːvɪs",
+      0
+    ],
+    [
+      "probation",
+      "thời gian thử thách (có giám sát)",
+      "danh từ không đếm được; be on/put sb on + probation",
+      [
+        "She was put on probation for two years.",
+        "Probation officers carry ninety cases each."
+      ],
+      "prəˈbeɪʃn",
+      1
+    ],
+    [
+      "suspended sentence",
+      "án treo",
+      "danh từ đếm được; receive/a + suspended sentence",
+      [
+        "He received a suspended sentence and kept his job.",
+        "A suspended sentence depends on good behaviour."
+      ],
+      "səˈspendɪd ˈsentəns",
+      0
+    ],
+    [
+      "custodial sentence",
+      "án tù giam",
+      "danh từ đếm được; impose/a + custodial sentence",
+      [
+        "A custodial sentence was imposed despite the plea.",
+        "Short custodial sentences achieve almost nothing."
+      ],
+      "kʌˈstəʊdiəl ˈsentəns",
+      0
+    ],
+    [
+      "life sentence",
+      "án chung thân",
+      "danh từ đếm được; receive/a + life sentence",
+      [
+        "He received a life sentence with a minimum of fifteen years.",
+        "A life sentence rarely means life here."
+      ],
+      "laɪf ˈsentəns",
+      0
+    ],
+    [
+      "parole",
+      "tha tù trước thời hạn có điều kiện",
+      "danh từ không đếm được; be released on/be refused + parole",
+      [
+        "He was released on parole after nine years.",
+        "Parole was refused twice."
+      ],
+      "pəˈrəʊl",
+      1
+    ],
+    [
+      "bail",
+      "việc tại ngoại có bảo đảm",
+      "danh từ không đếm được; grant/be refused + bail",
+      [
+        "Bail was refused because of the earlier charge.",
+        "She was granted bail on strict conditions."
+      ],
+      "beɪl",
+      1
+    ],
+    [
+      "remand",
+      "việc tạm giam trước xét xử",
+      "danh từ không đếm được; be held on + remand",
+      [
+        "He spent eight months on remand.",
+        "A third of the prison population is on remand."
+      ],
+      "rɪˈmɑːnd",
+      1
+    ],
+    [
+      "prison",
+      "nhà tù",
+      "danh từ đếm được; be sent to/overcrowded + prison",
+      [
+        "The prison holds twice its designed number.",
+        "He was sent to prison for eighteen months."
+      ],
+      "ˈprɪzn",
+      1
+    ],
+    [
+      "young offender institution",
+      "trường giáo dưỡng",
+      "danh từ đếm được; be sent to + a young offender institution",
+      [
+        "He was sent to a young offender institution at seventeen.",
+        "Young offender institutions have the worst reoffending figures."
+      ],
+      "jʌŋ əˈfendə ˌɪnstɪˈtjuːʃn",
+      0
+    ],
+    [
+      "prison education",
+      "giáo dục trong nhà tù",
+      "danh từ không đếm được; fund/cut + prison education",
+      [
+        "Prison education was cut to one afternoon a week.",
+        "Prison education lowers reoffending more than longer terms do."
+      ],
+      "ˈprɪzn ˌedʒuˈkeɪʃn",
+      0
+    ],
+    [
+      "recidivism",
+      "tình trạng tái phạm",
+      "danh từ không đếm được; reduce/high + recidivism",
+      [
+        "Recidivism among young men is near two thirds.",
+        "Training inside prison reduces recidivism measurably."
+      ],
+      "rɪˈsɪdɪvɪzəm",
+      1
+    ],
+    [
+      "deterrent",
+      "biện pháp răn đe",
+      "danh từ đếm được; act as/an effective + deterrent",
+      [
+        "Longer sentences are a weak deterrent.",
+        "Visible patrols act as a deterrent on the parade."
+      ],
+      "dɪˈterənt",
+      1
+    ],
+    [
+      "capital punishment",
+      "hình phạt tử hình",
+      "danh từ không đếm được; abolish/reintroduce + capital punishment",
+      [
+        "Capital punishment was abolished in 1965.",
+        "Two thirds of countries have ended capital punishment."
+      ],
+      "ˈkæpɪtl ˈpʌnɪʃmənt",
+      0
+    ],
+    [
+      "restorative justice",
+      "tư pháp phục hồi",
+      "danh từ không đếm được; use/a + restorative justice + scheme",
+      [
+        "Restorative justice brought the two families into one room.",
+        "A restorative justice scheme handles minor damage locally."
+      ],
+      "rɪˈstɒrətɪv ˈdʒʌstɪs",
+      0
+    ],
+    [
+      "victim support",
+      "hỗ trợ người bị hại",
+      "danh từ không đếm được; offer/fund + victim support",
+      [
+        "Victim support was offered a fortnight later.",
+        "Victim support depends almost entirely on volunteers."
+      ],
+      "ˈvɪktɪm səˈpɔːt",
+      0
+    ],
+    [
+      "commit",
+      "phạm (tội), gây (án)",
+      "commit + N (a crime, an offence)",
+      [
+        "The offence was committed in broad daylight.",
+        "He committed three burglaries in one night."
+      ],
+      "kəˈmɪt",
+      2
+    ],
+    [
+      "offend",
+      "phạm tội",
+      "offend; danh từ an offender, an offence",
+      [
+        "Most who offend once never offend again.",
+        "He offended twice within the same year."
+      ],
+      "əˈfend",
+      2
+    ],
+    [
+      "reoffend",
+      "tái phạm",
+      "reoffend; danh từ reoffending",
+      [
+        "Nearly half reoffend within twelve months.",
+        "Those who find work rarely reoffend."
+      ],
+      "ˌriːəˈfend",
+      2
+    ],
+    [
+      "prosecute",
+      "truy tố",
+      "prosecute + sb + for + N; thường bị động",
+      [
+        "He was prosecuted for fraud, not for theft.",
+        "Few such cases are ever prosecuted."
+      ],
+      "ˈprɒsɪkjuːt",
+      2
+    ],
+    [
+      "convict",
+      "kết án",
+      "convict + sb + of + N; thường bị động",
+      [
+        "She was convicted of handling stolen goods.",
+        "They convicted him on the forensic evidence."
+      ],
+      "kənˈvɪkt",
+      2
+    ],
+    [
+      "acquit",
+      "tuyên vô tội",
+      "acquit + sb + of + N; thường bị động",
+      [
+        "He was acquitted of every charge.",
+        "The jury acquitted both defendants."
+      ],
+      "əˈkwɪt",
+      2
+    ],
+    [
+      "imprison",
+      "bỏ tù",
+      "imprison + sb; thường bị động",
+      [
+        "He was imprisoned for four years.",
+        "They imprisoned the ringleaders and missed the network."
+      ],
+      "ɪmˈprɪzn",
+      2
+    ],
+    [
+      "detain",
+      "tạm giữ",
+      "detain + sb; thường bị động",
+      [
+        "Two men were detained at the port.",
+        "She was detained for questioning and released."
+      ],
+      "dɪˈteɪn",
+      2
+    ],
+    [
+      "interrogate",
+      "hỏi cung",
+      "interrogate + sb; thường bị động",
+      [
+        "He was interrogated for two days.",
+        "They interrogated every member of the crew."
+      ],
+      "ɪnˈterəɡeɪt",
+      2
+    ],
+    [
+      "confess",
+      "thú nhận",
+      "confess; confess to + N",
+      [
+        "He confessed to the smaller charge only.",
+        "She confessed after seeing the footage."
+      ],
+      "kənˈfes",
+      2
+    ],
+    [
+      "plead",
+      "khai nhận có tội hay không",
+      "plead guilty/not guilty; plead + N",
+      [
+        "He pleaded guilty at the first hearing.",
+        "Both defendants pleaded not guilty."
+      ],
+      "pliːd",
+      2
+    ],
+    [
+      "smuggle",
+      "buôn lậu",
+      "smuggle + N + into/out of + N",
+      [
+        "Cigarettes were smuggled in furniture vans.",
+        "They smuggled the cargo past two checkpoints."
+      ],
+      "ˈsmʌɡl",
+      2
+    ],
+    [
+      "defraud",
+      "lừa đảo chiếm đoạt",
+      "defraud + sb + of + N",
+      [
+        "He defrauded the fund of nine thousand.",
+        "Hundreds were defrauded by the same letter."
+      ],
+      "dɪˈfrɔːd",
+      2
+    ],
+    [
+      "vandalise",
+      "phá hoại tài sản",
+      "vandalise + N; thường bị động",
+      [
+        "The shelter was vandalised the week it opened.",
+        "They vandalised every machine on the platform."
+      ],
+      "ˈvændəlaɪz",
+      2
+    ],
+    [
+      "patrol",
+      "tuần tra",
+      "patrol + N; danh từ a patrol",
+      [
+        "Officers patrol the parade on foot at night.",
+        "Two cars patrol the whole district."
+      ],
+      "pəˈtrəʊl",
+      2
+    ],
+    [
+      "deter",
+      "răn đe, ngăn chặn",
+      "deter + sb + from + N",
+      [
+        "Lighting deters nobody from the alley itself.",
+        "Fines deter casual offenders, not organised ones."
+      ],
+      "dɪˈtɜː",
+      2
+    ],
+    [
+      "rehabilitate",
+      "cải tạo, giúp tái hoà nhập",
+      "rehabilitate + sb; thường bị động",
+      [
+        "Few are rehabilitated on a six-week sentence.",
+        "The scheme rehabilitates offenders through trade training."
+      ],
+      "ˌriːəˈbɪlɪteɪt",
+      2
+    ],
+    [
+      "law enforcement",
+      "việc thực thi pháp luật",
+      "danh từ không đếm được; law enforcement + agencies",
+      [
+        "Law enforcement depends on evidence people are willing to give.",
+        "Three law enforcement agencies shared the inquiry."
+      ],
+      "lɔː ɪnˈfɔːsmənt",
+      0
+    ],
+    [
+      "police station",
+      "đồn cảnh sát",
+      "danh từ đếm được; report sth at/close + a police station",
+      [
+        "The police station closed and the counter moved online.",
+        "She reported the theft at the police station."
+      ],
+      "pəˈliːs ˈsteɪʃn",
+      0
+    ],
+    [
+      "criminal record",
+      "tiền án tiền sự",
+      "danh từ đếm được; have/a clean + criminal record",
+      [
+        "A criminal record follows people into every interview.",
+        "He has no criminal record at all."
+      ],
+      "ˈkrɪmɪnl rɪˈkɔːd",
+      0
+    ],
+    [
+      "offence",
+      "hành vi phạm tội",
+      "danh từ đếm được; commit/a first + offence",
+      [
+        "It was treated as a first offence.",
+        "Two offences were taken into consideration."
+      ],
+      "əˈfens",
+      1
+    ],
+    [
+      "criminal charge",
+      "cáo buộc hình sự",
+      "danh từ đếm được; bring/drop + a criminal charge",
+      [
+        "The criminal charge was dropped before the hearing.",
+        "Police brought three criminal charges against him."
+      ],
+      "ˈkrɪmɪnl tʃɑːdʒ",
+      0
+    ],
+    [
+      "courtroom",
+      "phòng xử án",
+      "danh từ đếm được; in/clear + the courtroom",
+      [
+        "The courtroom was cleared for the verdict.",
+        "Nine journalists filled the courtroom."
+      ],
+      "ˈkɔːtruːm",
+      1
+    ],
+    [
+      "witness box",
+      "bục nhân chứng",
+      "danh từ đếm được; stand in + the witness box",
+      [
+        "She stood in the witness box for two hours.",
+        "The witness box faces the jury directly."
+      ],
+      "ˈwɪtnəs bɒks",
+      0
+    ],
+    [
+      "legal aid",
+      "trợ giúp pháp lí",
+      "danh từ không đếm được; qualify for/cut + legal aid",
+      [
+        "Legal aid was cut for most civil cases.",
+        "He did not qualify for legal aid by eleven pounds."
+      ],
+      "ˈliːɡl eɪd",
+      0
+    ],
+    [
+      "burden of proof",
+      "nghĩa vụ chứng minh",
+      "danh từ không đếm được; the + burden of proof + lies with + sb",
+      [
+        "The burden of proof lies with the prosecution.",
+        "Shifting the burden of proof would change everything."
+      ],
+      "ˈbɜːdn ɒv pruːf",
+      0
+    ],
+    [
+      "reasonable doubt",
+      "nghi ngờ hợp lí",
+      "danh từ không đếm được; beyond + reasonable doubt",
+      [
+        "Guilt must be proved beyond reasonable doubt.",
+        "The timeline left reasonable doubt in the jury's mind."
+      ],
+      "ˈriːznəbl daʊt",
+      0
+    ],
+    [
+      "presumption of innocence",
+      "nguyên tắc suy đoán vô tội",
+      "danh từ không đếm được; the + presumption of innocence",
+      [
+        "The presumption of innocence survives only inside the courtroom.",
+        "Media coverage destroyed any presumption of innocence."
+      ],
+      "prɪˈzʌmpʃn ɒv ˈɪnəsns",
+      0
+    ],
+    [
+      "due process",
+      "trình tự tố tụng đúng luật",
+      "danh từ không đếm được; follow/deny sb + due process",
+      [
+        "Due process was followed to the letter.",
+        "They were deported without due process."
+      ],
+      "djuː ˈprəʊses",
+      0
+    ],
+    [
+      "mitigating circumstances",
+      "tình tiết giảm nhẹ",
+      "danh từ số nhiều; plead/take account of + mitigating circumstances",
+      [
+        "The judge accepted the mitigating circumstances.",
+        "Mitigating circumstances halved the sentence."
+      ],
+      "ˈmɪtɪɡeɪtɪŋ ˈsɜːkəmstənsɪz",
+      0
+    ],
+    [
+      "aggravating factor",
+      "tình tiết tăng nặng",
+      "danh từ đếm được; an + aggravating factor",
+      [
+        "The use of a weapon was an aggravating factor.",
+        "Two aggravating factors lengthened the term."
+      ],
+      "ˈæɡrəveɪtɪŋ ˈfæktə",
+      0
+    ],
+    [
+      "self-defence",
+      "phòng vệ chính đáng",
+      "danh từ không đếm được; act in + self-defence",
+      [
+        "He claimed he acted in self-defence.",
+        "Self-defence must be proportionate to the threat."
+      ],
+      "self dɪˈfens",
+      1
+    ],
+    [
+      "accomplice",
+      "đồng phạm",
+      "danh từ đếm được; an + accomplice + waits/drives",
+      [
+        "An accomplice waited in the car.",
+        "Two accomplices were never identified."
+      ],
+      "əˈkʌmplɪs",
+      1
+    ],
+    [
+      "ringleader",
+      "kẻ cầm đầu",
+      "danh từ đếm được; identify/the + ringleader",
+      [
+        "The ringleaders received the longest sentences.",
+        "Removing the ringleader did not end the trade."
+      ],
+      "ˈrɪŋliːdə",
+      1
+    ],
+    [
+      "gang",
+      "băng nhóm tội phạm",
+      "danh từ đếm được; a + gang + operates",
+      [
+        "The gang operated across three counties.",
+        "A gang of six was convicted in one trial."
+      ],
+      "ɡæŋ",
+      1
+    ],
+    [
+      "gang violence",
+      "bạo lực băng nhóm",
+      "danh từ không đếm được; tackle/a rise in + gang violence",
+      [
+        "Gang violence rose around the two markets.",
+        "Tackling gang violence takes a decade, not a campaign."
+      ],
+      "ɡæŋ ˈvaɪələns",
+      0
+    ],
+    [
+      "knife crime",
+      "tội phạm dùng dao",
+      "danh từ không đếm được; tackle/a rise in + knife crime",
+      [
+        "Knife crime fell after the youth services returned.",
+        "Knife crime dominates the local news coverage."
+      ],
+      "naɪf kraɪm",
+      0
+    ],
+    [
+      "weapon",
+      "vũ khí",
+      "danh từ đếm được; carry/conceal + a weapon",
+      [
+        "Carrying a weapon is itself an offence.",
+        "No weapon was ever recovered."
+      ],
+      "ˈwepən",
+      1
+    ],
+    [
+      "firearm",
+      "súng",
+      "danh từ đếm được; hold/a licensed + firearm",
+      [
+        "Firearms are tightly licensed in this country.",
+        "No firearm was used in the robbery."
+      ],
+      "ˈfaɪərɑːm",
+      1
+    ],
+    [
+      "contraband",
+      "hàng lậu",
+      "danh từ không đếm được; seize/smuggle + contraband",
+      [
+        "Customs seized contraband worth two million.",
+        "Contraband arrives in small parcels now."
+      ],
+      "ˈkɒntrəbænd",
+      1
+    ],
+    [
+      "stolen goods",
+      "tài sản trộm cắp",
+      "danh từ số nhiều; handle/recover + stolen goods",
+      [
+        "He was charged with handling stolen goods.",
+        "Most stolen goods are sold within a day."
+      ],
+      "ˈstəʊlən ɡʊdz",
+      0
+    ],
+    [
+      "ransom",
+      "tiền chuộc",
+      "danh từ đếm được; demand/pay + a ransom",
+      [
+        "A ransom of two hundred thousand was demanded.",
+        "The family refused to pay any ransom."
+      ],
+      "ˈrænsəm",
+      1
+    ],
+    [
+      "hostage",
+      "con tin",
+      "danh từ đếm được; take/release + a hostage",
+      [
+        "Two hostages were released unharmed.",
+        "He was held hostage for nine days."
+      ],
+      "ˈhɒstɪdʒ",
+      1
+    ],
+    [
+      "victim",
+      "người bị hại",
+      "danh từ đếm được; a + victim + of + N",
+      [
+        "Victims of fraud are rarely compensated.",
+        "The victim did not want the case to go to court."
+      ],
+      "ˈvɪktɪm",
+      1
+    ],
+    [
+      "offender",
+      "người phạm tội",
+      "danh từ đếm được; a first-time/a young + offender",
+      [
+        "First-time offenders are dealt with locally.",
+        "Young offenders need schooling more than cells."
+      ],
+      "əˈfendə",
+      1
+    ],
+    [
+      "repeat offender",
+      "người tái phạm nhiều lần",
+      "danh từ đếm được; a + repeat offender",
+      [
+        "Repeat offenders account for most recorded crime.",
+        "He is a repeat offender with eleven convictions."
+      ],
+      "rɪˈpiːt əˈfendə",
+      0
+    ],
+    [
+      "ex-offender",
+      "người từng phạm tội",
+      "danh từ đếm được; employ/an + ex-offender",
+      [
+        "Two firms in the town employ ex-offenders.",
+        "Ex-offenders struggle to rent anywhere."
+      ],
+      "eks əˈfendə",
+      1
+    ],
+    [
+      "fraudster",
+      "kẻ lừa đảo",
+      "danh từ đếm được; a + fraudster + targets",
+      [
+        "Fraudsters target the recently bereaved.",
+        "The fraudster used nine different names."
+      ],
+      "ˈfrɔːdstə",
+      1
+    ],
+    [
+      "burglar",
+      "kẻ trộm đột nhập",
+      "danh từ đếm được; a + burglar + breaks in",
+      [
+        "The burglar entered through the skylight.",
+        "Burglars avoid houses with a dog."
+      ],
+      "ˈbɜːɡlə",
+      1
+    ],
+    [
+      "thief",
+      "kẻ cắp",
+      "danh từ đếm được, số nhiều thieves; catch + a thief",
+      [
+        "The thief was caught two streets away.",
+        "Bicycle thieves work the station in pairs."
+      ],
+      "θiːf",
+      1
+    ],
+    [
+      "vigilante",
+      "người tự xử thay pháp luật",
+      "danh từ đếm được; a + vigilante + group",
+      [
+        "A vigilante group patrolled the estate for a month.",
+        "Vigilante justice frightened the witnesses away."
+      ],
+      "ˌvɪdʒɪˈlænti",
+      1
+    ],
+    [
+      "informant",
+      "người cung cấp tin",
+      "danh từ đếm được; a police/protect + an informant",
+      [
+        "A police informant gave the first lead.",
+        "Protecting informants costs more than the inquiry."
+      ],
+      "ɪnˈfɔːmənt",
+      1
+    ],
+    [
+      "crime wave",
+      "đợt tội phạm tăng vọt",
+      "danh từ đếm được; a + crime wave + hits",
+      [
+        "A crime wave followed the closure of the depot.",
+        "The so-called crime wave was eleven incidents."
+      ],
+      "kraɪm weɪv",
+      0
+    ],
+    [
+      "no-go area",
+      "khu vực không ai dám vào",
+      "danh từ đếm được; become/a + no-go area",
+      [
+        "The underpass became a no-go area after dark.",
+        "Calling it a no-go area insulted everyone living there."
+      ],
+      "nəʊ ɡəʊ ˈeəriə",
+      0
+    ],
+    [
+      "curfew",
+      "lệnh giới nghiêm",
+      "danh từ đếm được; impose/breach + a curfew",
+      [
+        "A curfew was imposed for three nights.",
+        "He breached his curfew by twenty minutes."
+      ],
+      "ˈkɜːfjuː",
+      1
+    ],
+    [
+      "electronic tag",
+      "vòng theo dõi điện tử",
+      "danh từ đếm được; wear/fit + an electronic tag",
+      [
+        "He wore an electronic tag for six months.",
+        "Electronic tags cost a fraction of a cell."
+      ],
+      "ˌelɪkˈtrɒnɪk tæɡ",
+      0
+    ],
+    [
+      "prison overcrowding",
+      "tình trạng quá tải nhà tù",
+      "danh từ không đếm được; tackle/severe + prison overcrowding",
+      [
+        "Prison overcrowding ended most education inside.",
+        "Prison overcrowding is worst in the older jails."
+      ],
+      "ˈprɪzn ˌəʊvəˈkraʊdɪŋ",
+      0
+    ],
+    [
+      "criminal",
+      "thuộc về hình sự",
+      "criminal + N (record, damage, law)",
+      [
+        "Criminal damage accounts for a fifth of reports.",
+        "Criminal law changes faster than the training does."
+      ],
+      "ˈkrɪmɪnl",
+      3
+    ],
+    [
+      "unlawful",
+      "trái pháp luật",
+      "unlawful + N (killing, detention)",
+      [
+        "The inquest recorded unlawful killing.",
+        "The detention was ruled unlawful."
+      ],
+      "ʌnˈlɔːfl",
+      3
+    ],
+    [
+      "illegal",
+      "bất hợp pháp",
+      "illegal + N (dumping, parking, trade)",
+      [
+        "Illegal dumping fills the lane behind the units.",
+        "The trade in that timber is wholly illegal."
+      ],
+      "ɪˈliːɡl",
+      3
+    ],
+    [
+      "legitimate",
+      "hợp pháp, chính danh",
+      "a legitimate + N (business, claim)",
+      [
+        "The yard was a legitimate business for years.",
+        "He had a legitimate claim and no way to prove it."
+      ],
+      "lɪˈdʒɪtɪmət",
+      3
+    ],
+    [
+      "premeditated",
+      "có dự tính trước",
+      "a premeditated + N (attack, crime)",
+      [
+        "The attack was clearly premeditated.",
+        "Nothing suggested a premeditated plan."
+      ],
+      "ˌpriːˈmedɪteɪtɪd",
+      3
+    ],
+    [
+      "suspicious",
+      "đáng nghi",
+      "suspicious + N (behaviour, circumstances)",
+      [
+        "Neighbours reported suspicious behaviour at the back gate.",
+        "The fire was treated as suspicious."
+      ],
+      "səˈspɪʃəs",
+      3
+    ],
+    [
+      "guilty",
+      "có tội",
+      "be found/plead + guilty + of + N",
+      [
+        "He was found guilty on two counts.",
+        "She pleaded guilty and avoided a trial."
+      ],
+      "ˈɡɪlti",
+      3
+    ],
+    [
+      "innocent",
+      "vô tội",
+      "be/prove sb + innocent",
+      [
+        "He spent nine years in prison though innocent.",
+        "Proving yourself innocent is nobody's job but your own."
+      ],
+      "ˈɪnəsnt",
+      3
+    ],
+    [
+      "convicted",
+      "đã bị kết án",
+      "a convicted + N (fraudster, killer)",
+      [
+        "A convicted fraudster was running the charity.",
+        "Convicted drivers must retake the test."
+      ],
+      "kənˈvɪktɪd",
+      3
+    ],
+    [
+      "wanted",
+      "đang bị truy nã",
+      "be wanted + for/in connection with + N",
+      [
+        "He is wanted in two countries.",
+        "She was wanted for questioning, not for arrest."
+      ],
+      "ˈwɒntɪd",
+      3
+    ],
+    [
+      "lenient",
+      "nhẹ, khoan dung quá mức",
+      "a lenient + N (sentence, approach)",
+      [
+        "The sentence was criticised as lenient.",
+        "A lenient approach to first offences pays off later."
+      ],
+      "ˈliːniənt",
+      3
+    ],
+    [
+      "harsh",
+      "khắc nghiệt, nặng nề (hình phạt)",
+      "a harsh + N (sentence, regime)",
+      [
+        "Harsh sentences filled the prisons and changed nothing.",
+        "The regime inside is harsher than the sentence implies."
+      ],
+      "hɑːʃ",
+      3
+    ],
+    [
+      "law-abiding",
+      "tuân thủ pháp luật",
+      "a law-abiding + N (citizen, family)",
+      [
+        "Law-abiding tenants were punished for their neighbours.",
+        "He describes himself as law-abiding and always has been."
+      ],
+      "lɔː əˈbaɪdɪŋ",
+      3
+    ],
+    [
+      "under-reported",
+      "ít được trình báo",
+      "be under-reported; an under-reported + N",
+      [
+        "Domestic abuse remains badly under-reported.",
+        "Shoplifting is the most under-reported offence of all."
+      ],
+      "ˈʌndə rɪˈpɔːtɪd",
+      3
+    ],
+    [
+      "unsolved",
+      "chưa phá được",
+      "an unsolved + N (case, crime)",
+      [
+        "The case has been unsolved for forty years.",
+        "Unsolved burglaries are quietly filed away."
+      ],
+      "ʌnˈsɒlvd",
+      3
+    ],
+    [
+      "armed",
+      "có vũ trang",
+      "an armed + N (robbery, officer)",
+      [
+        "Armed officers were deployed for the first time here.",
+        "It was an armed robbery, though the gun was imitation."
+      ],
+      "ɑːmd",
+      3
+    ],
+    [
+      "crack down on",
+      "mạnh tay trấn áp",
+      "crack down on + N; không tách được",
+      [
+        "The council cracked down on unlicensed renting.",
+        "They cracked down on the trade and it moved online."
+      ],
+      "kræk daʊn ɒn",
+      4
+    ],
+    [
+      "get away with",
+      "thoát tội",
+      "get away with + N; không tách được",
+      [
+        "He got away with it for eleven years.",
+        "Nobody gets away with that twice."
+      ],
+      "ɡet əˈweɪ wɪð",
+      4
+    ],
+    [
+      "let off",
+      "tha, không xử phạt",
+      "let off + sb hoặc let + sb + off; tách được",
+      [
+        "The magistrate let him off with a warning.",
+        "They let the youngest one off entirely."
+      ],
+      "let ɒf",
+      4
+    ],
+    [
+      "lock up",
+      "tống giam, nhốt lại",
+      "lock up + sb hoặc lock + sb + up; tách được",
+      [
+        "Locking up teenagers makes worse adults.",
+        "They locked him up for a fortnight on remand."
+      ],
+      "lɒk ʌp",
+      4
+    ],
+    [
+      "break into",
+      "đột nhập vào",
+      "break into + N; không tách được",
+      [
+        "Someone broke into the shed twice in a month.",
+        "They broke into the office and took nothing."
+      ],
+      "breɪk ˈɪntuː",
+      4
+    ],
+    [
+      "make off with",
+      "cuỗm đi",
+      "make off with + N; không tách được",
+      [
+        "Thieves made off with the whole till.",
+        "He made off with two bicycles in daylight."
+      ],
+      "meɪk ɒf wɪð",
+      4
+    ],
+    [
+      "look into",
+      "điều tra, xem xét",
+      "look into + N; không tách được",
+      [
+        "Officers looked into the complaint and closed it.",
+        "The inspectorate is looking into both deaths."
+      ],
+      "lʊk ˈɪntuː",
+      4
+    ],
+    [
+      "tip off",
+      "mật báo",
+      "tip off + sb hoặc tip + sb + off; tách được",
+      [
+        "Someone tipped off the police that morning.",
+        "A neighbour tipped them off about the van."
+      ],
+      "tɪp ɒf",
+      4
+    ],
+    [
+      "own up",
+      "nhận lỗi",
+      "own up; own up to + N",
+      [
+        "He owned up to the damage the next day.",
+        "Nobody owned up and nobody was charged."
+      ],
+      "əʊn ʌp",
+      4
+    ],
+    [
+      "hush up",
+      "bưng bít",
+      "hush up + N hoặc hush + N + up; tách được",
+      [
+        "The college tried to hush up both incidents.",
+        "They hushed the first case up completely."
+      ],
+      "hʌʃ ʌp",
+      4
+    ],
+    [
+      "round up",
+      "vây bắt hàng loạt",
+      "round up + N hoặc round + N + up; tách được",
+      [
+        "Officers rounded up nine suspects before dawn.",
+        "They rounded the crowd up at the junction."
+      ],
+      "raʊnd ʌp",
+      4
+    ],
+    [
+      "bring in",
+      "đưa về để lấy lời khai",
+      "bring in + sb hoặc bring + sb + in; tách được",
+      [
+        "Two men were brought in for questioning.",
+        "They brought him in at six in the morning."
+      ],
+      "brɪŋ ɪn",
+      4
+    ],
+    [
+      "turn in",
+      "ra đầu thú hoặc giao nộp",
+      "turn + sb/oneself + in; tách được",
+      [
+        "He turned himself in a week later.",
+        "A relative turned him in for the reward."
+      ],
+      "tɜːn ɪn",
+      4
+    ],
+    [
+      "crime hotspot",
+      "điểm nóng tội phạm",
+      "danh từ đếm được; a + crime hotspot + is identified",
+      [
+        "The junction was identified as a crime hotspot.",
+        "Two crime hotspots are a single street apart."
+      ],
+      "kraɪm ˈhɒtspɒt",
+      0
+    ],
+    [
+      "zero-tolerance policing",
+      "chính sách trị an không khoan nhượng",
+      "danh từ không đếm được; adopt + zero-tolerance policing",
+      [
+        "Zero-tolerance policing filled the cells and emptied the trust.",
+        "The force adopted zero-tolerance policing for one summer."
+      ],
+      "ˈzɪərəʊ ˈtɒlərəns pəˈliːsɪŋ",
+      0
+    ],
+    [
+      "prison officer",
+      "quản giáo",
+      "danh từ đếm được; a + prison officer + supervises",
+      [
+        "Prison officers are short-staffed on every wing.",
+        "One prison officer supervises forty men."
+      ],
+      "ˈprɪzn ˈɒfɪsə",
+      0
+    ],
+    [
+      "eyewitness",
+      "người chứng kiến trực tiếp",
+      "danh từ đếm được; an + eyewitness + describes",
+      [
+        "Two eyewitnesses gave different descriptions.",
+        "Eyewitness accounts are weaker evidence than people assume."
+      ],
+      "ˈaɪwɪtnəs",
+      1
+    ],
+    [
+      "youth offending team",
+      "tổ xử lí người chưa thành niên phạm tội",
+      "danh từ đếm được; refer sb to + a youth offending team",
+      [
+        "He was referred to the youth offending team.",
+        "The youth offending team works with schools first."
+      ],
+      "juːθ əˈfendɪŋ tiːm",
+      0
+    ],
+    [
+      "above the law",
+      "đứng trên pháp luật",
+      "be/put oneself + above the law",
+      [
+        "The contractors behaved as if they were above the law.",
+        "Nobody in the licensing office is above the law."
+      ],
+      "əˈbʌv ðə lɔː",
+      5
+    ],
+    [
+      "behind bars",
+      "sau song sắt",
+      "be/put sb + behind bars",
+      [
+        "He spent eleven years behind bars.",
+        "Putting more people behind bars solved nothing here."
+      ],
+      "bɪˈhaɪnd bɑːz",
+      5
+    ],
+    [
+      "caught red-handed",
+      "bị bắt tại trận",
+      "be caught + red-handed",
+      [
+        "They were caught red-handed with the cable.",
+        "He was caught red-handed and still denied it."
+      ],
+      "kɔːt red ˈhændɪd",
+      5
+    ],
+    [
+      "get off scot-free",
+      "thoát tội hoàn toàn",
+      "get off + scot-free",
+      [
+        "The organisers got off scot-free.",
+        "Nobody expected him to get off scot-free."
+      ],
+      "ɡet ɒf skɒt friː",
+      5
+    ],
+    [
+      "a slap on the wrist",
+      "hình phạt quá nhẹ",
+      "be/get + a slap on the wrist",
+      [
+        "The fine was a slap on the wrist.",
+        "They got a slap on the wrist and carried on."
+      ],
+      "ə slæp ɒn ðə rɪst",
+      5
+    ],
+    [
+      "turn a blind eye",
+      "cố tình làm ngơ",
+      "turn a blind eye + to + N",
+      [
+        "Inspectors turned a blind eye for years.",
+        "The licensing office turned a blind eye to the overcrowding."
+      ],
+      "tɜːn ə blaɪnd aɪ",
+      5
+    ],
+    [
+      "the long arm of the law",
+      "lưới pháp luật",
+      "the long arm of the law + reaches/catches up",
+      [
+        "The long arm of the law reached him in another country.",
+        "He trusted distance and the long arm of the law caught up."
+      ],
+      "ðə lɒŋ ɑːm ɒv ðə lɔː",
+      5
+    ],
+    [
+      "do time",
+      "ngồi tù",
+      "do time + for + N",
+      [
+        "He did time for handling stolen goods.",
+        "Doing time at nineteen shaped the rest of his life."
+      ],
+      "duː taɪm",
+      5
+    ],
+    [
+      "come clean",
+      "khai thật hết",
+      "come clean + about + N",
+      [
+        "He came clean about the second account.",
+        "She came clean only when the audit began."
+      ],
+      "kʌm kliːn",
+      5
+    ],
+    [
+      "on the run",
+      "đang chạy trốn",
+      "be/go + on the run",
+      [
+        "He was on the run for four months.",
+        "They went on the run and were found at a campsite."
+      ],
+      "ɒn ðə rʌn",
+      5
+    ]
+  ],
+  "translations": {
+    "The crime rate fell for nine years running.": "Tỷ lệ tội phạm giảm chín năm liên tiếp.",
+    "A low crime rate hides what goes unreported.": "Tỷ lệ tội phạm thấp che đi những gì không được trình báo.",
+    "Petty crime rose after the youth centre closed.": "Tội phạm nhỏ tăng lên sau khi nhà thiếu nhi đóng cửa.",
+    "Petty crime takes most of the officers' time.": "Tội phạm nhỏ chiếm phần lớn thời gian của cảnh sát.",
+    "Violent crime is concentrated in two wards.": "Tội phạm bạo lực tập trung ở hai phường.",
+    "Violent crime halved between 1995 and 2015.": "Tội phạm bạo lực giảm một nửa trong giai đoạn 1995 - 2015.",
+    "Organised crime moved into waste disposal.": "Tội phạm có tổ chức nhảy vào ngành xử lý rác thải.",
+    "Tackling organised crime needs more than arrests.": "Muốn dẹp tội phạm có tổ chức thì cần nhiều hơn là bắt bớ.",
+    "White-collar crime is rarely punished with prison.": "Tội phạm cổ cồn trắng ít khi bị phạt tù.",
+    "White-collar crime costs more than burglary ever did.": "Tội phạm cổ cồn trắng gây thiệt hại lớn hơn hẳn trộm đột nhập.",
+    "Burglaries fell once the alleys were gated.": "Số vụ đột nhập giảm khi các con hẻm được lắp cổng.",
+    "The burglary was reported three days later.": "Vụ đột nhập được trình báo ba ngày sau đó.",
+    "An armed robbery closed the branch for a week.": "Một vụ cướp có vũ khí làm chi nhánh đóng cửa cả tuần.",
+    "Two robberies took place on the same street.": "Hai vụ cướp xảy ra trên cùng một con phố.",
+    "Bicycle theft is the commonest crime here.": "Trộm xe đạp là loại tội phổ biến nhất ở đây.",
+    "Theft from vehicles rose sharply in June.": "Trộm đồ trong xe tăng mạnh vào tháng Sáu.",
+    "Shoplifting rose with the cost of food.": "Nạn trộm hàng trong tiệm tăng cùng với giá thực phẩm.",
+    "The shop reports shoplifting only above a set value.": "Tiệm chỉ trình báo trộm hàng khi trên một mức giá trị nhất định.",
+    "Pickpocketing is common at the terminus.": "Móc túi là chuyện thường gặp ở bến cuối.",
+    "Signs warn visitors about pickpocketing.": "Biển báo nhắc khách lưu ý nạn móc túi.",
+    "Two muggings were reported near the underpass.": "Hai vụ cướp giật được trình báo gần hầm đi bộ.",
+    "The mugging happened in full daylight.": "Vụ cướp giật xảy ra giữa ban ngày.",
+    "Vandalism costs the school a boiler every winter.": "Nạn đập phá làm trường mất một cái lò hơi mỗi mùa đông.",
+    "Lighting reduced vandalism in the car park.": "Đèn chiếu sáng đã giảm nạn đập phá ở bãi đỗ xe.",
+    "The fire was treated as arson from the start.": "Vụ cháy được xem là cố ý phóng hỏa ngay từ đầu.",
+    "Arson destroyed the empty mill.": "Cố ý phóng hỏa đã thiêu rụi nhà máy bỏ trống.",
+    "Assaults on staff rose during the dispute.": "Số vụ hành hung nhân viên tăng trong thời gian tranh chấp.",
+    "He was charged with assault and released on bail.": "Anh bị truy tố tội hành hung và được tại ngoại.",
+    "He was convicted of grievous bodily harm.": "Anh bị kết tội gây thương tích nặng.",
+    "The charge was reduced from grievous bodily harm.": "Tội danh được giảm từ gây thương tích nặng xuống mức thấp hơn.",
+    "The murder remained unsolved for thirty years.": "Vụ giết người không được làm rõ suốt ba mươi năm.",
+    "She was convicted of murder on circumstantial evidence.": "Cô bị kết tội giết người dựa trên chứng cứ gián tiếp.",
+    "The jury returned a verdict of manslaughter.": "Bồi thẩm đoàn đưa ra phán quyết ngộ sát.",
+    "Manslaughter carries no fixed sentence.": "Tội ngộ sát không có mức án cố định.",
+    "The homicide rate is the lowest since records began.": "Tỷ lệ án mạng thấp nhất kể từ khi bắt đầu ghi nhận số liệu.",
+    "Two homicides in one weekend shocked the district.": "Hai vụ án mạng trong một dịp cuối tuần làm cả quận bàng hoàng.",
+    "The kidnapping was reported within an hour.": "Vụ bắt cóc được trình báo chỉ trong một tiếng.",
+    "Kidnapping for ransom is almost unknown here.": "Bắt cóc đòi tiền chuộc gần như chưa từng có ở đây.",
+    "The letters amounted to blackmail.": "Những lá thư ấy đã cấu thành hành vi tống tiền.",
+    "Blackmail is hard to prove without a recording.": "Tống tiền rất khó chứng minh nếu không có ghi âm.",
+    "Market traders paid to avoid extortion.": "Người bán ở chợ phải trả tiền để tránh bị cưỡng đoạt.",
+    "Two men were jailed for extortion.": "Hai người đàn ông bị tù vì cưỡng đoạt tài sản.",
+    "Bribery was routine in the licensing office.": "Nhận hối lộ là chuyện thường ngày ở phòng cấp phép.",
+    "The firm was fined for bribery abroad.": "Công ty bị phạt vì hối lộ ở nước ngoài.",
+    "Corruption in procurement cost the city two schools.": "Tham nhũng trong đấu thầu làm thành phố mất hai ngôi trường.",
+    "Rooting out corruption outlasted three mayors.": "Việc bài trừ tham nhũng kéo dài qua ba đời thị trưởng.",
+    "The benefit fraud ran for four years.": "Vụ gian lận trợ cấp kéo dài bốn năm.",
+    "Fraud is investigated by a specialist unit.": "Gian lận do một đơn vị chuyên trách điều tra.",
+    "The treasurer was convicted of embezzlement.": "Người giữ quỹ bị kết tội biển thủ.",
+    "Embezzlement was uncovered during a routine audit.": "Hành vi biển thủ bị phát hiện trong một đợt kiểm toán thường kỳ.",
+    "Money laundering passed through nine small accounts.": "Việc rửa tiền chạy qua chín tài khoản nhỏ.",
+    "The casino was fined over money laundering checks.": "Sòng bạc bị phạt vì khâu kiểm tra phòng chống rửa tiền.",
+    "Counterfeiting of medicines is the gravest kind.": "Làm hàng giả với thuốc chữa bệnh là loại nghiêm trọng nhất.",
+    "Counterfeiting moved from markets to parcels.": "Nạn làm hàng giả chuyển từ chợ sang các kiện hàng bưu chính.",
+    "The signature was a clumsy forgery.": "Chữ ký ấy là một bản giả mạo cẩu thả.",
+    "He was charged with forgery of the permits.": "Anh bị truy tố tội giả mạo giấy phép.",
+    "Tobacco smuggling followed every duty rise.": "Buôn lậu thuốc lá tăng theo mỗi lần tăng thuế.",
+    "Smuggling across the estuary is centuries old.": "Việc buôn lậu qua cửa sông đã có từ nhiều thế kỷ.",
+    "Drug trafficking carries the longest sentences here.": "Buôn ma túy ở đây chịu mức án dài nhất.",
+    "The port is a known route for drug trafficking.": "Cảng này là tuyến đường buôn ma túy đã được biết.",
+    "Human trafficking was uncovered at two car washes.": "Hành vi buôn người bị phát hiện ở hai điểm rửa xe.",
+    "Victims of human trafficking need shelter before statements.": "Nạn nhân buôn người cần chỗ tạm trú trước khi lấy lời khai.",
+    "Looting followed the power cut.": "Nạn cướp phá xảy ra sau vụ cúp điện.",
+    "Shopkeepers boarded up against looting.": "Các chủ tiệm đóng ván kín để phòng cướp phá.",
+    "Rioting broke out after the verdict.": "Bạo loạn bùng lên sau khi có phán quyết.",
+    "Rioting lasted two nights and emptied the parade.": "Bạo loạn kéo dài hai đêm và làm dãy hàng trống rỗng.",
+    "Hate crime reports doubled in a decade.": "Số vụ trình báo tội phạm vì thù hận tăng gấp đôi trong một thập niên.",
+    "The attack was recorded as a hate crime.": "Vụ tấn công được ghi nhận là tội phạm vì thù hận.",
+    "Domestic abuse is the least reported crime of all.": "Bạo lực gia đình là loại tội ít được trình báo nhất.",
+    "She fled domestic abuse with two children.": "Cô bỏ trốn khỏi bạo lực gia đình cùng hai con.",
+    "Stalking became a separate offence in 2012.": "Theo dõi quấy rối trở thành một tội danh riêng từ năm 2012.",
+    "She reported the stalking eleven times.": "Cô đã trình báo việc bị theo dõi quấy rối tới mười một lần.",
+    "Benefit fraud is a fraction of the sum unclaimed.": "Gian lận trợ cấp chỉ là một phần nhỏ so với số tiền không ai nhận.",
+    "She was charged with benefit fraud over nine months.": "Cô bị truy tố tội gian lận trợ cấp trong chín tháng.",
+    "Two brokers were prosecuted for insider trading.": "Hai người môi giới bị truy tố vì giao dịch nội gián.",
+    "Insider trading is detected by pattern, not by confession.": "Giao dịch nội gián bị phát hiện qua mẫu hình giao dịch, không phải qua lời thú nhận.",
+    "The hit and run was caught on a dashcam.": "Vụ đâm xe rồi bỏ chạy bị máy quay hành trình ghi lại.",
+    "A hit and run leaves no insurance to claim on.": "Đâm xe rồi bỏ chạy thì chẳng còn bảo hiểm nào để đòi.",
+    "Drink-driving convictions fell by half.": "Số vụ kết tội lái xe khi uống rượu bia giảm một nửa.",
+    "He lost his job after a drink-driving charge.": "Anh mất việc sau một cáo buộc lái xe khi uống rượu bia.",
+    "Trespassing on the line kills someone every year.": "Việc xâm nhập trái phép vào đường ray mỗi năm giết một người.",
+    "Signs warn against trespassing on the site.": "Biển báo cảnh báo không được xâm nhập trái phép vào khu vực này.",
+    "The police force lost a fifth of its officers.": "Lực lượng cảnh sát mất một phần năm số cán bộ.",
+    "Two police forces share one control room.": "Hai lực lượng cảnh sát dùng chung một phòng điều hành.",
+    "Two police officers cover the whole district at night.": "Hai cảnh sát viên phụ trách cả quận vào ban đêm.",
+    "A police officer took the statement at the door.": "Một cảnh sát viên lấy lời khai ngay ở cửa.",
+    "Detectives reopened the case after the letter.": "Các điều tra viên mở lại vụ án sau khi nhận lá thư.",
+    "A detective interviewed every neighbour.": "Một điều tra viên đã hỏi chuyện từng người láng giềng.",
+    "Beat patrols returned to the estate in 2019.": "Việc tuần tra địa bàn trở lại khu nhà này vào năm 2019.",
+    "Officers on beat patrol know every shopkeeper.": "Cảnh sát tuần tra địa bàn biết rõ từng chủ tiệm.",
+    "Community policing depends on officers staying put.": "Công tác cảnh sát gần dân phụ thuộc vào việc cán bộ ở lại lâu một nơi.",
+    "Community policing was cut to pay for response teams.": "Công tác cảnh sát gần dân bị cắt để lấy tiền cho các tổ phản ứng nhanh.",
+    "Crime prevention here means better locks and lighting.": "Phòng ngừa tội phạm ở đây nghĩa là khóa chắc hơn và đèn sáng hơn.",
+    "The crime prevention officer visits every new tenant.": "Cán bộ phòng ngừa tội phạm tới thăm mọi người thuê nhà mới.",
+    "An undercover operation ran for nine months.": "Một chuyên án chìm kéo dài chín tháng.",
+    "The undercover operation collapsed when a file leaked.": "Chuyên án chìm sụp đổ khi một tập hồ sơ bị lộ.",
+    "A CCTV camera covers both entrances.": "Một máy quay an ninh bao quát cả hai lối vào.",
+    "CCTV cameras were installed after the third break-in.": "Các máy quay an ninh được lắp sau vụ đột nhập thứ ba.",
+    "Stop and search was used unevenly across the wards.": "Việc chặn người để kiểm tra được áp dụng không đồng đều giữa các phường.",
+    "Stop and search damages trust faster than it finds knives.": "Chặn người để kiểm tra làm xói mòn niềm tin nhanh hơn là tìm ra dao.",
+    "Nine arrests were made that night.": "Chín người bị bắt trong đêm đó.",
+    "He was under arrest within the hour.": "Anh bị bắt chỉ trong vòng một tiếng.",
+    "She was held in custody overnight.": "Cô bị tạm giữ qua đêm.",
+    "Deaths in police custody are investigated separately.": "Các trường hợp tử vong khi bị cảnh sát tạm giữ được điều tra riêng.",
+    "The interrogation lasted six hours.": "Buổi hỏi cung kéo dài sáu tiếng.",
+    "Statements made under interrogation were thrown out.": "Những lời khai lấy trong lúc hỏi cung đã bị loại bỏ.",
+    "He received a caution rather than a charge.": "Anh chỉ bị cảnh cáo chứ không bị truy tố.",
+    "The officer read him the caution twice.": "Cảnh sát đọc lời cảnh báo quyền im lặng cho anh hai lần.",
+    "Three suspects were questioned and released.": "Ba nghi phạm bị hỏi chuyện rồi được thả.",
+    "The prime suspect had left the country.": "Nghi phạm chính đã rời khỏi nước.",
+    "No witness would give a statement.": "Không nhân chứng nào chịu khai.",
+    "The key witness changed her account.": "Nhân chứng quan trọng đã thay đổi lời kể.",
+    "The crime scene was sealed off for two days.": "Hiện trường vụ án bị phong tỏa suốt hai ngày.",
+    "Rain had ruined the crime scene by morning.": "Mưa đã làm hỏng hiện trường vụ án tới sáng hôm sau.",
+    "Forensic evidence linked the two burglaries.": "Chứng cứ pháp y đã nối hai vụ đột nhập với nhau.",
+    "The conviction rested on forensic evidence alone.": "Việc kết tội chỉ dựa duy nhất vào chứng cứ pháp y.",
+    "A fingerprint on the frame identified him.": "Một dấu tay trên khung cửa đã xác định ra anh ta.",
+    "Fingerprints were taken from every surface.": "Dấu tay được lấy từ mọi bề mặt.",
+    "DNA evidence cleared him after nineteen years.": "Chứng cứ ADN đã minh oan cho anh sau mười chín năm.",
+    "DNA evidence changed how old cases are reviewed.": "Chứng cứ ADN đã thay đổi cách xem lại các vụ án cũ.",
+    "His alibi held up under checking.": "Bằng chứng ngoại phạm của anh đứng vững khi được kiểm tra.",
+    "She had no alibi for that evening.": "Cô không có bằng chứng ngoại phạm cho tối hôm đó.",
+    "The prosecution could establish no motive.": "Bên công tố không chứng minh được động cơ nào.",
+    "Money was the obvious motive.": "Tiền là động cơ quá rõ ràng.",
+    "Officers obtained a search warrant that evening.": "Cảnh sát xin được lệnh khám xét ngay tối đó.",
+    "The search warrant covered the yard as well.": "Lệnh khám xét bao gồm cả khu sân.",
+    "A dawn raid recovered most of the stock.": "Cuộc đột kích lúc rạng sáng thu lại được phần lớn số hàng.",
+    "The raid followed six weeks of surveillance.": "Cuộc đột kích diễn ra sau sáu tuần theo dõi.",
+    "A nationwide manhunt lasted nine days.": "Một cuộc truy tìm trên toàn quốc kéo dài chín ngày.",
+    "The manhunt ended at a ferry terminal.": "Cuộc truy tìm kết thúc ở một bến phà.",
+    "A crackdown on unlicensed cabs began in May.": "Đợt truy quét xe taxi không giấy phép bắt đầu vào tháng Năm.",
+    "The crackdown moved the problem to the next district.": "Đợt truy quét chỉ đẩy vấn đề sang quận bên.",
+    "The criminal justice system is years behind on cases.": "Hệ thống tư pháp hình sự đang tồn đọng án nhiều năm.",
+    "Reforming the criminal justice system needs more than money.": "Cải cách hệ thống tư pháp hình sự cần nhiều hơn là tiền.",
+    "He appeared before a magistrate the next morning.": "Anh ra trước thẩm phán sơ cấp vào sáng hôm sau.",
+    "Magistrates hear nine cases in ten.": "Thẩm phán sơ cấp xét xử chín trong mười vụ.",
+    "The jury was discharged after four days.": "Bồi thẩm đoàn được giải tán sau bốn ngày.",
+    "A jury of twelve reached no agreement.": "Một bồi thẩm đoàn mười hai người đã không đi tới thống nhất.",
+    "The defence barrister questioned the timeline.": "Luật sư bào chữa chất vấn về trình tự thời gian.",
+    "She instructed a barrister on the morning of the trial.": "Cô mời luật sư bào chữa ngay buổi sáng diễn ra phiên tòa.",
+    "The duty solicitor arrived after midnight.": "Luật sư trực ban tới sau nửa đêm.",
+    "Her solicitor advised her to say nothing.": "Luật sư của cô khuyên cô không nói gì.",
+    "The defendant denied every charge.": "Bị cáo phủ nhận mọi cáo buộc.",
+    "Two defendants appeared in the same hearing.": "Hai bị cáo cùng ra một phiên xử.",
+    "The prosecution called nine witnesses.": "Bên công tố triệu tập chín nhân chứng.",
+    "The prosecution dropped two of the charges.": "Bên công tố rút hai trong số các cáo buộc.",
+    "He entered a plea of not guilty.": "Anh đưa ra lời khai không nhận tội.",
+    "She changed her plea on the second day.": "Cô thay đổi lời khai vào ngày thứ hai.",
+    "The jury returned a unanimous verdict.": "Bồi thẩm đoàn đưa ra phán quyết nhất trí.",
+    "The verdict surprised both legal teams.": "Phán quyết làm cả hai bên luật sư bất ngờ.",
+    "The conviction was quashed on appeal.": "Bản án bị hủy ở cấp phúc thẩm.",
+    "He has two previous convictions for theft.": "Anh đã có hai tiền án về trộm cắp.",
+    "The acquittal came after three weeks of evidence.": "Phán quyết tuyên vô tội đến sau ba tuần trình bày chứng cứ.",
+    "An acquittal does not restore a reputation.": "Một phán quyết vô tội không trả lại được danh dự.",
+    "The appeal was lodged within the time limit.": "Đơn kháng cáo được gửi trong thời hạn.",
+    "She won her appeal eleven years later.": "Cô thắng kháng cáo mười một năm sau đó.",
+    "The trial lasted five weeks.": "Phiên tòa kéo dài năm tuần.",
+    "He stood trial twice for the same offence.": "Anh phải ra tòa hai lần vì cùng một hành vi.",
+    "Her testimony was the turning point.": "Lời khai của cô là bước ngoặt.",
+    "Expert testimony contradicted the first report.": "Lời khai của chuyên gia trái ngược với báo cáo đầu tiên.",
+    "The account collapsed under cross-examination.": "Lời kể sụp đổ khi bị đối chất.",
+    "Cross-examination took the whole afternoon.": "Việc đối chất kéo dài cả buổi chiều.",
+    "The case is a textbook miscarriage of justice.": "Vụ này là một án oan kinh điển trong sách giáo khoa.",
+    "Two miscarriages of justice came from the same unit.": "Hai án oan cùng xuất phát từ một đơn vị.",
+    "The judge passed a six-year sentence.": "Thẩm phán tuyên án sáu năm.",
+    "He served half the sentence before release.": "Anh thi hành một nửa bản án rồi được thả.",
+    "He was given two hundred hours of community service.": "Anh bị buộc lao động công ích hai trăm giờ.",
+    "Community service repaired the very wall he damaged.": "Việc lao động công ích chính là sửa lại bức tường anh đã làm hỏng.",
+    "She was put on probation for two years.": "Cô bị án treo thử thách hai năm.",
+    "Probation officers carry ninety cases each.": "Mỗi cán bộ quản lý án treo phụ trách chín mươi hồ sơ.",
+    "He received a suspended sentence and kept his job.": "Anh nhận án treo và giữ được việc làm.",
+    "A suspended sentence depends on good behaviour.": "Án treo phụ thuộc vào việc cải thiện hành vi.",
+    "A custodial sentence was imposed despite the plea.": "Hình phạt tù vẫn được áp dụng dù có lời khai nhận tội.",
+    "Short custodial sentences achieve almost nothing.": "Những bản án tù ngắn hầu như không đạt được gì.",
+    "He received a life sentence with a minimum of fifteen years.": "Anh nhận án tù chung thân với mức tối thiểu mười lăm năm.",
+    "A life sentence rarely means life here.": "Án chung thân ở đây ít khi thật là chung thân.",
+    "He was released on parole after nine years.": "Anh được tha tù trước hạn sau chín năm.",
+    "Parole was refused twice.": "Việc tha tù trước hạn bị từ chối hai lần.",
+    "Bail was refused because of the earlier charge.": "Việc tại ngoại bị từ chối vì có cáo buộc trước đó.",
+    "She was granted bail on strict conditions.": "Cô được tại ngoại với các điều kiện nghiêm ngặt.",
+    "He spent eight months on remand.": "Anh bị tạm giam tám tháng để chờ xét xử.",
+    "A third of the prison population is on remand.": "Một phần ba số người trong tù là tạm giam chờ xét xử.",
+    "The prison holds twice its designed number.": "Nhà tù đang giữ gấp đôi số người theo thiết kế.",
+    "He was sent to prison for eighteen months.": "Anh bị tù mười tám tháng.",
+    "He was sent to a young offender institution at seventeen.": "Anh bị đưa vào trường giáo dưỡng khi mười bảy tuổi.",
+    "Young offender institutions have the worst reoffending figures.": "Các trường giáo dưỡng có số liệu tái phạm tệ nhất.",
+    "Prison education was cut to one afternoon a week.": "Việc dạy học trong tù bị giảm xuống một buổi chiều mỗi tuần.",
+    "Prison education lowers reoffending more than longer terms do.": "Dạy học trong tù giảm tái phạm tốt hơn là kéo dài án tù.",
+    "Recidivism among young men is near two thirds.": "Tỷ lệ tái phạm ở thanh niên nam gần hai phần ba.",
+    "Training inside prison reduces recidivism measurably.": "Việc đào tạo trong tù giảm tỷ lệ tái phạm một cách đo lường được.",
+    "Longer sentences are a weak deterrent.": "Án dài hơn là một biện pháp răn đe yếu.",
+    "Visible patrols act as a deterrent on the parade.": "Việc tuần tra thấy rõ có tác dụng răn đe trên dãy hàng.",
+    "Capital punishment was abolished in 1965.": "Hình phạt tử hình được bãi bỏ năm 1965.",
+    "Two thirds of countries have ended capital punishment.": "Hai phần ba các nước đã bỏ hình phạt tử hình.",
+    "Restorative justice brought the two families into one room.": "Tư pháp phục hồi đã đưa hai gia đình vào cùng một căn phòng.",
+    "A restorative justice scheme handles minor damage locally.": "Một chương trình tư pháp phục hồi xử lý các vụ gây thiệt hại nhỏ ở địa phương.",
+    "Victim support was offered a fortnight later.": "Việc hỗ trợ nạn nhân chỉ được đề nghị hai tuần sau đó.",
+    "Victim support depends almost entirely on volunteers.": "Việc hỗ trợ nạn nhân gần như hoàn toàn dựa vào tình nguyện viên.",
+    "The offence was committed in broad daylight.": "Hành vi phạm tội được thực hiện giữa ban ngày.",
+    "He committed three burglaries in one night.": "Anh thực hiện ba vụ đột nhập chỉ trong một đêm.",
+    "Most who offend once never offend again.": "Phần lớn người phạm tội một lần thì không bao giờ phạm lại.",
+    "He offended twice within the same year.": "Anh phạm tội hai lần trong cùng một năm.",
+    "Nearly half reoffend within twelve months.": "Gần một nửa tái phạm trong vòng mười hai tháng.",
+    "Those who find work rarely reoffend.": "Những người tìm được việc làm thì ít khi tái phạm.",
+    "He was prosecuted for fraud, not for theft.": "Anh bị truy tố tội gian lận, không phải tội trộm cắp.",
+    "Few such cases are ever prosecuted.": "Rất ít vụ như vậy từng được truy tố.",
+    "She was convicted of handling stolen goods.": "Cô bị kết tội tiêu thụ tài sản do phạm tội mà có.",
+    "They convicted him on the forensic evidence.": "Họ kết tội anh dựa trên chứng cứ pháp y.",
+    "He was acquitted of every charge.": "Anh được tuyên vô tội với mọi cáo buộc.",
+    "The jury acquitted both defendants.": "Bồi thẩm đoàn tuyên vô tội cho cả hai bị cáo.",
+    "He was imprisoned for four years.": "Anh bị tù bốn năm.",
+    "They imprisoned the ringleaders and missed the network.": "Họ bỏ tù những kẻ cầm đầu mà bỏ sót cả đường dây.",
+    "Two men were detained at the port.": "Hai người đàn ông bị tạm giữ ở cảng.",
+    "She was detained for questioning and released.": "Cô bị tạm giữ để lấy lời khai rồi được thả.",
+    "He was interrogated for two days.": "Anh bị hỏi cung suốt hai ngày.",
+    "They interrogated every member of the crew.": "Họ hỏi cung từng thành viên thủy thủ đoàn.",
+    "He confessed to the smaller charge only.": "Anh chỉ nhận tội với cáo buộc nhẹ hơn.",
+    "She confessed after seeing the footage.": "Cô nhận tội sau khi xem đoạn phim.",
+    "He pleaded guilty at the first hearing.": "Anh nhận tội ngay ở phiên xử đầu tiên.",
+    "Both defendants pleaded not guilty.": "Cả hai bị cáo đều không nhận tội.",
+    "Cigarettes were smuggled in furniture vans.": "Thuốc lá được buôn lậu trong các xe tải chở nội thất.",
+    "They smuggled the cargo past two checkpoints.": "Họ chuyển lậu chuyến hàng qua hai chốt kiểm soát.",
+    "He defrauded the fund of nine thousand.": "Anh đã chiếm đoạt chín nghìn của quỹ bằng cách gian lận.",
+    "Hundreds were defrauded by the same letter.": "Hàng trăm người bị lừa bởi cùng một lá thư.",
+    "The shelter was vandalised the week it opened.": "Mái che điểm dừng bị đập phá ngay tuần nó được khánh thành.",
+    "They vandalised every machine on the platform.": "Họ đập phá mọi cái máy trên sân ga.",
+    "Officers patrol the parade on foot at night.": "Cảnh sát tuần tra dãy hàng bằng cách đi bộ vào ban đêm.",
+    "Two cars patrol the whole district.": "Hai xe tuần tra cả quận.",
+    "Lighting deters nobody from the alley itself.": "Đèn chiếu sáng không khiến ai sợ mà tránh chính con hẻm ấy.",
+    "Fines deter casual offenders, not organised ones.": "Tiền phạt răn đe được người phạm tội vãng lai, không răn đe được tội phạm có tổ chức.",
+    "Few are rehabilitated on a six-week sentence.": "Rất ít người được giáo dục lại trong một bản án sáu tuần.",
+    "The scheme rehabilitates offenders through trade training.": "Chương trình giáo dục lại người phạm tội qua việc dạy nghề.",
+    "Law enforcement depends on evidence people are willing to give.": "Việc thực thi pháp luật phụ thuộc vào những chứng cứ mà người dân sẵn lòng cung cấp.",
+    "Three law enforcement agencies shared the inquiry.": "Ba cơ quan thực thi pháp luật cùng chia sẻ cuộc điều tra.",
+    "The police station closed and the counter moved online.": "Trụ sở cảnh sát đóng lại và quầy tiếp nhận chuyển lên trực tuyến.",
+    "She reported the theft at the police station.": "Cô trình báo vụ mất trộm ở trụ sở cảnh sát.",
+    "A criminal record follows people into every interview.": "Tiền án theo người ta vào mọi buổi phỏng vấn xin việc.",
+    "He has no criminal record at all.": "Anh không có tiền án gì cả.",
+    "It was treated as a first offence.": "Việc này được xem là lần phạm tội đầu tiên.",
+    "Two offences were taken into consideration.": "Hai hành vi phạm tội được xem xét tới.",
+    "The criminal charge was dropped before the hearing.": "Cáo buộc hình sự được rút trước phiên xử.",
+    "Police brought three criminal charges against him.": "Cảnh sát đưa ra ba cáo buộc hình sự đối với anh.",
+    "The courtroom was cleared for the verdict.": "Phòng xử án được giải tỏa trước khi tuyên án.",
+    "Nine journalists filled the courtroom.": "Chín nhà báo chật kín phòng xử án.",
+    "She stood in the witness box for two hours.": "Cô đứng ở bục nhân chứng suốt hai tiếng.",
+    "The witness box faces the jury directly.": "Bục nhân chứng hướng thẳng về phía bồi thẩm đoàn.",
+    "Legal aid was cut for most civil cases.": "Trợ giúp pháp lý bị cắt với phần lớn các vụ dân sự.",
+    "He did not qualify for legal aid by eleven pounds.": "Anh không đủ điều kiện nhận trợ giúp pháp lý vì vượt mức có mười một bảng.",
+    "The burden of proof lies with the prosecution.": "Nghĩa vụ chứng minh thuộc về bên công tố.",
+    "Shifting the burden of proof would change everything.": "Chuyển nghĩa vụ chứng minh sang bên khác sẽ thay đổi mọi thứ.",
+    "Guilt must be proved beyond reasonable doubt.": "Tội phải được chứng minh đến mức không còn nghi ngờ hợp lý.",
+    "The timeline left reasonable doubt in the jury's mind.": "Trình tự thời gian đã để lại nghi ngờ hợp lý trong lòng bồi thẩm đoàn.",
+    "The presumption of innocence survives only inside the courtroom.": "Nguyên tắc suy đoán vô tội chỉ sống sót được trong phòng xử án.",
+    "Media coverage destroyed any presumption of innocence.": "Việc đưa tin của báo chí đã phá tan mọi suy đoán vô tội.",
+    "Due process was followed to the letter.": "Trình tự tố tụng được tuân thủ đúng từng chữ.",
+    "They were deported without due process.": "Họ bị trục xuất mà không qua trình tự tố tụng.",
+    "The judge accepted the mitigating circumstances.": "Thẩm phán chấp nhận các tình tiết giảm nhẹ.",
+    "Mitigating circumstances halved the sentence.": "Các tình tiết giảm nhẹ đã giảm bản án đi một nửa.",
+    "The use of a weapon was an aggravating factor.": "Việc sử dụng vũ khí là một tình tiết tăng nặng.",
+    "Two aggravating factors lengthened the term.": "Hai tình tiết tăng nặng đã làm bản án dài thêm.",
+    "He claimed he acted in self-defence.": "Anh khai rằng mình hành động để tự vệ.",
+    "Self-defence must be proportionate to the threat.": "Việc tự vệ phải tương xứng với mối đe dọa.",
+    "An accomplice waited in the car.": "Một kẻ đồng phạm chờ sẵn trong xe.",
+    "Two accomplices were never identified.": "Hai kẻ đồng phạm chưa bao giờ được xác định.",
+    "The ringleaders received the longest sentences.": "Những kẻ cầm đầu nhận mức án dài nhất.",
+    "Removing the ringleader did not end the trade.": "Bắt được kẻ cầm đầu vẫn không chấm dứt được đường dây.",
+    "The gang operated across three counties.": "Băng nhóm này hoạt động trên ba hạt.",
+    "A gang of six was convicted in one trial.": "Một băng nhóm sáu người bị kết tội trong cùng một phiên tòa.",
+    "Gang violence rose around the two markets.": "Bạo lực băng nhóm tăng quanh hai khu chợ.",
+    "Tackling gang violence takes a decade, not a campaign.": "Dẹp bạo lực băng nhóm cần cả một thập niên, không phải một chiến dịch.",
+    "Knife crime fell after the youth services returned.": "Tội phạm dùng dao giảm sau khi các dịch vụ cho thanh niên trở lại.",
+    "Knife crime dominates the local news coverage.": "Tội phạm dùng dao chiếm phần lớn tin tức địa phương.",
+    "Carrying a weapon is itself an offence.": "Việc mang theo vũ khí bản thân nó đã là một hành vi phạm tội.",
+    "No weapon was ever recovered.": "Chưa bao giờ thu được vũ khí nào.",
+    "Firearms are tightly licensed in this country.": "Súng đạn được cấp phép rất nghiêm ngặt ở nước này.",
+    "No firearm was used in the robbery.": "Không có súng nào được dùng trong vụ cướp.",
+    "Customs seized contraband worth two million.": "Hải quan thu giữ hàng lậu trị giá hai triệu.",
+    "Contraband arrives in small parcels now.": "Hàng lậu giờ đi vào bằng những kiện bưu phẩm nhỏ.",
+    "He was charged with handling stolen goods.": "Anh bị truy tố tội tiêu thụ tài sản do phạm tội mà có.",
+    "Most stolen goods are sold within a day.": "Phần lớn tài sản bị trộm được bán đi trong vòng một ngày.",
+    "A ransom of two hundred thousand was demanded.": "Một khoản tiền chuộc hai trăm nghìn đã bị đòi.",
+    "The family refused to pay any ransom.": "Gia đình từ chối trả bất cứ khoản tiền chuộc nào.",
+    "Two hostages were released unharmed.": "Hai con tin được thả mà không bị thương tích.",
+    "He was held hostage for nine days.": "Anh bị giữ làm con tin suốt chín ngày.",
+    "Victims of fraud are rarely compensated.": "Nạn nhân của gian lận ít khi được bồi thường.",
+    "The victim did not want the case to go to court.": "Nạn nhân không muốn vụ việc đưa ra tòa.",
+    "First-time offenders are dealt with locally.": "Người phạm tội lần đầu được xử lý ở địa phương.",
+    "Young offenders need schooling more than cells.": "Người phạm tội vị thành niên cần đi học hơn là cần buồng giam.",
+    "Repeat offenders account for most recorded crime.": "Người tái phạm chiếm phần lớn số tội phạm được ghi nhận.",
+    "He is a repeat offender with eleven convictions.": "Anh là người tái phạm với mười một lần bị kết tội.",
+    "Two firms in the town employ ex-offenders.": "Hai công ty trong thị trấn nhận người từng phạm tội vào làm.",
+    "Ex-offenders struggle to rent anywhere.": "Người từng phạm tội rất khó thuê được nhà ở bất cứ đâu.",
+    "Fraudsters target the recently bereaved.": "Những kẻ gian lận nhắm vào người vừa có người thân qua đời.",
+    "The fraudster used nine different names.": "Kẻ gian lận đã dùng tới chín cái tên khác nhau.",
+    "The burglar entered through the skylight.": "Kẻ đột nhập vào qua cửa trời.",
+    "Burglars avoid houses with a dog.": "Kẻ đột nhập tránh những nhà có chó.",
+    "The thief was caught two streets away.": "Tên trộm bị bắt cách đó hai con phố.",
+    "Bicycle thieves work the station in pairs.": "Những kẻ trộm xe đạp hoạt động ở nhà ga theo cặp.",
+    "A vigilante group patrolled the estate for a month.": "Một nhóm tự xử đi tuần khu nhà suốt một tháng.",
+    "Vigilante justice frightened the witnesses away.": "Việc tự xử đã làm các nhân chứng sợ mà bỏ đi.",
+    "A police informant gave the first lead.": "Một người cung cấp tin cho cảnh sát đã đưa ra manh mối đầu tiên.",
+    "Protecting informants costs more than the inquiry.": "Việc bảo vệ người cung cấp tin tốn kém hơn cả cuộc điều tra.",
+    "A crime wave followed the closure of the depot.": "Một đợt tội phạm gia tăng xảy ra sau khi khu kho đóng cửa.",
+    "The so-called crime wave was eleven incidents.": "Cái gọi là đợt tội phạm gia tăng ấy chỉ gồm mười một vụ.",
+    "The underpass became a no-go area after dark.": "Hầm đi bộ trở thành vùng không ai dám vào khi trời tối.",
+    "Calling it a no-go area insulted everyone living there.": "Gọi nơi ấy là vùng không ai dám vào là xúc phạm mọi người đang sống ở đó.",
+    "A curfew was imposed for three nights.": "Lệnh giới nghiêm được áp đặt trong ba đêm.",
+    "He breached his curfew by twenty minutes.": "Anh vi phạm lệnh giới nghiêm của mình hai mươi phút.",
+    "He wore an electronic tag for six months.": "Anh đeo thiết bị theo dõi điện tử suốt sáu tháng.",
+    "Electronic tags cost a fraction of a cell.": "Thiết bị theo dõi điện tử chỉ tốn một phần nhỏ so với một buồng giam.",
+    "Prison overcrowding ended most education inside.": "Tình trạng quá tải trong tù đã chấm dứt phần lớn việc dạy học bên trong.",
+    "Prison overcrowding is worst in the older jails.": "Tình trạng quá tải trong tù tệ nhất ở những nhà tù cũ.",
+    "Criminal damage accounts for a fifth of reports.": "Hành vi hủy hoại tài sản chiếm một phần năm số vụ trình báo.",
+    "Criminal law changes faster than the training does.": "Luật hình sự thay đổi nhanh hơn việc tập huấn.",
+    "The inquest recorded unlawful killing.": "Phiên điều tra tử vong kết luận là giết người trái pháp luật.",
+    "The detention was ruled unlawful.": "Việc tạm giữ bị tuyên là trái pháp luật.",
+    "Illegal dumping fills the lane behind the units.": "Việc đổ rác trái phép làm đầy con hẻm sau mấy căn nhà.",
+    "The trade in that timber is wholly illegal.": "Việc buôn loại gỗ ấy là hoàn toàn trái pháp luật.",
+    "The yard was a legitimate business for years.": "Khu sân này từng là một cơ sở kinh doanh hợp pháp trong nhiều năm.",
+    "He had a legitimate claim and no way to prove it.": "Anh có một yêu cầu chính đáng mà không có cách nào chứng minh.",
+    "The attack was clearly premeditated.": "Vụ tấn công rõ ràng là có tính toán trước.",
+    "Nothing suggested a premeditated plan.": "Không có gì cho thấy đây là một kế hoạch tính toán trước.",
+    "Neighbours reported suspicious behaviour at the back gate.": "Láng giềng trình báo về hành vi đáng ngờ ở cổng sau.",
+    "The fire was treated as suspicious.": "Vụ cháy được xem là có dấu hiệu đáng ngờ.",
+    "He was found guilty on two counts.": "Anh bị tuyên có tội ở hai tội danh.",
+    "She pleaded guilty and avoided a trial.": "Cô nhận tội và tránh được một phiên xét xử.",
+    "He spent nine years in prison though innocent.": "Anh ở tù chín năm dù vô tội.",
+    "Proving yourself innocent is nobody's job but your own.": "Việc chứng minh mình vô tội chẳng phải việc của ai ngoài chính bạn.",
+    "A convicted fraudster was running the charity.": "Một kẻ gian lận từng bị kết tội lại đang điều hành tổ chức thiện nguyện.",
+    "Convicted drivers must retake the test.": "Người lái xe bị kết tội phải thi lại giấy phép.",
+    "He is wanted in two countries.": "Anh đang bị truy nã ở hai nước.",
+    "She was wanted for questioning, not for arrest.": "Cô bị truy tìm để lấy lời khai, không phải để bắt giữ.",
+    "The sentence was criticised as lenient.": "Bản án bị chỉ trích là quá nhẹ.",
+    "A lenient approach to first offences pays off later.": "Cách xử lý nhẹ tay với lần phạm tội đầu tiên sẽ có hiệu quả về sau.",
+    "Harsh sentences filled the prisons and changed nothing.": "Những bản án nghiêm khắc làm nhà tù chật kín mà chẳng thay đổi được gì.",
+    "The regime inside is harsher than the sentence implies.": "Chế độ bên trong khắc nghiệt hơn mức bản án hàm ý.",
+    "Law-abiding tenants were punished for their neighbours.": "Những người thuê nhà sống đúng pháp luật lại bị trừng phạt vì láng giềng của họ.",
+    "He describes himself as law-abiding and always has been.": "Anh tự nhận mình là người sống đúng pháp luật và vẫn luôn như vậy.",
+    "Domestic abuse remains badly under-reported.": "Bạo lực gia đình vẫn bị trình báo thiếu nghiêm trọng.",
+    "Shoplifting is the most under-reported offence of all.": "Trộm hàng trong tiệm là hành vi bị trình báo thiếu nhiều nhất.",
+    "The case has been unsolved for forty years.": "Vụ án này đã không được làm rõ suốt bốn mươi năm.",
+    "Unsolved burglaries are quietly filed away.": "Những vụ đột nhập không làm rõ được thì âm thầm bị xếp lại.",
+    "Armed officers were deployed for the first time here.": "Cảnh sát có vũ trang được điều động ở đây lần đầu tiên.",
+    "It was an armed robbery, though the gun was imitation.": "Đó là một vụ cướp có vũ khí, dù cây súng chỉ là súng giả.",
+    "The council cracked down on unlicensed renting.": "Hội đồng mạnh tay chấn chỉnh việc cho thuê nhà không giấy phép.",
+    "They cracked down on the trade and it moved online.": "Họ mạnh tay chấn chỉnh việc buôn bán ấy và nó chuyển lên trực tuyến.",
+    "He got away with it for eleven years.": "Anh thoát tội suốt mười một năm.",
+    "Nobody gets away with that twice.": "Chẳng ai thoát được chuyện đó hai lần.",
+    "The magistrate let him off with a warning.": "Thẩm phán sơ cấp cho anh về với một lời cảnh cáo.",
+    "They let the youngest one off entirely.": "Họ cho người nhỏ tuổi nhất về hoàn toàn.",
+    "Locking up teenagers makes worse adults.": "Giam giữ thiếu niên chỉ tạo ra những người lớn tệ hơn.",
+    "They locked him up for a fortnight on remand.": "Họ giam anh hai tuần để chờ xét xử.",
+    "Someone broke into the shed twice in a month.": "Có người đột nhập vào nhà kho hai lần trong một tháng.",
+    "They broke into the office and took nothing.": "Họ đột nhập vào phòng làm việc mà không lấy gì.",
+    "Thieves made off with the whole till.": "Những kẻ trộm chuồn đi với cả cái ngăn tiền.",
+    "He made off with two bicycles in daylight.": "Anh chuồn đi với hai chiếc xe đạp giữa ban ngày.",
+    "Officers looked into the complaint and closed it.": "Cảnh sát xem xét đơn khiếu nại rồi đóng lại.",
+    "The inspectorate is looking into both deaths.": "Cơ quan thanh tra đang xem xét cả hai ca tử vong.",
+    "Someone tipped off the police that morning.": "Có người mật báo cho cảnh sát sáng hôm đó.",
+    "A neighbour tipped them off about the van.": "Một người láng giềng mật báo cho họ về chiếc xe tải.",
+    "He owned up to the damage the next day.": "Anh thừa nhận việc gây thiệt hại vào ngày hôm sau.",
+    "Nobody owned up and nobody was charged.": "Không ai thừa nhận và không ai bị truy tố.",
+    "The college tried to hush up both incidents.": "Trường cao đẳng cố bưng bít cả hai vụ việc.",
+    "They hushed the first case up completely.": "Họ bưng bít hoàn toàn vụ đầu tiên.",
+    "Officers rounded up nine suspects before dawn.": "Cảnh sát vây bắt chín nghi phạm trước lúc rạng sáng.",
+    "They rounded the crowd up at the junction.": "Họ dồn bắt cả đám đông ở ngã tư.",
+    "Two men were brought in for questioning.": "Hai người đàn ông bị đưa về để lấy lời khai.",
+    "They brought him in at six in the morning.": "Họ đưa anh về lúc sáu giờ sáng.",
+    "He turned himself in a week later.": "Anh ra đầu thú một tuần sau đó.",
+    "A relative turned him in for the reward.": "Một người thân đã tố giác anh để lấy tiền thưởng.",
+    "The junction was identified as a crime hotspot.": "Ngã tư này được xác định là một điểm nóng tội phạm.",
+    "Two crime hotspots are a single street apart.": "Hai điểm nóng tội phạm chỉ cách nhau một con phố.",
+    "Zero-tolerance policing filled the cells and emptied the trust.": "Cách làm cảnh sát không khoan nhượng đã làm buồng giam chật kín và niềm tin trống rỗng.",
+    "The force adopted zero-tolerance policing for one summer.": "Lực lượng này áp dụng cách làm cảnh sát không khoan nhượng trong một mùa hè.",
+    "Prison officers are short-staffed on every wing.": "Quản giáo thiếu người ở mọi phân khu.",
+    "One prison officer supervises forty men.": "Một quản giáo trông bốn mươi người.",
+    "Two eyewitnesses gave different descriptions.": "Hai người chứng kiến đưa ra những mô tả khác nhau.",
+    "Eyewitness accounts are weaker evidence than people assume.": "Lời kể của người chứng kiến là loại chứng cứ yếu hơn mức người ta tưởng.",
+    "He was referred to the youth offending team.": "Anh được chuyển sang tổ phụ trách người phạm tội vị thành niên.",
+    "The youth offending team works with schools first.": "Tổ phụ trách người phạm tội vị thành niên làm việc với nhà trường trước tiên.",
+    "The contractors behaved as if they were above the law.": "Các nhà thầu hành xử như thể họ đứng trên pháp luật.",
+    "Nobody in the licensing office is above the law.": "Không ai trong phòng cấp phép đứng trên pháp luật.",
+    "He spent eleven years behind bars.": "Anh đã ở sau chấn song mười một năm.",
+    "Putting more people behind bars solved nothing here.": "Đưa thêm người vào sau chấn song chẳng giải quyết được gì ở đây.",
+    "They were caught red-handed with the cable.": "Họ bị bắt quả tang với cuộn dây cáp.",
+    "He was caught red-handed and still denied it.": "Anh bị bắt quả tang mà vẫn phủ nhận.",
+    "The organisers got off scot-free.": "Những người tổ chức thoát hoàn toàn không bị gì.",
+    "Nobody expected him to get off scot-free.": "Chẳng ai ngờ anh lại thoát hoàn toàn không bị gì.",
+    "The fine was a slap on the wrist.": "Khoản tiền phạt chỉ như một cái gõ nhẹ vào tay.",
+    "They got a slap on the wrist and carried on.": "Họ chỉ bị gõ nhẹ vào tay rồi tiếp tục như cũ.",
+    "Inspectors turned a blind eye for years.": "Thanh tra nhắm mắt làm ngơ suốt nhiều năm.",
+    "The licensing office turned a blind eye to the overcrowding.": "Phòng cấp phép nhắm mắt làm ngơ với tình trạng chen chúc quá tải.",
+    "The long arm of the law reached him in another country.": "Cánh tay dài của pháp luật vươn tới anh ở một nước khác.",
+    "He trusted distance and the long arm of the law caught up.": "Anh tin vào khoảng cách và cánh tay dài của pháp luật đã đuổi kịp.",
+    "He did time for handling stolen goods.": "Anh đã đi tù vì tiêu thụ tài sản do phạm tội mà có.",
+    "Doing time at nineteen shaped the rest of his life.": "Việc đi tù ở tuổi mười chín đã định hình cả phần còn lại của đời anh.",
+    "He came clean about the second account.": "Anh thú thật về cái tài khoản thứ hai.",
+    "She came clean only when the audit began.": "Cô chỉ thú thật khi cuộc kiểm toán bắt đầu.",
+    "He was on the run for four months.": "Anh bỏ trốn suốt bốn tháng.",
+    "They went on the run and were found at a campsite.": "Họ bỏ trốn và bị tìm thấy ở một khu cắm trại."
+  }
+}
