@@ -1,0 +1,2231 @@
+{
+  "classes": [
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "equality",
+      "sự bình đẳng",
+      "danh từ không đếm được; promote/achieve + equality",
+      [
+        "Equality before the law is easier to write than to deliver.",
+        "Equality of outcome and equality of chance are different demands."
+      ],
+      "iˈkwɒləti",
+      0
+    ],
+    [
+      "inequality",
+      "sự bất bình đẳng",
+      "đếm được hoặc không; widen/reduce + inequality",
+      [
+        "Inequality widened in every decade but one.",
+        "Inequality within regions now exceeds that between them."
+      ],
+      "ˌɪnɪˈkwɒləti",
+      0
+    ],
+    [
+      "income inequality",
+      "bất bình đẳng thu nhập",
+      "danh từ không đếm được; measure/rising + income inequality",
+      [
+        "Income inequality is measured before housing costs and after.",
+        "Rising income inequality shows up first in the dentists' records."
+      ],
+      "ˈɪnkʌm ˌɪnɪˈkwɒləti",
+      1
+    ],
+    [
+      "wealth gap",
+      "khoảng cách tài sản",
+      "danh từ đếm được, thường số ít; the + wealth gap + widens",
+      [
+        "The wealth gap is wider than the income gap by far.",
+        "Inheritance drives the wealth gap more than wages do."
+      ],
+      "welθ ɡæp",
+      1
+    ],
+    [
+      "upward mobility",
+      "khả năng vươn lên tầng lớp trên",
+      "danh từ không đếm được; upward mobility + stalls",
+      [
+        "Upward mobility stalled for the cohort born after 1980.",
+        "Upward mobility is highest where housing is affordable."
+      ],
+      "ˈʌpwəd məʊˈbɪləti",
+      1
+    ],
+    [
+      "social class",
+      "tầng lớp xã hội",
+      "danh từ đếm được; social class + shapes",
+      [
+        "Social class still predicts the examination results.",
+        "They never discussed social class and knew it exactly."
+      ],
+      "ˈsəʊʃl klɑːs",
+      1
+    ],
+    [
+      "working class",
+      "tầng lớp lao động",
+      "danh từ đếm được, thường số ít; the + working class + votes",
+      [
+        "The working class in that town built the whole institution.",
+        "Working class is a description, not an insult."
+      ],
+      "ˈwɜːkɪŋ klɑːs",
+      1
+    ],
+    [
+      "middle class",
+      "tầng lớp trung lưu",
+      "danh từ đếm được, thường số ít; the + middle class + expands",
+      [
+        "The middle class expanded for forty years and then stopped.",
+        "A middle class income no longer buys a house here."
+      ],
+      "ˈmɪdl klɑːs",
+      1
+    ],
+    [
+      "privilege",
+      "đặc quyền sẵn có",
+      "đếm được hoặc không; inherited/examine + privilege",
+      [
+        "Privilege is hardest to see from inside.",
+        "Inherited privilege survives every reform."
+      ],
+      "ˈprɪvəlɪdʒ",
+      0
+    ],
+    [
+      "disadvantage",
+      "sự bất lợi",
+      "đếm được hoặc không; face/compound + disadvantage",
+      [
+        "Disadvantage compounds across a childhood.",
+        "They face disadvantage in housing, health and schooling at once."
+      ],
+      "ˌdɪsədˈvɑːntɪdʒ",
+      0
+    ],
+    [
+      "deprivation",
+      "tình trạng thiếu thốn",
+      "danh từ không đếm được; multiple/an index of + deprivation",
+      [
+        "The index of multiple deprivation ranks every ward.",
+        "Deprivation is a measure, not a character."
+      ],
+      "ˌdeprɪˈveɪʃn",
+      0
+    ],
+    [
+      "poverty",
+      "sự nghèo đói",
+      "danh từ không đếm được; live in/tackle + poverty",
+      [
+        "Poverty here means heating or eating.",
+        "Nine million live in poverty in a wealthy country."
+      ],
+      "ˈpɒvəti",
+      0
+    ],
+    [
+      "relative poverty",
+      "nghèo tương đối",
+      "danh từ không đếm được; measure + relative poverty",
+      [
+        "Relative poverty is set at sixty per cent of median income.",
+        "Relative poverty rose while absolute poverty fell."
+      ],
+      "ˈrelətɪv ˈpɒvəti",
+      1
+    ],
+    [
+      "absolute poverty",
+      "nghèo tuyệt đối",
+      "danh từ không đếm được; absolute poverty + falls",
+      [
+        "Absolute poverty fell worldwide and rose in two regions.",
+        "Absolute poverty means not enough, by any measure."
+      ],
+      "ˈæbsəluːt ˈpɒvəti",
+      1
+    ],
+    [
+      "poverty line",
+      "ngưỡng nghèo",
+      "danh từ đếm được, thường số ít; below + the poverty line",
+      [
+        "A third of the ward lives below the poverty line.",
+        "The poverty line takes no account of local rents."
+      ],
+      "ˈpɒvəti laɪn",
+      1
+    ],
+    [
+      "child poverty",
+      "nghèo ở trẻ em",
+      "danh từ không đếm được; reduce/child poverty + rises",
+      [
+        "Child poverty fell by a third and then returned.",
+        "Child poverty is measured by what the household earns."
+      ],
+      "tʃaɪld ˈpɒvəti",
+      1
+    ],
+    [
+      "in-work poverty",
+      "nghèo dù có việc làm",
+      "danh từ không đếm được; in-work poverty + grows",
+      [
+        "In-work poverty now affects more households than unemployment.",
+        "In-work poverty is a wage problem, not a work-ethic one."
+      ],
+      "ɪn wɜːk ˈpɒvəti",
+      1
+    ],
+    [
+      "means testing",
+      "việc xét điều kiện thu nhập",
+      "danh từ không đếm được; introduce + means testing",
+      [
+        "Means testing saves money and deters claimants.",
+        "Means testing added nine forms to a simple payment."
+      ],
+      "miːnz ˈtestɪŋ",
+      1
+    ],
+    [
+      "safety net",
+      "lưới an sinh xã hội",
+      "danh từ đếm được, thường số ít; a + safety net + catches",
+      [
+        "The safety net has holes the size of a household.",
+        "A safety net exists to be used, not admired."
+      ],
+      "ˈseɪfti net",
+      1
+    ],
+    [
+      "discrimination",
+      "sự phân biệt đối xử",
+      "danh từ không đếm được; face/prove + discrimination",
+      [
+        "Discrimination is easiest to prove and hardest to live with.",
+        "She faced discrimination at every interview and could show none of it."
+      ],
+      "dɪˌskrɪmɪˈneɪʃn",
+      0
+    ],
+    [
+      "direct discrimination",
+      "phân biệt đối xử trực tiếp",
+      "danh từ không đếm được; direct discrimination + is unlawful",
+      [
+        "Direct discrimination is unlawful and comparatively rare now.",
+        "The refusal was direct discrimination in writing."
+      ],
+      "daɪˈrekt dɪˌskrɪmɪˈneɪʃn",
+      1
+    ],
+    [
+      "indirect discrimination",
+      "phân biệt đối xử gián tiếp",
+      "danh từ không đếm được; indirect discrimination + occurs",
+      [
+        "Indirect discrimination hides inside neutral rules.",
+        "A height requirement was indirect discrimination against women."
+      ],
+      "ˌɪndəˈrekt dɪˌskrɪmɪˈneɪʃn",
+      1
+    ],
+    [
+      "prejudice",
+      "thành kiến",
+      "đếm được hoặc không; challenge/deep-seated + prejudice",
+      [
+        "Prejudice survives contact better than anyone expects.",
+        "Challenging prejudice takes a generation and a curriculum."
+      ],
+      "ˈpredʒədɪs",
+      0
+    ],
+    [
+      "unconscious bias",
+      "định kiến vô thức",
+      "danh từ không đếm được; unconscious bias + training",
+      [
+        "Unconscious bias training changed nothing measurable.",
+        "Unconscious bias shows up in who gets interviewed."
+      ],
+      "ʌnˈkɒnʃəs ˈbaɪəs",
+      1
+    ],
+    [
+      "racism",
+      "nạn phân biệt chủng tộc",
+      "danh từ không đếm được; experience/institutional + racism",
+      [
+        "Institutional racism was named in the report of 1999.",
+        "Racism in housing was open and legal within living memory."
+      ],
+      "ˈreɪsɪzəm",
+      0
+    ],
+    [
+      "sexism",
+      "sự phân biệt giới tính",
+      "danh từ không đếm được; everyday/challenge + sexism",
+      [
+        "Everyday sexism filled nine notebooks of evidence.",
+        "Sexism in that trade was simply the furniture."
+      ],
+      "ˈseksɪzəm",
+      0
+    ],
+    [
+      "ageism",
+      "sự phân biệt tuổi tác",
+      "danh từ không đếm được; face + ageism",
+      [
+        "Ageism begins in recruitment at about fifty.",
+        "Ageism is the one prejudice everyone expects to meet."
+      ],
+      "ˈeɪdʒɪzəm",
+      0
+    ],
+    [
+      "homophobia",
+      "sự kì thị người đồng tính",
+      "danh từ không đếm được; tackle + homophobia",
+      [
+        "Homophobia in the changing room ended three careers.",
+        "Tackling homophobia in schools took a change of law."
+      ],
+      "ˌhəʊməˈfəʊbiə",
+      0
+    ],
+    [
+      "xenophobia",
+      "sự bài ngoại",
+      "danh từ không đếm được; stoke/confront + xenophobia",
+      [
+        "Xenophobia rose with the closures, not with the arrivals.",
+        "The campaign stoked xenophobia and denied doing so."
+      ],
+      "ˌzenəˈfəʊbiə",
+      0
+    ],
+    [
+      "segregation",
+      "sự phân tách giữa các nhóm",
+      "danh từ không đếm được; racial/residential + segregation",
+      [
+        "Residential segregation shapes which school a child attends.",
+        "Segregation was never written down here and operated anyway."
+      ],
+      "ˌseɡrɪˈɡeɪʃn",
+      0
+    ],
+    [
+      "social exclusion",
+      "sự loại trừ xã hội",
+      "danh từ không đếm được; tackle + social exclusion",
+      [
+        "Social exclusion is about buses as much as about income.",
+        "Social exclusion means not being able to take part."
+      ],
+      "ˈsəʊʃl ɪkˈskluːʒn",
+      1
+    ],
+    [
+      "marginalisation",
+      "sự gạt ra bên lề xã hội",
+      "danh từ không đếm được; the + marginalisation + of + N",
+      [
+        "The marginalisation of the whole district took one decade.",
+        "Marginalisation is maintained by small daily refusals."
+      ],
+      "ˌmɑːdʒɪnəlaɪˈzeɪʃn",
+      0
+    ],
+    [
+      "inclusion",
+      "sự hoà nhập",
+      "danh từ không đếm được; promote/social + inclusion",
+      [
+        "Inclusion costs money and saves more.",
+        "Social inclusion was the stated aim of every scheme."
+      ],
+      "ɪnˈkluːʒn",
+      0
+    ],
+    [
+      "workforce diversity",
+      "sự đa dạng trong lực lượng lao động",
+      "danh từ không đếm được; improve + workforce diversity",
+      [
+        "Workforce diversity improved at entry and not above it.",
+        "Workforce diversity is reported annually and changed slowly."
+      ],
+      "ˈwɜːkfɔːs daɪˈvɜːsəti",
+      1
+    ],
+    [
+      "gender equality",
+      "bình đẳng giới",
+      "danh từ không đếm được; advance + gender equality",
+      [
+        "Gender equality in pay is still a generation away.",
+        "Gender equality advanced fastest where childcare was funded."
+      ],
+      "ˈdʒendə iˈkwɒləti",
+      1
+    ],
+    [
+      "gender pay gap",
+      "khoảng cách tiền lương theo giới",
+      "danh từ đếm được; report/close + the gender pay gap",
+      [
+        "The gender pay gap widens sharply after the first child.",
+        "Reporting the gender pay gap became compulsory in 2017."
+      ],
+      "ˈdʒendə peɪ ɡæp",
+      1
+    ],
+    [
+      "equal pay",
+      "trả lương bình đẳng",
+      "danh từ không đếm được; demand/win + equal pay",
+      [
+        "The equal pay case took eleven years.",
+        "Equal pay for equal work was law long before it was practice."
+      ],
+      "ˈiːkwəl peɪ",
+      1
+    ],
+    [
+      "equal opportunity",
+      "cơ hội bình đẳng",
+      "danh từ đếm được hoặc không; an + equal opportunity + policy",
+      [
+        "The equal opportunity policy was a paragraph and a poster.",
+        "Equal opportunity means nothing without equal information."
+      ],
+      "ˈiːkwəl ˌɒpəˈtjuːnəti",
+      1
+    ],
+    [
+      "positive action",
+      "biện pháp hỗ trợ nhóm yếu thế",
+      "danh từ không đếm được; take + positive action",
+      [
+        "Positive action is lawful; positive discrimination is not.",
+        "They took positive action to recruit in two wards."
+      ],
+      "ˈpɒzətɪv ˈækʃn",
+      1
+    ],
+    [
+      "diversity target",
+      "chỉ tiêu đa dạng nhân sự",
+      "danh từ đếm được; set/miss + a diversity target",
+      [
+        "The diversity target was missed for nine years running.",
+        "A diversity target without a pipeline is decoration."
+      ],
+      "daɪˈvɜːsəti ˈtɑːɡɪt",
+      1
+    ],
+    [
+      "disability",
+      "tình trạng khuyết tật",
+      "đếm được hoặc không; a physical/live with + a disability",
+      [
+        "A fifth of working-age adults live with a disability.",
+        "Disability is produced by stairs as much as by bodies."
+      ],
+      "ˌdɪsəˈbɪləti",
+      0
+    ],
+    [
+      "accessibility",
+      "khả năng tiếp cận",
+      "danh từ không đếm được; improve + accessibility",
+      [
+        "Accessibility was added to the plan after the objections.",
+        "Accessibility means the whole journey, not one ramp."
+      ],
+      "əkˌsesəˈbɪləti",
+      0
+    ],
+    [
+      "reasonable adjustment",
+      "sự điều chỉnh hợp lí (cho người khuyết tật)",
+      "danh từ đếm được; make/refuse + a reasonable adjustment",
+      [
+        "The reasonable adjustment was a chair and a later start.",
+        "Refusing a reasonable adjustment is unlawful."
+      ],
+      "ˈriːznəbl əˈdʒʌstmənt",
+      1
+    ],
+    [
+      "accessible design",
+      "thiết kế dễ tiếp cận",
+      "danh từ không đếm được; accessible design + from the start",
+      [
+        "Accessible design from the start costs almost nothing extra.",
+        "Accessible design benefits everyone with a pushchair too."
+      ],
+      "əkˈsesəbl dɪˈzaɪn",
+      1
+    ],
+    [
+      "equal rights",
+      "quyền bình đẳng",
+      "danh từ số nhiều; demand/win + equal rights",
+      [
+        "Equal rights in law arrived decades before equal treatment.",
+        "They campaigned for equal rights in tenancy and pay."
+      ],
+      "ˈiːkwəl raɪts",
+      1
+    ],
+    [
+      "minority group",
+      "nhóm thiểu số",
+      "danh từ đếm được; a + minority group + is underrepresented",
+      [
+        "Two minority groups make up a third of the ward.",
+        "A minority group in one town is the majority in the next."
+      ],
+      "maɪˈnɒrəti ɡruːp",
+      1
+    ],
+    [
+      "ethnic minority",
+      "dân tộc thiểu số",
+      "danh từ đếm được; an + ethnic minority + community",
+      [
+        "Ethnic minority households are twice as likely to rent.",
+        "The ethnic minority population doubled in a generation."
+      ],
+      "ˈeθnɪk maɪˈnɒrəti",
+      1
+    ],
+    [
+      "underrepresented group",
+      "nhóm ít được đại diện",
+      "danh từ đếm được; an + underrepresented group",
+      [
+        "Nine underrepresented groups were named in the strategy.",
+        "An underrepresented group on the board changes the questions asked."
+      ],
+      "ˌʌndəreprɪˈzentɪd ɡruːp",
+      1
+    ],
+    [
+      "structural barrier",
+      "rào cản mang tính cơ cấu",
+      "danh từ đếm được; remove/a + structural barrier",
+      [
+        "The structural barrier was the cost of the uniform.",
+        "Structural barriers are invisible to whoever is not stopped by them."
+      ],
+      "ˈstrʌktʃərəl ˈbæriə",
+      1
+    ],
+    [
+      "social justice",
+      "công bằng xã hội",
+      "danh từ không đếm được; pursue + social justice",
+      [
+        "Social justice is the word used when charity is not enough.",
+        "They pursued social justice through the tenancy courts."
+      ],
+      "ˈsəʊʃl ˈdʒʌstɪs",
+      1
+    ],
+    [
+      "wealth redistribution",
+      "tái phân phối của cải",
+      "danh từ không đếm được; wealth redistribution + through tax",
+      [
+        "Wealth redistribution through tax is slower than through housing.",
+        "Nine measures of wealth redistribution were proposed and two passed."
+      ],
+      "welθ ˌriːdɪstrɪˈbjuːʃn",
+      1
+    ],
+    [
+      "opportunity gap",
+      "khoảng cách về cơ hội",
+      "danh từ đếm được, thường số ít; close + the opportunity gap",
+      [
+        "The opportunity gap opens before school and never closes.",
+        "Closing the opportunity gap costs more than any examination reform."
+      ],
+      "ˌɒpəˈtjuːnəti ɡæp",
+      1
+    ],
+    [
+      "minimum income",
+      "mức thu nhập tối thiểu",
+      "danh từ đếm được; guarantee/a + minimum income",
+      [
+        "A guaranteed minimum income was trialled in two towns.",
+        "The minimum income standard is calculated by asking people."
+      ],
+      "ˈmɪnɪməm ˈɪnkʌm",
+      1
+    ],
+    [
+      "advocacy group",
+      "nhóm vận động bảo vệ quyền lợi",
+      "danh từ đếm được; an + advocacy group + campaigns",
+      [
+        "The advocacy group accompanied claimants to every hearing.",
+        "An advocacy group of nine volunteers changed the policy."
+      ],
+      "ˈædvəkəsi ɡruːp",
+      1
+    ],
+    [
+      "anti-discrimination law",
+      "luật chống phân biệt đối xử",
+      "danh từ đếm được; pass/enforce + anti-discrimination law",
+      [
+        "Anti-discrimination law is strong on paper and slow in court.",
+        "Anti-discrimination law reached employment before housing."
+      ],
+      "ˈænti dɪˌskrɪmɪˈneɪʃn lɔː",
+      1
+    ],
+    [
+      "caste",
+      "đẳng cấp, chế độ đẳng cấp",
+      "danh từ đếm được; caste + discrimination",
+      [
+        "Caste discrimination follows migration across continents.",
+        "Caste is not mentioned in the law here."
+      ],
+      "kɑːst",
+      0
+    ],
+    [
+      "social stigma",
+      "sự kì thị xã hội",
+      "danh từ đếm được hoặc không; attach/reduce + social stigma",
+      [
+        "The social stigma kept half the claimants away.",
+        "Social stigma attaches to the benefit, not the need."
+      ],
+      "ˈsəʊʃl ˈstɪɡmə",
+      1
+    ],
+    [
+      "food insecurity",
+      "tình trạng mất an ninh lương thực",
+      "danh từ không đếm được; measure + food insecurity",
+      [
+        "Food insecurity is measured by what households skip.",
+        "Food insecurity trebled among families with children."
+      ],
+      "fuːd ˌɪnsɪˈkjʊərəti",
+      1
+    ],
+    [
+      "living wage campaign",
+      "chiến dịch đòi lương đủ sống",
+      "danh từ đếm được; a + living wage campaign + wins",
+      [
+        "The living wage campaign won nine employers in a year.",
+        "A living wage campaign began in one hospital canteen."
+      ],
+      "ˈlɪvɪŋ weɪdʒ kæmˈpeɪn",
+      1
+    ],
+    [
+      "universal provision",
+      "chế độ phổ cập cho mọi người",
+      "danh từ không đếm được; universal provision + of + N",
+      [
+        "Universal provision costs more and reaches everyone.",
+        "Universal provision of school meals removed the stigma overnight."
+      ],
+      "ˌjuːnɪˈvɜːsl prəˈvɪʒn",
+      1
+    ],
+    [
+      "discriminate",
+      "phân biệt đối xử",
+      "discriminate against + sb",
+      [
+        "The rule discriminated against anyone without a car.",
+        "They discriminated by postcode and called it risk."
+      ],
+      "dɪˈskrɪmɪneɪt",
+      2
+    ],
+    [
+      "exclude",
+      "loại ra, gạt ra",
+      "exclude + sb + from + N; thường bị động",
+      [
+        "Whole households were excluded from the scheme by one clause.",
+        "They excluded part-time staff from the bonus."
+      ],
+      "ɪkˈskluːd",
+      2
+    ],
+    [
+      "marginalise",
+      "gạt ra bên lề",
+      "marginalise + sb; thường bị động",
+      [
+        "The dialect speakers were marginalised in their own county.",
+        "Policy marginalised the people it was written for."
+      ],
+      "ˈmɑːdʒɪnəlaɪz",
+      2
+    ],
+    [
+      "empower",
+      "trao quyền, tạo khả năng",
+      "empower + sb + to + V",
+      [
+        "The scheme empowered tenants to commission the repairs.",
+        "Nothing empowers like a secure tenancy."
+      ],
+      "ɪmˈpaʊə",
+      2
+    ],
+    [
+      "redistribute",
+      "phân phối lại",
+      "redistribute + N; thường bị động",
+      [
+        "Land was redistributed in 1947 and never since.",
+        "They redistributed the budget towards the poorest wards."
+      ],
+      "ˌriːdɪˈstrɪbjuːt",
+      2
+    ],
+    [
+      "segregate",
+      "phân tách, cách li",
+      "segregate + N; thường bị động",
+      [
+        "The two communities were segregated by one road.",
+        "Schools were segregated by selection rather than by law."
+      ],
+      "ˈseɡrɪɡeɪt",
+      2
+    ],
+    [
+      "assimilate",
+      "hoà nhập, đồng hoá",
+      "assimilate; assimilate into + N",
+      [
+        "New arrivals were expected to assimilate within a generation.",
+        "They assimilated through work and football."
+      ],
+      "əˈsɪməleɪt",
+      2
+    ],
+    [
+      "perpetuate",
+      "duy trì, kéo dài (tình trạng xấu)",
+      "perpetuate + N; thường bị động",
+      [
+        "The funding formula perpetuates the gap it was meant to close.",
+        "Selective schooling perpetuates advantage across generations."
+      ],
+      "pəˈpetʃueɪt",
+      2
+    ],
+    [
+      "entrench",
+      "làm bám rễ sâu, củng cố thêm",
+      "entrench + N; thường bị động",
+      [
+        "Low pay entrenched poverty in working households.",
+        "The reform entrenched the advantage of whoever already owned."
+      ],
+      "ɪnˈtrentʃ",
+      2
+    ],
+    [
+      "widen",
+      "mở rộng khoảng cách",
+      "widen + N; thường bị động",
+      [
+        "The gap widened in every year of the freeze.",
+        "Tax changes widened the difference between the two groups."
+      ],
+      "ˈwaɪdn",
+      2
+    ],
+    [
+      "narrow",
+      "thu hẹp (khoảng cách, chênh lệch)",
+      "narrow + N; thường bị động",
+      [
+        "The gap narrowed for a decade and then reopened.",
+        "Free meals narrowed the attainment difference measurably."
+      ],
+      "ˈnærəʊ",
+      2
+    ],
+    [
+      "equal",
+      "bình đẳng, ngang nhau",
+      "equal + N (treatment, access)",
+      [
+        "Equal treatment in law is not equal treatment at the counter.",
+        "They have equal access and unequal journeys."
+      ],
+      "ˈiːkwəl",
+      3
+    ],
+    [
+      "unequal",
+      "không bình đẳng",
+      "unequal + N (society, distribution)",
+      [
+        "The distribution is unequal by design, not by accident.",
+        "An unequal society pays for it in other budgets."
+      ],
+      "ʌnˈiːkwəl",
+      3
+    ],
+    [
+      "equitable",
+      "công bằng, hợp lí",
+      "an equitable + N (settlement, distribution)",
+      [
+        "An equitable settlement gave the smaller authorities more.",
+        "Equitable is not the same as identical."
+      ],
+      "ˈekwɪtəbl",
+      3
+    ],
+    [
+      "fair",
+      "công bằng",
+      "fair + N (treatment, share)",
+      [
+        "A fair share of what, measured how, decided by whom.",
+        "Fair treatment costs nothing and is rationed anyway."
+      ],
+      "feə",
+      3
+    ],
+    [
+      "unfair",
+      "không công bằng",
+      "unfair + N (dismissal, advantage)",
+      [
+        "The tribunal found unfair dismissal in both cases.",
+        "An unfair advantage inherited looks like merit from inside."
+      ],
+      "ʌnˈfeə",
+      3
+    ],
+    [
+      "disadvantaged",
+      "thiệt thòi, yếu thế",
+      "a disadvantaged + N (area, pupil)",
+      [
+        "Disadvantaged pupils lost the most during the closures.",
+        "The most disadvantaged wards have the fewest services."
+      ],
+      "ˌdɪsədˈvɑːntɪdʒd",
+      3
+    ],
+    [
+      "underprivileged",
+      "có hoàn cảnh khó khăn",
+      "an underprivileged + N (background, household)",
+      [
+        "She came from an underprivileged background and never mentioned it.",
+        "Underprivileged households pay more for credit and for heat."
+      ],
+      "ˌʌndəˈprɪvəlɪdʒd",
+      3
+    ],
+    [
+      "privileged",
+      "có đặc quyền",
+      "a privileged + N (background, minority)",
+      [
+        "A privileged minority sat on every panel.",
+        "He had a privileged education and spent it on public work."
+      ],
+      "ˈprɪvəlɪdʒd",
+      3
+    ],
+    [
+      "marginalised",
+      "bị gạt ra bên lề",
+      "a marginalised + N (group, community)",
+      [
+        "Marginalised communities were consulted last and affected first.",
+        "A marginalised group has no shortage of analysis about it."
+      ],
+      "ˈmɑːdʒɪnəlaɪzd",
+      3
+    ],
+    [
+      "inclusive",
+      "mang tính hoà nhập",
+      "an inclusive + N (school, design)",
+      [
+        "An inclusive school keeps the pupils other schools exclude.",
+        "Inclusive design starts at the drawing, not the retrofit."
+      ],
+      "ɪnˈkluːsɪv",
+      3
+    ],
+    [
+      "barrier-free",
+      "không rào cản (tiếp cận)",
+      "a barrier-free + N (entrance, route)",
+      [
+        "Only two entrances are barrier-free.",
+        "A barrier-free route matters more than a single ramp."
+      ],
+      "ˈbæriə friː",
+      3
+    ],
+    [
+      "discriminatory",
+      "mang tính phân biệt đối xử",
+      "a discriminatory + N (practice, rule)",
+      [
+        "The practice was discriminatory and entirely routine.",
+        "A discriminatory rule can be written in neutral words."
+      ],
+      "dɪˈskrɪmɪnətri",
+      3
+    ],
+    [
+      "systemic",
+      "mang tính hệ thống",
+      "systemic + N (inequality, bias)",
+      [
+        "Systemic inequality outlives every individual intention.",
+        "The report called the problem systemic and named nobody."
+      ],
+      "sɪˈstemɪk",
+      3
+    ],
+    [
+      "entrenched",
+      "đã cố hữu, khó thay đổi",
+      "entrenched + N (poverty, advantage)",
+      [
+        "Entrenched poverty needs more than a training scheme.",
+        "Entrenched advantage defends itself politely."
+      ],
+      "ɪnˈtrentʃt",
+      3
+    ],
+    [
+      "meritocratic",
+      "trọng tài năng, theo thực tài",
+      "a meritocratic + N (system, ideal)",
+      [
+        "The system is meritocratic once you can afford to enter it.",
+        "A meritocratic ideal flatters whoever has already won."
+      ],
+      "ˌmerɪtəˈkrætɪk",
+      3
+    ],
+    [
+      "speak up for",
+      "lên tiếng bảo vệ",
+      "speak up for + sb; không tách được",
+      [
+        "One councillor spoke up for the tenants.",
+        "Nobody spoke up for the night staff at the hearing."
+      ],
+      "spiːk ʌp fɔː",
+      4
+    ],
+    [
+      "stand up for",
+      "đứng ra bảo vệ",
+      "stand up for + sb/sth; không tách được",
+      [
+        "They stood up for a colleague nobody else would defend.",
+        "She stood up for the rule and lost the contract."
+      ],
+      "stænd ʌp fɔː",
+      4
+    ],
+    [
+      "shut out",
+      "ngăn cản, không cho tham gia",
+      "shut out + sb hoặc shut + sb + out; tách được",
+      [
+        "Whole trades shut women out until the 1980s.",
+        "The fee shut out exactly the applicants it needed."
+      ],
+      "ʃʌt aʊt",
+      4
+    ],
+    [
+      "leave behind",
+      "bỏ lại phía sau",
+      "leave behind + sb hoặc leave + sb + behind; tách được",
+      [
+        "The recovery left two regions behind entirely.",
+        "Nobody should be left behind, the strategy said."
+      ],
+      "liːv bɪˈhaɪnd",
+      4
+    ],
+    [
+      "do away with",
+      "xoá bỏ",
+      "do away with + N; không tách được",
+      [
+        "They did away with the charge after the campaign.",
+        "Doing away with the test removed the stigma."
+      ],
+      "duː əˈweɪ wɪð",
+      4
+    ],
+    [
+      "miss out on",
+      "lỡ mất, bỏ lỡ",
+      "miss out on + N; không tách được",
+      [
+        "Children missed out on nine months of teaching.",
+        "She missed out on the grant by one week."
+      ],
+      "mɪs aʊt ɒn",
+      4
+    ],
+    [
+      "keep down",
+      "kìm hãm, giữ ở mức thấp",
+      "keep down + N hoặc keep + N + down; tách được",
+      [
+        "Wages were kept down for a decade.",
+        "Nothing keeps a household down like insecure housing."
+      ],
+      "kiːp daʊn",
+      4
+    ],
+    [
+      "pick on",
+      "chèn ép, bắt nạt",
+      "pick on + sb; không tách được",
+      [
+        "Inspectors picked on the smallest traders.",
+        "He was picked on for his accent and lost it."
+      ],
+      "pɪk ɒn",
+      4
+    ],
+    [
+      "the haves and the have-nots",
+      "kẻ giàu người nghèo",
+      "the haves and the have-nots",
+      [
+        "The street divides neatly into the haves and the have-nots.",
+        "Talking about the haves and the have-nots hides the middle."
+      ],
+      "ðə hævz ænd ðə hæv nɒts",
+      5
+    ],
+    [
+      "a two-tier system",
+      "hệ thống hai cấp bất bình đẳng",
+      "be/create + a two-tier system",
+      [
+        "Charging created a two-tier system within one year.",
+        "A two-tier system is defended by whoever is on the upper tier."
+      ],
+      "ə tuː tɪə ˈsɪstəm",
+      5
+    ],
+    [
+      "born with a silver spoon",
+      "sinh ra đã ngậm thìa vàng",
+      "be born with a silver spoon",
+      [
+        "He was born with a silver spoon and worked anyway.",
+        "Being born with a silver spoon explains the confidence."
+      ],
+      "bɔːn wɪð ə ˈsɪlvə spuːn",
+      5
+    ],
+    [
+      "a second-class citizen",
+      "công dân hạng hai",
+      "be treated as + a second-class citizen",
+      [
+        "Nobody should be a second-class citizen in their own town.",
+        "Tenants were treated as second-class citizens at the counter."
+      ],
+      "ə ˈsekənd klɑːs ˈsɪtɪzn",
+      5
+    ],
+    [
+      "a fair crack of the whip",
+      "cơ hội công bằng",
+      "get + a fair crack of the whip",
+      [
+        "The smaller schools never got a fair crack of the whip.",
+        "They asked for a fair crack of the whip and not for charity."
+      ],
+      "ə feə kræk ɒv ðə wɪp",
+      5
+    ],
+    [
+      "the odds are stacked against",
+      "mọi điều kiện đều bất lợi",
+      "the odds are stacked against + sb",
+      [
+        "The odds are stacked against anyone starting from that ward.",
+        "She knew the odds were stacked against her and applied anyway."
+      ],
+      "ðə ɒdz ɑː stækt əˈɡenst",
+      5
+    ],
+    [
+      "a postcode lottery",
+      "dịch vụ may rủi theo nơi ở",
+      "be + a postcode lottery",
+      [
+        "Provision is a postcode lottery and everyone says so.",
+        "A postcode lottery decides who waits nine months."
+      ],
+      "ə ˈpəʊstkəʊd ˈlɒtəri",
+      5
+    ],
+    [
+      "the thin end of the wedge",
+      "bước đầu của điều xấu hơn",
+      "be + the thin end of the wedge",
+      [
+        "The charge was the thin end of the wedge.",
+        "Critics called the pilot the thin end of the wedge."
+      ],
+      "ðə θɪn end ɒv ðə wedʒ",
+      5
+    ],
+    [
+      "social safety valve",
+      "van an toàn xã hội",
+      "danh từ đếm được; act as + a social safety valve",
+      [
+        "Allotments acted as a social safety valve in both wars.",
+        "Night classes were a social safety valve nobody costed."
+      ],
+      "ˈsəʊʃl ˈseɪfti vælv",
+      1
+    ],
+    [
+      "class divide",
+      "hố ngăn cách giữa các tầng lớp",
+      "danh từ đếm được, thường số ít; the + class divide + persists",
+      [
+        "The class divide runs along the railway line.",
+        "The class divide was visible in the dental records."
+      ],
+      "klɑːs dɪˈvaɪd",
+      1
+    ],
+    [
+      "life chances",
+      "cơ hội trong đời",
+      "danh từ số nhiều; improve/damage + life chances",
+      [
+        "Life chances are decided largely before school begins.",
+        "Nine years of insecure housing damaged their life chances."
+      ],
+      "laɪf ˈtʃɑːnsɪz",
+      1
+    ],
+    [
+      "social cohesion",
+      "sự gắn kết xã hội",
+      "danh từ không đếm được; strengthen/erode + social cohesion",
+      [
+        "Social cohesion survived the closures better than anyone predicted.",
+        "Eroding social cohesion takes one bad winter and nine rumours."
+      ],
+      "ˈsəʊʃl kəʊˈhiːʒn",
+      1
+    ],
+    [
+      "community spirit",
+      "tinh thần đoàn kết cộng đồng",
+      "danh từ không đếm được; strong + community spirit",
+      [
+        "Community spirit here is practical and unsentimental.",
+        "Community spirit filled the gap the services left."
+      ],
+      "kəˈmjuːnəti ˈspɪrɪt",
+      1
+    ],
+    [
+      "voluntary sector",
+      "khu vực phi lợi nhuận (thiện nguyện)",
+      "danh từ đếm được, thường số ít; the + voluntary sector + fills gaps",
+      [
+        "The voluntary sector now runs what the council ran.",
+        "The voluntary sector cannot replace a statutory duty."
+      ],
+      "ˈvɒləntri ˈsektə",
+      1
+    ],
+    [
+      "charitable donation",
+      "khoản quyên góp từ thiện",
+      "danh từ đếm được; make/rely on + charitable donations",
+      [
+        "Charitable donations funded the whole kitchen.",
+        "Charitable donations fall exactly when need rises."
+      ],
+      "ˈtʃærətəbl dəʊˈneɪʃn",
+      1
+    ],
+    [
+      "mutual aid",
+      "tương trợ lẫn nhau",
+      "danh từ không đếm được; organise + mutual aid",
+      [
+        "Mutual aid groups delivered food within a week.",
+        "Mutual aid is older than the welfare state here."
+      ],
+      "ˈmjuːtʃuəl eɪd",
+      1
+    ],
+    [
+      "social capital",
+      "vốn xã hội",
+      "danh từ không đếm được; build/lose + social capital",
+      [
+        "Social capital is who you can ask for a favour.",
+        "Demolition destroyed social capital nobody had measured."
+      ],
+      "ˈsəʊʃl ˈkæpɪtl",
+      1
+    ],
+    [
+      "social enterprise",
+      "doanh nghiệp xã hội",
+      "danh từ đếm được; run/a + social enterprise",
+      [
+        "The social enterprise trains nine people a year.",
+        "A social enterprise took over the shut laundry."
+      ],
+      "ˈsəʊʃl ˈentəpraɪz",
+      1
+    ],
+    [
+      "grassroots organisation",
+      "tổ chức cộng đồng tự phát",
+      "danh từ đếm được; a + grassroots organisation + forms",
+      [
+        "A grassroots organisation ran the campaign from a kitchen.",
+        "Grassroots organisations outlast most funded projects."
+      ],
+      "ˈɡrɑːsruːts ˌɔːɡənaɪˈzeɪʃn",
+      1
+    ],
+    [
+      "public service",
+      "dịch vụ công",
+      "danh từ đếm được; a + public service + ethos",
+      [
+        "The public service ethos survived three restructurings.",
+        "A public service is judged by who it fails."
+      ],
+      "ˈpʌblɪk ˈsɜːvɪs",
+      1
+    ],
+    [
+      "social worker",
+      "nhân viên công tác xã hội",
+      "danh từ đếm được; a + social worker + visits",
+      [
+        "One social worker carries thirty families.",
+        "The social worker was the only person who returned a call."
+      ],
+      "ˈsəʊʃl ˈwɜːkə",
+      1
+    ],
+    [
+      "benefit claimant",
+      "người nhận trợ cấp",
+      "danh từ đếm được; a + benefit claimant + reports",
+      [
+        "Benefit claimants must report any change within seven days.",
+        "The benefit claimant had worked for thirty years first."
+      ],
+      "ˈbenɪfɪt ˈkleɪmənt",
+      1
+    ],
+    [
+      "benefit sanction",
+      "biện pháp cắt trợ cấp",
+      "danh từ đếm được; impose/a + benefit sanction",
+      [
+        "A benefit sanction removed her income for four weeks.",
+        "Benefit sanctions were imposed for missing one appointment."
+      ],
+      "ˈbenɪfɪt ˈsæŋkʃn",
+      1
+    ],
+    [
+      "cash transfer",
+      "trợ cấp tiền mặt (trực tiếp)",
+      "danh từ đếm được; a + cash transfer + reaches",
+      [
+        "A direct cash transfer reaches households faster than vouchers.",
+        "Cash transfers were trialled in nine districts."
+      ],
+      "kæʃ ˈtrænsfɜː",
+      1
+    ],
+    [
+      "hardship fund",
+      "quỹ hỗ trợ khó khăn",
+      "danh từ đếm được; apply to/a + hardship fund",
+      [
+        "The hardship fund paid for the school shoes.",
+        "A hardship fund of nine thousand serves the whole college."
+      ],
+      "ˈhɑːdʃɪp fʌnd",
+      1
+    ],
+    [
+      "free school meals",
+      "suất ăn học đường miễn phí",
+      "danh từ số nhiều; be eligible for + free school meals",
+      [
+        "Free school meals are the only hot meal for some children.",
+        "Eligibility for free school meals is the standard measure of need."
+      ],
+      "friː skuːl miːlz",
+      1
+    ],
+    [
+      "pupil premium",
+      "kinh phí hỗ trợ học sinh khó khăn",
+      "danh từ không đếm được; receive + pupil premium",
+      [
+        "The pupil premium follows the child, not the school.",
+        "Pupil premium funding paid for two teaching assistants."
+      ],
+      "ˈpjuːpl ˈpriːmiəm",
+      1
+    ],
+    [
+      "holiday hunger",
+      "thiếu ăn trong kì nghỉ học",
+      "danh từ không đếm được; tackle + holiday hunger",
+      [
+        "Holiday hunger appears every August in the same streets.",
+        "Church halls tackle holiday hunger with nine volunteers."
+      ],
+      "ˈhɒlədeɪ ˈhʌŋɡə",
+      1
+    ],
+    [
+      "transport poverty",
+      "nghèo về khả năng đi lại",
+      "danh từ không đếm được; transport poverty + isolates",
+      [
+        "Transport poverty isolates whole villages after six.",
+        "Transport poverty is measured in missed appointments."
+      ],
+      "ˈtrænspɔːt ˈpɒvəti",
+      1
+    ],
+    [
+      "life expectancy gap",
+      "khoảng cách tuổi thọ",
+      "danh từ đếm được, thường số ít; the + life expectancy gap",
+      [
+        "The life expectancy gap between those two wards is nine years.",
+        "The life expectancy gap widened through the last decade."
+      ],
+      "laɪf ɪkˈspektənsi ɡæp",
+      1
+    ],
+    [
+      "care leaver",
+      "người rời hệ thống chăm sóc thay thế",
+      "danh từ đếm được; a + care leaver + needs",
+      [
+        "Care leavers are housed last and evicted first.",
+        "A care leaver at eighteen has no family to return to."
+      ],
+      "keə ˈliːvə",
+      1
+    ],
+    [
+      "lone parent",
+      "cha mẹ đơn thân",
+      "danh từ đếm được; a + lone parent + works",
+      [
+        "Lone parents were pushed into the lowest-paid shifts.",
+        "A lone parent with two children cannot work those hours."
+      ],
+      "ləʊn ˈpeərənt",
+      1
+    ],
+    [
+      "unpaid carer",
+      "người chăm sóc không được trả công",
+      "danh từ đếm được; an + unpaid carer + saves the state",
+      [
+        "Unpaid carers save the state more than the health budget.",
+        "She has been an unpaid carer since she was nineteen."
+      ],
+      "ˌʌnˈpeɪd ˈkeərə",
+      1
+    ],
+    [
+      "newcomer",
+      "người mới đến",
+      "danh từ đếm được; a + newcomer + settles",
+      [
+        "Newcomers filled the empty terraces and the empty school.",
+        "A newcomer learns the unwritten rules in a fortnight."
+      ],
+      "ˈnjuːkʌmə",
+      0
+    ],
+    [
+      "traveller community",
+      "cộng đồng du cư",
+      "danh từ đếm được; a + traveller community + lives",
+      [
+        "The traveller community has used that field for a century.",
+        "Traveller communities have the worst health outcomes recorded."
+      ],
+      "ˈtrævələ kəˈmjuːnəti",
+      1
+    ],
+    [
+      "disability benefit",
+      "trợ cấp khuyết tật",
+      "danh từ không đếm được; claim/assess for + disability benefit",
+      [
+        "The disability benefit assessment took nine months.",
+        "Disability benefit was refused and granted on appeal."
+      ],
+      "ˌdɪsəˈbɪləti ˈbenɪfɪt",
+      1
+    ],
+    [
+      "wheelchair user",
+      "người dùng xe lăn",
+      "danh từ đếm được; a + wheelchair user + cannot enter",
+      [
+        "A wheelchair user cannot enter nine shops on that parade.",
+        "Wheelchair users were consulted after the plans were drawn."
+      ],
+      "ˈwiːltʃeə ˈjuːzə",
+      1
+    ],
+    [
+      "accessible information",
+      "thông tin dễ tiếp cận",
+      "danh từ không đếm được; provide + accessible information",
+      [
+        "Accessible information means plain words and large print.",
+        "They provided accessible information only after the complaint."
+      ],
+      "əkˈsesəbl ˌɪnfəˈmeɪʃn",
+      1
+    ],
+    [
+      "hate incident",
+      "vụ việc do thù ghét (định kiến)",
+      "danh từ đếm được; report/record + a hate incident",
+      [
+        "Nine hate incidents were recorded in one month.",
+        "A hate incident need not be a crime to be reported."
+      ],
+      "heɪt ˈɪnsɪdənt",
+      1
+    ],
+    [
+      "workplace bullying",
+      "bắt nạt nơi công sở",
+      "danh từ không đếm được; report + workplace bullying",
+      [
+        "Workplace bullying drove four staff out in a year.",
+        "Workplace bullying is reported late or never."
+      ],
+      "ˈwɜːkpleɪs ˈbʊliɪŋ",
+      1
+    ],
+    [
+      "complaints procedure",
+      "thủ tục khiếu nại",
+      "danh từ đếm được; follow/a + complaints procedure",
+      [
+        "The complaints procedure runs to nine stages.",
+        "A complaints procedure nobody can follow protects the institution."
+      ],
+      "kəmˈpleɪnts prəˈsiːdʒə",
+      1
+    ],
+    [
+      "advice centre",
+      "trung tâm tư vấn hỗ trợ",
+      "danh từ đếm được; an + advice centre + opens",
+      [
+        "The advice centre sees ninety people a week.",
+        "An advice centre closed and the arrears rose."
+      ],
+      "ədˈvaɪs ˈsentə",
+      1
+    ],
+    [
+      "drop-in centre",
+      "điểm hỗ trợ không cần hẹn",
+      "danh từ đếm được; run/a + drop-in centre",
+      [
+        "The drop-in centre opens three mornings a week.",
+        "A drop-in centre asks no questions at the door."
+      ],
+      "drɒp ɪn ˈsentə",
+      1
+    ],
+    [
+      "youth club",
+      "câu lạc bộ thanh thiếu niên",
+      "danh từ đếm được; run/close + a youth club",
+      [
+        "The youth club closed and the shelter was vandalised within a month.",
+        "A youth club with one paid worker served two estates."
+      ],
+      "juːθ klʌb",
+      1
+    ],
+    [
+      "village hall",
+      "nhà văn hoá thôn, hội trường làng",
+      "danh từ đếm được; book/a + village hall",
+      [
+        "The village hall hosts the surgery, the choir and the vote.",
+        "Nine groups share one village hall."
+      ],
+      "ˈvɪlɪdʒ hɔːl",
+      1
+    ],
+    [
+      "breakfast club",
+      "chương trình bữa sáng tại trường",
+      "danh từ đếm được; run/a + breakfast club",
+      [
+        "The breakfast club feeds forty children before lessons.",
+        "A breakfast club improved attendance more than any letter."
+      ],
+      "ˈbrekfəst klʌb",
+      1
+    ],
+    [
+      "after-school club",
+      "câu lạc bộ sau giờ học",
+      "danh từ đếm được; an + after-school club + runs",
+      [
+        "The after-school club lets parents finish a shift.",
+        "Nine after-school clubs were cut in one budget."
+      ],
+      "ˈɑːftə skuːl klʌb",
+      1
+    ],
+    [
+      "befriending scheme",
+      "chương trình kết bạn hỗ trợ",
+      "danh từ đếm được; run/a + befriending scheme",
+      [
+        "The befriending scheme pairs volunteers with isolated residents.",
+        "A befriending scheme costs a room and a kettle."
+      ],
+      "bɪˈfrendɪŋ skiːm",
+      1
+    ],
+    [
+      "mentoring scheme",
+      "chương trình kèm cặp",
+      "danh từ đếm được; run/a + mentoring scheme",
+      [
+        "The mentoring scheme paired pupils with former pupils.",
+        "A mentoring scheme ran for nine years on volunteers."
+      ],
+      "ˈmentərɪŋ skiːm",
+      1
+    ],
+    [
+      "outreach work",
+      "công tác tiếp cận cộng đồng",
+      "danh từ không đếm được; do + outreach work",
+      [
+        "Outreach work finds the people a letter never reaches.",
+        "Outreach work was the first budget cut."
+      ],
+      "ˈaʊtriːtʃ wɜːk",
+      1
+    ],
+    [
+      "equality impact assessment",
+      "đánh giá tác động về bình đẳng",
+      "danh từ đếm được; carry out + an equality impact assessment",
+      [
+        "The equality impact assessment was written after the decision.",
+        "An equality impact assessment is a form or a question, depending who signs it."
+      ],
+      "iˈkwɒləti ˈɪmpækt əˈsesmənt",
+      1
+    ],
+    [
+      "household survey",
+      "cuộc điều tra hộ gia đình",
+      "danh từ đếm được; conduct/a + household survey",
+      [
+        "The household survey asked nine thousand families the same question.",
+        "A household survey misses anyone without an address."
+      ],
+      "ˈhaʊshəʊld ˈsɜːveɪ",
+      1
+    ],
+    [
+      "needs assessment",
+      "việc đánh giá nhu cầu",
+      "danh từ đếm được; carry out/a + needs assessment",
+      [
+        "The needs assessment took four months and two visits.",
+        "A needs assessment decides what help arrives."
+      ],
+      "niːdz əˈsesmənt",
+      1
+    ],
+    [
+      "participation rate",
+      "tỉ lệ tham gia",
+      "danh từ đếm được; a low/the + participation rate",
+      [
+        "The participation rate among the poorest fifth barely moved.",
+        "Participation rates rose once the bus was free."
+      ],
+      "pɑːˌtɪsɪˈpeɪʃn reɪt",
+      1
+    ],
+    [
+      "representation",
+      "sự đại diện",
+      "danh từ không đếm được; improve/lack + representation",
+      [
+        "Representation on the board changed which questions were asked.",
+        "They had numbers and no representation."
+      ],
+      "ˌreprɪzenˈteɪʃn",
+      0
+    ],
+    [
+      "tokenism",
+      "làm cho có, mang tính hình thức",
+      "danh từ không đếm được; accuse sb of + tokenism",
+      [
+        "One appointment without power is tokenism.",
+        "Tokenism satisfies the report and nobody else."
+      ],
+      "ˈtəʊkənɪzəm",
+      0
+    ],
+    [
+      "solidarity",
+      "tình đoàn kết",
+      "danh từ không đếm được; show/express + solidarity",
+      [
+        "Solidarity between the two trades held through nine weeks.",
+        "They showed solidarity in the practical way: with money."
+      ],
+      "ˌsɒlɪˈdærəti",
+      0
+    ],
+    [
+      "advocate",
+      "lên tiếng ủng hộ",
+      "advocate + N; advocate for + sb",
+      [
+        "She advocated for tenants without charging a fee.",
+        "They advocate a single simple payment."
+      ],
+      "ˈædvəkeɪt",
+      2
+    ],
+    [
+      "protest",
+      "phản đối",
+      "protest against + N; protest about + N",
+      [
+        "Residents protested against the closure for nine months.",
+        "They protested about the charge and it was withdrawn."
+      ],
+      "prəˈtest",
+      2
+    ],
+    [
+      "volunteer",
+      "tình nguyện làm",
+      "volunteer; volunteer to + V",
+      [
+        "Nine neighbours volunteered on the first morning.",
+        "She volunteers at the advice centre every Thursday."
+      ],
+      "ˌvɒlənˈtɪə",
+      2
+    ],
+    [
+      "contribute",
+      "đóng góp",
+      "contribute + N + to + N",
+      [
+        "A local firm contributed the whole kitchen.",
+        "They contribute the surplus to the food bank every week."
+      ],
+      "kənˈtrɪbjuːt",
+      2
+    ],
+    [
+      "fundraise",
+      "gây quỹ",
+      "fundraise; fundraise for + N",
+      [
+        "They fundraised for a minibus for two years.",
+        "The club fundraises through a single summer fair."
+      ],
+      "ˈfʌndreɪz",
+      2
+    ],
+    [
+      "assist",
+      "trợ giúp",
+      "assist + sb + with + N",
+      [
+        "Volunteers assist claimants with the online forms.",
+        "She was assisted by a neighbour who understood the system."
+      ],
+      "əˈsɪst",
+      2
+    ],
+    [
+      "signpost",
+      "chỉ dẫn tới nơi hỗ trợ",
+      "signpost + sb + to + N",
+      [
+        "The centre signposts people to legal advice.",
+        "They were signposted to three services and helped by none."
+      ],
+      "ˈsaɪnpəʊst",
+      2
+    ],
+    [
+      "prioritise",
+      "ưu tiên",
+      "prioritise + N; thường bị động",
+      [
+        "The worst housing was prioritised for inspection.",
+        "They prioritised the wards with the youngest population."
+      ],
+      "praɪˈɒrətaɪz",
+      2
+    ],
+    [
+      "ring-fence",
+      "dành riêng (kinh phí)",
+      "ring-fence + N; thường bị động",
+      [
+        "The money was ring-fenced for the two poorest wards.",
+        "They ring-fenced the budget and spent it elsewhere."
+      ],
+      "rɪŋ fens",
+      2
+    ],
+    [
+      "means-test",
+      "xét theo điều kiện thu nhập",
+      "means-test + N; thường bị động",
+      [
+        "The payment was means-tested from 2010.",
+        "Means-testing the allowance cost more than it saved."
+      ],
+      "miːnz test",
+      2
+    ],
+    [
+      "low-income",
+      "thu nhập thấp",
+      "a low-income + N (household, area)",
+      [
+        "Low-income households spend a fifth of their money on energy.",
+        "Low-income areas have the fewest cash machines."
+      ],
+      "ləʊ ˈɪnkʌm",
+      3
+    ],
+    [
+      "means-tested",
+      "có xét điều kiện thu nhập",
+      "a means-tested + N (benefit, grant)",
+      [
+        "A means-tested grant reaches fewer people than it should.",
+        "Means-tested support carries a stigma universal support does not."
+      ],
+      "miːnz ˈtestɪd",
+      3
+    ],
+    [
+      "at-risk",
+      "thuộc nhóm nguy cơ",
+      "an at-risk + N (household, group)",
+      [
+        "At-risk households were moved twice in one winter.",
+        "The phrase at-risk does a lot of work in that policy."
+      ],
+      "æt rɪsk",
+      3
+    ],
+    [
+      "eligible",
+      "đủ điều kiện",
+      "be eligible + for + N",
+      [
+        "Nine hundred households are eligible and four hundred claim.",
+        "She was eligible for help and never told."
+      ],
+      "ˈelɪdʒəbl",
+      3
+    ],
+    [
+      "ineligible",
+      "không đủ điều kiện",
+      "be ineligible + for + N",
+      [
+        "He was ineligible by a margin of nine pounds.",
+        "Ineligible applicants are told by letter and not why."
+      ],
+      "ɪnˈelɪdʒəbl",
+      3
+    ],
+    [
+      "destitute",
+      "trắng tay, cùng quẫn",
+      "be/leave sb + destitute",
+      [
+        "The refusal left the family destitute for three weeks.",
+        "Nobody should be destitute in a country with this much housing."
+      ],
+      "ˈdestɪtjuːt",
+      3
+    ],
+    [
+      "well-off",
+      "khá giả",
+      "a well-off + N (household, suburb)",
+      [
+        "The well-off suburbs have the best bus service.",
+        "Well-off households gained most from the tax change."
+      ],
+      "wel ɒf",
+      3
+    ],
+    [
+      "hard-up",
+      "túng thiếu",
+      "be hard-up; a hard-up + N",
+      [
+        "Hard-up families use the launderette rather than buy a machine.",
+        "They were hard-up for nine years and never said so."
+      ],
+      "hɑːd ʌp",
+      3
+    ],
+    [
+      "overlooked",
+      "bị bỏ qua",
+      "an overlooked + N (group, town)",
+      [
+        "Overlooked towns appear in the data and not in the plans.",
+        "The night staff were the overlooked half of the service."
+      ],
+      "ˌəʊvəˈlʊkt",
+      3
+    ],
+    [
+      "voiceless",
+      "không có tiếng nói",
+      "the + voiceless; a voiceless + N",
+      [
+        "The scheme was designed for a voiceless group and without them.",
+        "Nobody is voiceless; some are simply not listened to."
+      ],
+      "ˈvɔɪsləs",
+      3
+    ],
+    [
+      "reach out to",
+      "chủ động tiếp cận",
+      "reach out to + sb; không tách được",
+      [
+        "The centre reached out to households nobody had contacted.",
+        "They reached out to nine families and heard from two."
+      ],
+      "riːtʃ aʊt tuː",
+      4
+    ],
+    [
+      "look out for",
+      "để mắt, trông chừng",
+      "look out for + sb; không tách được",
+      [
+        "Neighbours look out for the older residents in cold weather.",
+        "They looked out for each other through the whole dispute."
+      ],
+      "lʊk aʊt fɔː",
+      4
+    ],
+    [
+      "stick up for",
+      "bảo vệ, bênh vực",
+      "stick up for + sb; không tách được",
+      [
+        "One supervisor stuck up for the whole night shift.",
+        "She sticks up for anyone treated badly at the counter."
+      ],
+      "stɪk ʌp fɔː",
+      4
+    ],
+    [
+      "take on board",
+      "tiếp thu (ý kiến)",
+      "take on board + N hoặc take + N + on board",
+      [
+        "The panel took the objections on board and changed nothing.",
+        "They took on board every comment from the residents."
+      ],
+      "teɪk ɒn bɔːd",
+      4
+    ],
+    [
+      "fall through the net",
+      "bị bỏ sót (khỏi diện hỗ trợ)",
+      "fall through the net",
+      [
+        "Nine households fell through the net entirely.",
+        "Anyone without an address falls through the net."
+      ],
+      "fɔːl θruː ðə net",
+      4
+    ],
+    [
+      "get by",
+      "xoay xở đủ sống",
+      "get by; get by on + N",
+      [
+        "They get by on one wage and a lot of planning.",
+        "She got by for nine months without any help."
+      ],
+      "ɡet baɪ",
+      4
+    ],
+    [
+      "make do",
+      "tạm bằng lòng với những gì có",
+      "make do; make do with + N",
+      [
+        "They made do with one heated room.",
+        "Making do is a skill and not a virtue."
+      ],
+      "meɪk duː",
+      4
+    ],
+    [
+      "scrape by",
+      "chật vật sống qua ngày",
+      "scrape by; scrape by on + N",
+      [
+        "They scraped by until the boiler failed.",
+        "Nine households on that landing scrape by every winter."
+      ],
+      "skreɪp baɪ",
+      4
+    ],
+    [
+      "chip in",
+      "góp tiền chung",
+      "chip in; chip in for + N",
+      [
+        "Neighbours chipped in for the funeral.",
+        "Everyone chipped in and the minibus was bought."
+      ],
+      "tʃɪp ɪn",
+      4
+    ],
+    [
+      "club together",
+      "chung tiền với nhau",
+      "club together + to + V",
+      [
+        "They clubbed together to pay the fare.",
+        "Nine families clubbed together for a single freezer."
+      ],
+      "klʌb təˈɡeðə",
+      4
+    ],
+    [
+      "wage floor",
+      "mức lương tối thiểu (sàn lương)",
+      "danh từ đếm được, thường số ít; set/raise + a wage floor",
+      [
+        "A statutory wage floor removed the worst of the undercutting.",
+        "Raising the wage floor lifted nine thousand households."
+      ],
+      "weɪdʒ flɔː",
+      1
+    ],
+    [
+      "benefit cap",
+      "mức trần trợ cấp",
+      "danh từ đếm được; impose/the + benefit cap",
+      [
+        "The benefit cap takes no account of local rents.",
+        "A benefit cap hits the largest families hardest."
+      ],
+      "ˈbenɪfɪt kæp",
+      1
+    ],
+    [
+      "community transport",
+      "dịch vụ đi lại do cộng đồng tổ chức",
+      "danh từ không đếm được; run + community transport",
+      [
+        "Community transport takes nine passengers to the clinic.",
+        "Community transport replaced the route the company dropped."
+      ],
+      "kəˈmjuːnəti ˈtrænspɔːt",
+      1
+    ],
+    [
+      "disability rights",
+      "quyền của người khuyết tật",
+      "danh từ số nhiều; campaign for + disability rights",
+      [
+        "Disability rights were won by protest, not by committee.",
+        "Disability rights law changed buildings more slowly than attitudes."
+      ],
+      "ˌdɪsəˈbɪləti raɪts",
+      1
+    ],
+    [
+      "gender stereotype",
+      "định kiến giới",
+      "danh từ đếm được; challenge/reinforce + a gender stereotype",
+      [
+        "The advertisement reinforced every gender stereotype going.",
+        "Challenging gender stereotypes begins with the reading books."
+      ],
+      "ˈdʒendə ˈsteriətaɪp",
+      1
+    ],
+    [
+      "equal treatment",
+      "sự đối xử bình đẳng",
+      "danh từ không đếm được; demand/receive + equal treatment",
+      [
+        "Equal treatment at the counter is cheaper than any policy.",
+        "They demanded equal treatment and were offered a leaflet."
+      ],
+      "ˈiːkwəl ˈtriːtmənt",
+      1
+    ],
+    [
+      "charity shop",
+      "cửa hàng từ thiện",
+      "danh từ đếm được; a + charity shop + raises",
+      [
+        "Nine charity shops trade on that high street.",
+        "The charity shop funds the whole advice service."
+      ],
+      "ˈtʃærəti ʃɒp",
+      1
+    ],
+    [
+      "soup kitchen",
+      "bếp ăn từ thiện",
+      "danh từ đếm được; run/a + soup kitchen",
+      [
+        "The soup kitchen opens four nights a week.",
+        "A soup kitchen in a wealthy district says something."
+      ],
+      "suːp ˈkɪtʃɪn",
+      1
+    ],
+    [
+      "warm bank",
+      "điểm sưởi ấm công cộng",
+      "danh từ đếm được; open/a + warm bank",
+      [
+        "Libraries opened as warm banks that winter.",
+        "A warm bank is a library with the heating left on."
+      ],
+      "wɔːm bæŋk",
+      1
+    ],
+    [
+      "a helping hand",
+      "sự giúp đỡ kịp thời",
+      "give/need + a helping hand",
+      [
+        "A helping hand at the right week prevents a year of debt.",
+        "They gave her a helping hand and no advice."
+      ],
+      "ə ˈhelpɪŋ hænd",
+      5
+    ],
+    [
+      "pull together",
+      "chung sức",
+      "pull together",
+      [
+        "The street pulled together after the flooding.",
+        "They pulled together for a fortnight and then argued."
+      ],
+      "pʊl təˈɡeðə",
+      5
+    ],
+    [
+      "give back",
+      "đền đáp lại cộng đồng",
+      "give back + to + N",
+      [
+        "He gives back to the club that taught him.",
+        "Giving back here means turning up on Saturdays."
+      ],
+      "ɡɪv bæk",
+      5
+    ],
+    [
+      "go without",
+      "nhịn, chịu thiếu thốn",
+      "go without + N",
+      [
+        "Parents go without so the children do not.",
+        "They went without heating for most of February."
+      ],
+      "ɡəʊ wɪˈðaʊt",
+      5
+    ],
+    [
+      "from hand to mouth",
+      "lần hồi, bữa đói bữa no",
+      "live + from hand to mouth",
+      [
+        "They lived from hand to mouth for nine months.",
+        "Living from hand to mouth makes planning impossible."
+      ],
+      "frɒm hænd tuː maʊθ",
+      5
+    ],
+    [
+      "on the breadline",
+      "sống bên bờ nghèo đói",
+      "be/live + on the breadline",
+      [
+        "A fifth of the ward lives on the breadline.",
+        "They were on the breadline and both in work."
+      ],
+      "ɒn ðə ˈbredlaɪn",
+      5
+    ],
+    [
+      "make ends meet",
+      "trang trải đủ chi tiêu",
+      "make ends meet",
+      [
+        "Two jobs were needed to make ends meet.",
+        "She makes ends meet by doing without."
+      ],
+      "meɪk endz miːt",
+      5
+    ],
+    [
+      "a lifeline",
+      "chiếc phao cứu sinh",
+      "be/provide + a lifeline",
+      [
+        "The bus is a lifeline for nine villages.",
+        "The weekly visit was a lifeline nobody funded."
+      ],
+      "ə ˈlaɪflaɪn",
+      5
+    ],
+    [
+      "the bare necessities",
+      "nhu yếu phẩm tối thiểu",
+      "afford + the bare necessities",
+      [
+        "They can afford the bare necessities and nothing unexpected.",
+        "The grant covers the bare necessities only."
+      ],
+      "ðə beə nəˈsesətiz",
+      5
+    ],
+    [
+      "know one's rights",
+      "biết quyền của mình",
+      "know one's rights",
+      [
+        "Tenants who know their rights are treated differently.",
+        "She knew her rights and brought the letter with her."
+      ],
+      "nəʊ wʌnz raɪts",
+      5
+    ]
+  ],
+  "translations": {}
+}

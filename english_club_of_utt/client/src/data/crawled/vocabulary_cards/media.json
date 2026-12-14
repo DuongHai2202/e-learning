@@ -1,0 +1,2235 @@
+{
+  "classes": [
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ],
+    [
+      "Collocation · IELTS",
+      "Cụm tính từ"
+    ]
+  ],
+  "rows": [
+    [
+      "mass media",
+      "truyền thông đại chúng",
+      "danh từ số nhiều về nghĩa; the + mass media + report",
+      [
+        "The mass media reached every household by 1960.",
+        "Politicians court the mass media and resent it."
+      ],
+      "mæs ˈmiːdiə",
+      0
+    ],
+    [
+      "the press",
+      "giới báo chí",
+      "danh từ không đếm được; brief/attack + the press",
+      [
+        "The press was briefed before the committee was.",
+        "A free press irritates every government in turn."
+      ],
+      "ðə pres",
+      0
+    ],
+    [
+      "print media",
+      "báo in",
+      "danh từ không đếm được; print media + declines",
+      [
+        "Print media lost two thirds of its advertising.",
+        "Print media still sets the agenda for the broadcasters."
+      ],
+      "prɪnt ˈmiːdiə",
+      0
+    ],
+    [
+      "broadcast media",
+      "phát thanh và truyền hình",
+      "danh từ không đếm được; broadcast media + regulation",
+      [
+        "Broadcast media is regulated far more tightly than print.",
+        "Broadcast media reaches the people who never buy a paper."
+      ],
+      "ˈbrɔːdkɑːst ˈmiːdiə",
+      0
+    ],
+    [
+      "news outlet",
+      "cơ quan báo chí",
+      "danh từ đếm được; a local/an independent + news outlet",
+      [
+        "Nine news outlets carried the same agency copy.",
+        "The last independent news outlet in the county closed."
+      ],
+      "njuːz ˈaʊtlet",
+      0
+    ],
+    [
+      "tabloid",
+      "báo khổ nhỏ, báo lá cải",
+      "danh từ đếm được; a + tabloid + splashes",
+      [
+        "The tabloids ran the photograph for a week.",
+        "A tabloid headline can outlive a court judgment."
+      ],
+      "ˈtæblɔɪd",
+      1
+    ],
+    [
+      "broadsheet",
+      "báo khổ lớn, báo nghiêm túc",
+      "danh từ đếm được; a + broadsheet + reports",
+      [
+        "The broadsheets covered the inquiry in detail.",
+        "Every broadsheet has shrunk to tabloid size."
+      ],
+      "ˈbrɔːdʃiːt",
+      1
+    ],
+    [
+      "local paper",
+      "báo địa phương",
+      "danh từ đếm được; read/close + a local paper",
+      [
+        "The local paper is the only record of council meetings.",
+        "When the local paper closed, nobody reported the planning hearings."
+      ],
+      "ˈləʊkl ˈpeɪpə",
+      0
+    ],
+    [
+      "front page",
+      "trang nhất",
+      "danh từ đếm được; make/clear + the front page",
+      [
+        "The story made the front page twice.",
+        "They cleared the front page for the verdict."
+      ],
+      "frʌnt peɪdʒ",
+      0
+    ],
+    [
+      "headline",
+      "tiêu đề bài báo",
+      "danh từ đếm được; write/a misleading + headline",
+      [
+        "The headline said more than the article could support.",
+        "Headlines are written by people who did not report the story."
+      ],
+      "ˈhedlaɪn",
+      1
+    ],
+    [
+      "byline",
+      "dòng tên tác giả",
+      "danh từ đếm được; a + byline + appears",
+      [
+        "Her byline appeared on three pages.",
+        "A shared byline hides who did the digging."
+      ],
+      "ˈbaɪlaɪn",
+      1
+    ],
+    [
+      "columnist",
+      "người viết chuyên mục",
+      "danh từ đếm được; a + columnist + argues",
+      [
+        "The columnist attacked her own party.",
+        "Columnists are paid for opinions, not for reporting."
+      ],
+      "ˈkɒləmnɪst",
+      1
+    ],
+    [
+      "editorial",
+      "bài xã luận",
+      "danh từ đếm được; write/an + editorial + urges",
+      [
+        "The editorial urged a public inquiry.",
+        "Two editorials in one week signalled a change of line."
+      ],
+      "ˌedɪˈtɔːriəl",
+      1
+    ],
+    [
+      "opinion piece",
+      "bài bình luận",
+      "danh từ đếm được; write/commission + an opinion piece",
+      [
+        "The opinion piece was answered the following day.",
+        "They commissioned an opinion piece from the retiring judge."
+      ],
+      "əˈpɪnjən piːs",
+      0
+    ],
+    [
+      "feature article",
+      "bài phóng sự dài",
+      "danh từ đếm được; write/a + feature article + on + N",
+      [
+        "The feature article took four months to research.",
+        "A feature article can do what a bulletin cannot."
+      ],
+      "ˈfiːtʃə ˈɑːtɪkl",
+      0
+    ],
+    [
+      "news bulletin",
+      "bản tin",
+      "danh từ đếm được; a + news bulletin + at + giờ",
+      [
+        "The news bulletin runs every hour on the half hour.",
+        "A two-minute news bulletin cannot carry context."
+      ],
+      "njuːz ˈbʊlətɪn",
+      0
+    ],
+    [
+      "breaking news",
+      "tin nóng",
+      "danh từ không đếm được; breaking news + interrupts",
+      [
+        "Breaking news interrupted the programme twice.",
+        "Breaking news is usually wrong in its first version."
+      ],
+      "ˈbreɪkɪŋ njuːz",
+      0
+    ],
+    [
+      "news agency",
+      "hãng tin",
+      "danh từ đếm được; a + news agency + supplies",
+      [
+        "One news agency supplies most of the foreign coverage.",
+        "News agencies employ the last correspondents in the region."
+      ],
+      "njuːz ˈeɪdʒənsi",
+      0
+    ],
+    [
+      "correspondent",
+      "phóng viên thường trú",
+      "danh từ đếm được; a foreign/our + correspondent",
+      [
+        "Their correspondent filed from the border for a month.",
+        "Foreign correspondents were withdrawn to save money."
+      ],
+      "ˌkɒrɪˈspɒndənt",
+      1
+    ],
+    [
+      "journalist",
+      "nhà báo",
+      "danh từ đếm được; an investigative + journalist",
+      [
+        "Two journalists spent a year on the documents.",
+        "The journalist refused to name her source."
+      ],
+      "ˈdʒɜːnəlɪst",
+      1
+    ],
+    [
+      "editor",
+      "tổng biên tập",
+      "danh từ đếm được; the + editor + decides/spikes",
+      [
+        "The editor spiked the piece an hour before deadline.",
+        "A new editor changed the politics of the paper."
+      ],
+      "ˈedɪtə",
+      1
+    ],
+    [
+      "press release",
+      "thông cáo báo chí",
+      "danh từ đếm được; issue/rewrite + a press release",
+      [
+        "The press release answered none of the questions.",
+        "Half the article was the press release with the names changed."
+      ],
+      "pres rɪˈliːs",
+      0
+    ],
+    [
+      "press conference",
+      "cuộc họp báo",
+      "danh từ đếm được; hold/walk out of + a press conference",
+      [
+        "The press conference lasted eleven minutes.",
+        "She held a press conference and took three questions."
+      ],
+      "pres ˈkɒnfərəns",
+      0
+    ],
+    [
+      "circulation",
+      "số lượng phát hành",
+      "đếm được hoặc không; a falling/boost + circulation",
+      [
+        "Circulation fell from four hundred thousand to ninety.",
+        "Free distribution boosted circulation and killed the revenue."
+      ],
+      "ˌsɜːkjʊˈleɪʃən",
+      1
+    ],
+    [
+      "readership",
+      "lượng người đọc",
+      "danh từ đếm được, thường số ít; a loyal/an ageing + readership",
+      [
+        "The readership is loyal, elderly and shrinking.",
+        "Online readership is many times the print figure."
+      ],
+      "ˈriːdəʃɪp",
+      1
+    ],
+    [
+      "viewing figures",
+      "lượng người xem",
+      "danh từ số nhiều; viewing figures + rise/collapse",
+      [
+        "Viewing figures collapsed after the format changed.",
+        "The viewing figures were the highest since 2011."
+      ],
+      "ˈvjuːɪŋ ˈfɪɡəz",
+      0
+    ],
+    [
+      "ratings",
+      "tỉ suất người xem",
+      "danh từ số nhiều; chase/top + the ratings",
+      [
+        "Chasing ratings produced nine identical talent shows.",
+        "The documentary topped the ratings in its slot."
+      ],
+      "ˈreɪtɪŋz",
+      1
+    ],
+    [
+      "prime time",
+      "giờ vàng phát sóng",
+      "danh từ không đếm được; in/a + prime time + slot",
+      [
+        "The series was moved out of prime time.",
+        "Prime time advertising costs ten times the daytime rate."
+      ],
+      "praɪm taɪm",
+      0
+    ],
+    [
+      "channel",
+      "kênh phát sóng",
+      "danh từ đếm được; launch/switch + a channel",
+      [
+        "The channel lost its news budget first.",
+        "Nine channels show the same film on the same night."
+      ],
+      "ˈtʃænl",
+      1
+    ],
+    [
+      "broadcaster",
+      "đài phát thanh hoặc truyền hình",
+      "danh từ đếm được; a public/a commercial + broadcaster",
+      [
+        "The public broadcaster is funded by a licence fee.",
+        "Commercial broadcasters dropped regional bulletins."
+      ],
+      "ˈbrɔːdkɑːstə",
+      1
+    ],
+    [
+      "licence fee",
+      "lệ phí giấy phép truyền hình",
+      "danh từ đếm được; pay/freeze + the licence fee",
+      [
+        "The licence fee was frozen for six years.",
+        "Every household with a television pays the licence fee."
+      ],
+      "ˈlaɪsns fiː",
+      0
+    ],
+    [
+      "subscription",
+      "gói đăng kí, thuê bao",
+      "danh từ đếm được; take out/cancel + a subscription",
+      [
+        "Digital subscriptions now outnumber print copies.",
+        "She cancelled her subscription over one headline."
+      ],
+      "səbˈskrɪpʃn",
+      1
+    ],
+    [
+      "print run",
+      "số bản in mỗi kì",
+      "danh từ đếm được; a + print run + of + số lượng",
+      [
+        "The print run fell to nine thousand copies.",
+        "They doubled the print run for the final edition."
+      ],
+      "prɪnt rʌn",
+      0
+    ],
+    [
+      "column inches",
+      "dung lượng đưa tin (trên báo)",
+      "danh từ số nhiều; devote/fill + column inches",
+      [
+        "The wedding filled more column inches than the budget.",
+        "Column inches went to the row, not to the report."
+      ],
+      "ˈkɒləm ˈɪntʃɪz",
+      0
+    ],
+    [
+      "sensationalism",
+      "lối đưa tin giật gân",
+      "danh từ không đếm được; criticise/avoid + sensationalism",
+      [
+        "Sensationalism sells and distorts in equal measure.",
+        "The coverage slid into sensationalism by the third day."
+      ],
+      "senˈseɪʃənəlɪzəm",
+      1
+    ],
+    [
+      "scoop",
+      "tin sốt dẻo",
+      "danh từ đếm được; get/lose + a scoop",
+      [
+        "The scoop came from a single unguarded remark.",
+        "They lost the scoop by an hour."
+      ],
+      "skuːp",
+      1
+    ],
+    [
+      "exclusive",
+      "bài độc quyền",
+      "danh từ đếm được; run/an + exclusive",
+      [
+        "The exclusive filled four pages.",
+        "An exclusive is worth less than it was."
+      ],
+      "ɪkˈskluːsɪv",
+      1
+    ],
+    [
+      "unauthorised disclosure",
+      "việc tiết lộ không được phép",
+      "danh từ đếm được; an + unauthorised disclosure + of + N",
+      [
+        "An unauthorised disclosure revealed the minutes of two meetings.",
+        "The inquiry into the unauthorised disclosure found nothing."
+      ],
+      "ʌnˈɔːθəraɪzd dɪˈskləʊʒə",
+      0
+    ],
+    [
+      "anonymous source",
+      "nguồn tin giấu tên",
+      "danh từ đếm được; quote/rely on + an anonymous source",
+      [
+        "The claim rests on one anonymous source.",
+        "Anonymous sources allow the truth and the smear alike."
+      ],
+      "əˈnɒnɪməs sɔːs",
+      0
+    ],
+    [
+      "off the record",
+      "không chính thức, không để trích dẫn",
+      "dùng như trạng ngữ: speak + off the record",
+      [
+        "He briefed them off the record for an hour.",
+        "Nothing said off the record stays off the record."
+      ],
+      "ɒf ðə rɪˈkɔːd",
+      0
+    ],
+    [
+      "embargo",
+      "lệnh cấm đăng trước giờ hẹn",
+      "danh từ đếm được; break/lift + an embargo",
+      [
+        "One outlet broke the embargo by nine minutes.",
+        "The embargo lifts at midnight."
+      ],
+      "ɪmˈbɑːɡəʊ",
+      1
+    ],
+    [
+      "retraction",
+      "bài cải chính",
+      "danh từ đếm được; issue/print + a retraction",
+      [
+        "The retraction ran on page nineteen.",
+        "A retraction never reaches the people who read the headline."
+      ],
+      "rɪˈtrækʃn",
+      1
+    ],
+    [
+      "right of reply",
+      "quyền phản hồi",
+      "danh từ không đếm được; offer/be denied + a right of reply",
+      [
+        "She was denied any right of reply.",
+        "A right of reply the following week repairs very little."
+      ],
+      "raɪt ɒv rɪˈplaɪ",
+      0
+    ],
+    [
+      "libel",
+      "hành vi phỉ báng bằng văn bản",
+      "danh từ không đếm được; sue for/be found guilty of + libel",
+      [
+        "The paper was sued for libel and settled.",
+        "Libel law here protects the wealthy best."
+      ],
+      "ˈlaɪbl",
+      1
+    ],
+    [
+      "defamation",
+      "hành vi bôi nhọ danh dự",
+      "danh từ không đếm được; a + defamation + case",
+      [
+        "The defamation case ran for three years.",
+        "Defamation actions deter small publishers entirely."
+      ],
+      "ˌdefəˈmeɪʃn",
+      1
+    ],
+    [
+      "press intrusion",
+      "việc báo chí xâm phạm đời tư",
+      "danh từ không đếm được; suffer/complain about + press intrusion",
+      [
+        "The family suffered press intrusion for a month.",
+        "Press intrusion into grief is the hardest to defend."
+      ],
+      "pres ɪnˈtruːʒn",
+      0
+    ],
+    [
+      "phone hacking",
+      "việc nghe lén điện thoại",
+      "danh từ không đếm được; the + phone hacking + scandal",
+      [
+        "The phone hacking scandal closed a newspaper.",
+        "Phone hacking was systematic, not the work of one reporter."
+      ],
+      "fəʊn ˈhækɪŋ",
+      0
+    ],
+    [
+      "press regulation",
+      "việc quản lí báo chí",
+      "danh từ không đếm được; introduce/oppose + press regulation",
+      [
+        "Press regulation remains voluntary here.",
+        "Statutory press regulation was proposed and dropped."
+      ],
+      "pres ˌreɡjuˈleɪʃn",
+      0
+    ],
+    [
+      "press freedom",
+      "tự do báo chí",
+      "danh từ không đếm được; defend/restrict + press freedom",
+      [
+        "Press freedom is measured by what goes unpunished.",
+        "Two laws restricted press freedom in a single year."
+      ],
+      "pres ˈfriːdəm",
+      0
+    ],
+    [
+      "censorship",
+      "việc kiểm duyệt",
+      "danh từ không đếm được; impose/lift + censorship",
+      [
+        "Wartime censorship lasted four years.",
+        "Censorship of the broadcast was never admitted."
+      ],
+      "ˈsensəʃɪp",
+      1
+    ],
+    [
+      "self-censorship",
+      "việc tự kiểm duyệt",
+      "danh từ không đếm được; practise + self-censorship",
+      [
+        "Self-censorship does the work no official could.",
+        "Lawyers' letters produced quiet self-censorship."
+      ],
+      "self ˈsensəʃɪp",
+      1
+    ],
+    [
+      "propaganda",
+      "tuyên truyền một chiều",
+      "danh từ không đếm được; spread/state + propaganda",
+      [
+        "State propaganda filled the evening schedule.",
+        "Propaganda works best when it is partly true."
+      ],
+      "ˌprɒpəˈɡændə",
+      1
+    ],
+    [
+      "spin",
+      "cách lái thông tin có lợi cho mình",
+      "danh từ không đếm được; put a + spin + on + N",
+      [
+        "Every department put its own spin on the figures.",
+        "The spin collapsed when the data was published."
+      ],
+      "spɪn",
+      1
+    ],
+    [
+      "spin doctor",
+      "chuyên gia lái dư luận",
+      "danh từ đếm được; a + spin doctor + briefs",
+      [
+        "A spin doctor briefed four papers that night.",
+        "Spin doctors outnumbered press officers two to one."
+      ],
+      "spɪn ˈdɒktə",
+      0
+    ],
+    [
+      "media bias",
+      "thiên lệch của truyền thông",
+      "danh từ không đếm được; accuse sb of/perceived + media bias",
+      [
+        "Both sides complained of media bias in the same week.",
+        "Perceived media bias reduces trust more than real errors."
+      ],
+      "ˈmiːdiə ˈbaɪəs",
+      0
+    ],
+    [
+      "impartiality",
+      "tính khách quan trung lập",
+      "danh từ không đếm được; maintain/breach + impartiality",
+      [
+        "The broadcaster is required to maintain impartiality.",
+        "Impartiality is not the same as giving both sides equal weight."
+      ],
+      "ˌɪmpɑːʃiˈæləti",
+      1
+    ],
+    [
+      "objectivity",
+      "tính khách quan",
+      "danh từ không đếm được; strive for/abandon + objectivity",
+      [
+        "Objectivity is a method, not a personality.",
+        "They abandoned objectivity in the final week."
+      ],
+      "ˌɒbdʒekˈtɪvəti",
+      1
+    ],
+    [
+      "fact-checking",
+      "việc kiểm chứng thông tin",
+      "danh từ không đếm được; fact-checking + unit/takes time",
+      [
+        "Fact-checking takes longer than the lie took to spread.",
+        "The fact-checking unit was cut in the restructuring."
+      ],
+      "fækt ˈtʃekɪŋ",
+      1
+    ],
+    [
+      "rumour",
+      "tin đồn",
+      "đếm được hoặc không; spread/deny + a rumour",
+      [
+        "A rumour about the closure reached the staff first.",
+        "Denying the rumour gave it another week of life."
+      ],
+      "ˈruːmə",
+      1
+    ],
+    [
+      "disinformation",
+      "thông tin sai có chủ ý",
+      "danh từ không đếm được; a + disinformation + campaign",
+      [
+        "A disinformation campaign ran for the whole election.",
+        "Disinformation is deliberate; misinformation need not be."
+      ],
+      "ˌdɪsɪnfəˈmeɪʃn",
+      1
+    ],
+    [
+      "fake news",
+      "tin giả",
+      "danh từ không đếm được; spread/label sth + fake news",
+      [
+        "The phrase fake news is now used against accurate reporting.",
+        "Fake news travels faster because nothing checks it."
+      ],
+      "feɪk njuːz",
+      0
+    ],
+    [
+      "conspiracy theory",
+      "thuyết âm mưu",
+      "danh từ đếm được; spread/debunk + a conspiracy theory",
+      [
+        "The conspiracy theory began on one forum.",
+        "Debunking a conspiracy theory often spreads it further."
+      ],
+      "kənˈspɪrəsi ˈθɪəri",
+      0
+    ],
+    [
+      "news avoidance",
+      "xu hướng né tránh tin tức",
+      "danh từ không đếm được; rising + news avoidance",
+      [
+        "News avoidance rose through the whole of that year.",
+        "News avoidance is a reaction to the tone, not the facts."
+      ],
+      "njuːz əˈvɔɪdəns",
+      0
+    ],
+    [
+      "media personality",
+      "gương mặt truyền thông",
+      "danh từ đếm được; a + media personality + fronts",
+      [
+        "A media personality fronted the appeal.",
+        "Two media personalities were dropped after the complaints."
+      ],
+      "ˈmiːdiə ˌpɜːsəˈnæləti",
+      0
+    ],
+    [
+      "citizen journalism",
+      "báo chí công dân",
+      "danh từ không đếm được; rely on + citizen journalism",
+      [
+        "Citizen journalism filled the gap when the staff reporter left.",
+        "Citizen journalism carries the footage and rarely the verification."
+      ],
+      "ˈsɪtɪzn ˈdʒɜːnəlɪzəm",
+      0
+    ],
+    [
+      "podcast",
+      "chương trình âm thanh phát theo tập",
+      "danh từ đếm được; launch/listen to + a podcast",
+      [
+        "The podcast reached more listeners than the station.",
+        "They launched a weekly podcast about the inquiry."
+      ],
+      "ˈpɒdkɑːst",
+      1
+    ],
+    [
+      "documentary",
+      "phim tài liệu",
+      "danh từ đếm được; make/commission + a documentary",
+      [
+        "The documentary took three years to film.",
+        "A documentary changed the official account."
+      ],
+      "ˌdɒkjuˈmentri",
+      1
+    ],
+    [
+      "current affairs",
+      "các vấn đề thời sự",
+      "danh từ không đếm được; a + current affairs + programme",
+      [
+        "Current affairs programmes lost their evening slot.",
+        "Current affairs reporting is the first thing cut."
+      ],
+      "ˈkʌrənt əˈfeəz",
+      0
+    ],
+    [
+      "talk show",
+      "chương trình trò chuyện",
+      "danh từ đếm được; host/appear on + a talk show",
+      [
+        "He apologised on a talk show rather than in parliament.",
+        "The talk show runs for an hour without a single fact."
+      ],
+      "tɔːk ʃəʊ",
+      0
+    ],
+    [
+      "soap opera",
+      "phim truyền hình dài tập",
+      "danh từ đếm được; watch/a long-running + soap opera",
+      [
+        "The soap opera has run since 1985.",
+        "A storyline in a soap opera changed how the illness was discussed."
+      ],
+      "səʊp ˈɒprə",
+      0
+    ],
+    [
+      "reality television",
+      "truyền hình thực tế",
+      "danh từ không đếm được; appear on + reality television",
+      [
+        "Reality television is cheaper than drama and twice as popular.",
+        "She became known through reality television."
+      ],
+      "riˈæləti ˈtelɪvɪʒn",
+      0
+    ],
+    [
+      "sitcom",
+      "phim hài tình huống",
+      "danh từ đếm được; write/a + sitcom",
+      [
+        "The sitcom ran for nine series.",
+        "A sitcom set in that town would write itself."
+      ],
+      "ˈsɪtkɒm",
+      1
+    ],
+    [
+      "advertising",
+      "quảng cáo",
+      "danh từ không đếm được; ban/rely on + advertising",
+      [
+        "Advertising funds nine tenths of the output.",
+        "Advertising aimed at children was restricted in 2007."
+      ],
+      "ˈædvətaɪzɪŋ",
+      1
+    ],
+    [
+      "product placement",
+      "quảng cáo lồng ghép sản phẩm",
+      "danh từ không đếm được; use + product placement",
+      [
+        "Product placement replaced the advertisement break.",
+        "The whole scene is product placement with dialogue."
+      ],
+      "ˈprɒdʌkt ˈpleɪsmənt",
+      0
+    ],
+    [
+      "sponsorship",
+      "việc tài trợ",
+      "đếm được hoặc không; secure/lose + sponsorship",
+      [
+        "The programme lost its sponsorship after the complaint.",
+        "Sponsorship paid for the outside broadcasts."
+      ],
+      "ˈspɒnsəʃɪp",
+      1
+    ],
+    [
+      "media literacy",
+      "khả năng đọc hiểu truyền thông",
+      "danh từ không đếm được; teach/improve + media literacy",
+      [
+        "Media literacy is taught in two lessons and forgotten.",
+        "Media literacy protects better than any regulator."
+      ],
+      "ˈmiːdiə ˈlɪtərəsi",
+      0
+    ],
+    [
+      "news cycle",
+      "chu kì tin tức",
+      "danh từ đếm được; the + news cycle + moves on",
+      [
+        "The news cycle moved on within thirty-six hours.",
+        "A twenty-four hour news cycle rewards speed over accuracy."
+      ],
+      "njuːz ˈsaɪkl",
+      0
+    ],
+    [
+      "rolling coverage",
+      "đưa tin liên tục",
+      "danh từ không đếm được; provide + rolling coverage",
+      [
+        "Rolling coverage filled nine hours with the same four facts.",
+        "They provided rolling coverage from outside the court."
+      ],
+      "ˈrəʊlɪŋ ˈkʌvərɪdʒ",
+      0
+    ],
+    [
+      "photojournalism",
+      "nhiếp ảnh báo chí",
+      "danh từ không đếm được; award-winning + photojournalism",
+      [
+        "One photograph did what a year of photojournalism could not.",
+        "Photojournalism budgets vanished with the picture desks."
+      ],
+      "ˌfəʊtəʊˈdʒɜːnəlɪzəm",
+      1
+    ],
+    [
+      "photo opportunity",
+      "dịp chụp ảnh dàn dựng",
+      "danh từ đếm được; stage/a + photo opportunity",
+      [
+        "The visit was a photo opportunity with a hard hat.",
+        "They staged a photo opportunity at the site entrance."
+      ],
+      "ˈfəʊtəʊ ˌɒpəˈtjuːnəti",
+      0
+    ],
+    [
+      "archive footage",
+      "tư liệu hình ảnh lưu trữ",
+      "danh từ không đếm được; use/dig out + archive footage",
+      [
+        "Archive footage showed the same promise in 1998.",
+        "They used archive footage because no cameras were allowed."
+      ],
+      "ˈɑːkaɪv ˈfʊtɪdʒ",
+      0
+    ],
+    [
+      "voice-over",
+      "lời thuyết minh",
+      "danh từ đếm được; record/a + voice-over",
+      [
+        "The voice-over explained what the pictures could not.",
+        "She records the voice-over in a single take."
+      ],
+      "vɔɪs ˈəʊvə",
+      1
+    ],
+    [
+      "subtitles",
+      "phụ đề",
+      "danh từ số nhiều; add/watch with + subtitles",
+      [
+        "Subtitles were added to every bulletin by law.",
+        "He watches foreign news with subtitles on."
+      ],
+      "ˈsʌbtaɪtlz",
+      1
+    ],
+    [
+      "dubbing",
+      "việc lồng tiếng",
+      "danh từ không đếm được; dubbing + into + N",
+      [
+        "Dubbing into three languages delayed the release.",
+        "Dubbing loses the tone and keeps the plot."
+      ],
+      "ˈdʌbɪŋ",
+      1
+    ],
+    [
+      "broadcast",
+      "phát sóng",
+      "broadcast + N; quá khứ broadcast",
+      [
+        "The debate was broadcast live from the hall.",
+        "They broadcast the warning every half hour."
+      ],
+      "ˈbrɔːdkɑːst",
+      2
+    ],
+    [
+      "air",
+      "lên sóng, phát sóng",
+      "air + N; thường bị động",
+      [
+        "The interview was aired in full the next evening.",
+        "They aired the documentary twice in one week."
+      ],
+      "eə",
+      2
+    ],
+    [
+      "publish",
+      "công bố, xuất bản",
+      "publish + N; thường bị động",
+      [
+        "The letter was published without her consent.",
+        "They published the figures nine months late."
+      ],
+      "ˈpʌblɪʃ",
+      2
+    ],
+    [
+      "report",
+      "đưa tin",
+      "report + N; report on + N",
+      [
+        "Two outlets reported the arrest wrongly.",
+        "She has reported on the inquiry since the first day."
+      ],
+      "rɪˈpɔːt",
+      2
+    ],
+    [
+      "cover",
+      "tường thuật, theo dõi đưa tin",
+      "cover + N (a story, a trial)",
+      [
+        "He covered the trial for eleven weeks.",
+        "Nobody covered the planning meeting at all."
+      ],
+      "ˈkʌvə",
+      2
+    ],
+    [
+      "retract",
+      "rút lại phát ngôn hoặc bài viết",
+      "retract + N; thường bị động",
+      [
+        "The claim was retracted within two days.",
+        "They retracted the article and kept the headline online."
+      ],
+      "rɪˈtrækt",
+      2
+    ],
+    [
+      "censor",
+      "kiểm duyệt",
+      "censor + N; thường bị động",
+      [
+        "The report was censored before release.",
+        "They censored two paragraphs and published the rest."
+      ],
+      "ˈsensə",
+      2
+    ],
+    [
+      "edit",
+      "biên tập",
+      "edit + N; danh từ an edit",
+      [
+        "The quote was edited to say the opposite.",
+        "She edited the paper for nine years."
+      ],
+      "ˈedɪt",
+      2
+    ],
+    [
+      "expose",
+      "phơi bày sai phạm",
+      "expose + N; thường bị động",
+      [
+        "The practice was exposed by two reporters.",
+        "They exposed the contracts and nothing changed."
+      ],
+      "ɪkˈspəʊz",
+      2
+    ],
+    [
+      "allege",
+      "cáo buộc chưa chứng minh",
+      "allege + that + clause; thường bị động",
+      [
+        "It was alleged that nine payments went unrecorded.",
+        "The paper alleged a conflict of interest."
+      ],
+      "əˈledʒ",
+      2
+    ],
+    [
+      "quote",
+      "dẫn lời",
+      "quote + sb + as saying; thường bị động",
+      [
+        "She was quoted as saying the opposite.",
+        "They quoted him accurately and out of context."
+      ],
+      "kwəʊt",
+      2
+    ],
+    [
+      "misquote",
+      "dẫn lời sai",
+      "misquote + sb; thường bị động",
+      [
+        "He was misquoted in three papers.",
+        "They misquoted the figure by a factor of ten."
+      ],
+      "ˌmɪsˈkwəʊt",
+      2
+    ],
+    [
+      "sensationalise",
+      "giật gân hoá",
+      "sensationalise + N; thường bị động",
+      [
+        "The coverage sensationalised a routine inspection.",
+        "Nothing had to be sensationalised; the documents were enough."
+      ],
+      "senˈseɪʃənəlaɪz",
+      2
+    ],
+    [
+      "relay",
+      "truyền đi, tiếp sóng",
+      "relay + N; thường bị động",
+      [
+        "The hearing was relayed in full to the hall outside.",
+        "They relayed the warning on every frequency."
+      ],
+      "rɪˈleɪ",
+      2
+    ],
+    [
+      "biased",
+      "thiên lệch",
+      "be biased + towards/against + N",
+      [
+        "The panel was biased towards whoever spoke last.",
+        "Readers called the coverage biased in both directions."
+      ],
+      "ˈbaɪəst",
+      3
+    ],
+    [
+      "impartial",
+      "không thiên vị",
+      "an impartial + N (report, broadcaster)",
+      [
+        "An impartial account satisfied nobody.",
+        "The broadcaster is required by charter to be impartial."
+      ],
+      "ɪmˈpɑːʃl",
+      3
+    ],
+    [
+      "objective",
+      "khách quan",
+      "an objective + N (account, measure)",
+      [
+        "An objective account of the night still does not exist.",
+        "Objective reporting means checking what you want to believe."
+      ],
+      "əbˈdʒektɪv",
+      3
+    ],
+    [
+      "sensational",
+      "gây giật gân",
+      "a sensational + N (headline, claim)",
+      [
+        "The sensational headline was corrected on page four.",
+        "A sensational claim needs more evidence, not less."
+      ],
+      "senˈseɪʃənl",
+      3
+    ],
+    [
+      "newsworthy",
+      "có giá trị tin tức",
+      "be newsworthy; a newsworthy + N",
+      [
+        "The closure was newsworthy only in the local paper.",
+        "They decided the figures were not newsworthy."
+      ],
+      "ˈnjuːzwɜːði",
+      3
+    ],
+    [
+      "high-profile",
+      "được chú ý rộng rãi",
+      "a high-profile + N (case, campaign)",
+      [
+        "A high-profile case changed the law within a year.",
+        "The high-profile campaign hid nine quiet ones."
+      ],
+      "haɪ ˈprəʊfaɪl",
+      3
+    ],
+    [
+      "unverified",
+      "chưa được xác minh",
+      "unverified + N (claim, footage)",
+      [
+        "Unverified footage circulated for two days.",
+        "They ran the unverified claim with a question mark."
+      ],
+      "ʌnˈverɪfaɪd",
+      3
+    ],
+    [
+      "state-run",
+      "do nhà nước điều hành",
+      "a state-run + N (channel, agency)",
+      [
+        "The state-run channel ignored the protest entirely.",
+        "State-run media reported the figure without the context."
+      ],
+      "steɪt rʌn",
+      3
+    ],
+    [
+      "independent",
+      "độc lập",
+      "an independent + N (outlet, inquiry)",
+      [
+        "Independent outlets survive on subscriptions here.",
+        "An independent inquiry was the one demand refused."
+      ],
+      "ˌɪndɪˈpendənt",
+      3
+    ],
+    [
+      "tune in",
+      "theo dõi (đài, truyền hình)",
+      "tune in; tune in to + N",
+      [
+        "Nine million tuned in for the debate.",
+        "Fewer people tune in to the evening bulletin each year."
+      ],
+      "tjuːn ɪn",
+      4
+    ],
+    [
+      "flick through",
+      "lật xem nhanh",
+      "flick through + N; không tách được",
+      [
+        "He flicked through the paper on the platform.",
+        "She flicked through nine channels and gave up."
+      ],
+      "flɪk θruː",
+      4
+    ],
+    [
+      "play down",
+      "giảm nhẹ mức độ",
+      "play down + N hoặc play + N + down; tách được",
+      [
+        "Officials played down the leak for a fortnight.",
+        "They played the figures down until the audit."
+      ],
+      "pleɪ daʊn",
+      4
+    ],
+    [
+      "speak out",
+      "lên tiếng công khai",
+      "speak out; speak out against + N",
+      [
+        "Two inspectors spoke out after retiring.",
+        "She spoke out against the practice and lost her contract."
+      ],
+      "spiːk aʊt",
+      4
+    ],
+    [
+      "come to light",
+      "được đưa ra ánh sáng",
+      "come to light; không có tân ngữ",
+      [
+        "The payments came to light during an unrelated case.",
+        "Nothing came to light for eleven years."
+      ],
+      "kʌm tuː laɪt",
+      4
+    ],
+    [
+      "news blackout",
+      "lệnh cấm đưa tin",
+      "danh từ đếm được; impose/a + news blackout",
+      [
+        "A news blackout was imposed for nine hours.",
+        "The news blackout ended when the family spoke."
+      ],
+      "njuːz ˈblækaʊt",
+      0
+    ],
+    [
+      "press accreditation",
+      "thẻ tác nghiệp báo chí",
+      "danh từ không đếm được; grant/withdraw + press accreditation",
+      [
+        "Press accreditation was withdrawn from two reporters.",
+        "Press accreditation decides who gets into the room."
+      ],
+      "pres əˌkredɪˈteɪʃn",
+      0
+    ],
+    [
+      "editorial line",
+      "quan điểm chủ đạo của toà soạn",
+      "danh từ đếm được; set/shift + an editorial line",
+      [
+        "The editorial line shifted after the takeover.",
+        "Reporters are not told the editorial line; they absorb it."
+      ],
+      "ˌedɪˈtɔːriəl laɪn",
+      0
+    ],
+    [
+      "media training",
+      "việc huấn luyện trả lời báo chí",
+      "danh từ không đếm được; receive/undergo + media training",
+      [
+        "Every minister receives media training before a bulletin.",
+        "Media training teaches people how to say nothing warmly."
+      ],
+      "ˈmiːdiə ˈtreɪnɪŋ",
+      0
+    ],
+    [
+      "sound bite",
+      "câu nói ngắn dễ trích dẫn",
+      "danh từ đếm được; a memorable + sound bite",
+      [
+        "The whole speech survived as one sound bite.",
+        "Policy is now written to produce sound bites."
+      ],
+      "saʊnd baɪt",
+      0
+    ],
+    [
+      "make headlines",
+      "trở thành tin nổi bật",
+      "make headlines",
+      [
+        "The verdict made headlines across the region.",
+        "A small charity made headlines for a week."
+      ],
+      "meɪk ˈhedlaɪnz",
+      5
+    ],
+    [
+      "in the limelight",
+      "trong tâm điểm chú ý",
+      "be/put sb + in the limelight",
+      [
+        "The case put the department in the limelight.",
+        "She has been in the limelight since the documentary."
+      ],
+      "ɪn ðə ˈlaɪmlaɪt",
+      5
+    ],
+    [
+      "a media circus",
+      "sự săn tin ồn ào",
+      "become/turn into + a media circus",
+      [
+        "The trial turned into a media circus.",
+        "A media circus outside the school helped nobody."
+      ],
+      "ə ˈmiːdiə ˈsɜːkəs",
+      5
+    ],
+    [
+      "a smear campaign",
+      "chiến dịch bôi nhọ",
+      "run/be the target of + a smear campaign",
+      [
+        "A smear campaign followed her evidence.",
+        "They ran a smear campaign through anonymous accounts."
+      ],
+      "ə smɪə kæmˈpeɪn",
+      5
+    ],
+    [
+      "the fourth estate",
+      "quyền lực thứ tư (báo chí)",
+      "the fourth estate + holds power to account",
+      [
+        "The fourth estate works only while somebody pays for reporters.",
+        "They invoked the fourth estate to defend the intrusion."
+      ],
+      "ðə fɔːθ ɪˈsteɪt",
+      5
+    ],
+    [
+      "a storm in a teacup",
+      "chuyện bé xé ra to",
+      "be/turn out to be + a storm in a teacup",
+      [
+        "The row turned out to be a storm in a teacup.",
+        "What looked like a storm in a teacup ended a career."
+      ],
+      "ə stɔːm ɪn ə ˈtiːkʌp",
+      5
+    ],
+    [
+      "under the radar",
+      "lặng lẽ không bị chú ý",
+      "stay/slip + under the radar",
+      [
+        "The decision slipped under the radar completely.",
+        "Two closures stayed under the radar until March."
+      ],
+      "ˈʌndə ðə ˈreɪdɑː",
+      5
+    ],
+    [
+      "the court of public opinion",
+      "toà án dư luận",
+      "in/be tried in + the court of public opinion",
+      [
+        "He was convicted in the court of public opinion first.",
+        "The court of public opinion hears no defence."
+      ],
+      "ðə kɔːt ɒv ˈpʌblɪk əˈpɪnjən",
+      5
+    ],
+    [
+      "news coverage",
+      "mức độ đưa tin",
+      "danh từ không đếm được; extensive/blanket + news coverage",
+      [
+        "News coverage of the flood lasted two days.",
+        "Blanket news coverage made the story feel larger than it was."
+      ],
+      "njuːz ˈkʌvərɪdʒ",
+      0
+    ],
+    [
+      "news values",
+      "giá trị tin tức",
+      "danh từ số nhiều; the + news values + of an outlet",
+      [
+        "News values decide which deaths are reported.",
+        "The news values of the paper changed with the owner."
+      ],
+      "njuːz ˈvæljuːz",
+      0
+    ],
+    [
+      "agenda setting",
+      "thiết lập chương trình nghị sự",
+      "danh từ không đếm được; agenda setting + by the press",
+      [
+        "Agenda setting happens before any article is written.",
+        "Agenda setting by two papers shaped the whole debate."
+      ],
+      "əˈdʒendə ˈsetɪŋ",
+      0
+    ],
+    [
+      "gatekeeping",
+      "việc gác cổng thông tin",
+      "danh từ không đếm được; editorial + gatekeeping",
+      [
+        "Editorial gatekeeping kept rumour out of print.",
+        "Gatekeeping collapsed once anyone could publish."
+      ],
+      "ˈɡeɪtkiːpɪŋ",
+      1
+    ],
+    [
+      "letters page",
+      "trang thư độc giả",
+      "danh từ đếm được; the + letters page + carries",
+      [
+        "The letters page carried nine replies that week.",
+        "She read the letters page before the news."
+      ],
+      "ˈletəz peɪdʒ",
+      0
+    ],
+    [
+      "classified ads",
+      "mục rao vặt",
+      "danh từ số nhiều; place/lose + classified ads",
+      [
+        "Classified ads paid for local reporting for a century.",
+        "Classified ads moved online and the papers closed."
+      ],
+      "ˈklæsɪfaɪd ædz",
+      0
+    ],
+    [
+      "obituary",
+      "bài viết về người vừa mất",
+      "danh từ đếm được; write/an + obituary",
+      [
+        "The obituary ran to half a page.",
+        "Obituaries are written years before they are needed."
+      ],
+      "əˈbɪtʃuəri",
+      1
+    ],
+    [
+      "weather forecast",
+      "bản tin dự báo thời tiết",
+      "danh từ đếm được; give/the + weather forecast",
+      [
+        "The weather forecast follows the bulletin.",
+        "A wrong weather forecast is remembered longer than any report."
+      ],
+      "ˈweðə ˈfɔːkɑːst",
+      0
+    ],
+    [
+      "newsroom",
+      "toà soạn",
+      "danh từ đếm được; in/an emptying + newsroom",
+      [
+        "The newsroom has nine staff where it once had forty.",
+        "Decisions are made in the newsroom at ten each morning."
+      ],
+      "ˈnjuːzruːm",
+      1
+    ],
+    [
+      "printing press",
+      "máy in báo",
+      "danh từ đếm được; run/sell + a printing press",
+      [
+        "The printing press was sold for scrap.",
+        "Their own printing press ran until 2009."
+      ],
+      "ˈprɪntɪŋ pres",
+      0
+    ],
+    [
+      "press officer",
+      "người phụ trách thông tin báo chí",
+      "danh từ đếm được; a + press officer + handles",
+      [
+        "The press officer returned every call but answered nothing.",
+        "Four press officers serve one department."
+      ],
+      "pres ˈɒfɪsə",
+      0
+    ],
+    [
+      "press pack",
+      "đám phóng viên săn tin",
+      "danh từ đếm được, thường số ít; the + press pack + waits",
+      [
+        "The press pack waited outside the gate for days.",
+        "He walked through the press pack without a word."
+      ],
+      "pres pæk",
+      0
+    ],
+    [
+      "picture desk",
+      "bộ phận phụ trách ảnh",
+      "danh từ đếm được; the + picture desk + chooses",
+      [
+        "The picture desk chose the least flattering frame.",
+        "Both picture desks were closed in the merger."
+      ],
+      "ˈpɪktʃə desk",
+      0
+    ],
+    [
+      "public interest",
+      "lợi ích công chúng",
+      "danh từ không đếm được; in/a + public interest + defence",
+      [
+        "They claimed a public interest defence for the recording.",
+        "Public interest is not the same as what interests the public."
+      ],
+      "ˈpʌblɪk ˈɪntrəst",
+      0
+    ],
+    [
+      "public figure",
+      "người của công chúng",
+      "danh từ đếm được; a + public figure + expects scrutiny",
+      [
+        "A public figure accepts scrutiny of their work, not their family.",
+        "She became a public figure against her will."
+      ],
+      "ˈpʌblɪk ˈfɪɡə",
+      0
+    ],
+    [
+      "celebrity gossip",
+      "tin đồn về người nổi tiếng",
+      "danh từ không đếm được; print/thrive on + celebrity gossip",
+      [
+        "Celebrity gossip pays for the news pages.",
+        "Two sections of celebrity gossip replaced the foreign desk."
+      ],
+      "səˈlebrəti ˈɡɒsɪp",
+      0
+    ],
+    [
+      "paparazzi",
+      "thợ săn ảnh",
+      "danh từ số nhiều; be chased by + the paparazzi",
+      [
+        "The paparazzi waited outside the clinic.",
+        "Paparazzi photographs still command the highest fees."
+      ],
+      "ˌpæpəˈrætsi",
+      1
+    ],
+    [
+      "press photographer",
+      "phóng viên ảnh",
+      "danh từ đếm được; a + press photographer + covers",
+      [
+        "One press photographer covered the whole county.",
+        "Press photographers were kept behind a barrier."
+      ],
+      "pres fəˈtɒɡrəfə",
+      0
+    ],
+    [
+      "tabloid journalism",
+      "lối làm báo giật gân",
+      "danh từ không đếm được; criticise + tabloid journalism",
+      [
+        "Tabloid journalism broke the hacking story as well.",
+        "Tabloid journalism is cheaper and better read."
+      ],
+      "ˈtæblɔɪd ˈdʒɜːnəlɪzəm",
+      0
+    ],
+    [
+      "investigative journalism",
+      "báo chí điều tra",
+      "danh từ không đếm được; fund/a decline in + investigative journalism",
+      [
+        "Investigative journalism takes months and sells no advertising.",
+        "A trust now funds investigative journalism here."
+      ],
+      "ɪnˈvestɪɡətɪv ˈdʒɜːnəlɪzəm",
+      0
+    ],
+    [
+      "local radio",
+      "đài phát thanh địa phương",
+      "danh từ không đếm được; listen to/cut + local radio",
+      [
+        "Local radio carried the flood warnings first.",
+        "Local radio lost its own newsroom in 2018."
+      ],
+      "ˈləʊkl ˈreɪdiəʊ",
+      0
+    ],
+    [
+      "radio station",
+      "đài phát thanh",
+      "danh từ đếm được; run/a community + radio station",
+      [
+        "The community radio station broadcasts in two languages.",
+        "A single radio station serves the whole valley."
+      ],
+      "ˈreɪdiəʊ ˈsteɪʃn",
+      0
+    ],
+    [
+      "catch-up service",
+      "dịch vụ xem lại",
+      "danh từ đếm được; watch sth on + a catch-up service",
+      [
+        "Most of the audience watched on the catch-up service.",
+        "The catch-up service keeps programmes for thirty days."
+      ],
+      "kætʃ ʌp ˈsɜːvɪs",
+      0
+    ],
+    [
+      "streaming platform",
+      "nền tảng phát trực tuyến",
+      "danh từ đếm được; a + streaming platform + commissions",
+      [
+        "The streaming platform commissioned the second series.",
+        "Two streaming platforms outbid every broadcaster."
+      ],
+      "ˈstriːmɪŋ ˈplætfɔːm",
+      0
+    ],
+    [
+      "news feed",
+      "bảng tin",
+      "danh từ đếm được; scroll/a + news feed",
+      [
+        "The news feed showed the same story nine times.",
+        "Her news feed never mentioned the strike at all."
+      ],
+      "njuːz fiːd",
+      0
+    ],
+    [
+      "trending topic",
+      "chủ đề đang thịnh hành",
+      "danh từ đếm được; become + a trending topic",
+      [
+        "The closure became a trending topic for an afternoon.",
+        "A trending topic is not evidence of public concern."
+      ],
+      "ˈtrendɪŋ ˈtɒpɪk",
+      0
+    ],
+    [
+      "reader comment",
+      "bình luận của độc giả",
+      "danh từ đếm được; moderate/close + reader comments",
+      [
+        "Reader comments were closed on that article.",
+        "Moderating reader comments costs more than writing the piece."
+      ],
+      "ˈriːdə ˈkɒment",
+      0
+    ],
+    [
+      "troll",
+      "kẻ cố tình gây hấn trên mạng",
+      "danh từ đếm được; block/a + troll",
+      [
+        "Trolls targeted every woman on the panel.",
+        "One troll ran nine accounts."
+      ],
+      "trɒl",
+      1
+    ],
+    [
+      "online abuse",
+      "hành vi lăng mạ trên mạng",
+      "danh từ không đếm được; report/suffer + online abuse",
+      [
+        "Online abuse drove two reporters off the platform.",
+        "She reported the online abuse and heard nothing back."
+      ],
+      "ˌɒnˈlaɪn əˈbjuːs",
+      0
+    ],
+    [
+      "moderation",
+      "việc kiểm soát nội dung",
+      "danh từ không đếm được; content + moderation",
+      [
+        "Content moderation is outsourced to another continent.",
+        "Moderation rules were rewritten after the inquiry."
+      ],
+      "ˌmɒdəˈreɪʃn",
+      1
+    ],
+    [
+      "content warning",
+      "lời cảnh báo nội dung",
+      "danh từ đếm được; add/a + content warning",
+      [
+        "A content warning was added before the footage.",
+        "Content warnings are mocked until they are needed."
+      ],
+      "ˈkɒntent ˈwɔːnɪŋ",
+      0
+    ],
+    [
+      "viewer complaint",
+      "khiếu nại của người xem",
+      "danh từ đếm được; receive/uphold + a viewer complaint",
+      [
+        "Nine hundred viewer complaints followed the sketch.",
+        "The regulator upheld two viewer complaints."
+      ],
+      "ˈvjuːə kəmˈpleɪnt",
+      0
+    ],
+    [
+      "audience share",
+      "thị phần khán giả",
+      "danh từ đếm được hoặc không; lose/a falling + audience share",
+      [
+        "Audience share fell below ten per cent.",
+        "They bought the rights to protect their audience share."
+      ],
+      "ˈɔːdiəns ʃeə",
+      0
+    ],
+    [
+      "media ownership",
+      "quyền sở hữu truyền thông",
+      "danh từ không đếm được; concentrated + media ownership",
+      [
+        "Media ownership is concentrated in four companies.",
+        "Rules on media ownership were relaxed in 2003."
+      ],
+      "ˈmiːdiə ˈəʊnəʃɪp",
+      0
+    ],
+    [
+      "media conglomerate",
+      "tập đoàn truyền thông lớn",
+      "danh từ đếm được; a + media conglomerate + owns",
+      [
+        "One media conglomerate owns the paper and the channel.",
+        "Media conglomerates sell the advertising as a package."
+      ],
+      "ˈmiːdiə kənˈɡlɒmərət",
+      0
+    ],
+    [
+      "press baron",
+      "trùm báo chí",
+      "danh từ đếm được; a + press baron + dictates",
+      [
+        "The press baron dictated the editorial line by telephone.",
+        "Press barons outlasted most of the politicians they attacked."
+      ],
+      "pres ˈbærən",
+      0
+    ],
+    [
+      "editorial independence",
+      "sự độc lập về biên tập",
+      "danh từ không đếm được; guarantee/lose + editorial independence",
+      [
+        "Editorial independence was guaranteed in writing and ignored.",
+        "Without editorial independence a newsroom is a press office."
+      ],
+      "ˌedɪˈtɔːriəl ˌɪndɪˈpendəns",
+      0
+    ],
+    [
+      "code of practice",
+      "bộ quy tắc hành nghề",
+      "danh từ đếm được; breach/sign up to + a code of practice",
+      [
+        "The code of practice forbids payment to witnesses.",
+        "They breached the code of practice on two counts."
+      ],
+      "kəʊd ɒv ˈpræktɪs",
+      0
+    ],
+    [
+      "right to privacy",
+      "quyền riêng tư",
+      "danh từ không đếm được; assert/breach + the right to privacy",
+      [
+        "The court weighed the right to privacy against the public interest.",
+        "Her right to privacy ended at the hospital door, they argued."
+      ],
+      "raɪt tuː ˈprɪvəsi",
+      0
+    ],
+    [
+      "hype",
+      "thổi phồng",
+      "hype + N; thường bị động",
+      [
+        "The launch was hyped for a month.",
+        "They hyped a routine appointment into a crisis."
+      ],
+      "haɪp",
+      2
+    ],
+    [
+      "disclose",
+      "công bố, tiết lộ",
+      "disclose + N + to + sb; thường bị động",
+      [
+        "The report was disclosed to two papers.",
+        "Nobody disclosed the payments until the audit."
+      ],
+      "dɪˈskləʊz",
+      2
+    ],
+    [
+      "brief",
+      "cung cấp thông tin (cho báo chí)",
+      "brief + sb + on/about + N",
+      [
+        "Advisers briefed four papers that evening.",
+        "She briefed the press before telling her own department."
+      ],
+      "briːf",
+      2
+    ],
+    [
+      "splash",
+      "đăng nổi bật trên trang nhất",
+      "splash + N + across/on + N",
+      [
+        "They splashed the photograph across the front page.",
+        "The story was splashed on every tabloid."
+      ],
+      "splæʃ",
+      2
+    ],
+    [
+      "corroborate",
+      "chứng thực (bằng nguồn độc lập)",
+      "corroborate + N; thường bị động",
+      [
+        "The footage could not be corroborated.",
+        "Two departments corroborated the figure."
+      ],
+      "kəˈrɒbəreɪt",
+      2
+    ],
+    [
+      "attribute",
+      "dẫn nguồn, quy cho",
+      "attribute + N + to + sb; thường bị động",
+      [
+        "The quote was attributed to an unnamed official.",
+        "They attributed the claim to a single document."
+      ],
+      "ˈætrɪbjuːt",
+      2
+    ],
+    [
+      "circulate",
+      "lan truyền",
+      "circulate; circulate among + N",
+      [
+        "The recording circulated for a week before anyone checked it.",
+        "Rumours circulated among staff before the announcement."
+      ],
+      "ˈsɜːkjʊleɪt",
+      2
+    ],
+    [
+      "amplify",
+      "khuếch đại thông tin",
+      "amplify + N; thường bị động",
+      [
+        "The claim was amplified by nine large accounts.",
+        "Repeating a lie to correct it amplifies it."
+      ],
+      "ˈæmplɪfaɪ",
+      2
+    ],
+    [
+      "debunk",
+      "vạch trần, bác bỏ",
+      "debunk + N; thường bị động",
+      [
+        "The theory was debunked in the same week.",
+        "They debunked the figure line by line."
+      ],
+      "diːˈbʌŋk",
+      2
+    ],
+    [
+      "in-depth",
+      "chuyên sâu",
+      "an in-depth + N (report, interview)",
+      [
+        "An in-depth report ran across three pages.",
+        "In-depth interviews take a day to prepare."
+      ],
+      "ɪn depθ",
+      3
+    ],
+    [
+      "hard-hitting",
+      "thẳng thắn, mạnh mẽ",
+      "a hard-hitting + N (documentary, editorial)",
+      [
+        "A hard-hitting documentary forced the resignation.",
+        "The editorial was hard-hitting and carefully lawyered."
+      ],
+      "hɑːd ˈhɪtɪŋ",
+      3
+    ],
+    [
+      "one-sided",
+      "một chiều",
+      "a one-sided + N (account, debate)",
+      [
+        "The coverage was one-sided for a fortnight.",
+        "A one-sided account is not the same as a lie."
+      ],
+      "wʌn ˈsaɪdɪd",
+      3
+    ],
+    [
+      "inflammatory",
+      "mang tính kích động",
+      "inflammatory + N (language, headline)",
+      [
+        "Inflammatory language on the front page preceded the violence.",
+        "The regulator called the headline inflammatory."
+      ],
+      "ɪnˈflæmətri",
+      3
+    ],
+    [
+      "intrusive",
+      "xâm phạm đời tư",
+      "intrusive + N (coverage, photography)",
+      [
+        "Intrusive coverage followed the family to the funeral.",
+        "The photography was intrusive by any standard."
+      ],
+      "ɪnˈtruːsɪv",
+      3
+    ],
+    [
+      "misleading",
+      "gây hiểu sai",
+      "a misleading + N (headline, figure)",
+      [
+        "The headline was accurate and thoroughly misleading.",
+        "Two misleading graphs were withdrawn."
+      ],
+      "ˌmɪsˈliːdɪŋ",
+      3
+    ],
+    [
+      "widely read",
+      "được nhiều người đọc",
+      "a widely read + N (column, blog)",
+      [
+        "The column is widely read inside government.",
+        "A widely read blog broke the story first."
+      ],
+      "ˈwaɪdli riːd",
+      6
+    ],
+    [
+      "award-winning",
+      "từng đoạt giải",
+      "an award-winning + N (series, reporter)",
+      [
+        "An award-winning series was cancelled anyway.",
+        "Their award-winning reporter left for a charity."
+      ],
+      "əˈwɔːd ˈwɪnɪŋ",
+      3
+    ],
+    [
+      "pre-recorded",
+      "ghi sẵn",
+      "a pre-recorded + N (interview, segment)",
+      [
+        "The interview was pre-recorded and heavily cut.",
+        "A pre-recorded message answered every question."
+      ],
+      "priː rɪˈkɔːdɪd",
+      3
+    ],
+    [
+      "prime-time",
+      "trong giờ vàng",
+      "a prime-time + N (slot, audience)",
+      [
+        "The debate was given a prime-time slot.",
+        "A prime-time audience sees nine advertisements an hour."
+      ],
+      "praɪm taɪm",
+      3
+    ],
+    [
+      "syndicated",
+      "được bán lại cho nhiều nơi đăng",
+      "a syndicated + N (column, feature)",
+      [
+        "The syndicated column appears in forty papers.",
+        "Syndicated features replaced local writing."
+      ],
+      "ˈsɪndɪkeɪtɪd",
+      3
+    ],
+    [
+      "defamatory",
+      "mang tính bôi nhọ",
+      "a defamatory + N (claim, article)",
+      [
+        "Two sentences were found to be defamatory.",
+        "They removed the defamatory paragraph and kept the rest."
+      ],
+      "dɪˈfæmətri",
+      3
+    ],
+    [
+      "put out",
+      "phát ra, công bố",
+      "put out + N hoặc put + N + out; tách được",
+      [
+        "The department put out a statement at midnight.",
+        "They put a correction out on page nineteen."
+      ],
+      "pʊt aʊt",
+      4
+    ],
+    [
+      "run with",
+      "chọn đăng",
+      "run with + N; không tách được",
+      [
+        "Two papers ran with the unverified version.",
+        "They ran with the headline and apologised later."
+      ],
+      "rʌn wɪð",
+      4
+    ],
+    [
+      "dig up",
+      "đào bới, moi ra",
+      "dig up + N hoặc dig + N + up; tách được",
+      [
+        "Reporters dug up a letter from 1994.",
+        "They dug his old interviews up within hours."
+      ],
+      "dɪɡ ʌp",
+      4
+    ],
+    [
+      "follow up",
+      "tiếp tục theo dõi, làm rõ",
+      "follow up + N hoặc follow + N + up; tách được",
+      [
+        "Nobody followed up the first complaint.",
+        "She followed the lead up for three months."
+      ],
+      "ˈfɒləʊ ʌp",
+      4
+    ],
+    [
+      "call out",
+      "công khai chỉ trích",
+      "call out + N hoặc call + N + out; tách được",
+      [
+        "Readers called out the error within minutes.",
+        "She called the broadcaster out on air."
+      ],
+      "kɔːl aʊt",
+      4
+    ],
+    [
+      "stand by",
+      "giữ nguyên quan điểm đã nêu",
+      "stand by + N; không tách được",
+      [
+        "The editor stood by the story for a year.",
+        "They stood by every word of the headline."
+      ],
+      "stænd baɪ",
+      4
+    ],
+    [
+      "rake up",
+      "khơi lại chuyện cũ",
+      "rake up + N hoặc rake + N + up; tách được",
+      [
+        "The piece raked up a case from his twenties.",
+        "They raked the old dispute up again."
+      ],
+      "reɪk ʌp",
+      4
+    ],
+    [
+      "hold back",
+      "giữ lại không công bố",
+      "hold back + N hoặc hold + N + back; tách được",
+      [
+        "The paper held back the name for legal reasons.",
+        "They held the pictures back until the trial ended."
+      ],
+      "həʊld bæk",
+      4
+    ],
+    [
+      "spread like wildfire",
+      "lan truyền chóng mặt",
+      "spread like wildfire",
+      [
+        "The clip spread like wildfire before anyone checked the date.",
+        "The rumour spread like wildfire through the whole estate."
+      ],
+      "spred laɪk ˈwaɪldfaɪə",
+      5
+    ],
+    [
+      "a slow news day",
+      "ngày vắng tin",
+      "be/on + a slow news day",
+      [
+        "The story ran because it was a slow news day.",
+        "On a slow news day a planning notice becomes a scandal."
+      ],
+      "ə sləʊ njuːz deɪ",
+      5
+    ],
+    [
+      "off the cuff",
+      "nói không chuẩn bị trước",
+      "speak/say sth + off the cuff",
+      [
+        "The remark was off the cuff and cost him the post.",
+        "She answered off the cuff and was quoted for weeks."
+      ],
+      "ɒf ðə kʌf",
+      5
+    ],
+    [
+      "read between the lines",
+      "hiểu được ẩn ý",
+      "read between the lines",
+      [
+        "Read between the lines and the resignation was already agreed.",
+        "Readers were left to read between the lines."
+      ],
+      "riːd bɪˈtwiːn ðə laɪnz",
+      5
+    ],
+    [
+      "mud-slinging",
+      "trò bôi nhọ lẫn nhau",
+      "a campaign of + mud-slinging",
+      [
+        "The contest descended into mud-slinging.",
+        "Mud-slinging between the two camps filled the airtime."
+      ],
+      "mʌd ˈslɪŋɪŋ",
+      5
+    ],
+    [
+      "break the news",
+      "đưa tin đầu tiên",
+      "break the news + about/of + N",
+      [
+        "A weekly paper broke the news of the closure.",
+        "They broke the news an hour before the official statement."
+      ],
+      "breɪk ðə njuːz",
+      5
+    ],
+    [
+      "in the public domain",
+      "đã được công khai",
+      "be/put sth + in the public domain",
+      [
+        "The documents were already in the public domain.",
+        "Putting the figures in the public domain ended the argument."
+      ],
+      "ɪn ðə ˈpʌblɪk dəˈmeɪn",
+      5
+    ]
+  ],
+  "translations": {}
+}

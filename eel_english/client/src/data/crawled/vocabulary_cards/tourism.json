@@ -1,0 +1,2236 @@
+{
+  "classes": [
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ],
+    [
+      "Collocation · IELTS",
+      "Cụm tính từ"
+    ]
+  ],
+  "rows": [
+    [
+      "tourism",
+      "ngành du lịch",
+      "danh từ không đếm được; depend on/promote + tourism",
+      [
+        "The whole coast depends on tourism for nine weeks a year.",
+        "Tourism replaced fishing and pays worse."
+      ],
+      "ˈtʊərɪzəm",
+      0
+    ],
+    [
+      "mass tourism",
+      "du lịch đại trà",
+      "danh từ không đếm được; the effects of + mass tourism",
+      [
+        "Mass tourism arrived with the charter flights.",
+        "Mass tourism paid for the harbour wall and ruined the harbour."
+      ],
+      "mæs ˈtʊərɪzəm",
+      1
+    ],
+    [
+      "package holiday",
+      "tour trọn gói",
+      "danh từ đếm được; book/a + package holiday",
+      [
+        "A package holiday was cheaper than the flight alone.",
+        "Package holidays opened the coast to ordinary wages."
+      ],
+      "ˈpækɪdʒ ˈhɒlədeɪ",
+      1
+    ],
+    [
+      "independent travel",
+      "du lịch tự túc",
+      "danh từ không đếm được; prefer + independent travel",
+      [
+        "Independent travel suits them better than a coach.",
+        "Independent travel grew once the booking moved online."
+      ],
+      "ˌɪndɪˈpendənt ˈtrævl",
+      1
+    ],
+    [
+      "backpacking",
+      "du lịch bụi",
+      "danh từ không đếm được; go + backpacking",
+      [
+        "They went backpacking for nine months.",
+        "Backpacking here means buses and a single bag."
+      ],
+      "ˈbækpækɪŋ",
+      0
+    ],
+    [
+      "sightseeing",
+      "việc tham quan ngắm cảnh",
+      "danh từ không đếm được; do/go + sightseeing",
+      [
+        "They did their sightseeing before the heat built up.",
+        "Sightseeing from a coach window sees very little."
+      ],
+      "ˈsaɪtsiːɪŋ",
+      0
+    ],
+    [
+      "itinerary",
+      "lịch trình",
+      "danh từ đếm được; plan/change + an itinerary",
+      [
+        "The itinerary allowed nine hours in each city.",
+        "They changed the itinerary after the first day."
+      ],
+      "aɪˈtɪnərəri",
+      0
+    ],
+    [
+      "destination",
+      "điểm đến",
+      "danh từ đếm được; a popular/a remote + destination",
+      [
+        "The town became a destination within one summer.",
+        "Remote destinations cost more to reach than to stay in."
+      ],
+      "ˌdestɪˈneɪʃn",
+      0
+    ],
+    [
+      "tourist attraction",
+      "điểm tham quan",
+      "danh từ đếm được; a major + tourist attraction",
+      [
+        "The ruin is the only tourist attraction for miles.",
+        "Nine tourist attractions share one car park."
+      ],
+      "ˈtʊərɪst əˈtrækʃn",
+      1
+    ],
+    [
+      "tourist trail",
+      "tuyến tham quan quen thuộc",
+      "danh từ đếm được; be on/off + the tourist trail",
+      [
+        "The village sits just off the tourist trail.",
+        "Once a place joins the tourist trail its rents change."
+      ],
+      "ˈtʊərɪst treɪl",
+      1
+    ],
+    [
+      "travel agency",
+      "đại lí du lịch",
+      "danh từ đếm được; book through/a + travel agency",
+      [
+        "The last travel agency on the street closed in 2017.",
+        "Older customers still book through a travel agency."
+      ],
+      "ˈtrævl ˈeɪdʒənsi",
+      1
+    ],
+    [
+      "tour operator",
+      "công ti lữ hành",
+      "danh từ đếm được; a + tour operator + charters",
+      [
+        "The tour operator charters nine flights a week.",
+        "Two tour operators control most of the beds."
+      ],
+      "tʊə ˈɒpəreɪtə",
+      1
+    ],
+    [
+      "tour guide",
+      "hướng dẫn viên",
+      "danh từ đếm được; a licensed + tour guide",
+      [
+        "The tour guide knew the building better than its owner.",
+        "Licensed tour guides train for two years here."
+      ],
+      "tʊə ɡaɪd",
+      1
+    ],
+    [
+      "guided tour",
+      "chuyến tham quan có hướng dẫn",
+      "danh từ đếm được; join/a + guided tour",
+      [
+        "The guided tour lasts ninety minutes.",
+        "A guided tour runs every hour in summer."
+      ],
+      "ˈɡaɪdɪd tʊə",
+      1
+    ],
+    [
+      "excursion",
+      "chuyến tham quan ngắn",
+      "danh từ đếm được; book/a day + excursion",
+      [
+        "The excursion to the islands was cancelled twice.",
+        "A day excursion costs more than the hotel night."
+      ],
+      "ɪkˈskɜːʃn",
+      0
+    ],
+    [
+      "day trip",
+      "chuyến đi trong ngày",
+      "danh từ đếm được; take/a + day trip + to + N",
+      [
+        "A day trip fills the square and empties it by six.",
+        "They took a day trip to the lake and came back sunburnt."
+      ],
+      "deɪ trɪp",
+      1
+    ],
+    [
+      "city break",
+      "chuyến nghỉ ngắn ở thành phố",
+      "danh từ đếm được; book/a + city break",
+      [
+        "A city break of three nights is the commonest booking.",
+        "City breaks pushed the rents up in the old quarter."
+      ],
+      "ˈsɪti breɪk",
+      1
+    ],
+    [
+      "cruise",
+      "chuyến du ngoạn bằng tàu",
+      "danh từ đếm được; go on/a + cruise",
+      [
+        "The cruise calls here for six hours.",
+        "A cruise brings two thousand people and very little money."
+      ],
+      "kruːz",
+      0
+    ],
+    [
+      "resort",
+      "khu nghỉ dưỡng",
+      "danh từ đếm được; a seaside/a ski + resort",
+      [
+        "The resort was built in one season.",
+        "Two ski resorts share the same valley."
+      ],
+      "rɪˈzɔːt",
+      0
+    ],
+    [
+      "guesthouse",
+      "nhà nghỉ nhỏ",
+      "danh từ đếm được; run/stay at + a guesthouse",
+      [
+        "The guesthouse has nine rooms and one bathroom.",
+        "They have run the guesthouse since 1988."
+      ],
+      "ˈɡesthaʊs",
+      0
+    ],
+    [
+      "bed and breakfast",
+      "nhà nghỉ kèm bữa sáng",
+      "danh từ đếm được; stay in/run + a bed and breakfast",
+      [
+        "The bed and breakfast is full every weekend.",
+        "She runs a bed and breakfast in the winter months only."
+      ],
+      "bed ænd ˈbrekfəst",
+      1
+    ],
+    [
+      "hostel",
+      "nhà nghỉ giá rẻ (phòng tập thể)",
+      "danh từ đếm được; a youth + hostel",
+      [
+        "The youth hostel sleeps forty in six rooms.",
+        "A hostel bed costs a ninth of a hotel room."
+      ],
+      "ˈhɒstl",
+      0
+    ],
+    [
+      "campsite",
+      "khu cắm trại",
+      "danh từ đếm được; book/a + campsite",
+      [
+        "The campsite takes ninety tents and no caravans.",
+        "They book the same campsite every August."
+      ],
+      "ˈkæmpsaɪt",
+      0
+    ],
+    [
+      "caravan park",
+      "khu đậu xe nhà lưu động",
+      "danh từ đếm được; a + caravan park + opens",
+      [
+        "The caravan park opens in March and closes in October.",
+        "A caravan park took over the old airfield."
+      ],
+      "ˈkærəvæn pɑːk",
+      1
+    ],
+    [
+      "self-catering accommodation",
+      "chỗ ở tự phục vụ (có bếp riêng)",
+      "danh từ không đếm được; book + self-catering accommodation",
+      [
+        "Self-catering accommodation suits families with small children.",
+        "Self-catering accommodation now outnumbers hotel beds here."
+      ],
+      "self ˈkeɪtərɪŋ əˌkɒməˈdeɪʃn",
+      1
+    ],
+    [
+      "holiday let",
+      "nhà cho thuê ngắn ngày",
+      "danh từ đếm được; a + holiday let + earns",
+      [
+        "A holiday let earns in a week what a tenancy earns in a month.",
+        "Nine holiday lets stand empty all winter."
+      ],
+      "ˈhɒlədeɪ let",
+      1
+    ],
+    [
+      "check-in desk",
+      "quầy làm thủ tục",
+      "danh từ đếm được; queue at/a + check-in desk",
+      [
+        "The check-in desk opens two hours before departure.",
+        "Only one check-in desk was staffed."
+      ],
+      "tʃek ɪn desk",
+      1
+    ],
+    [
+      "boarding pass",
+      "thẻ lên tàu bay",
+      "danh từ đếm được; print/show + a boarding pass",
+      [
+        "The boarding pass is on her telephone.",
+        "They print a boarding pass at the machine."
+      ],
+      "ˈbɔːdɪŋ pɑːs",
+      1
+    ],
+    [
+      "departure lounge",
+      "phòng chờ ra tàu bay",
+      "danh từ đếm được; wait in + the departure lounge",
+      [
+        "The departure lounge has nine seats and four shops.",
+        "They spent the night in the departure lounge."
+      ],
+      "dɪˈpɑːtʃə laʊndʒ",
+      1
+    ],
+    [
+      "baggage reclaim",
+      "khu nhận hành lí",
+      "danh từ không đếm được; wait at + baggage reclaim",
+      [
+        "Baggage reclaim took longer than the flight.",
+        "Two cases never reached baggage reclaim."
+      ],
+      "ˈbæɡɪdʒ rɪˈkleɪm",
+      1
+    ],
+    [
+      "passport control",
+      "khu kiểm soát xuất nhập cảnh",
+      "danh từ không đếm được; go through + passport control",
+      [
+        "Passport control took an hour on arrival.",
+        "Passport control is the slowest part of the journey."
+      ],
+      "ˈpɑːspɔːt kənˈtrəʊl",
+      1
+    ],
+    [
+      "travel visa",
+      "thị thực du lịch",
+      "danh từ đếm được; apply for/a + travel visa",
+      [
+        "The travel visa took six weeks to arrive.",
+        "A travel visa for that country costs more than the flight."
+      ],
+      "ˈtrævl ˈviːzə",
+      1
+    ],
+    [
+      "travel insurance",
+      "bảo hiểm du lịch",
+      "danh từ không đếm được; take out/claim on + travel insurance",
+      [
+        "She claimed on her travel insurance for the first time.",
+        "Travel insurance costs little and is read by nobody."
+      ],
+      "ˈtrævl ɪnˈʃʊərəns",
+      1
+    ],
+    [
+      "excess baggage",
+      "hành lí quá cước",
+      "danh từ không đếm được; pay for + excess baggage",
+      [
+        "They paid more for excess baggage than for the seat.",
+        "Excess baggage charges are where the profit lies."
+      ],
+      "ɪkˈses ˈbæɡɪdʒ",
+      1
+    ],
+    [
+      "hand luggage",
+      "hành lí xách tay",
+      "danh từ không đếm được; take/only + hand luggage",
+      [
+        "He travels with hand luggage only.",
+        "Hand luggage rules change with every airline."
+      ],
+      "hænd ˈlʌɡɪdʒ",
+      1
+    ],
+    [
+      "souvenir",
+      "đồ lưu niệm",
+      "danh từ đếm được; buy/a + souvenir",
+      [
+        "The souvenir was made nine thousand kilometres away.",
+        "She buys one small souvenir in every town."
+      ],
+      "ˌsuːvəˈnɪə",
+      0
+    ],
+    [
+      "postcard",
+      "bưu thiếp",
+      "danh từ đếm được; send/write + a postcard",
+      [
+        "He still sends a postcard from every trip.",
+        "The postcard arrived three weeks after he did."
+      ],
+      "ˈpəʊstkɑːd",
+      0
+    ],
+    [
+      "guidebook",
+      "sách hướng dẫn du lịch",
+      "danh từ đếm được; follow/a + guidebook",
+      [
+        "The guidebook is nine years out of date.",
+        "Everything in the guidebook had a queue outside it."
+      ],
+      "ˈɡaɪdbʊk",
+      0
+    ],
+    [
+      "phrasebook",
+      "sổ tay câu giao tiếp",
+      "danh từ đếm được; use/a + phrasebook",
+      [
+        "The phrasebook got her through a fortnight.",
+        "A phrasebook teaches you to ask and not to understand."
+      ],
+      "ˈfreɪzbʊk",
+      0
+    ],
+    [
+      "currency exchange",
+      "đổi ngoại tệ",
+      "danh từ không đếm được; a + currency exchange + booth",
+      [
+        "The currency exchange at the airport takes a tenth.",
+        "Currency exchange rates on the street were better."
+      ],
+      "ˈkʌrənsi ɪksˈtʃeɪndʒ",
+      1
+    ],
+    [
+      "high season",
+      "mùa cao điểm",
+      "danh từ đếm được, thường số ít; in/during + the high season",
+      [
+        "Prices treble in the high season.",
+        "The high season lasts nine weeks."
+      ],
+      "haɪ ˈsiːzn",
+      1
+    ],
+    [
+      "low season",
+      "mùa thấp điểm",
+      "danh từ đếm được, thường số ít; in + the low season",
+      [
+        "In the low season half the town is shut.",
+        "Low season rates are a third of the summer ones."
+      ],
+      "ləʊ ˈsiːzn",
+      1
+    ],
+    [
+      "off-season",
+      "mùa vắng khách",
+      "danh từ không đếm được; in + the off-season",
+      [
+        "In the off-season the beach belongs to the dog walkers.",
+        "They repaint everything in the off-season."
+      ],
+      "ɒf ˈsiːzn",
+      0
+    ],
+    [
+      "occupancy rate",
+      "công suất phòng",
+      "danh từ đếm được; a high/the + occupancy rate",
+      [
+        "The occupancy rate fell below forty per cent.",
+        "A high occupancy rate hides very low prices."
+      ],
+      "ˈɒkjəpənsi reɪt",
+      1
+    ],
+    [
+      "overnight stay",
+      "lượt lưu trú qua đêm",
+      "danh từ đếm được; an + overnight stay + costs",
+      [
+        "An overnight stay is taxed in that city.",
+        "Overnight stays rose while day visits fell."
+      ],
+      "ˌəʊvəˈnaɪt steɪ",
+      1
+    ],
+    [
+      "half board",
+      "ăn hai bữa trong giá phòng",
+      "danh từ không đếm được; book + half board",
+      [
+        "Half board includes breakfast and dinner.",
+        "They booked half board and ate out anyway."
+      ],
+      "hɑːf bɔːd",
+      1
+    ],
+    [
+      "full board",
+      "ăn ba bữa trong giá phòng",
+      "danh từ không đếm được; book + full board",
+      [
+        "Full board suited the walking party.",
+        "Full board costs a fifth more than half board."
+      ],
+      "fʊl bɔːd",
+      1
+    ],
+    [
+      "all-inclusive",
+      "trọn gói",
+      "an all-inclusive + N (resort, deal)",
+      [
+        "An all-inclusive deal keeps the money inside the hotel.",
+        "All-inclusive resorts spend very little in the town."
+      ],
+      "ɔːl ɪnˈkluːsɪv",
+      2
+    ],
+    [
+      "room service",
+      "phục vụ tại phòng",
+      "danh từ không đếm được; order/call + room service",
+      [
+        "Room service stops at ten in the evening.",
+        "They ordered room service and regretted the price."
+      ],
+      "ruːm ˈsɜːvɪs",
+      1
+    ],
+    [
+      "reception desk",
+      "quầy lễ tân",
+      "danh từ đếm được; at/leave sth at + the reception desk",
+      [
+        "The reception desk is unstaffed after midnight.",
+        "She left the keys at the reception desk."
+      ],
+      "rɪˈsepʃn desk",
+      1
+    ],
+    [
+      "en-suite room",
+      "phòng có nhà tắm riêng",
+      "danh từ đếm được; book/an + en-suite room",
+      [
+        "Only four rooms are en-suite rooms.",
+        "An en-suite room costs ten more a night."
+      ],
+      "ɒn swiːt ruːm",
+      1
+    ],
+    [
+      "sea view",
+      "tầm nhìn ra biển",
+      "danh từ đếm được; a room with + a sea view",
+      [
+        "A sea view adds a quarter to the rate.",
+        "The sea view is of a car park and then the sea."
+      ],
+      "siː vjuː",
+      1
+    ],
+    [
+      "visitor numbers",
+      "lượng khách tham quan",
+      "danh từ số nhiều; visitor numbers + rise/fall",
+      [
+        "Visitor numbers fell for the first time in a decade.",
+        "Visitor numbers are counted at one gate only."
+      ],
+      "ˈvɪzɪtə ˈnʌmbəz",
+      1
+    ],
+    [
+      "overtourism",
+      "tình trạng du lịch quá tải",
+      "danh từ không đếm được; tackle/suffer from + overtourism",
+      [
+        "Overtourism emptied the old quarter of residents.",
+        "The city began to tackle overtourism with a cap on beds."
+      ],
+      "ˌəʊvəˈtʊərɪzəm",
+      0
+    ],
+    [
+      "honeypot site",
+      "điểm nóng du lịch",
+      "danh từ đếm được; a + honeypot site + attracts",
+      [
+        "The waterfall is a honeypot site in every school holiday.",
+        "Two honeypot sites take most of the pressure."
+      ],
+      "ˈhʌnipɒt saɪt",
+      1
+    ],
+    [
+      "cruise passenger",
+      "khách tàu biển",
+      "danh từ đếm được; a + cruise passenger + spends",
+      [
+        "Cruise passengers spend four hours and very little.",
+        "Nine thousand cruise passengers arrived in one week."
+      ],
+      "kruːz ˈpæsɪndʒə",
+      1
+    ],
+    [
+      "day visitor",
+      "khách đi về trong ngày",
+      "danh từ đếm được; a + day visitor + arrives",
+      [
+        "Day visitors outnumber overnight guests nine to one.",
+        "Day visitors bring their own sandwiches."
+      ],
+      "deɪ ˈvɪzɪtə",
+      1
+    ],
+    [
+      "tourist tax",
+      "thuế du lịch",
+      "danh từ đếm được; introduce/pay + a tourist tax",
+      [
+        "A tourist tax pays for the street cleaning.",
+        "The tourist tax is two euros a night."
+      ],
+      "ˈtʊərɪst tæks",
+      1
+    ],
+    [
+      "entrance fee",
+      "phí vào cửa",
+      "danh từ đếm được; charge/pay + an entrance fee",
+      [
+        "The entrance fee doubled and the queue stayed.",
+        "There is no entrance fee for residents."
+      ],
+      "ˈentrəns fiː",
+      1
+    ],
+    [
+      "souvenir shop",
+      "cửa hàng đồ lưu niệm",
+      "danh từ đếm được; a + souvenir shop + sells",
+      [
+        "Nine souvenir shops line the same lane.",
+        "The souvenir shop replaced the chemist."
+      ],
+      "ˌsuːvəˈnɪə ʃɒp",
+      1
+    ],
+    [
+      "tourist information centre",
+      "trung tâm thông tin du lịch",
+      "danh từ đếm được; a + tourist information centre + closes",
+      [
+        "The tourist information centre closed and the maps went online.",
+        "A tourist information centre answers the same nine questions."
+      ],
+      "ˈtʊərɪst ˌɪnfəˈmeɪʃn ˈsentə",
+      1
+    ],
+    [
+      "viewpoint",
+      "điểm ngắm cảnh",
+      "danh từ đếm được; climb to/a + viewpoint",
+      [
+        "The viewpoint is a twenty-minute climb.",
+        "A viewpoint with a car park attracts nine times the visitors."
+      ],
+      "ˈvjuːpɔɪnt",
+      0
+    ],
+    [
+      "theme park",
+      "công viên chủ đề",
+      "danh từ đếm được; build/a + theme park",
+      [
+        "The theme park employs four hundred people seasonally.",
+        "A theme park was built on the old sugar works."
+      ],
+      "θiːm pɑːk",
+      1
+    ],
+    [
+      "ecotourism",
+      "du lịch sinh thái",
+      "danh từ không đếm được; promote + ecotourism",
+      [
+        "Ecotourism pays for the ranger and the fences.",
+        "Ecotourism is a label as often as a practice."
+      ],
+      "ˈiːkəʊtʊərɪzəm",
+      0
+    ],
+    [
+      "sustainable tourism",
+      "du lịch bền vững",
+      "danh từ không đếm được; promote + sustainable tourism",
+      [
+        "Sustainable tourism means fewer visitors paying more.",
+        "Sustainable tourism needs a cap somebody will enforce."
+      ],
+      "səˈsteɪnəbl ˈtʊərɪzəm",
+      1
+    ],
+    [
+      "cultural tourism",
+      "du lịch văn hoá",
+      "danh từ không đếm được; promote + cultural tourism",
+      [
+        "Cultural tourism keeps the museum open all year.",
+        "Cultural tourism spends more per head than the beaches do."
+      ],
+      "ˈkʌltʃərəl ˈtʊərɪzəm",
+      1
+    ],
+    [
+      "adventure tourism",
+      "du lịch mạo hiểm",
+      "danh từ không đếm được; adventure tourism + grows",
+      [
+        "Adventure tourism brought climbers to a village with no shop.",
+        "Adventure tourism needs insurance and mountain rescue."
+      ],
+      "ədˈventʃə ˈtʊərɪzəm",
+      1
+    ],
+    [
+      "jet lag",
+      "hội chứng lệch múi giờ",
+      "danh từ không đếm được; suffer from + jet lag",
+      [
+        "Jet lag cost her the first two days.",
+        "Jet lag eastward is worse than westward."
+      ],
+      "dʒet læɡ",
+      1
+    ],
+    [
+      "homesickness",
+      "nỗi nhớ nhà",
+      "danh từ không đếm được; suffer from + homesickness",
+      [
+        "Homesickness hit him in the third week.",
+        "Homesickness passes and returns at odd hours."
+      ],
+      "ˈhəʊmsɪknəs",
+      0
+    ],
+    [
+      "travel blog",
+      "nhật kí du lịch trên mạng",
+      "danh từ đếm được; write/read + a travel blog",
+      [
+        "The travel blog paid for the next trip.",
+        "Nine travel blogs describe the same nine streets."
+      ],
+      "ˈtrævl blɒɡ",
+      1
+    ],
+    [
+      "online review",
+      "đánh giá trực tuyến",
+      "danh từ đếm được; post/read + an online review",
+      [
+        "One bad online review emptied the restaurant for a month.",
+        "Online reviews are read more carefully than any guidebook."
+      ],
+      "ˌɒnˈlaɪn rɪˈvjuː",
+      1
+    ],
+    [
+      "travel",
+      "đi lại, du lịch",
+      "travel; travel to/by + N",
+      [
+        "They travel by bus wherever the bus goes.",
+        "She travelled alone for the first time at sixty."
+      ],
+      "ˈtrævl",
+      3
+    ],
+    [
+      "tour",
+      "đi tham quan vòng quanh",
+      "tour + N; danh từ a tour",
+      [
+        "They toured the whole coast in nine days.",
+        "The company tours four countries each spring."
+      ],
+      "tʊə",
+      3
+    ],
+    [
+      "explore",
+      "khám phá",
+      "explore + N; danh từ exploration",
+      [
+        "They explored the lanes behind the market.",
+        "Nobody explores a place from a coach."
+      ],
+      "ɪkˈsplɔː",
+      3
+    ],
+    [
+      "wander",
+      "đi lang thang",
+      "wander; wander around + N",
+      [
+        "They wandered the old town until it got dark.",
+        "She wandered off and found the best café."
+      ],
+      "ˈwɒndə",
+      3
+    ],
+    [
+      "stroll",
+      "tản bộ, đi dạo",
+      "stroll; danh từ a stroll",
+      [
+        "They strolled along the promenade after dinner.",
+        "He strolls the same route every evening."
+      ],
+      "strəʊl",
+      3
+    ],
+    [
+      "hike",
+      "đi bộ đường dài",
+      "hike; danh từ a hike",
+      [
+        "They hiked nine kilometres before breakfast.",
+        "She hikes alone and tells somebody first."
+      ],
+      "haɪk",
+      3
+    ],
+    [
+      "trek",
+      "đi bộ dài ngày (địa hình khó)",
+      "trek; danh từ a trek",
+      [
+        "They trekked for four days without a road.",
+        "He trekked the whole ridge in one season."
+      ],
+      "trek",
+      3
+    ],
+    [
+      "camp",
+      "cắm trại",
+      "camp; danh từ a camp",
+      [
+        "They camped above the tree line.",
+        "Camping is banned on the dunes."
+      ],
+      "kæmp",
+      3
+    ],
+    [
+      "sunbathe",
+      "tắm nắng",
+      "sunbathe; không có tân ngữ",
+      [
+        "Nobody sunbathes here before July.",
+        "They sunbathed until the wind turned."
+      ],
+      "ˈsʌnbeɪð",
+      3
+    ],
+    [
+      "snorkel",
+      "lặn ống thở",
+      "snorkel; danh từ a snorkel",
+      [
+        "They snorkelled over the shallow reef.",
+        "She snorkels every morning before the boats."
+      ],
+      "ˈsnɔːkl",
+      3
+    ],
+    [
+      "book",
+      "đặt chỗ trước",
+      "book + N; book in advance",
+      [
+        "They booked nine months in advance.",
+        "The room was booked and then overbooked."
+      ],
+      "bʊk",
+      3
+    ],
+    [
+      "reserve",
+      "giữ chỗ",
+      "reserve + N; thường bị động",
+      [
+        "A table was reserved under another name.",
+        "They reserve two rooms for staff."
+      ],
+      "rɪˈzɜːv",
+      3
+    ],
+    [
+      "cancel",
+      "huỷ",
+      "cancel + N; thường bị động",
+      [
+        "The excursion was cancelled for the weather.",
+        "She cancelled the booking and lost the deposit."
+      ],
+      "ˈkænsl",
+      3
+    ],
+    [
+      "disembark",
+      "xuống (tàu, máy bay)",
+      "disembark; disembark from + N",
+      [
+        "Passengers disembark through one narrow gate.",
+        "They disembarked in driving rain."
+      ],
+      "ˌdɪsɪmˈbɑːk",
+      3
+    ],
+    [
+      "queue",
+      "xếp hàng (chờ đến lượt)",
+      "queue; queue for + N",
+      [
+        "They queued for ninety minutes in the sun.",
+        "Nobody queues for the second viewpoint."
+      ],
+      "kjuː",
+      3,
+      "Anh-Anh; Anh-Mỹ nói line (stand in line = xếp hàng)."
+    ],
+    [
+      "tip",
+      "cho tiền boa",
+      "tip + sb; danh từ a tip",
+      [
+        "They tipped the guide and nobody else.",
+        "He tips in cash because the card never reaches the staff."
+      ],
+      "tɪp",
+      3
+    ],
+    [
+      "pack",
+      "xếp đồ",
+      "pack + N; pack for + N",
+      [
+        "She packs for a fortnight in one bag.",
+        "They packed in nine minutes and caught the boat."
+      ],
+      "pæk",
+      3
+    ],
+    [
+      "unpack",
+      "dỡ đồ ra",
+      "unpack + N; không có tân ngữ",
+      [
+        "He never unpacks until the second day.",
+        "They unpacked and went straight to the harbour."
+      ],
+      "ʌnˈpæk",
+      3
+    ],
+    [
+      "scenic",
+      "có cảnh đẹp",
+      "a scenic + N (route, view)",
+      [
+        "The scenic route adds an hour and is worth it.",
+        "A scenic viewpoint without a car park stays empty."
+      ],
+      "ˈsiːnɪk",
+      2
+    ],
+    [
+      "breathtaking",
+      "đẹp đến nghẹt thở",
+      "a breathtaking + N (view, scenery)",
+      [
+        "The view from the ridge is breathtaking in any weather.",
+        "Breathtaking scenery does not feed a village."
+      ],
+      "ˈbreθteɪkɪŋ",
+      2
+    ],
+    [
+      "unspoilt",
+      "còn hoang sơ, nguyên sơ",
+      "an unspoilt + N (coast, village)",
+      [
+        "The coast is unspoilt because the road is bad.",
+        "An unspoilt village becomes a photograph and then a resort."
+      ],
+      "ʌnˈspɔɪlt",
+      2
+    ],
+    [
+      "touristy",
+      "bị du lịch hoá, thương mại hoá",
+      "a touristy + N (street, resort)",
+      [
+        "The lane is touristy and the next one is not.",
+        "They avoid anywhere touristy and queue instead."
+      ],
+      "ˈtʊərɪsti",
+      2
+    ],
+    [
+      "remote",
+      "xa xôi hẻo lánh",
+      "a remote + N (island, village)",
+      [
+        "The remote island has nine residents.",
+        "A remote village needs a ferry and a reason."
+      ],
+      "rɪˈməʊt",
+      2
+    ],
+    [
+      "idyllic",
+      "thơ mộng, yên bình",
+      "an idyllic + N (setting, village)",
+      [
+        "The setting is idyllic for a fortnight a year.",
+        "An idyllic harbour hides a difficult living."
+      ],
+      "ɪˈdɪlɪk",
+      2
+    ],
+    [
+      "lively",
+      "nhộn nhịp sôi nổi",
+      "a lively + N (resort, square)",
+      [
+        "The square is lively until two in the morning.",
+        "A lively resort suits nobody who lives there."
+      ],
+      "ˈlaɪvli",
+      2
+    ],
+    [
+      "welcoming",
+      "hiếu khách, niềm nở",
+      "a welcoming + N (village, host)",
+      [
+        "The village is welcoming and absolutely unsentimental.",
+        "A welcoming host is worth more than a sea view."
+      ],
+      "ˈwelkəmɪŋ",
+      2
+    ],
+    [
+      "exotic",
+      "lạ, độc đáo (từ xứ xa)",
+      "an exotic + N (destination, fruit)",
+      [
+        "What counts as an exotic destination changes with the flight routes.",
+        "The exotic fruit was grown ninety kilometres away."
+      ],
+      "ɪɡˈzɒtɪk",
+      2
+    ],
+    [
+      "secluded",
+      "tách biệt yên tĩnh",
+      "a secluded + N (beach, cottage)",
+      [
+        "The secluded beach is reached on foot only.",
+        "A secluded cottage sounds better in June than in February."
+      ],
+      "sɪˈkluːdɪd",
+      2
+    ],
+    [
+      "well-preserved",
+      "được giữ gìn nguyên vẹn",
+      "a well-preserved + N (town, ruin)",
+      [
+        "The well-preserved town centre is the whole attraction.",
+        "A well-preserved ruin needs constant money."
+      ],
+      "wel prɪˈzɜːvd",
+      2
+    ],
+    [
+      "get away",
+      "đi nghỉ xa",
+      "get away; get away from + N",
+      [
+        "They get away for a week in October.",
+        "She got away from the city for the first time in years."
+      ],
+      "ɡet əˈweɪ",
+      4
+    ],
+    [
+      "check in",
+      "làm thủ tục (nhận phòng, lên máy bay)",
+      "check in; check in at + N",
+      [
+        "They checked in at the airport and waited nine hours.",
+        "Guests check in after three in the afternoon."
+      ],
+      "tʃek ɪn",
+      4
+    ],
+    [
+      "check out",
+      "làm thủ tục trả phòng",
+      "check out; check out of + N",
+      [
+        "They checked out at dawn.",
+        "Guests must check out of the room by ten."
+      ],
+      "tʃek aʊt",
+      4
+    ],
+    [
+      "look around",
+      "đi xem một vòng",
+      "look around + N hoặc look around; tách được",
+      [
+        "They looked around the cathedral in twenty minutes.",
+        "She looked around and bought nothing."
+      ],
+      "lʊk əˈraʊnd",
+      4
+    ],
+    [
+      "stop over",
+      "dừng chân giữa hành trình",
+      "stop over in + N; danh từ a stopover",
+      [
+        "They stopped over in the capital for one night.",
+        "He stopped over on the way and stayed a year."
+      ],
+      "stɒp ˈəʊvə",
+      4
+    ],
+    [
+      "show around",
+      "dẫn đi tham quan",
+      "show + sb + around; tách được",
+      [
+        "A neighbour showed them around the whole valley.",
+        "She showed the visitors around the workshop."
+      ],
+      "ʃəʊ əˈraʊnd",
+      4
+    ],
+    [
+      "book up",
+      "được đặt hết chỗ",
+      "be booked up; book up early",
+      [
+        "The campsite is booked up by February.",
+        "The cottages book up a year ahead."
+      ],
+      "bʊk ʌp",
+      4
+    ],
+    [
+      "see the sights",
+      "đi tham quan các thắng cảnh",
+      "see the sights",
+      [
+        "They saw the sights in a morning and the town in a week.",
+        "He has never bothered to see the sights here."
+      ],
+      "siː ðə saɪts",
+      4
+    ],
+    [
+      "beach holiday",
+      "kì nghỉ biển",
+      "danh từ đếm được; book/a + beach holiday",
+      [
+        "A beach holiday is still the commonest booking here.",
+        "They swapped a beach holiday for a walking one."
+      ],
+      "biːtʃ ˈhɒlədeɪ",
+      1
+    ],
+    [
+      "walking holiday",
+      "kì nghỉ đi bộ đường dài",
+      "danh từ đếm được; take/a + walking holiday",
+      [
+        "A walking holiday needs maps and dry socks.",
+        "They take a walking holiday every autumn."
+      ],
+      "ˈwɔːkɪŋ ˈhɒlədeɪ",
+      1
+    ],
+    [
+      "wildlife safari",
+      "chuyến đi xem động vật hoang dã",
+      "danh từ đếm được; go on/a + wildlife safari",
+      [
+        "The wildlife safari starts before dawn.",
+        "A wildlife safari pays nine rangers' wages."
+      ],
+      "ˈwaɪldlaɪf səˈfɑːri",
+      1
+    ],
+    [
+      "working holiday",
+      "kì nghỉ kết hợp làm việc",
+      "danh từ đếm được; a + working holiday + visa",
+      [
+        "She spent a working holiday picking fruit.",
+        "A working holiday visa lasts twelve months."
+      ],
+      "ˈwɜːkɪŋ ˈhɒlədeɪ",
+      1
+    ],
+    [
+      "ticket office",
+      "phòng bán vé",
+      "danh từ đếm được; a + ticket office + closes",
+      [
+        "The ticket office closes at lunchtime now.",
+        "Nine people queued outside the ticket office."
+      ],
+      "ˈtɪkɪt ˈɒfɪs",
+      1
+    ],
+    [
+      "travel sickness",
+      "say tàu xe",
+      "danh từ không đếm được; suffer from + travel sickness",
+      [
+        "Travel sickness ruined the crossing for her.",
+        "He has suffered from travel sickness since childhood."
+      ],
+      "ˈtrævl ˈsɪknəs",
+      1
+    ],
+    [
+      "sunscreen",
+      "kem chống nắng",
+      "danh từ không đếm được; apply/wear + sunscreen",
+      [
+        "Sunscreen is sold at three times the town price.",
+        "They reapplied sunscreen every two hours."
+      ],
+      "ˈsʌnskriːn",
+      0
+    ],
+    [
+      "backpack",
+      "ba lô",
+      "danh từ đếm được; carry/pack + a backpack",
+      [
+        "Everything she needed fitted in one backpack.",
+        "The backpack weighed nine kilos and felt like twenty."
+      ],
+      "ˈbækpæk",
+      0
+    ],
+    [
+      "off the beaten track",
+      "hẻo lánh, ít người lui tới",
+      "be/go + off the beaten track",
+      [
+        "The village is off the beaten track and intends to stay there.",
+        "They went off the beaten track and found a working harbour."
+      ],
+      "ɒf ðə ˈbiːtn træk",
+      5
+    ],
+    [
+      "a change of scene",
+      "sự đổi gió",
+      "need/have + a change of scene",
+      [
+        "She needed a change of scene more than a holiday.",
+        "A change of scene for a fortnight reset the whole year."
+      ],
+      "ə tʃeɪndʒ ɒv siːn",
+      5
+    ],
+    [
+      "travel light",
+      "mang ít đồ",
+      "travel light",
+      [
+        "They travel light and wash as they go.",
+        "Travelling light is a habit learned on buses."
+      ],
+      "ˈtrævl laɪt",
+      5
+    ],
+    [
+      "the trip of a lifetime",
+      "chuyến đi để đời",
+      "be + the trip of a lifetime",
+      [
+        "It was the trip of a lifetime and took nine years to save for.",
+        "They called it the trip of a lifetime and went back twice."
+      ],
+      "ðə trɪp ɒv ə ˈlaɪftaɪm",
+      5
+    ],
+    [
+      "live out of a suitcase",
+      "sống nay đây mai đó",
+      "live out of a suitcase",
+      [
+        "She lived out of a suitcase for three seasons.",
+        "Touring means living out of a suitcase for months."
+      ],
+      "lɪv aʊt ɒv ə ˈsuːtkeɪs",
+      5
+    ],
+    [
+      "a whistle-stop tour",
+      "chuyến đi cưỡi ngựa xem hoa",
+      "do/a + whistle-stop tour",
+      [
+        "They did a whistle-stop tour of nine cities.",
+        "A whistle-stop tour shows you station platforms."
+      ],
+      "ə ˈwɪsl stɒp tʊə",
+      5
+    ],
+    [
+      "get itchy feet",
+      "thấy bồn chồn muốn đi",
+      "get itchy feet",
+      [
+        "He gets itchy feet every February.",
+        "She got itchy feet after two years in the same office."
+      ],
+      "ɡet ˈɪtʃi fiːt",
+      5
+    ],
+    [
+      "at the crack of dawn",
+      "từ tờ mờ sáng",
+      "at the crack of dawn",
+      [
+        "They set out at the crack of dawn to beat the coaches.",
+        "The market begins at the crack of dawn."
+      ],
+      "æt ðə kræk ɒv dɔːn",
+      5
+    ],
+    [
+      "bank holiday",
+      "ngày nghỉ lễ (chính thức)",
+      "danh từ đếm được; a + bank holiday + weekend",
+      [
+        "The bank holiday weekend brings nine thousand cars.",
+        "Every bank holiday the ferry runs an extra sailing."
+      ],
+      "bæŋk ˈhɒlədeɪ",
+      1
+    ],
+    [
+      "school holidays",
+      "kì nghỉ học",
+      "danh từ số nhiều; during/in + the school holidays",
+      [
+        "Prices double in the school holidays.",
+        "The school holidays decide when families can travel at all."
+      ],
+      "skuːl ˈhɒlədeɪz",
+      1
+    ],
+    [
+      "long weekend",
+      "kì nghỉ cuối tuần dài",
+      "danh từ đếm được; take/a + long weekend",
+      [
+        "They take a long weekend in September instead.",
+        "A long weekend fills every room in the town."
+      ],
+      "lɒŋ ˌwiːkˈend",
+      1
+    ],
+    [
+      "staycation",
+      "kì nghỉ tại chỗ",
+      "danh từ đếm được; have/a + staycation",
+      [
+        "A staycation cost a third of the flights.",
+        "Staycations kept the coast busy for two summers."
+      ],
+      "steɪˈkeɪʃn",
+      0
+    ],
+    [
+      "second home",
+      "ngôi nhà thứ hai (để nghỉ dưỡng)",
+      "danh từ đếm được; buy/a + second home",
+      [
+        "Second homes stand empty for nine months a year.",
+        "A second home here prices out the people who work here."
+      ],
+      "ˈsekənd həʊm",
+      1
+    ],
+    [
+      "timeshare",
+      "sở hữu kì nghỉ theo tuần cố định",
+      "danh từ đếm được; buy/a + timeshare",
+      [
+        "The timeshare was impossible to sell on.",
+        "They own a timeshare they have used twice."
+      ],
+      "ˈtaɪmʃeə",
+      0
+    ],
+    [
+      "coach tour",
+      "tour đi bằng xe khách",
+      "danh từ đếm được; join/a + coach tour",
+      [
+        "The coach tour visits four countries in nine days.",
+        "A coach tour fills the car park and empties the square."
+      ],
+      "kəʊtʃ tʊə",
+      1
+    ],
+    [
+      "ferry crossing",
+      "chuyến vượt biển bằng phà",
+      "danh từ đếm được; a rough + ferry crossing",
+      [
+        "The ferry crossing takes ninety minutes in good weather.",
+        "A rough ferry crossing put them off boats for life."
+      ],
+      "ˈferi ˈkrɒsɪŋ",
+      1
+    ],
+    [
+      "flight delay",
+      "sự chậm chuyến bay",
+      "danh từ đếm được; a + flight delay + of + thời gian",
+      [
+        "A flight delay of nine hours ended the holiday early.",
+        "Flight delays are compensated only above a threshold."
+      ],
+      "flaɪt dɪˈleɪ",
+      1
+    ],
+    [
+      "connecting flight",
+      "chuyến bay nối chuyến",
+      "danh từ đếm được; miss/a + connecting flight",
+      [
+        "They missed the connecting flight by eleven minutes.",
+        "A connecting flight through two airports is a gamble."
+      ],
+      "kəˈnektɪŋ flaɪt",
+      1
+    ],
+    [
+      "charter flight",
+      "chuyến bay thuê chuyến",
+      "danh từ đếm được; a + charter flight + operates",
+      [
+        "The charter flight runs once a week in summer.",
+        "Charter flights opened the whole coast in the 1970s."
+      ],
+      "ˈtʃɑːtə flaɪt",
+      1
+    ],
+    [
+      "duty-free shop",
+      "cửa hàng miễn thuế",
+      "danh từ đếm được; a + duty-free shop + sells",
+      [
+        "The duty-free shop is the only shop after security.",
+        "Duty-free shops sell at airport prices now."
+      ],
+      "ˈdjuːti friː ʃɒp",
+      1
+    ],
+    [
+      "airport transfer",
+      "dịch vụ đưa đón sân bay",
+      "danh từ đếm được; book/an + airport transfer",
+      [
+        "The airport transfer took longer than the flight.",
+        "An airport transfer costs more than the hotel night."
+      ],
+      "ˈeəpɔːt ˈtrænsfɜː",
+      1
+    ],
+    [
+      "car hire",
+      "dịch vụ thuê xe (tự lái)",
+      "danh từ không đếm được; book + car hire",
+      [
+        "Car hire doubles in August.",
+        "Car hire is the only way to reach the villages."
+      ],
+      "kɑː ˈhaɪə",
+      1
+    ],
+    [
+      "travel documents",
+      "giấy tờ đi lại",
+      "danh từ số nhiều; check/lose + travel documents",
+      [
+        "Check your travel documents before leaving the house.",
+        "Their travel documents were in a stolen bag."
+      ],
+      "ˈtrævl ˈdɒkjumənts",
+      1
+    ],
+    [
+      "passport",
+      "hộ chiếu",
+      "danh từ đếm được; renew/hold + a passport",
+      [
+        "Her passport expired three days before the trip.",
+        "Renewing a passport takes six weeks in season."
+      ],
+      "ˈpɑːspɔːt",
+      0
+    ],
+    [
+      "border formalities",
+      "thủ tục xuất nhập cảnh",
+      "danh từ số nhiều; complete + border formalities",
+      [
+        "Border formalities took four hours each way.",
+        "Border formalities were abolished and then restored."
+      ],
+      "ˈbɔːdə fɔːˈmælətiz",
+      1
+    ],
+    [
+      "luggage allowance",
+      "tiêu chuẩn hành lí (miễn cước)",
+      "danh từ đếm được; exceed/a + luggage allowance",
+      [
+        "The luggage allowance is fifteen kilos.",
+        "They exceeded the luggage allowance by one bag."
+      ],
+      "ˈlʌɡɪdʒ əˈlaʊəns",
+      1
+    ],
+    [
+      "holiday rep",
+      "nhân viên đại diện tại điểm du lịch",
+      "danh từ đếm được; a + holiday rep + meets",
+      [
+        "The holiday rep met every flight for nine seasons.",
+        "A holiday rep sells excursions as well as reassurance."
+      ],
+      "ˈhɒlədeɪ rep",
+      1
+    ],
+    [
+      "holiday brochure",
+      "tập giới thiệu tour",
+      "danh từ đếm được; a + holiday brochure + promises",
+      [
+        "The holiday brochure photographed the one good view.",
+        "Holiday brochures were posted out every January."
+      ],
+      "ˈhɒlədeɪ ˈbrəʊʃə",
+      1
+    ],
+    [
+      "last-minute deal",
+      "ưu đãi phút cuối",
+      "danh từ đếm được; a + last-minute deal + appears",
+      [
+        "A last-minute deal halved the price.",
+        "Last-minute deals fill the beds nobody booked."
+      ],
+      "lɑːst ˈmɪnɪt diːl",
+      1
+    ],
+    [
+      "special offer",
+      "khuyến mại đặc biệt",
+      "danh từ đếm được; a + special offer + applies",
+      [
+        "The special offer applies outside the school holidays.",
+        "Nine special offers all expire on the same day."
+      ],
+      "ˈspeʃl ˈɒf��",
+      1
+    ],
+    [
+      "booking fee",
+      "phí đặt chỗ",
+      "danh từ đếm được; charge/a + booking fee",
+      [
+        "The booking fee is added at the last screen.",
+        "They charge a booking fee and call it administration."
+      ],
+      "ˈbʊkɪŋ fiː",
+      1
+    ],
+    [
+      "refund",
+      "khoản hoàn tiền",
+      "danh từ đếm được; claim/receive + a refund",
+      [
+        "The refund arrived nine months later.",
+        "No refund is offered for a cancelled excursion."
+      ],
+      "ˈriːfʌnd",
+      0
+    ],
+    [
+      "compensation claim",
+      "yêu cầu bồi thường",
+      "danh từ đếm được; submit/a + compensation claim",
+      [
+        "The compensation claim took a year to settle.",
+        "Nine passengers submitted the same compensation claim."
+      ],
+      "ˌkɒmpenˈseɪʃn kleɪm",
+      1
+    ],
+    [
+      "tourist board",
+      "cơ quan xúc tiến du lịch",
+      "danh từ đếm được; the + tourist board + promotes",
+      [
+        "The tourist board spent the budget on one advertisement.",
+        "The regional tourist board was merged into the council."
+      ],
+      "ˈtʊərɪst bɔːd",
+      1
+    ],
+    [
+      "heritage railway",
+      "tuyến đường sắt di sản",
+      "danh từ đếm được; run/a + heritage railway",
+      [
+        "The heritage railway runs on volunteers and coal.",
+        "A heritage railway reopened nine kilometres of track."
+      ],
+      "ˈherɪtɪdʒ ˈreɪlweɪ",
+      1
+    ],
+    [
+      "spa",
+      "khu nghỉ dưỡng nước khoáng",
+      "danh từ đếm được; a + spa + opens",
+      [
+        "The spa was built over a Roman bath.",
+        "Two spa hotels face each other across the valley."
+      ],
+      "spɑː",
+      0
+    ],
+    [
+      "nightlife",
+      "hoạt động giải trí về đêm",
+      "danh từ không đếm được; lively + nightlife",
+      [
+        "The nightlife is three bars and a late ferry.",
+        "Nightlife brings the money and the complaints."
+      ],
+      "ˈnaɪtlaɪf",
+      0
+    ],
+    [
+      "local delicacy",
+      "đặc sản địa phương",
+      "danh từ đếm được; try/a + local delicacy",
+      [
+        "The local delicacy is an acquired taste.",
+        "Every visitor is offered the same local delicacy."
+      ],
+      "ˈləʊkl ˈdelɪkəsi",
+      1
+    ],
+    [
+      "local hospitality",
+      "lòng hiếu khách của người địa phương",
+      "danh từ không đếm được; experience + local hospitality",
+      [
+        "Local hospitality outlasted the tourist board.",
+        "Local hospitality is the one thing no brochure can fake."
+      ],
+      "ˈləʊkl ˌhɒspɪˈtæləti",
+      1
+    ],
+    [
+      "travel companion",
+      "bạn đồng hành",
+      "danh từ đếm được; a + travel companion + shares",
+      [
+        "A travel companion halves the cost and doubles the arguments.",
+        "Her travel companion spoke the language."
+      ],
+      "ˈtrævl kəmˈpænjən",
+      1
+    ],
+    [
+      "solo traveller",
+      "người đi du lịch một mình",
+      "danh từ đếm được; a + solo traveller + books",
+      [
+        "Solo travellers pay a supplement for the same room.",
+        "She has been a solo traveller since her husband died."
+      ],
+      "ˈsəʊləʊ ˈtrævələ",
+      1
+    ],
+    [
+      "frequent flyer",
+      "khách bay thường xuyên",
+      "danh từ đếm được; a + frequent flyer + collects",
+      [
+        "Frequent flyers take a fifth of the seats.",
+        "A frequent flyer scheme buys loyalty cheaply."
+      ],
+      "ˈfriːkwənt ˈflaɪə",
+      1
+    ],
+    [
+      "seasonal job",
+      "việc làm theo mùa",
+      "danh từ đếm được; take/a + seasonal job",
+      [
+        "Nine seasonal jobs go to students every July.",
+        "A seasonal job pays the winter rent, just."
+      ],
+      "ˈsiːzənl dʒɒb",
+      1
+    ],
+    [
+      "lido",
+      "bể tắm ngoài trời công cộng",
+      "danh từ đếm được; reopen/a + lido",
+      [
+        "The lido reopened after thirty years shut.",
+        "An outdoor lido needs a hot fortnight to pay for itself."
+      ],
+      "ˈliːdəʊ",
+      0
+    ],
+    [
+      "visit",
+      "đến thăm",
+      "visit + N; danh từ a visit",
+      [
+        "They visit the same village every spring.",
+        "Nine thousand people visited the exhibition."
+      ],
+      "ˈvɪzɪt",
+      3
+    ],
+    [
+      "relax",
+      "thư giãn",
+      "relax; không có tân ngữ",
+      [
+        "He cannot relax for the first three days.",
+        "They relaxed properly for the first time in a year."
+      ],
+      "rɪˈlæks",
+      3
+    ],
+    [
+      "unwind",
+      "giải toả căng thẳng",
+      "unwind; không có tân ngữ",
+      [
+        "It takes her a week to unwind.",
+        "They unwind by walking, not by sitting."
+      ],
+      "ˌʌnˈwaɪnd",
+      3
+    ],
+    [
+      "embark",
+      "lên tàu",
+      "embark; embark on + N",
+      [
+        "Passengers embark through the lower deck.",
+        "They embarked at dusk in a flat calm."
+      ],
+      "ɪmˈbɑːk",
+      3
+    ],
+    [
+      "sail",
+      "rời bến, đi tàu thuyền",
+      "sail; sail from/to + N",
+      [
+        "The boat sails at seven whatever the weather.",
+        "They sailed from the old quay for forty years."
+      ],
+      "seɪl",
+      3
+    ],
+    [
+      "fly",
+      "đi bằng máy bay",
+      "fly; fly to/with + N",
+      [
+        "They fly once a year and feel guilty about it.",
+        "She flew for the first time at fifty-two."
+      ],
+      "flaɪ",
+      3
+    ],
+    [
+      "land",
+      "hạ cánh",
+      "land; land at + N",
+      [
+        "The plane landed nine hours late.",
+        "They landed in fog and waited on the tarmac."
+      ],
+      "lænd",
+      3
+    ],
+    [
+      "roam",
+      "đi lang thang khắp nơi",
+      "roam + N; roam around + N",
+      [
+        "They roamed the hills for a fortnight.",
+        "Goats roam the whole headland."
+      ],
+      "rəʊm",
+      3
+    ],
+    [
+      "venture",
+      "mạnh dạn đi tới",
+      "venture into/out + N",
+      [
+        "Few visitors venture beyond the harbour.",
+        "They ventured inland and found the better walking."
+      ],
+      "ˈventʃə",
+      3
+    ],
+    [
+      "linger",
+      "nán lại",
+      "linger; linger over + N",
+      [
+        "They lingered over lunch until the heat passed.",
+        "Nobody lingers in a town with no benches."
+      ],
+      "ˈlɪŋɡə",
+      3
+    ],
+    [
+      "crowded",
+      "đông đúc",
+      "a crowded + N (beach, square)",
+      [
+        "The beach is crowded for nine weeks and empty for forty.",
+        "A crowded square at midnight suits nobody living above it."
+      ],
+      "ˈkraʊdɪd",
+      2
+    ],
+    [
+      "deserted",
+      "vắng tanh",
+      "a deserted + N (street, resort)",
+      [
+        "The resort is deserted by October.",
+        "A deserted promenade in winter has its own appeal."
+      ],
+      "dɪˈzɜːtɪd",
+      2
+    ],
+    [
+      "sun-drenched",
+      "ngập nắng",
+      "a sun-drenched + N (coast, terrace)",
+      [
+        "The sun-drenched terrace is unusable by noon.",
+        "Brochures promise a sun-drenched coast and mention no wind."
+      ],
+      "sʌn drentʃt",
+      2
+    ],
+    [
+      "family-friendly",
+      "phù hợp cho gia đình",
+      "a family-friendly + N (resort, hotel)",
+      [
+        "The hotel is family-friendly in the useful sense: it has a kettle.",
+        "Family-friendly resorts fill up first in the holidays."
+      ],
+      "ˈfæməli ˈfrendli",
+      2
+    ],
+    [
+      "year-round",
+      "quanh năm",
+      "a year-round + N (trade, service)",
+      [
+        "Year-round trade would change the whole economy here.",
+        "Only two hotels stay open on a year-round basis."
+      ],
+      "jɪə raʊnd",
+      2
+    ],
+    [
+      "reasonably priced",
+      "giá phải chăng",
+      "a reasonably priced + N (room, meal)",
+      [
+        "A reasonably priced room is harder to find than a good one.",
+        "The meal was reasonably priced and generous."
+      ],
+      "ˈriːznəbli praɪst",
+      6
+    ],
+    [
+      "overbooked",
+      "bị đặt vượt số chỗ",
+      "be overbooked; an overbooked + N",
+      [
+        "The flight was overbooked by nine seats.",
+        "An overbooked hotel moves you somewhere worse."
+      ],
+      "ˌəʊvəˈbʊkt",
+      2
+    ],
+    [
+      "fully booked",
+      "đã kín chỗ",
+      "be + fully booked",
+      [
+        "The campsite is fully booked from June.",
+        "Every guesthouse was fully booked for the festival."
+      ],
+      "ˈfʊli bʊkt",
+      6
+    ],
+    [
+      "jet-lagged",
+      "mệt vì lệch múi giờ",
+      "be/feel + jet-lagged",
+      [
+        "She was jet-lagged for the whole conference.",
+        "They arrived jet-lagged and went straight to work."
+      ],
+      "dʒet læɡd",
+      2
+    ],
+    [
+      "sunburnt",
+      "bị cháy nắng",
+      "be/get + sunburnt",
+      [
+        "He got sunburnt on the first afternoon.",
+        "Sunburnt shoulders are the local souvenir."
+      ],
+      "ˈsʌnbɜːnt",
+      2
+    ],
+    [
+      "head off",
+      "khởi hành, rời đi",
+      "head off; head off for + N",
+      [
+        "They headed off before the traffic built up.",
+        "She headed off for the coast with no booking."
+      ],
+      "hed ɒf",
+      4
+    ],
+    [
+      "get in",
+      "tới nơi, về đến",
+      "get in; get in at + giờ",
+      [
+        "They got in at two in the morning.",
+        "The coach gets in before the shops open."
+      ],
+      "ɡet ɪn",
+      4
+    ],
+    [
+      "lay on",
+      "bố trí, cung cấp (thêm)",
+      "lay on + N hoặc lay + N + on; tách được",
+      [
+        "They laid on extra buses for the festival.",
+        "The hotel laid a cold supper on for late arrivals."
+      ],
+      "leɪ ɒn",
+      4
+    ],
+    [
+      "put up at",
+      "trọ lại, nghỉ lại ở",
+      "put up at + N; không tách được",
+      [
+        "They put up at a guesthouse near the station.",
+        "He put up at the same hostel for a month."
+      ],
+      "pʊt ʌp æt",
+      4
+    ],
+    [
+      "make for",
+      "hướng tới",
+      "make for + N; không tách được",
+      [
+        "They made for the harbour as soon as it cleared.",
+        "Most visitors make for the castle and miss the rest."
+      ],
+      "meɪk fɔː",
+      4
+    ],
+    [
+      "turn up",
+      "xuất hiện, có mặt",
+      "turn up; không có tân ngữ",
+      [
+        "They turned up without a booking and got the last room.",
+        "Nine people turned up for a tour built for forty."
+      ],
+      "tɜːn ʌp",
+      4
+    ],
+    [
+      "see out",
+      "ở cho đến hết kì",
+      "see out + N hoặc see + N + out; tách được",
+      [
+        "They saw out the fortnight in the rain.",
+        "He saw the season out and never returned."
+      ],
+      "siː aʊt",
+      4
+    ],
+    [
+      "hang around",
+      "quanh quẩn (chờ đợi)",
+      "hang around; hang around + N",
+      [
+        "They hung around the quay waiting for the tide.",
+        "Nobody wants to hang around an airport for nine hours."
+      ],
+      "hæŋ əˈraʊnd",
+      4
+    ],
+    [
+      "stock up on",
+      "mua trữ sẵn",
+      "stock up on + N; không tách được",
+      [
+        "They stocked up on water before the walk.",
+        "Visitors stock up on the cheese and take it home."
+      ],
+      "stɒk ʌp ɒn",
+      4
+    ],
+    [
+      "wind up",
+      "rốt cuộc lại ở đâu đó",
+      "wind up + in/at + N",
+      [
+        "They wound up in a village with one bus a day.",
+        "He wound up at the same campsite three years running."
+      ],
+      "wɪnd ʌp",
+      4
+    ],
+    [
+      "hit the beach",
+      "ra biển chơi",
+      "hit the beach",
+      [
+        "They hit the beach before the coaches arrived.",
+        "Everyone hits the beach on the first warm day."
+      ],
+      "hɪt ðə biːtʃ",
+      5
+    ],
+    [
+      "a flying visit",
+      "chuyến ghé rất ngắn",
+      "pay/make + a flying visit",
+      [
+        "She paid a flying visit on her way north.",
+        "A flying visit of two hours is not a holiday."
+      ],
+      "ə ˈflaɪɪŋ ˈvɪzɪt",
+      5
+    ],
+    [
+      "make a day of it",
+      "dành cả ngày cho việc đó",
+      "make a day of it",
+      [
+        "They packed a picnic and made a day of it.",
+        "If the weather holds we shall make a day of it."
+      ],
+      "meɪk ə deɪ ɒv ɪt",
+      5
+    ],
+    [
+      "far and wide",
+      "khắp nơi xa gần",
+      "come/travel + from far and wide",
+      [
+        "Visitors come from far and wide for that one week.",
+        "The choir is known far and wide."
+      ],
+      "fɑː ænd waɪd",
+      5
+    ],
+    [
+      "worth the detour",
+      "đáng để đi đường vòng",
+      "be + worth the detour",
+      [
+        "The chapel is worth the detour and the climb.",
+        "Nine kilometres of poor road, and worth the detour."
+      ],
+      "wɜːθ ðə ˈdiːtʊə",
+      5
+    ],
+    [
+      "the lap of luxury",
+      "cảnh nhung lụa xa hoa",
+      "live in + the lap of luxury",
+      [
+        "The brochure promises the lap of luxury and delivers a kettle.",
+        "They lived in the lap of luxury for four nights."
+      ],
+      "ðə læp ɒv ˈlʌkʃəri",
+      5
+    ],
+    [
+      "catch the sun",
+      "bị rám nắng, cháy nắng",
+      "catch the sun",
+      [
+        "He caught the sun badly on the ferry deck.",
+        "She caught the sun in ten minutes."
+      ],
+      "kætʃ ðə sʌn",
+      5
+    ],
+    [
+      "recharge one's batteries",
+      "nạp lại năng lượng",
+      "recharge one's batteries",
+      [
+        "A fortnight away recharged her batteries completely.",
+        "He goes walking to recharge his batteries."
+      ],
+      "ˌriːˈtʃɑːdʒ wʌnz ˈbætriz",
+      5
+    ],
+    [
+      "the back of beyond",
+      "nơi khỉ ho cò gáy",
+      "be in + the back of beyond",
+      [
+        "The cottage is in the back of beyond and has no signal.",
+        "They drove to the back of beyond for the quiet."
+      ],
+      "ðə bæk ɒv bɪˈjɒnd",
+      5
+    ],
+    [
+      "see the world",
+      "đi khắp thế giới",
+      "see the world",
+      [
+        "He joined the merchant navy to see the world.",
+        "She saw the world on a nurse's wage."
+      ],
+      "siː ðə wɜːld",
+      5
+    ]
+  ],
+  "translations": {}
+}

@@ -1,0 +1,2632 @@
+{
+  "classes": [
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "artificial intelligence",
+      "trí tuệ nhân tạo",
+      "danh từ không đếm được, viết tắt AI; train/deploy + artificial intelligence",
+      [
+        "Artificial intelligence now drafts most routine contracts.",
+        "Hospitals deploy artificial intelligence to read scans."
+      ],
+      "ˌɑːtɪˈfɪʃl ɪnˈtelɪdʒəns",
+      0
+    ],
+    [
+      "machine learning",
+      "học máy",
+      "danh từ không đếm được; a machine learning + model/system",
+      [
+        "Machine learning spots patterns no analyst would notice.",
+        "The bank built a machine learning model to flag fraud."
+      ],
+      "məˈʃiːn ˈlɜːnɪŋ",
+      0
+    ],
+    [
+      "cloud computing",
+      "điện toán đám mây",
+      "danh từ không đếm được; move to/rely on + cloud computing",
+      [
+        "Cloud computing removed the need for a server room.",
+        "Small firms rely on cloud computing to cut costs."
+      ],
+      "klaʊd kəmˈpjuːtɪŋ",
+      0
+    ],
+    [
+      "data centre",
+      "trung tâm dữ liệu",
+      "danh từ đếm được; build/cool + a data centre",
+      [
+        "A single data centre can use as much power as a town.",
+        "Cold climates cut the cost of cooling a data centre."
+      ],
+      "ˈdeɪtə ˈsentə",
+      0
+    ],
+    [
+      "broadband",
+      "internet băng thông rộng",
+      "danh từ không đếm được; install/high-speed + broadband",
+      [
+        "Broadband reached the last mountain commune in 2022.",
+        "High-speed broadband is now treated as basic infrastructure."
+      ],
+      "ˈbrɔːdbænd",
+      1
+    ],
+    [
+      "bandwidth",
+      "băng thông",
+      "danh từ không đếm được; limited/share + bandwidth",
+      [
+        "Video calls swallow most of the household bandwidth.",
+        "Limited bandwidth makes remote surgery impossible here."
+      ],
+      "ˈbændwɪdθ",
+      1
+    ],
+    [
+      "operating system",
+      "hệ điều hành",
+      "danh từ đếm được; run/update + an operating system",
+      [
+        "The laptop runs an operating system released in 2015.",
+        "An unsupported operating system is a security risk."
+      ],
+      "ˈɒpəreɪtɪŋ ˈsɪstəm",
+      0
+    ],
+    [
+      "hardware",
+      "phần cứng",
+      "danh từ không đếm được; replace/upgrade + hardware",
+      [
+        "Ageing hardware slows the whole network.",
+        "The grant covers software but not hardware."
+      ],
+      "ˈhɑːdweə",
+      1
+    ],
+    [
+      "software",
+      "phần mềm",
+      "danh từ không đếm được; develop/license + software",
+      [
+        "The software is updated automatically each month.",
+        "Schools license the same software for every classroom."
+      ],
+      "ˈsɒftweə",
+      1
+    ],
+    [
+      "algorithm",
+      "thuật toán",
+      "danh từ đếm được; design/tweak + an algorithm",
+      [
+        "The algorithm decides what each user sees first.",
+        "A small tweak to the algorithm changed viewing habits."
+      ],
+      "ˈælɡərɪðəm",
+      1
+    ],
+    [
+      "source code",
+      "mã nguồn",
+      "danh từ không đếm được; publish/audit + source code",
+      [
+        "Publishing the source code let outsiders audit it.",
+        "The source code was leaked online."
+      ],
+      "sɔːs kəʊd",
+      0
+    ],
+    [
+      "open source",
+      "phần mềm mã nguồn mở",
+      "danh từ không đếm được; dùng được như tính từ: an open source tool",
+      [
+        "Open source now powers most public websites.",
+        "The ministry switched to open source to avoid licence fees."
+      ],
+      "ˈəʊpən sɔːs",
+      0
+    ],
+    [
+      "user interface",
+      "giao diện người dùng",
+      "danh từ đếm được; redesign/a clean + user interface",
+      [
+        "A cluttered user interface loses users within seconds.",
+        "The team redesigned the user interface for older phones."
+      ],
+      "ˈjuːzə ˈɪntəfeɪs",
+      0
+    ],
+    [
+      "platform",
+      "nền tảng trực tuyến",
+      "danh từ đếm được; launch/moderate + a platform",
+      [
+        "The platform now hosts two billion accounts.",
+        "Regulators want platforms to moderate content faster."
+      ],
+      "ˈplætfɔːm",
+      1
+    ],
+    [
+      "sensor",
+      "cảm biến",
+      "danh từ đếm được; fit/a network of + sensors",
+      [
+        "Sensors measure air quality on every bus.",
+        "The bridge is fitted with two hundred sensors."
+      ],
+      "ˈsensə",
+      1
+    ],
+    [
+      "processor",
+      "bộ xử lí",
+      "danh từ đếm được; a fast/replace + processor",
+      [
+        "A faster processor made little difference to battery life.",
+        "The chip contains sixteen separate processors."
+      ],
+      "ˈprəʊsesə",
+      1
+    ],
+    [
+      "wearable device",
+      "thiết bị đeo (thông minh)",
+      "danh từ đếm được; wear/sync + a wearable device",
+      [
+        "Wearable devices track heart rate all night.",
+        "Doctors read data straight from the wearable device."
+      ],
+      "ˈweərəbl dɪˈvaɪs",
+      0
+    ],
+    [
+      "smartphone",
+      "điện thoại thông minh",
+      "danh từ đếm được; own/be glued to + a smartphone",
+      [
+        "Nine in ten adults here own a smartphone.",
+        "Teenagers check their smartphone every few minutes."
+      ],
+      "ˈsmɑːtfəʊn",
+      1
+    ],
+    [
+      "touchscreen",
+      "màn hình cảm ứng",
+      "danh từ đếm được; a touchscreen + display/kiosk",
+      [
+        "Touchscreens replaced every ticket window.",
+        "The touchscreen fails in heavy rain."
+      ],
+      "ˈtʌtʃskriːn",
+      1
+    ],
+    [
+      "battery life",
+      "thời lượng pin",
+      "danh từ không đếm được; extend/drain + battery life",
+      [
+        "Battery life matters more than screen size to most buyers.",
+        "Background apps drain battery life quickly."
+      ],
+      "ˈbætri laɪf",
+      0
+    ],
+    [
+      "data privacy",
+      "quyền riêng tư dữ liệu",
+      "danh từ không đếm được; protect/breach + data privacy",
+      [
+        "Data privacy law now follows the user, not the server.",
+        "The app breached data privacy by sharing contacts."
+      ],
+      "ˈdeɪtə ˈprɪvəsi",
+      0
+    ],
+    [
+      "personal data",
+      "dữ liệu cá nhân",
+      "danh từ không đếm được; collect/store + personal data",
+      [
+        "The form collects far more personal data than it needs.",
+        "Personal data must be stored inside the country."
+      ],
+      "ˈpɜːsənl ˈdeɪtə",
+      0
+    ],
+    [
+      "data breach",
+      "vụ rò rỉ dữ liệu",
+      "danh từ đếm được; suffer/report + a data breach",
+      [
+        "The hospital suffered a data breach affecting eight thousand patients.",
+        "Firms must report a data breach within three days."
+      ],
+      "ˈdeɪtə briːtʃ",
+      0
+    ],
+    [
+      "encryption",
+      "việc mã hoá",
+      "danh từ không đếm được; use/weaken + encryption",
+      [
+        "End-to-end encryption hides the message from the provider.",
+        "Governments keep asking firms to weaken encryption."
+      ],
+      "ɪnˈkrɪpʃn",
+      1
+    ],
+    [
+      "two-factor authentication",
+      "xác thực hai lớp",
+      "danh từ không đếm được; enable/require + two-factor authentication",
+      [
+        "Two-factor authentication blocks most stolen passwords.",
+        "The bank requires two-factor authentication for transfers."
+      ],
+      "tuː ˈfæktə ɔːˌθentɪˈkeɪʃn",
+      0
+    ],
+    [
+      "surveillance",
+      "sự theo dõi, giám sát",
+      "danh từ không đếm được; under/expand + surveillance",
+      [
+        "Workers objected to constant surveillance of their keystrokes.",
+        "The square is under surveillance from eleven cameras."
+      ],
+      "sɜːˈveɪləns",
+      1
+    ],
+    [
+      "facial recognition",
+      "nhận diện khuôn mặt",
+      "danh từ không đếm được; use/ban + facial recognition",
+      [
+        "Facial recognition misidentifies darker faces more often.",
+        "Two cities banned facial recognition in public spaces."
+      ],
+      "ˈfeɪʃl ˌrekəɡˈnɪʃn",
+      0
+    ],
+    [
+      "digital footprint",
+      "dấu chân số",
+      "danh từ đếm được; leave/shrink + a digital footprint",
+      [
+        "Every search leaves a digital footprint.",
+        "Employers read a candidate's digital footprint before interview."
+      ],
+      "ˈdɪdʒɪtl ˈfʊtprɪnt",
+      0
+    ],
+    [
+      "cyberattack",
+      "cuộc tấn công mạng",
+      "danh từ đếm được; launch/withstand + a cyberattack",
+      [
+        "A cyberattack shut the pipeline for six days.",
+        "The grid withstood three cyberattacks last winter."
+      ],
+      "ˈsaɪbərətæk",
+      1
+    ],
+    [
+      "malware",
+      "mã độc",
+      "danh từ không đếm được; spread/detect + malware",
+      [
+        "Malware spread through a single infected attachment.",
+        "The scanner detects malware before it reaches the inbox."
+      ],
+      "ˈmælweə",
+      1
+    ],
+    [
+      "phishing",
+      "lừa đảo giả mạo để lấy thông tin",
+      "danh từ không đếm được; a phishing + email/attempt",
+      [
+        "Phishing emails now copy internal templates exactly.",
+        "Staff reported forty phishing attempts in a week."
+      ],
+      "ˈfɪʃɪŋ",
+      1
+    ],
+    [
+      "firewall",
+      "tường lửa",
+      "danh từ đếm được; configure/breach + a firewall",
+      [
+        "The firewall blocks every unrecognised port.",
+        "Attackers breached the firewall through a test account."
+      ],
+      "ˈfaɪəwɔːl",
+      1
+    ],
+    [
+      "identity theft",
+      "đánh cắp danh tính",
+      "danh từ không đếm được; a victim of/guard against + identity theft",
+      [
+        "Identity theft often starts with a leaked password.",
+        "She was a victim of identity theft for three years."
+      ],
+      "aɪˈdentəti θeft",
+      0
+    ],
+    [
+      "data protection",
+      "bảo vệ dữ liệu",
+      "danh từ không đếm được; a data protection + law/officer",
+      [
+        "Data protection rules apply to paper records too.",
+        "Every ministry now appoints a data protection officer."
+      ],
+      "ˈdeɪtə prəˈtekʃn",
+      0
+    ],
+    [
+      "user consent",
+      "sự đồng ý của người dùng",
+      "danh từ không đếm được; obtain/without + user consent",
+      [
+        "The tracker ran without user consent for two years.",
+        "Apps must obtain user consent before reading location."
+      ],
+      "ˈjuːzə kənˈsent",
+      0
+    ],
+    [
+      "anonymity",
+      "sự ẩn danh",
+      "danh từ không đếm được; preserve/hide behind + anonymity",
+      [
+        "Anonymity protects whistleblowers and trolls alike.",
+        "Reviewers hide behind anonymity to settle scores."
+      ],
+      "ˌænəˈnɪməti",
+      1
+    ],
+    [
+      "metadata",
+      "siêu dữ liệu",
+      "danh từ không đếm được; collect/strip + metadata",
+      [
+        "Metadata alone reveals who met whom and when.",
+        "The site strips metadata from uploaded photos."
+      ],
+      "ˈmetədeɪtə",
+      1
+    ],
+    [
+      "password manager",
+      "ứng dụng quản lí mật khẩu",
+      "danh từ đếm được; use/sync + a password manager",
+      [
+        "A password manager removes the temptation to reuse one phrase.",
+        "The password manager syncs across all her devices."
+      ],
+      "ˈpɑːswɜːd ˈmænɪdʒə",
+      0
+    ],
+    [
+      "cybersecurity",
+      "an ninh mạng",
+      "danh từ không đếm được; invest in/a cybersecurity + team",
+      [
+        "Cybersecurity spending doubled after the incident.",
+        "The utility hired a full cybersecurity team."
+      ],
+      "ˈsaɪbəsɪˌkjʊərəti",
+      1
+    ],
+    [
+      "digital identity",
+      "danh tính số",
+      "danh từ đếm được; verify/issue + a digital identity",
+      [
+        "A single digital identity now opens every public service.",
+        "Banks verify digital identity with a short video."
+      ],
+      "ˈdɪdʒɪtl aɪˈdentəti",
+      0
+    ],
+    [
+      "social media",
+      "mạng xã hội",
+      "danh từ không đếm được, đi với động từ số ít hoặc số nhiều",
+      [
+        "Social media shapes how teenagers judge their own appearance.",
+        "She closed every social media account for a month."
+      ],
+      "ˈsəʊʃl ˈmiːdiə",
+      0
+    ],
+    [
+      "user-generated content",
+      "nội dung do người dùng tạo",
+      "danh từ không đếm được; host/moderate + user-generated content",
+      [
+        "The site is built almost entirely on user-generated content.",
+        "Moderating user-generated content costs more than hosting it."
+      ],
+      "ˈjuːzə ˈdʒenəreɪtɪd ˈkɒntent",
+      0
+    ],
+    [
+      "viral content",
+      "nội dung lan truyền mạnh",
+      "danh từ không đếm được; create/chase + viral content",
+      [
+        "Viral content rewards outrage over accuracy.",
+        "Newsrooms now chase viral content instead of scoops."
+      ],
+      "ˈvaɪrəl ˈkɒntent",
+      0
+    ],
+    [
+      "influencer",
+      "người có sức ảnh hưởng (trên mạng)",
+      "danh từ đếm được; a travel/pay + an influencer",
+      [
+        "Brands pay an influencer more than a television advert.",
+        "The influencer never declared the payment."
+      ],
+      "ˈɪnfluənsə",
+      1
+    ],
+    [
+      "echo chamber",
+      "buồng vang (thông tin)",
+      "danh từ đếm được; create/escape + an echo chamber",
+      [
+        "Recommendation engines create an echo chamber within weeks.",
+        "Following opponents is one way to escape an echo chamber."
+      ],
+      "ˈekəʊ ˈtʃeɪmbə",
+      0
+    ],
+    [
+      "filter bubble",
+      "bong bóng thông tin",
+      "danh từ đếm được; live in/burst + a filter bubble",
+      [
+        "Two users in the same city live in different filter bubbles.",
+        "Nothing bursts a filter bubble faster than travel."
+      ],
+      "ˈfɪltə ˈbʌbl",
+      0
+    ],
+    [
+      "screen time",
+      "thời gian dùng màn hình",
+      "danh từ không đếm được; limit/track + screen time",
+      [
+        "Average screen time rose by two hours during the lockdown.",
+        "The phone tracks screen time by application."
+      ],
+      "skriːn taɪm",
+      0
+    ],
+    [
+      "digital detox",
+      "cai nghiện thiết bị số",
+      "danh từ đếm được; go on/need + a digital detox",
+      [
+        "She went on a digital detox for the whole holiday.",
+        "A weekend digital detox improves sleep measurably."
+      ],
+      "ˈdɪdʒɪtl ˈdiːtɒks",
+      0
+    ],
+    [
+      "online community",
+      "cộng đồng trực tuyến",
+      "danh từ đếm được; join/build + an online community",
+      [
+        "The online community answers questions faster than the helpline.",
+        "He built an online community of model builders."
+      ],
+      "ˌɒnˈlaɪn kəˈmjuːnəti",
+      0
+    ],
+    [
+      "live streaming",
+      "phát trực tiếp",
+      "danh từ không đếm được; through/monetise + live streaming",
+      [
+        "Live streaming turned a village market into a national shop.",
+        "Musicians monetise live streaming through small donations."
+      ],
+      "lɪv ˈstriːmɪŋ",
+      0
+    ],
+    [
+      "subscription model",
+      "mô hình thuê bao",
+      "danh từ đếm được; move to/a subscription model",
+      [
+        "Newspapers moved to a subscription model to survive.",
+        "A subscription model smooths out monthly income."
+      ],
+      "səbˈskrɪpʃn ˈmɒdl",
+      0
+    ],
+    [
+      "notification",
+      "thông báo (trên ứng dụng)",
+      "danh từ đếm được; mute/be bombarded with + notifications",
+      [
+        "Muting notifications restored her concentration.",
+        "The app sends eleven notifications a day."
+      ],
+      "ˌnəʊtɪfɪˈkeɪʃn",
+      1
+    ],
+    [
+      "clickbait",
+      "tiêu đề giật tít, câu view",
+      "danh từ không đếm được; write/avoid + clickbait",
+      [
+        "Clickbait headlines promise more than the article delivers.",
+        "The policy penalises clickbait in search results."
+      ],
+      "ˈklɪkbeɪt",
+      1
+    ],
+    [
+      "misinformation",
+      "thông tin sai lệch",
+      "danh từ không đếm được; spread/counter + misinformation",
+      [
+        "Misinformation travels six times faster than a correction.",
+        "Volunteers counter health misinformation in local languages."
+      ],
+      "ˌmɪsɪnfəˈmeɪʃn",
+      1
+    ],
+    [
+      "content moderation",
+      "việc kiểm duyệt nội dung",
+      "danh từ không đếm được; outsource/scale + content moderation",
+      [
+        "Content moderation is outsourced to three countries.",
+        "No company has solved content moderation at scale."
+      ],
+      "ˈkɒntent ˌmɒdəˈreɪʃn",
+      0
+    ],
+    [
+      "comment section",
+      "mục bình luận",
+      "danh từ đếm được; close/moderate + the comment section",
+      [
+        "The paper closed its comment section on crime stories.",
+        "Two moderators watch the comment section overnight."
+      ],
+      "ˈkɒment ˈsekʃn",
+      0
+    ],
+    [
+      "algorithmic bias",
+      "thiên lệch của thuật toán",
+      "danh từ không đếm được; audit/reduce + algorithmic bias",
+      [
+        "Algorithmic bias follows the data it was trained on.",
+        "Independent auditors now test for algorithmic bias."
+      ],
+      "ˌælɡəˈrɪðmɪk ˈbaɪəs",
+      0
+    ],
+    [
+      "digital literacy gap",
+      "khoảng cách về năng lực số",
+      "danh từ đếm được; narrow/widen + the digital literacy gap",
+      [
+        "The digital literacy gap widened during remote schooling.",
+        "Free evening classes narrow the digital literacy gap."
+      ],
+      "ˈdɪdʒɪtl ˈlɪtərəsi ɡæp",
+      0
+    ],
+    [
+      "online harassment",
+      "hành vi quấy rối trực tuyến",
+      "danh từ không đếm được; face/report + online harassment",
+      [
+        "Female journalists face online harassment daily.",
+        "Only a fraction of online harassment is ever reported."
+      ],
+      "ˌɒnˈlaɪn ˈhærəsmənt",
+      0
+    ],
+    [
+      "digital wellbeing",
+      "sức khoẻ số (dùng thiết bị lành mạnh)",
+      "danh từ không đếm được; promote/a digital wellbeing + tool",
+      [
+        "Phone makers now ship digital wellbeing tools.",
+        "Schools teach digital wellbeing alongside coding."
+      ],
+      "ˈdɪdʒɪtl ˌwelˈbiːɪŋ",
+      0
+    ],
+    [
+      "automation",
+      "sự tự động hoá",
+      "danh từ không đếm được; introduce/be displaced by + automation",
+      [
+        "Automation removed half the roles on the production line.",
+        "Ports resisted automation for a decade."
+      ],
+      "ˌɔːtəˈmeɪʃn",
+      1
+    ],
+    [
+      "robotics",
+      "kĩ thuật rô-bốt",
+      "danh từ không đếm được, đi với động từ số ít",
+      [
+        "Robotics is taught from the first year of the degree.",
+        "Robotics has transformed warehouse work."
+      ],
+      "rəʊˈbɒtɪks",
+      1
+    ],
+    [
+      "self-driving car",
+      "xe tự lái",
+      "danh từ đếm được; test/trust + a self-driving car",
+      [
+        "Self-driving cars still struggle with unmarked roads.",
+        "Few passengers trust a self-driving car at night."
+      ],
+      "self ˈdraɪvɪŋ kɑː",
+      0
+    ],
+    [
+      "drone",
+      "máy bay không người lái",
+      "danh từ đếm được; fly/deliver by + drone",
+      [
+        "Drones survey the whole plantation in an afternoon.",
+        "Medicines are delivered by drone to three islands."
+      ],
+      "drəʊn",
+      1
+    ],
+    [
+      "3D printing",
+      "in 3D",
+      "danh từ không đếm được; use/prototype with + 3D printing",
+      [
+        "3D printing shortens prototyping from weeks to hours.",
+        "Spare parts are made on site with 3D printing."
+      ],
+      "diː ˈprɪntɪŋ",
+      0
+    ],
+    [
+      "job displacement",
+      "tình trạng mất việc (do bị thay thế)",
+      "danh từ không đếm được; cause/cushion + job displacement",
+      [
+        "Automation causes job displacement long before it raises wages.",
+        "Retraining schemes cushion job displacement."
+      ],
+      "dʒɒb dɪsˈpleɪsmənt",
+      0
+    ],
+    [
+      "reskilling",
+      "đào tạo lại kĩ năng",
+      "danh từ không đếm được; fund/a reskilling + programme",
+      [
+        "Reskilling works only if it starts before the layoffs.",
+        "The fund pays for reskilling in digital trades."
+      ],
+      "riːˈskɪlɪŋ",
+      1
+    ],
+    [
+      "remote working",
+      "làm việc từ xa",
+      "danh từ không đếm được; allow/shift to + remote working",
+      [
+        "Remote working emptied the city centre at lunchtime.",
+        "The firm shifted to remote working permanently."
+      ],
+      "rɪˈməʊt ˈwɜːkɪŋ",
+      0
+    ],
+    [
+      "digital divide",
+      "khoảng cách số",
+      "danh từ đếm được, thường số ít; bridge/deepen + the digital divide",
+      [
+        "The digital divide follows income more than geography.",
+        "Free devices alone will not bridge the digital divide."
+      ],
+      "ˈdɪdʒɪtl dɪˈvaɪd",
+      0
+    ],
+    [
+      "internet access",
+      "khả năng truy cập internet",
+      "danh từ không đếm được; provide/lack + internet access",
+      [
+        "A fifth of rural households still lack internet access.",
+        "The library provides free internet access all day."
+      ],
+      "ˈɪntənet ˈækses",
+      0
+    ],
+    [
+      "network coverage",
+      "vùng phủ sóng",
+      "danh từ không đếm được; extend/patchy + network coverage",
+      [
+        "Network coverage is patchy along the whole valley.",
+        "The operator extended network coverage to forty villages."
+      ],
+      "ˈnetwɜːk ˈkʌvərɪdʒ",
+      0
+    ],
+    [
+      "smart home",
+      "nhà thông minh",
+      "danh từ đếm được; a smart home + device/system",
+      [
+        "Smart home devices listen far more than owners realise.",
+        "He controls the whole smart home from one app."
+      ],
+      "smɑːt həʊm",
+      0
+    ],
+    [
+      "smart city",
+      "thành phố thông minh",
+      "danh từ đếm được; build/a smart city + project",
+      [
+        "Smart city sensors cut water loss by a quarter.",
+        "Every smart city project collects personal data."
+      ],
+      "smɑːt ˈsɪti",
+      0
+    ],
+    [
+      "e-commerce",
+      "thương mại điện tử",
+      "danh từ không đếm được; an e-commerce + platform/boom",
+      [
+        "E-commerce reached the smallest market towns first.",
+        "The e-commerce boom reshaped the postal service."
+      ],
+      "iː ˈkɒmɜːs",
+      1
+    ],
+    [
+      "digital payment",
+      "thanh toán số",
+      "danh từ đếm được; accept/switch to + digital payment",
+      [
+        "Street vendors now accept digital payment by QR code.",
+        "Digital payment left older customers behind at first."
+      ],
+      "ˈdɪdʒɪtl ˈpeɪmənt",
+      0
+    ],
+    [
+      "download",
+      "tải xuống",
+      "download + N; download sth from + N",
+      [
+        "Users download the timetable before they travel.",
+        "She downloaded the whole archive overnight."
+      ],
+      "ˌdaʊnˈləʊd",
+      2
+    ],
+    [
+      "upload",
+      "tải lên",
+      "upload + N; upload sth to + N",
+      [
+        "Teachers upload their slides after every lecture.",
+        "The video was uploaded from a phone."
+      ],
+      "ˌʌpˈləʊd",
+      2
+    ],
+    [
+      "install",
+      "cài đặt",
+      "install + N; danh từ installation",
+      [
+        "The update installs itself at midnight.",
+        "Technicians installed sensors on every lift."
+      ],
+      "ɪnˈstɔːl",
+      2
+    ],
+    [
+      "browse",
+      "xem qua, duyệt web",
+      "browse + N hoặc browse through + N",
+      [
+        "Shoppers browse on a phone and buy on a laptop.",
+        "He browsed the catalogue for an hour."
+      ],
+      "braʊz",
+      2
+    ],
+    [
+      "stream",
+      "phát trực tuyến",
+      "stream + N; cũng là danh từ: a live stream",
+      [
+        "Millions streamed the final on three platforms.",
+        "The orchestra streams every concert free."
+      ],
+      "striːm",
+      2
+    ],
+    [
+      "scroll",
+      "cuộn màn hình",
+      "scroll through + N; scroll down/up",
+      [
+        "Users scroll through forty posts a minute.",
+        "Scroll down to accept the terms."
+      ],
+      "skrəʊl",
+      2
+    ],
+    [
+      "swipe",
+      "quẹt (thẻ), vuốt (màn hình)",
+      "swipe + N; swipe left/right",
+      [
+        "Passengers swipe a card at the barrier.",
+        "She swiped through the photos quickly."
+      ],
+      "swaɪp",
+      2
+    ],
+    [
+      "charge",
+      "sạc pin",
+      "charge + N; danh từ: a full charge",
+      [
+        "The watch charges in twenty minutes.",
+        "He charges the bike overnight."
+      ],
+      "tʃɑːdʒ",
+      2
+    ],
+    [
+      "reboot",
+      "khởi động lại",
+      "reboot + N; cũng là danh từ đếm được",
+      [
+        "Rebooting the router solved it.",
+        "The system reboots itself after each update."
+      ],
+      "ˌriːˈbuːt",
+      2
+    ],
+    [
+      "crash",
+      "treo, sập",
+      "crash; the app crashes; cũng là danh từ",
+      [
+        "The booking site crashed within a minute.",
+        "The app crashes whenever the signal drops."
+      ],
+      "kræʃ",
+      2
+    ],
+    [
+      "hack",
+      "xâm nhập trái phép",
+      "hack + N; hack into + N",
+      [
+        "Someone hacked the mailing list.",
+        "Attackers hacked into the payroll system."
+      ],
+      "hæk",
+      2
+    ],
+    [
+      "encrypt",
+      "mã hoá",
+      "encrypt + N; thường ở dạng bị động",
+      [
+        "Every message is encrypted on the device.",
+        "The firm encrypts customer records at rest."
+      ],
+      "ɪnˈkrɪpt",
+      2
+    ],
+    [
+      "automate",
+      "tự động hoá",
+      "automate + N; danh từ automation",
+      [
+        "The council automated parking permits.",
+        "Automating the checks cut errors by half."
+      ],
+      "ˈɔːtəmeɪt",
+      2
+    ],
+    [
+      "digitise",
+      "số hoá",
+      "digitise + N; dạng Mỹ digitize",
+      [
+        "The archive digitised two million pages.",
+        "Land records were digitised in 2019."
+      ],
+      "ˈdɪdʒɪtaɪz",
+      2
+    ],
+    [
+      "troubleshoot",
+      "dò tìm và xử lí sự cố",
+      "troubleshoot + N",
+      [
+        "Staff troubleshoot most faults by phone.",
+        "She troubleshoots the network out of hours."
+      ],
+      "ˈtrʌblʃuːt",
+      2
+    ],
+    [
+      "debug",
+      "gỡ lỗi (chương trình)",
+      "debug + N; nhân đôi phụ âm: debugging",
+      [
+        "Two engineers debugged the release all night.",
+        "Debugging takes longer than writing the code."
+      ],
+      "ˌdiːˈbʌɡ",
+      2
+    ],
+    [
+      "sync",
+      "đồng bộ",
+      "sync + N; sync sth with + N",
+      [
+        "The notes sync across every device.",
+        "He synced the calendar with his work account."
+      ],
+      "sɪŋk",
+      2
+    ],
+    [
+      "code",
+      "viết mã, lập trình",
+      "code + N; cũng là danh từ không đếm được",
+      [
+        "Pupils code simple games from the age of ten.",
+        "She coded the prototype in a weekend."
+      ],
+      "kəʊd",
+      2
+    ],
+    [
+      "monitor",
+      "theo dõi, giám sát",
+      "monitor + N (traffic, usage, performance)",
+      [
+        "The system monitors traffic for unusual patterns.",
+        "Managers monitor keystrokes in some call centres."
+      ],
+      "ˈmɒnɪtə",
+      2
+    ],
+    [
+      "filter",
+      "lọc",
+      "filter + N; filter sth out",
+      [
+        "The service filters spam before delivery.",
+        "Parents can filter adult content by age."
+      ],
+      "ˈfɪltə",
+      2
+    ],
+    [
+      "verify",
+      "xác minh",
+      "verify + N; verify that + mệnh đề",
+      [
+        "The bank verifies identity with a one-time code.",
+        "Moderators verify every claim before publishing."
+      ],
+      "ˈverɪfaɪ",
+      2
+    ],
+    [
+      "store",
+      "lưu trữ",
+      "store + N; store sth on/in + N",
+      [
+        "Records are stored on servers inside the country.",
+        "The app stores nothing on the handset."
+      ],
+      "stɔː",
+      2
+    ],
+    [
+      "share",
+      "chia sẻ",
+      "share + N + with + N",
+      [
+        "The app shares location data with advertisers.",
+        "She shared the file with the whole team."
+      ],
+      "ʃeə",
+      2
+    ],
+    [
+      "track",
+      "theo dõi, theo dấu",
+      "track + N; danh từ tracker",
+      [
+        "Cookies track visitors across unrelated sites.",
+        "The parcel can be tracked to the doorstep."
+      ],
+      "træk",
+      2
+    ],
+    [
+      "disconnect",
+      "ngắt kết nối",
+      "disconnect; disconnect from + N",
+      [
+        "He disconnects from everything at weekends.",
+        "The meter disconnects automatically after a fault."
+      ],
+      "ˌdɪskəˈnekt",
+      2
+    ],
+    [
+      "innovate",
+      "đổi mới sáng tạo",
+      "innovate; danh từ innovation",
+      [
+        "Small firms innovate faster than large ones.",
+        "Regulation can either block or force firms to innovate."
+      ],
+      "ˈɪnəveɪt",
+      2
+    ],
+    [
+      "adopt",
+      "áp dụng, tiếp nhận",
+      "adopt + N (a technology, a standard)",
+      [
+        "Hospitals adopted the standard within a year.",
+        "Farmers adopt new tools only after seeing them work."
+      ],
+      "əˈdɒpt",
+      2
+    ],
+    [
+      "integrate",
+      "tích hợp",
+      "integrate A with/into B",
+      [
+        "The payment tool integrates with every till.",
+        "They integrated the two databases over one weekend."
+      ],
+      "ˈɪntɪɡreɪt",
+      2
+    ],
+    [
+      "simulate",
+      "mô phỏng",
+      "simulate + N; danh từ simulation",
+      [
+        "The model simulates a whole year of weather.",
+        "Trainees simulate emergency landings monthly."
+      ],
+      "ˈsɪmjuleɪt",
+      2
+    ],
+    [
+      "optimise",
+      "tối ưu hoá",
+      "optimise + N + for + N; dạng Mỹ optimize",
+      [
+        "The page is optimised for slow connections.",
+        "They optimised the route for fuel, not speed."
+      ],
+      "ˈɒptɪmaɪz",
+      2
+    ],
+    [
+      "digital",
+      "số, thuộc công nghệ số",
+      "digital + N (skills, service, record)",
+      [
+        "Every digital service still needs a phone line as backup.",
+        "Digital records are easier to search and easier to lose."
+      ],
+      "ˈdɪdʒɪtl",
+      3
+    ],
+    [
+      "virtual",
+      "ảo, trực tuyến",
+      "virtual + N (meeting, tour, reality)",
+      [
+        "A virtual tour reaches visitors who cannot travel.",
+        "Virtual meetings saved the department a fortune."
+      ],
+      "ˈvɜːtʃuəl",
+      3
+    ],
+    [
+      "wireless",
+      "không dây",
+      "wireless + N (network, charging)",
+      [
+        "Wireless charging is slower but more convenient.",
+        "The whole campus runs on a single wireless network."
+      ],
+      "ˈwaɪələs",
+      3
+    ],
+    [
+      "portable",
+      "di động, xách tay",
+      "portable + N (device, scanner)",
+      [
+        "A portable scanner lets nurses work in the field.",
+        "The machine is portable but needs mains power."
+      ],
+      "ˈpɔːtəbl",
+      3
+    ],
+    [
+      "user-friendly",
+      "dễ sử dụng",
+      "user-friendly + N; luôn có gạch nối",
+      [
+        "The form is finally user-friendly on a phone.",
+        "A user-friendly design cut support calls by half."
+      ],
+      "ˈjuːzə ˈfrendli",
+      3
+    ],
+    [
+      "obsolete",
+      "lỗi thời, không còn dùng",
+      "become/be rendered + obsolete",
+      [
+        "The format became obsolete within five years.",
+        "Cheap sensors rendered the old meters obsolete."
+      ],
+      "ˈɒbsəliːt",
+      3
+    ],
+    [
+      "cutting-edge",
+      "tiên tiến nhất",
+      "cutting-edge + N (technology, research)",
+      [
+        "Cutting-edge equipment sits unused without training.",
+        "The lab does cutting-edge work on batteries."
+      ],
+      "ˈkʌtɪŋ edʒ",
+      3
+    ],
+    [
+      "seamless",
+      "liền mạch, không gián đoạn",
+      "a seamless + N (experience, transition)",
+      [
+        "Passengers expect a seamless transfer between modes.",
+        "The migration was almost seamless."
+      ],
+      "ˈsiːmləs",
+      3
+    ],
+    [
+      "intuitive",
+      "trực quan, dễ hiểu ngay",
+      "an intuitive + N (interface, layout)",
+      [
+        "The layout is intuitive enough for first-time users.",
+        "Nothing about the old system was intuitive."
+      ],
+      "ɪnˈtjuːɪtɪv",
+      3
+    ],
+    [
+      "addictive",
+      "gây nghiện",
+      "be addictive; an addictive + N",
+      [
+        "Infinite scrolling is deliberately addictive.",
+        "The game is addictive by design."
+      ],
+      "əˈdɪktɪv",
+      3
+    ],
+    [
+      "automated",
+      "được tự động hoá",
+      "automated + N (system, reply, checkout)",
+      [
+        "An automated reply is worse than no reply.",
+        "Automated checkouts shifted work onto customers."
+      ],
+      "ˈɔːtəmeɪtɪd",
+      3
+    ],
+    [
+      "secure",
+      "an toàn, bảo mật",
+      "be secure; a secure + N (connection, server)",
+      [
+        "The connection is secure but the password is not.",
+        "Files sit on a secure server for seven years."
+      ],
+      "sɪˈkjʊə",
+      3
+    ],
+    [
+      "insecure",
+      "không an toàn",
+      "be insecure; an insecure + N (network, device)",
+      [
+        "Public networks are inherently insecure.",
+        "Thousands of insecure cameras are visible online."
+      ],
+      "ˌɪnsɪˈkjʊə",
+      3
+    ],
+    [
+      "scalable",
+      "có thể mở rộng quy mô",
+      "be scalable; a scalable + N (solution, model)",
+      [
+        "The pilot worked but it is not scalable.",
+        "A scalable model costs little more per extra user."
+      ],
+      "ˈskeɪləbl",
+      3
+    ],
+    [
+      "interoperable",
+      "liên thông, tương thích (giữa các hệ thống)",
+      "be interoperable with + N",
+      [
+        "The records must be interoperable across provinces.",
+        "Two interoperable systems beat one perfect one."
+      ],
+      "ˌɪntərˈɒpərəbl",
+      3
+    ],
+    [
+      "outdated",
+      "lạc hậu, cũ",
+      "outdated + N (software, equipment)",
+      [
+        "Outdated software is the commonest way in for attackers.",
+        "The guidance is badly outdated."
+      ],
+      "ˌaʊtˈdeɪtɪd",
+      3
+    ],
+    [
+      "real-time",
+      "theo thời gian thực",
+      "real-time + N (data, translation)",
+      [
+        "Real-time data lets drivers avoid the jam entirely.",
+        "Real-time translation still fails on idioms."
+      ],
+      "rɪəl taɪm",
+      3
+    ],
+    [
+      "offline",
+      "ngoại tuyến",
+      "work/go + offline; offline + N",
+      [
+        "The app works offline and syncs later.",
+        "She goes offline every evening after seven."
+      ],
+      "ˌɒfˈlaɪn",
+      3
+    ],
+    [
+      "high-tech",
+      "công nghệ cao",
+      "high-tech + N (industry, solution)",
+      [
+        "A high-tech solution rarely fixes a low-tech problem.",
+        "The park attracted six high-tech firms."
+      ],
+      "haɪ tek",
+      3
+    ],
+    [
+      "data-driven",
+      "dựa trên dữ liệu",
+      "data-driven + N (decision, approach)",
+      [
+        "Data-driven policing concentrates patrols unevenly.",
+        "The council claims every decision is data-driven."
+      ],
+      "ˈdeɪtə ˈdrɪvn",
+      3
+    ],
+    [
+      "log in",
+      "đăng nhập",
+      "log in to + N; danh từ login",
+      [
+        "Staff log in with a card and a code.",
+        "She could not log in to the portal."
+      ],
+      "lɒɡ ɪn",
+      4
+    ],
+    [
+      "log out",
+      "đăng xuất (khỏi hệ thống)",
+      "log out of + N",
+      [
+        "Always log out of a shared computer.",
+        "The system logs users out after ten minutes."
+      ],
+      "lɒɡ aʊt",
+      4
+    ],
+    [
+      "back up",
+      "sao lưu",
+      "back up + N hoặc back + N + up; tách được",
+      [
+        "Back up the drive before the upgrade.",
+        "He had not backed the files up for months."
+      ],
+      "bæk ʌp",
+      4
+    ],
+    [
+      "shut down",
+      "tắt, đóng hẳn",
+      "shut down + N hoặc shut + N + down; tách được",
+      [
+        "Engineers shut down the server for maintenance.",
+        "The regulator shut the exchange down overnight."
+      ],
+      "ʃʌt daʊn",
+      4
+    ],
+    [
+      "set up",
+      "thiết lập, lắp đặt",
+      "set up + N hoặc set + N + up; tách được",
+      [
+        "It takes ten minutes to set up the account.",
+        "They set the network up in a single afternoon."
+      ],
+      "set ʌp",
+      4
+    ],
+    [
+      "plug in",
+      "cắm điện, kết nối",
+      "plug in + N hoặc plug + N + in; tách được",
+      [
+        "Plug in the reader before opening the app.",
+        "He plugged the drive in and it failed."
+      ],
+      "plʌɡ ɪn",
+      4
+    ],
+    [
+      "switch off",
+      "tắt thiết bị",
+      "switch off + N hoặc switch + N + off; tách được",
+      [
+        "Switch off the router for thirty seconds.",
+        "She switches her phone off during lessons."
+      ],
+      "swɪtʃ ɒf",
+      4
+    ],
+    [
+      "roll out",
+      "triển khai rộng",
+      "roll out + N hoặc roll + N + out; tách được",
+      [
+        "The ministry rolled out the app in four provinces.",
+        "They will roll the service out nationally in June."
+      ],
+      "rəʊl aʊt",
+      4
+    ],
+    [
+      "opt out of",
+      "chọn không tham gia (một việc cụ thể)",
+      "opt out of + N; không tách được",
+      [
+        "Users can opt out of personalised advertising.",
+        "Only a tenth opted out of data sharing."
+      ],
+      "ɒpt aʊt ɒv",
+      4
+    ],
+    [
+      "catch on",
+      "được chấp nhận rộng rãi",
+      "catch on; không có tân ngữ",
+      [
+        "Contactless payment caught on within two years.",
+        "Video calling never caught on with older users here."
+      ],
+      "kætʃ ɒn",
+      4
+    ],
+    [
+      "come up with",
+      "nghĩ ra, đưa ra",
+      "come up with + N; không tách được",
+      [
+        "The team came up with a fix in two days.",
+        "Nobody has come up with a better measure."
+      ],
+      "kʌm ʌp wɪð",
+      4
+    ],
+    [
+      "boot up",
+      "khởi động máy",
+      "boot up; boot + N + up; tách được",
+      [
+        "The old laptop takes a minute to boot up.",
+        "Boot the machine up in safe mode."
+      ],
+      "buːt ʌp",
+      4
+    ],
+    [
+      "sign out",
+      "đăng xuất (khỏi tài khoản)",
+      "sign out of + N",
+      [
+        "Sign out of every device if the phone is lost.",
+        "He was signed out automatically."
+      ],
+      "saɪn aʊt",
+      4
+    ],
+    [
+      "turn to",
+      "nhờ đến, tìm đến",
+      "turn to + N; không tách được",
+      [
+        "Patients turn to search engines before their doctor.",
+        "Farmers turned to messaging groups for prices."
+      ],
+      "tɜːn tuː",
+      4
+    ],
+    [
+      "rely on",
+      "dựa vào",
+      "rely on + N; không tách được",
+      [
+        "Rural clinics rely on one satellite link.",
+        "Do not rely on a single backup."
+      ],
+      "rɪˈlaɪ ɒn",
+      4
+    ],
+    [
+      "keep track of",
+      "theo dõi được",
+      "keep track of + N; không tách được",
+      [
+        "The sheet keeps track of every licence.",
+        "It is hard to keep track of so many passwords."
+      ],
+      "kiːp træk ɒv",
+      4
+    ],
+    [
+      "weed out",
+      "loại bỏ, sàng lọc",
+      "weed out + N hoặc weed + N + out; tách được",
+      [
+        "Filters weed out most fake accounts.",
+        "The audit weeded out duplicate records."
+      ],
+      "wiːd aʊt",
+      4
+    ],
+    [
+      "scroll through",
+      "cuộn xem",
+      "scroll through + N; không tách được",
+      [
+        "She scrolls through the feed before sleeping.",
+        "Readers scroll through three screens before the point."
+      ],
+      "skrəʊl θruː",
+      4
+    ],
+    [
+      "carry on",
+      "tiếp tục",
+      "carry on + V-ing; không tách được",
+      [
+        "The server carried on running with one disk failed.",
+        "Carry on testing until the error repeats."
+      ],
+      "ˈkæri ɒn",
+      4
+    ],
+    [
+      "figure out",
+      "hiểu ra, giải được",
+      "figure out + N hoặc figure + N + out; tách được",
+      [
+        "Nobody could figure out why it failed at noon.",
+        "She figured the pattern out from the logs."
+      ],
+      "ˈfɪɡə aʊt",
+      4
+    ],
+    [
+      "start-up",
+      "công ty khởi nghiệp",
+      "danh từ đếm được; found/fund + a start-up",
+      [
+        "The start-up grew from four people to four hundred.",
+        "Most start-ups fail within three years."
+      ],
+      "stɑːt ʌp",
+      1
+    ],
+    [
+      "prototype",
+      "nguyên mẫu",
+      "danh từ đếm được; build/test + a prototype",
+      [
+        "The prototype was printed in a university lab.",
+        "They tested three prototypes before choosing one."
+      ],
+      "ˈprəʊtətaɪp",
+      1
+    ],
+    [
+      "patent",
+      "bằng độc quyền sáng chế",
+      "danh từ đếm được; file/hold + a patent",
+      [
+        "The firm holds eleven patents on the sensor.",
+        "Filing a patent costs more than most inventors expect."
+      ],
+      "ˈpeɪtnt",
+      1
+    ],
+    [
+      "licence",
+      "giấy phép sử dụng",
+      "danh từ đếm được (Mỹ: license); renew/a site + licence",
+      [
+        "The site licence covers every classroom.",
+        "They forgot to renew the licence."
+      ],
+      "ˈlaɪsns",
+      1
+    ],
+    [
+      "glitch",
+      "trục trặc nhỏ",
+      "danh từ đếm được; a software/fix + a glitch",
+      [
+        "A glitch delayed every payment by a day.",
+        "The glitch was fixed within an hour."
+      ],
+      "ɡlɪtʃ",
+      1
+    ],
+    [
+      "outage",
+      "sự cố ngừng hoạt động",
+      "danh từ đếm được; a power/cause + an outage",
+      [
+        "The outage affected four million users.",
+        "A single cable caused the outage."
+      ],
+      "ˈaʊtɪdʒ",
+      1
+    ],
+    [
+      "bug",
+      "lỗi chương trình",
+      "danh từ đếm được; report/fix + a bug",
+      [
+        "Users reported the bug within minutes.",
+        "One bug survived six rounds of testing."
+      ],
+      "bʌɡ",
+      1
+    ],
+    [
+      "update",
+      "bản cập nhật",
+      "danh từ đếm được; release/install + an update",
+      [
+        "The update broke the printer drivers.",
+        "Install the update before connecting."
+      ],
+      "ˈʌpdeɪt",
+      1
+    ],
+    [
+      "interface",
+      "giao diện",
+      "danh từ đếm được; through/design + an interface",
+      [
+        "Doctors reach the records through one interface.",
+        "A badly designed interface causes real harm."
+      ],
+      "ˈɪntəfeɪs",
+      1
+    ],
+    [
+      "uptake",
+      "mức độ tiếp nhận, tỉ lệ sử dụng",
+      "danh từ không đếm được; slow/increase + uptake",
+      [
+        "Uptake of the app was slow among older residents.",
+        "Free data increased uptake tenfold."
+      ],
+      "ˈʌpteɪk",
+      1
+    ],
+    [
+      "cutting edge",
+      "vị trí tiên phong",
+      "be at/stay at + the cutting edge of + N",
+      [
+        "The institute stays at the cutting edge of battery research.",
+        "The hospital is at the cutting edge of imaging."
+      ],
+      "ˈkʌtɪŋ edʒ",
+      5
+    ],
+    [
+      "ahead of the curve",
+      "đi trước xu hướng",
+      "be/stay + ahead of the curve",
+      [
+        "The company stayed ahead of the curve by investing early.",
+        "Few regulators are ahead of the curve on this."
+      ],
+      "əˈhed ɒv ðə kɜːv",
+      5
+    ],
+    [
+      "push the envelope",
+      "vượt qua giới hạn (thông thường)",
+      "push the envelope (không đổi hình thức)",
+      [
+        "Researchers keep pushing the envelope on efficiency.",
+        "The design pushes the envelope of what glass can do."
+      ],
+      "pʊʃ ðə ˈenvələʊp",
+      5
+    ],
+    [
+      "a game changer",
+      "yếu tố thay đổi cuộc chơi",
+      "be/prove + a game changer",
+      [
+        "Cheap storage proved a game changer for solar.",
+        "Instant translation was a game changer for the helpline."
+      ],
+      "ə ɡeɪm ˈtʃeɪndʒə",
+      5
+    ],
+    [
+      "teething problems",
+      "trục trặc ban đầu",
+      "have/suffer + teething problems",
+      [
+        "The rollout had the usual teething problems.",
+        "Teething problems delayed the launch by a month."
+      ],
+      "ˈtiːðɪŋ ˈprɒbləmz",
+      5
+    ],
+    [
+      "information overload",
+      "quá tải thông tin",
+      "suffer from/cause + information overload",
+      [
+        "Staff suffer from information overload by midweek.",
+        "Three dashboards caused information overload."
+      ],
+      "ˌɪnfəˈmeɪʃn ˈəʊvələʊd",
+      5
+    ],
+    [
+      "at the click of a button",
+      "chỉ bằng một cú nhấp",
+      "at the click of a button (đứng cuối câu)",
+      [
+        "Records are available at the click of a button.",
+        "Payments clear at the click of a button."
+      ],
+      "æt ðə klɪk ɒv ə ˈbʌtn",
+      5
+    ],
+    [
+      "go viral",
+      "lan truyền rất nhanh",
+      "go viral (không có tân ngữ)",
+      [
+        "The clip went viral in a single night.",
+        "Nobody can predict what will go viral."
+      ],
+      "ɡəʊ ˈvaɪrəl",
+      5
+    ],
+    [
+      "behind the times",
+      "lạc hậu",
+      "be/fall + behind the times",
+      [
+        "The paper forms are badly behind the times.",
+        "The department has fallen behind the times."
+      ],
+      "bɪˈhaɪnd ðə taɪmz",
+      5
+    ],
+    [
+      "a double-edged sword",
+      "con dao hai lưỡi",
+      "be + a double-edged sword",
+      [
+        "Anonymity online is a double-edged sword.",
+        "Automation is a double-edged sword for small producers."
+      ],
+      "ə ˈdʌbl edʒd sɔːd",
+      5
+    ],
+    [
+      "reinvent the wheel",
+      "làm lại cái đã có",
+      "reinvent the wheel (thường phủ định)",
+      [
+        "There is no need to reinvent the wheel here.",
+        "Each department reinvented the wheel separately."
+      ],
+      "ˌriːɪnˈvent ðə wiːl",
+      5
+    ],
+    [
+      "the digital age",
+      "thời đại số",
+      "in/of + the digital age",
+      [
+        "Privacy means something different in the digital age.",
+        "Libraries have found a role in the digital age."
+      ],
+      "ðə ˈdɪdʒɪtl eɪdʒ",
+      5
+    ],
+    [
+      "quantum computing",
+      "điện toán lượng tử",
+      "danh từ không đếm được; research/invest in + quantum computing",
+      [
+        "Quantum computing threatens today's encryption.",
+        "Only a few labs work on quantum computing."
+      ],
+      "ˈkwɒntəm kəmˈpjuːtɪŋ",
+      0
+    ],
+    [
+      "virtual reality",
+      "thực tế ảo",
+      "danh từ không đếm được, viết tắt VR; in/use + virtual reality",
+      [
+        "Surgeons rehearse operations in virtual reality.",
+        "Virtual reality still makes many users dizzy."
+      ],
+      "ˈvɜːtʃuəl riˈæləti",
+      0
+    ],
+    [
+      "augmented reality",
+      "thực tế tăng cường",
+      "danh từ không đếm được, viết tắt AR",
+      [
+        "Augmented reality labels each plant through the camera.",
+        "Museums use augmented reality instead of printed guides."
+      ],
+      "ɔːɡˈmentɪd riˈæləti",
+      0
+    ],
+    [
+      "biometric data",
+      "dữ liệu sinh trắc học",
+      "danh từ không đếm được; collect/store + biometric data",
+      [
+        "Biometric data cannot be changed once it leaks.",
+        "Airports collect biometric data at the gate."
+      ],
+      "ˌbaɪəʊˈmetrɪk ˈdeɪtə",
+      0
+    ],
+    [
+      "chatbot",
+      "trợ lí trả lời tự động",
+      "danh từ đếm được; build/a customer service + chatbot",
+      [
+        "The chatbot answers nine routine questions in ten.",
+        "Callers quickly learn how to escape the chatbot."
+      ],
+      "ˈtʃætbɒt",
+      1
+    ],
+    [
+      "voice assistant",
+      "trợ lí giọng nói",
+      "danh từ đếm được; speak to/a voice assistant",
+      [
+        "A voice assistant mishears regional accents.",
+        "She sets reminders through a voice assistant."
+      ],
+      "vɔɪs əˈsɪstənt",
+      0
+    ],
+    [
+      "search engine",
+      "công cụ tìm kiếm",
+      "danh từ đếm được; use/rank in + a search engine",
+      [
+        "One search engine handles most of the world's queries.",
+        "Clinics compete to rank in the search engine."
+      ],
+      "sɜːtʃ ˈendʒɪn",
+      0
+    ],
+    [
+      "search history",
+      "lịch sử tìm kiếm",
+      "danh từ không đếm được; clear/sell + search history",
+      [
+        "Clearing search history does not delete it from the server.",
+        "Search history reveals more than a diary would."
+      ],
+      "sɜːtʃ ˈhɪstri",
+      0
+    ],
+    [
+      "spam",
+      "thư rác",
+      "danh từ không đếm được; filter/send + spam",
+      [
+        "Filters catch almost all spam before delivery.",
+        "A compromised account sent spam to every contact."
+      ],
+      "spæm",
+      1
+    ],
+    [
+      "app store",
+      "cửa hàng ứng dụng",
+      "danh từ đếm được; publish on/remove from + an app store",
+      [
+        "The app store removed four hundred clones.",
+        "Developers pay a fee to publish on the app store."
+      ],
+      "æp stɔː",
+      0
+    ],
+    [
+      "in-app purchase",
+      "khoản mua trong ứng dụng",
+      "danh từ đếm được; disable/an in-app purchase",
+      [
+        "In-app purchases target children most aggressively.",
+        "Parents can disable in-app purchases entirely."
+      ],
+      "ɪn æp ˈpɜːtʃəs",
+      0
+    ],
+    [
+      "free trial",
+      "dùng thử miễn phí",
+      "danh từ đếm được; offer/cancel + a free trial",
+      [
+        "The free trial converts one user in five.",
+        "Remember to cancel the free trial before renewal."
+      ],
+      "friː ˈtraɪəl",
+      0
+    ],
+    [
+      "paywall",
+      "tường thu phí",
+      "danh từ đếm được; put sth behind/hit + a paywall",
+      [
+        "The paper put its investigations behind a paywall.",
+        "Readers hit the paywall after three articles."
+      ],
+      "ˈpeɪwɔːl",
+      1
+    ],
+    [
+      "terms of service",
+      "điều khoản sử dụng",
+      "danh từ số nhiều; accept/breach + the terms of service",
+      [
+        "Nobody reads the terms of service before accepting.",
+        "The account was closed for breaching the terms of service."
+      ],
+      "tɜːmz ɒv ˈsɜːvɪs",
+      0
+    ],
+    [
+      "privacy policy",
+      "chính sách quyền riêng tư",
+      "danh từ đếm được; publish/update + a privacy policy",
+      [
+        "The privacy policy runs to nine thousand words.",
+        "They updated the privacy policy without telling users."
+      ],
+      "ˈprɪvəsi ˈpɒləsi",
+      0
+    ],
+    [
+      "targeted advertising",
+      "quảng cáo nhắm mục tiêu",
+      "danh từ không đếm được; ban/rely on + targeted advertising",
+      [
+        "Targeted advertising pays for most free services.",
+        "The law bans targeted advertising to minors."
+      ],
+      "ˈtɑːɡɪtɪd ˈædvətaɪzɪŋ",
+      0
+    ],
+    [
+      "device",
+      "thiết bị",
+      "danh từ đếm được; a mobile/pair + a device",
+      [
+        "The licence covers three devices per household.",
+        "Pair the device before the first use."
+      ],
+      "dɪˈvaɪs",
+      1
+    ],
+    [
+      "gadget",
+      "thiết bị nhỏ tiện dụng",
+      "danh từ đếm được; the latest/a kitchen + gadget",
+      [
+        "The drawer is full of gadgets nobody uses.",
+        "He buys every new gadget on release day."
+      ],
+      "ˈɡædʒɪt",
+      1
+    ],
+    [
+      "tablet",
+      "máy tính bảng",
+      "danh từ đếm được; issue/read on + a tablet",
+      [
+        "Every nurse was issued a tablet.",
+        "Children read more on a tablet than on paper."
+      ],
+      "ˈtæblət",
+      1
+    ],
+    [
+      "router",
+      "bộ định tuyến",
+      "danh từ đếm được; restart/a wireless + router",
+      [
+        "Restarting the router fixes most slow connections.",
+        "One router cannot cover a four-storey house."
+      ],
+      "ˈruːtə",
+      1
+    ],
+    [
+      "headset",
+      "tai nghe có micrô",
+      "danh từ đếm được; wear/a noise-cancelling + headset",
+      [
+        "Agents wear a headset for eight hours a day.",
+        "The headset blocks most background noise."
+      ],
+      "ˈhedset",
+      1
+    ],
+    [
+      "upgrade",
+      "nâng cấp",
+      "upgrade + N + to + N; cũng là danh từ đếm được",
+      [
+        "They upgraded the whole fleet to electric vans.",
+        "Upgrading the database took two nights."
+      ],
+      "ˈʌpɡreɪd",
+      2
+    ],
+    [
+      "deploy",
+      "triển khai",
+      "deploy + N; danh từ deployment",
+      [
+        "The team deployed the fix to all regions.",
+        "Sensors were deployed along the whole line."
+      ],
+      "dɪˈplɔɪ",
+      2
+    ],
+    [
+      "configure",
+      "cấu hình",
+      "configure + N; configure sth to + V",
+      [
+        "Configure the firewall before going live.",
+        "The printer is configured to delete jobs nightly."
+      ],
+      "kənˈfɪɡə",
+      2
+    ],
+    [
+      "delete",
+      "xoá",
+      "delete + N; danh từ deletion",
+      [
+        "Deleting the account does not delete the backups.",
+        "She deleted the draft by mistake."
+      ],
+      "dɪˈliːt",
+      2
+    ],
+    [
+      "archive",
+      "lưu trữ dài hạn",
+      "archive + N; cũng là danh từ đếm được",
+      [
+        "Messages are archived for seven years.",
+        "The library archives every local newspaper."
+      ],
+      "ˈɑːkaɪv",
+      2
+    ],
+    [
+      "compress",
+      "nén dữ liệu",
+      "compress + N; danh từ compression",
+      [
+        "Compressing the images halved the page weight.",
+        "The file is compressed before it is sent."
+      ],
+      "kəmˈpres",
+      2
+    ],
+    [
+      "scan",
+      "quét, soi",
+      "scan + N; nhân đôi phụ âm: scanning, scanned",
+      [
+        "Scan the code at the entrance.",
+        "The system scans every attachment twice."
+      ],
+      "skæn",
+      2
+    ],
+    [
+      "override",
+      "ghi đè, vượt quyền (điều khiển)",
+      "override + N; quá khứ overrode, overridden",
+      [
+        "An operator can override the automatic brake.",
+        "The setting was overridden by the central policy."
+      ],
+      "ˌəʊvəˈraɪd",
+      2
+    ],
+    [
+      "digital nomad",
+      "dân du mục kĩ thuật số",
+      "danh từ đếm được; live as/attract + digital nomads",
+      [
+        "Digital nomads pushed rents up in the old quarter.",
+        "She has lived as a digital nomad since 2019."
+      ],
+      "ˈdɪdʒɪtl ˈnəʊmæd",
+      0
+    ],
+    [
+      "tech-savvy",
+      "thông thạo công nghệ",
+      "tech-savvy + N; be tech-savvy",
+      [
+        "Tech-savvy pupils help their own teachers.",
+        "The audience is younger and more tech-savvy."
+      ],
+      "tek ˈsævi",
+      3
+    ],
+    [
+      "bandwidth-heavy",
+      "tiêu tốn nhiều băng thông",
+      "bandwidth-heavy + N (service, task)",
+      [
+        "Bandwidth-heavy video crowds out everything else.",
+        "Avoid bandwidth-heavy tools on a shared line."
+      ],
+      "ˈbændwɪdθ ˈhevi",
+      3
+    ],
+    [
+      "future-proof",
+      "không sớm lỗi thời",
+      "future-proof + N; cũng là động từ",
+      [
+        "No cable is truly future-proof.",
+        "They future-proofed the building with spare ducts."
+      ],
+      "ˈfjuːtʃə pruːf",
+      3
+    ]
+  ],
+  "translations": {
+    "Artificial intelligence now drafts most routine contracts.": "Trí tuệ nhân tạo giờ soạn phần lớn các hợp đồng thông thường.",
+    "Hospitals deploy artificial intelligence to read scans.": "Bệnh viện dùng trí tuệ nhân tạo để đọc ảnh chụp.",
+    "Machine learning spots patterns no analyst would notice.": "Học máy phát hiện những quy luật mà không nhà phân tích nào nhận ra.",
+    "The bank built a machine learning model to flag fraud.": "Ngân hàng xây một mô hình học máy để phát hiện gian lận.",
+    "Cloud computing removed the need for a server room.": "Điện toán đám mây khiến không cần phòng máy chủ nữa.",
+    "Small firms rely on cloud computing to cut costs.": "Doanh nghiệp nhỏ dựa vào điện toán đám mây để giảm chi phí.",
+    "A single data centre can use as much power as a town.": "Một trung tâm dữ liệu có thể ngốn điện bằng cả một thị trấn.",
+    "Cold climates cut the cost of cooling a data centre.": "Khí hậu lạnh làm giảm chi phí làm mát trung tâm dữ liệu.",
+    "Broadband reached the last mountain commune in 2022.": "Internet băng thông rộng đã tới xã miền núi cuối cùng năm 2022.",
+    "High-speed broadband is now treated as basic infrastructure.": "Băng thông rộng tốc độ cao nay được coi là hạ tầng thiết yếu.",
+    "Video calls swallow most of the household bandwidth.": "Gọi video ngốn phần lớn băng thông của cả nhà.",
+    "Limited bandwidth makes remote surgery impossible here.": "Băng thông hạn chế khiến phẫu thuật từ xa không thực hiện được ở đây.",
+    "The laptop runs an operating system released in 2015.": "Chiếc laptop chạy hệ điều hành ra mắt năm 2015.",
+    "An unsupported operating system is a security risk.": "Hệ điều hành không còn được hỗ trợ là một rủi ro bảo mật.",
+    "Ageing hardware slows the whole network.": "Phần cứng cũ kỹ làm chậm cả mạng.",
+    "The grant covers software but not hardware.": "Khoản tài trợ chi cho phần mềm chứ không chi cho phần cứng.",
+    "The software is updated automatically each month.": "Phần mềm tự cập nhật mỗi tháng.",
+    "Schools license the same software for every classroom.": "Nhà trường mua bản quyền cùng một phần mềm cho mọi lớp.",
+    "The algorithm decides what each user sees first.": "Thuật toán quyết định mỗi người dùng nhìn thấy gì trước tiên.",
+    "A small tweak to the algorithm changed viewing habits.": "Một chỉnh sửa nhỏ trong thuật toán đã làm thay đổi thói quen xem.",
+    "Publishing the source code let outsiders audit it.": "Công bố mã nguồn cho phép người ngoài kiểm tra lại.",
+    "The source code was leaked online.": "Mã nguồn bị rò rỉ lên mạng.",
+    "Open source now powers most public websites.": "Mã nguồn mở nay chạy phần lớn các trang web công.",
+    "The ministry switched to open source to avoid licence fees.": "Bộ chuyển sang mã nguồn mở để khỏi trả phí bản quyền.",
+    "A cluttered user interface loses users within seconds.": "Giao diện người dùng rối rắm làm mất người dùng chỉ sau vài giây.",
+    "The team redesigned the user interface for older phones.": "Nhóm thiết kế lại giao diện cho những chiếc điện thoại đời cũ.",
+    "The platform now hosts two billion accounts.": "Nền tảng này nay có hai tỷ tài khoản.",
+    "Regulators want platforms to moderate content faster.": "Cơ quan quản lý muốn các nền tảng kiểm duyệt nội dung nhanh hơn.",
+    "Sensors measure air quality on every bus.": "Cảm biến đo chất lượng không khí trên mọi chuyến xe buýt.",
+    "The bridge is fitted with two hundred sensors.": "Cây cầu được lắp hai trăm cảm biến.",
+    "A faster processor made little difference to battery life.": "Bộ xử lý nhanh hơn chẳng cải thiện mấy thời lượng pin.",
+    "The chip contains sixteen separate processors.": "Con chip chứa mười sáu bộ xử lý riêng biệt.",
+    "Wearable devices track heart rate all night.": "Thiết bị đeo theo dõi nhịp tim suốt đêm.",
+    "Doctors read data straight from the wearable device.": "Bác sĩ đọc dữ liệu thẳng từ thiết bị đeo.",
+    "Nine in ten adults here own a smartphone.": "Chín trên mười người lớn ở đây có điện thoại thông minh.",
+    "Teenagers check their smartphone every few minutes.": "Thanh thiếu niên cứ vài phút lại nhìn điện thoại.",
+    "Touchscreens replaced every ticket window.": "Màn hình cảm ứng đã thay thế mọi quầy bán vé.",
+    "The touchscreen fails in heavy rain.": "Màn hình cảm ứng chập chờn khi mưa to.",
+    "Battery life matters more than screen size to most buyers.": "Với phần lớn người mua, thời lượng pin quan trọng hơn kích thước màn hình.",
+    "Background apps drain battery life quickly.": "Ứng dụng chạy ngầm làm cạn pin rất nhanh.",
+    "Data privacy law now follows the user, not the server.": "Luật bảo mật dữ liệu nay đi theo người dùng chứ không theo máy chủ.",
+    "The app breached data privacy by sharing contacts.": "Ứng dụng vi phạm bảo mật dữ liệu khi chia sẻ danh bạ.",
+    "The form collects far more personal data than it needs.": "Biểu mẫu thu thập nhiều dữ liệu cá nhân hơn mức cần thiết.",
+    "Personal data must be stored inside the country.": "Dữ liệu cá nhân phải được lưu trữ trong nước.",
+    "The hospital suffered a data breach affecting eight thousand patients.": "Bệnh viện bị lộ dữ liệu, ảnh hưởng tới tám nghìn bệnh nhân.",
+    "Firms must report a data breach within three days.": "Doanh nghiệp phải báo cáo vụ lộ dữ liệu trong vòng ba ngày.",
+    "End-to-end encryption hides the message from the provider.": "Mã hóa đầu cuối giấu nội dung tin nhắn khỏi cả nhà cung cấp.",
+    "Governments keep asking firms to weaken encryption.": "Chính phủ các nước liên tục đòi doanh nghiệp nới lỏng mã hóa.",
+    "Two-factor authentication blocks most stolen passwords.": "Xác thực hai lớp chặn được phần lớn mật khẩu bị đánh cắp.",
+    "The bank requires two-factor authentication for transfers.": "Ngân hàng yêu cầu xác thực hai lớp khi chuyển tiền.",
+    "Workers objected to constant surveillance of their keystrokes.": "Người lao động phản đối việc bị giám sát từng phím gõ.",
+    "The square is under surveillance from eleven cameras.": "Quảng trường nằm dưới sự giám sát của mười một camera.",
+    "Facial recognition misidentifies darker faces more often.": "Nhận diện khuôn mặt hay nhận nhầm những gương mặt da sẫm màu hơn.",
+    "Two cities banned facial recognition in public spaces.": "Hai thành phố đã cấm nhận diện khuôn mặt ở nơi công cộng.",
+    "Every search leaves a digital footprint.": "Mỗi lượt tìm kiếm đều để lại dấu vết số.",
+    "Employers read a candidate's digital footprint before interview.": "Nhà tuyển dụng xem dấu vết số của ứng viên trước khi phỏng vấn.",
+    "A cyberattack shut the pipeline for six days.": "Một vụ tấn công mạng làm đường ống ngừng chạy sáu ngày.",
+    "The grid withstood three cyberattacks last winter.": "Lưới điện đã chống đỡ ba vụ tấn công mạng mùa đông vừa rồi.",
+    "Malware spread through a single infected attachment.": "Mã độc lây lan chỉ qua một tệp đính kèm nhiễm bệnh.",
+    "The scanner detects malware before it reaches the inbox.": "Bộ quét phát hiện mã độc trước khi nó vào hộp thư.",
+    "Phishing emails now copy internal templates exactly.": "Thư lừa đảo nay sao chép y hệt mẫu thư nội bộ.",
+    "Staff reported forty phishing attempts in a week.": "Nhân viên báo cáo bốn mươi lượt lừa đảo trong một tuần.",
+    "The firewall blocks every unrecognised port.": "Tường lửa chặn mọi cổng lạ.",
+    "Attackers breached the firewall through a test account.": "Kẻ tấn công vượt qua tường lửa bằng một tài khoản thử nghiệm.",
+    "Identity theft often starts with a leaked password.": "Đánh cắp danh tính thường bắt đầu từ một mật khẩu bị lộ.",
+    "She was a victim of identity theft for three years.": "Cô là nạn nhân của nạn đánh cắp danh tính suốt ba năm.",
+    "Data protection rules apply to paper records too.": "Quy định bảo vệ dữ liệu áp dụng cho cả hồ sơ giấy.",
+    "Every ministry now appoints a data protection officer.": "Mọi bộ ngành nay đều cử một cán bộ phụ trách bảo vệ dữ liệu.",
+    "The tracker ran without user consent for two years.": "Bộ theo dõi chạy suốt hai năm mà không hỏi ý người dùng.",
+    "Apps must obtain user consent before reading location.": "Ứng dụng phải xin phép người dùng trước khi đọc vị trí.",
+    "Anonymity protects whistleblowers and trolls alike.": "Ẩn danh che chở cho cả người tố giác lẫn kẻ phá rối.",
+    "Reviewers hide behind anonymity to settle scores.": "Người viết đánh giá núp sau sự ẩn danh để trả đũa nhau.",
+    "Metadata alone reveals who met whom and when.": "Riêng siêu dữ liệu đã đủ cho thấy ai gặp ai và lúc nào.",
+    "The site strips metadata from uploaded photos.": "Trang này xóa siêu dữ liệu khỏi ảnh được tải lên.",
+    "A password manager removes the temptation to reuse one phrase.": "Trình quản lý mật khẩu dẹp luôn cám dỗ dùng đi dùng lại một cụm từ.",
+    "The password manager syncs across all her devices.": "Trình quản lý mật khẩu đồng bộ trên mọi thiết bị của cô.",
+    "Cybersecurity spending doubled after the incident.": "Chi cho an ninh mạng tăng gấp đôi sau sự cố.",
+    "The utility hired a full cybersecurity team.": "Công ty điện lực tuyển hẳn một đội an ninh mạng.",
+    "A single digital identity now opens every public service.": "Một danh tính số duy nhất nay mở được mọi dịch vụ công.",
+    "Banks verify digital identity with a short video.": "Ngân hàng xác minh danh tính số bằng một đoạn video ngắn.",
+    "Social media shapes how teenagers judge their own appearance.": "Mạng xã hội định hình cách thanh thiếu niên đánh giá ngoại hình của chính mình.",
+    "She closed every social media account for a month.": "Cô đóng mọi tài khoản mạng xã hội suốt một tháng.",
+    "The site is built almost entirely on user-generated content.": "Trang này gần như được dựng hoàn toàn từ nội dung do người dùng tạo.",
+    "Moderating user-generated content costs more than hosting it.": "Kiểm duyệt nội dung người dùng tốn hơn cả tiền lưu trữ.",
+    "Viral content rewards outrage over accuracy.": "Nội dung lan truyền tưởng thưởng sự phẫn nộ hơn là sự chính xác.",
+    "Newsrooms now chase viral content instead of scoops.": "Các tòa soạn nay chạy theo nội dung lan truyền thay vì tin độc quyền.",
+    "Brands pay an influencer more than a television advert.": "Các nhãn hàng trả cho một người có ảnh hưởng nhiều hơn một quảng cáo truyền hình.",
+    "The influencer never declared the payment.": "Người có ảnh hưởng ấy không hề khai báo khoản tiền nhận được.",
+    "Recommendation engines create an echo chamber within weeks.": "Bộ máy gợi ý tạo ra buồng vang chỉ sau vài tuần.",
+    "Following opponents is one way to escape an echo chamber.": "Theo dõi cả phía đối lập là một cách thoát khỏi buồng vang.",
+    "Two users in the same city live in different filter bubbles.": "Hai người dùng ở cùng một thành phố lại sống trong hai bong bóng lọc khác nhau.",
+    "Nothing bursts a filter bubble faster than travel.": "Không gì làm vỡ bong bóng lọc nhanh bằng đi xa.",
+    "Average screen time rose by two hours during the lockdown.": "Thời gian nhìn màn hình trung bình tăng thêm hai tiếng trong đợt giãn cách.",
+    "The phone tracks screen time by application.": "Điện thoại thống kê thời gian dùng theo từng ứng dụng.",
+    "She went on a digital detox for the whole holiday.": "Cô cai thiết bị số suốt kỳ nghỉ.",
+    "A weekend digital detox improves sleep measurably.": "Cai thiết bị số một ngày cuối tuần cải thiện giấc ngủ thấy rõ.",
+    "The online community answers questions faster than the helpline.": "Cộng đồng trên mạng trả lời nhanh hơn cả tổng đài hỗ trợ.",
+    "He built an online community of model builders.": "Anh gây dựng một cộng đồng làm mô hình trên mạng.",
+    "Live streaming turned a village market into a national shop.": "Phát trực tiếp biến một chợ làng thành cửa hàng cả nước.",
+    "Musicians monetise live streaming through small donations.": "Nhạc sĩ kiếm tiền từ phát trực tiếp nhờ những khoản ủng hộ nhỏ.",
+    "Newspapers moved to a subscription model to survive.": "Các tờ báo chuyển sang mô hình thuê bao để tồn tại.",
+    "A subscription model smooths out monthly income.": "Mô hình thuê bao làm nguồn thu hằng tháng đều đặn hơn.",
+    "Muting notifications restored her concentration.": "Tắt thông báo đã trả lại cho cô sự tập trung.",
+    "The app sends eleven notifications a day.": "Ứng dụng gửi mười một thông báo mỗi ngày.",
+    "Clickbait headlines promise more than the article delivers.": "Tiêu đề giật tít hứa nhiều hơn những gì bài viết có.",
+    "The policy penalises clickbait in search results.": "Chính sách này phạt nội dung giật tít trong kết quả tìm kiếm.",
+    "Misinformation travels six times faster than a correction.": "Thông tin sai lệch lan nhanh gấp sáu lần lời đính chính.",
+    "Volunteers counter health misinformation in local languages.": "Tình nguyện viên phản bác tin y tế sai lệch bằng tiếng địa phương.",
+    "Content moderation is outsourced to three countries.": "Việc kiểm duyệt nội dung được thuê ngoài ở ba nước.",
+    "No company has solved content moderation at scale.": "Chưa công ty nào giải được bài toán kiểm duyệt nội dung ở quy mô lớn.",
+    "The paper closed its comment section on crime stories.": "Tờ báo đóng phần bình luận ở các bài về tội phạm.",
+    "Two moderators watch the comment section overnight.": "Hai người kiểm duyệt trông phần bình luận suốt đêm.",
+    "Algorithmic bias follows the data it was trained on.": "Thiên lệch thuật toán đi theo chính dữ liệu đã huấn luyện ra nó.",
+    "Independent auditors now test for algorithmic bias.": "Các đơn vị kiểm định độc lập nay có kiểm tra thiên lệch thuật toán.",
+    "The digital literacy gap widened during remote schooling.": "Khoảng cách về năng lực số giãn rộng trong thời gian học từ xa.",
+    "Free evening classes narrow the digital literacy gap.": "Các lớp buổi tối miễn phí thu hẹp khoảng cách về năng lực số.",
+    "Female journalists face online harassment daily.": "Nữ nhà báo hứng chịu quấy rối trên mạng mỗi ngày.",
+    "Only a fraction of online harassment is ever reported.": "Chỉ một phần nhỏ các vụ quấy rối trên mạng được trình báo.",
+    "Phone makers now ship digital wellbeing tools.": "Các hãng điện thoại nay cài sẵn công cụ cân bằng đời sống số.",
+    "Schools teach digital wellbeing alongside coding.": "Nhà trường dạy cân bằng đời sống số song song với lập trình.",
+    "Automation removed half the roles on the production line.": "Tự động hóa xóa đi một nửa số vị trí trên dây chuyền.",
+    "Ports resisted automation for a decade.": "Các cảng chống lại tự động hóa suốt một thập niên.",
+    "Robotics is taught from the first year of the degree.": "Robot học được dạy ngay từ năm thứ nhất đại học.",
+    "Robotics has transformed warehouse work.": "Robot học đã làm thay đổi hẳn công việc trong kho hàng.",
+    "Self-driving cars still struggle with unmarked roads.": "Xe tự lái vẫn còn chật vật với những con đường không kẻ vạch.",
+    "Few passengers trust a self-driving car at night.": "Ít hành khách tin tưởng xe tự lái vào ban đêm.",
+    "Drones survey the whole plantation in an afternoon.": "Máy bay không người lái khảo sát cả đồn điền chỉ trong một buổi chiều.",
+    "Medicines are delivered by drone to three islands.": "Thuốc men được chuyển tới ba hòn đảo bằng máy bay không người lái.",
+    "3D printing shortens prototyping from weeks to hours.": "In 3D rút thời gian làm mẫu từ hàng tuần xuống hàng giờ.",
+    "Spare parts are made on site with 3D printing.": "Phụ tùng được chế tạo ngay tại chỗ bằng in 3D.",
+    "Automation causes job displacement long before it raises wages.": "Tự động hóa gây mất việc từ rất lâu trước khi nó nâng được lương.",
+    "Retraining schemes cushion job displacement.": "Các chương trình đào tạo lại làm dịu bớt cú sốc mất việc.",
+    "Reskilling works only if it starts before the layoffs.": "Đào tạo lại kỹ năng chỉ hiệu quả nếu bắt đầu trước đợt sa thải.",
+    "The fund pays for reskilling in digital trades.": "Quỹ chi trả cho việc đào tạo lại trong các nghề số.",
+    "Remote working emptied the city centre at lunchtime.": "Làm việc từ xa làm trung tâm thành phố vắng ngắt vào giờ trưa.",
+    "The firm shifted to remote working permanently.": "Công ty chuyển hẳn sang làm việc từ xa.",
+    "The digital divide follows income more than geography.": "Khoảng cách số bám theo thu nhập nhiều hơn là theo địa lý.",
+    "Free devices alone will not bridge the digital divide.": "Chỉ phát thiết bị miễn phí thì chưa lấp được khoảng cách số.",
+    "A fifth of rural households still lack internet access.": "Một phần năm hộ gia đình nông thôn vẫn chưa có internet.",
+    "The library provides free internet access all day.": "Thư viện cung cấp internet miễn phí cả ngày.",
+    "Network coverage is patchy along the whole valley.": "Sóng phủ chập chờn suốt dọc thung lũng.",
+    "The operator extended network coverage to forty villages.": "Nhà mạng đã mở rộng vùng phủ sóng tới bốn mươi bản làng.",
+    "Smart home devices listen far more than owners realise.": "Thiết bị nhà thông minh nghe nhiều hơn chủ nhà tưởng.",
+    "He controls the whole smart home from one app.": "Anh điều khiển cả ngôi nhà thông minh từ một ứng dụng.",
+    "Smart city sensors cut water loss by a quarter.": "Cảm biến đô thị thông minh giảm một phần tư lượng nước thất thoát.",
+    "Every smart city project collects personal data.": "Mọi dự án đô thị thông minh đều thu thập dữ liệu cá nhân.",
+    "E-commerce reached the smallest market towns first.": "Thương mại điện tử tới các thị trấn nhỏ nhất trước tiên.",
+    "The e-commerce boom reshaped the postal service.": "Làn sóng thương mại điện tử đã định hình lại ngành bưu chính.",
+    "Street vendors now accept digital payment by QR code.": "Người bán hàng rong nay nhận thanh toán số bằng mã QR.",
+    "Digital payment left older customers behind at first.": "Thanh toán số ban đầu bỏ lại phía sau những khách hàng lớn tuổi.",
+    "Users download the timetable before they travel.": "Người dùng tải lịch chạy tàu về trước khi lên đường.",
+    "She downloaded the whole archive overnight.": "Cô tải cả kho lưu trữ về trong một đêm.",
+    "Teachers upload their slides after every lecture.": "Giáo viên tải trang chiếu lên sau mỗi buổi giảng.",
+    "The video was uploaded from a phone.": "Đoạn video được tải lên từ một chiếc điện thoại.",
+    "The update installs itself at midnight.": "Bản cập nhật tự cài vào lúc nửa đêm.",
+    "Technicians installed sensors on every lift.": "Kỹ thuật viên lắp cảm biến ở mọi thang máy.",
+    "Shoppers browse on a phone and buy on a laptop.": "Người mua xem hàng trên điện thoại rồi đặt mua trên máy tính.",
+    "He browsed the catalogue for an hour.": "Anh xem danh mục hàng suốt một tiếng.",
+    "Millions streamed the final on three platforms.": "Hàng triệu người xem trận chung kết trên ba nền tảng.",
+    "The orchestra streams every concert free.": "Dàn nhạc phát trực tiếp mọi buổi hòa nhạc, miễn phí.",
+    "Users scroll through forty posts a minute.": "Người dùng lướt qua bốn mươi bài viết mỗi phút.",
+    "Scroll down to accept the terms.": "Kéo xuống dưới để chấp nhận điều khoản.",
+    "Passengers swipe a card at the barrier.": "Hành khách quẹt thẻ ở cửa soát vé.",
+    "She swiped through the photos quickly.": "Cô lướt nhanh qua các bức ảnh.",
+    "The watch charges in twenty minutes.": "Chiếc đồng hồ sạc đầy trong hai mươi phút.",
+    "He charges the bike overnight.": "Anh sạc xe qua đêm.",
+    "Rebooting the router solved it.": "Khởi động lại bộ phát là xong.",
+    "The system reboots itself after each update.": "Hệ thống tự khởi động lại sau mỗi lần cập nhật.",
+    "The booking site crashed within a minute.": "Trang đặt vé sập chỉ sau một phút.",
+    "The app crashes whenever the signal drops.": "Ứng dụng văng ra mỗi khi mất sóng.",
+    "Someone hacked the mailing list.": "Có kẻ đã xâm nhập danh sách thư.",
+    "Attackers hacked into the payroll system.": "Kẻ tấn công đã đột nhập hệ thống trả lương.",
+    "Every message is encrypted on the device.": "Mọi tin nhắn đều được mã hóa ngay trên máy.",
+    "The firm encrypts customer records at rest.": "Công ty mã hóa hồ sơ khách hàng khi lưu trữ.",
+    "The council automated parking permits.": "Hội đồng đã tự động hóa việc cấp phép đỗ xe.",
+    "Automating the checks cut errors by half.": "Tự động hóa khâu kiểm tra giảm một nửa số lỗi.",
+    "The archive digitised two million pages.": "Kho lưu trữ đã số hóa hai triệu trang.",
+    "Land records were digitised in 2019.": "Hồ sơ đất đai được số hóa năm 2019.",
+    "Staff troubleshoot most faults by phone.": "Nhân viên xử lý phần lớn sự cố qua điện thoại.",
+    "She troubleshoots the network out of hours.": "Cô xử lý sự cố mạng ngoài giờ làm việc.",
+    "Two engineers debugged the release all night.": "Hai kỹ sư gỡ lỗi bản phát hành suốt đêm.",
+    "Debugging takes longer than writing the code.": "Gỡ lỗi mất nhiều thời gian hơn viết mã.",
+    "The notes sync across every device.": "Ghi chú được đồng bộ trên mọi thiết bị.",
+    "He synced the calendar with his work account.": "Anh đồng bộ lịch với tài khoản công việc.",
+    "Pupils code simple games from the age of ten.": "Học sinh lập trình những trò chơi đơn giản từ năm mười tuổi.",
+    "She coded the prototype in a weekend.": "Cô viết bản mẫu chỉ trong một cuối tuần.",
+    "The system monitors traffic for unusual patterns.": "Hệ thống theo dõi lưu lượng để phát hiện bất thường.",
+    "Managers monitor keystrokes in some call centres.": "Ở một số tổng đài, quản lý theo dõi từng phím gõ.",
+    "The service filters spam before delivery.": "Dịch vụ lọc thư rác trước khi chuyển tới hộp thư.",
+    "Parents can filter adult content by age.": "Phụ huynh có thể lọc nội dung người lớn theo độ tuổi.",
+    "The bank verifies identity with a one-time code.": "Ngân hàng xác minh danh tính bằng mã dùng một lần.",
+    "Moderators verify every claim before publishing.": "Người kiểm duyệt xác minh mọi thông tin trước khi đăng.",
+    "Records are stored on servers inside the country.": "Hồ sơ được lưu trên máy chủ đặt trong nước.",
+    "The app stores nothing on the handset.": "Ứng dụng không lưu gì trên máy điện thoại.",
+    "The app shares location data with advertisers.": "Ứng dụng chia sẻ dữ liệu vị trí cho các hãng quảng cáo.",
+    "She shared the file with the whole team.": "Cô chia sẻ tệp đó cho cả nhóm.",
+    "Cookies track visitors across unrelated sites.": "Cookie theo dõi người truy cập qua cả những trang không liên quan.",
+    "The parcel can be tracked to the doorstep.": "Bưu kiện được theo dõi tới tận cửa nhà.",
+    "He disconnects from everything at weekends.": "Anh ngắt kết nối khỏi mọi thứ vào cuối tuần.",
+    "The meter disconnects automatically after a fault.": "Công tơ tự ngắt kết nối sau khi gặp sự cố.",
+    "Small firms innovate faster than large ones.": "Doanh nghiệp nhỏ đổi mới nhanh hơn doanh nghiệp lớn.",
+    "Regulation can either block or force firms to innovate.": "Quy định có thể cản trở, mà cũng có thể buộc doanh nghiệp đổi mới.",
+    "Hospitals adopted the standard within a year.": "Các bệnh viện áp dụng tiêu chuẩn này chỉ trong một năm.",
+    "Farmers adopt new tools only after seeing them work.": "Nông dân chỉ áp dụng công cụ mới sau khi tận mắt thấy nó chạy được.",
+    "The payment tool integrates with every till.": "Công cụ thanh toán tích hợp được với mọi máy tính tiền.",
+    "They integrated the two databases over one weekend.": "Họ tích hợp hai cơ sở dữ liệu chỉ trong một cuối tuần.",
+    "The model simulates a whole year of weather.": "Mô hình mô phỏng thời tiết của cả một năm.",
+    "Trainees simulate emergency landings monthly.": "Học viên mô phỏng tình huống hạ cánh khẩn cấp hằng tháng.",
+    "The page is optimised for slow connections.": "Trang web được tối ưu cho đường truyền chậm.",
+    "They optimised the route for fuel, not speed.": "Họ tối ưu lộ trình theo mức tiêu hao nhiên liệu chứ không theo tốc độ.",
+    "Every digital service still needs a phone line as backup.": "Mọi dịch vụ số vẫn cần một đường điện thoại để dự phòng.",
+    "Digital records are easier to search and easier to lose.": "Hồ sơ số dễ tra cứu hơn, mà cũng dễ mất hơn.",
+    "A virtual tour reaches visitors who cannot travel.": "Tham quan ảo tiếp cận được cả những người không đi lại được.",
+    "Virtual meetings saved the department a fortune.": "Họp trực tuyến giúp phòng ban tiết kiệm một khoản lớn.",
+    "Wireless charging is slower but more convenient.": "Sạc không dây chậm hơn nhưng tiện hơn.",
+    "The whole campus runs on a single wireless network.": "Cả khuôn viên trường chạy trên một mạng không dây duy nhất.",
+    "A portable scanner lets nurses work in the field.": "Máy quét cầm tay cho phép điều dưỡng làm việc ngay tại hiện trường.",
+    "The machine is portable but needs mains power.": "Máy này xách tay được nhưng vẫn phải cắm điện lưới.",
+    "The form is finally user-friendly on a phone.": "Biểu mẫu cuối cùng cũng dễ dùng trên điện thoại.",
+    "A user-friendly design cut support calls by half.": "Thiết kế dễ dùng đã giảm một nửa số cuộc gọi nhờ hỗ trợ.",
+    "The format became obsolete within five years.": "Định dạng này lỗi thời chỉ sau năm năm.",
+    "Cheap sensors rendered the old meters obsolete.": "Cảm biến giá rẻ khiến các loại công tơ cũ thành lỗi thời.",
+    "Cutting-edge equipment sits unused without training.": "Thiết bị tối tân mà không có đào tạo thì nằm không.",
+    "The lab does cutting-edge work on batteries.": "Phòng thí nghiệm làm những nghiên cứu tối tân về pin.",
+    "Passengers expect a seamless transfer between modes.": "Hành khách mong việc chuyển tuyến diễn ra liền mạch.",
+    "The migration was almost seamless.": "Quá trình chuyển đổi gần như liền mạch.",
+    "The layout is intuitive enough for first-time users.": "Bố cục đủ trực quan với cả người dùng lần đầu.",
+    "Nothing about the old system was intuitive.": "Hệ thống cũ chẳng có gì là trực quan cả.",
+    "Infinite scrolling is deliberately addictive.": "Lướt vô tận là thứ gây nghiện có chủ ý.",
+    "The game is addictive by design.": "Trò chơi này gây nghiện ngay từ trong thiết kế.",
+    "An automated reply is worse than no reply.": "Trả lời tự động còn tệ hơn là không trả lời.",
+    "Automated checkouts shifted work onto customers.": "Quầy tự thanh toán đẩy phần việc sang cho khách hàng.",
+    "The connection is secure but the password is not.": "Kết nối thì an toàn nhưng mật khẩu thì không.",
+    "Files sit on a secure server for seven years.": "Tệp nằm trên một máy chủ an toàn suốt bảy năm.",
+    "Public networks are inherently insecure.": "Mạng công cộng vốn dĩ không an toàn.",
+    "Thousands of insecure cameras are visible online.": "Hàng nghìn camera hớ hênh đang lộ thiên trên mạng.",
+    "The pilot worked but it is not scalable.": "Bản thử nghiệm chạy được nhưng không mở rộng quy mô được.",
+    "A scalable model costs little more per extra user.": "Mô hình mở rộng được thì mỗi người dùng thêm vào gần như không tốn thêm.",
+    "The records must be interoperable across provinces.": "Hồ sơ phải dùng chung được giữa các tỉnh.",
+    "Two interoperable systems beat one perfect one.": "Hai hệ thống liên thông được còn hơn một hệ thống hoàn hảo.",
+    "Outdated software is the commonest way in for attackers.": "Phần mềm cũ là lối vào quen thuộc nhất của kẻ tấn công.",
+    "The guidance is badly outdated.": "Hướng dẫn này lạc hậu nặng.",
+    "Real-time data lets drivers avoid the jam entirely.": "Dữ liệu thời gian thực giúp tài xế tránh hẳn chỗ tắc.",
+    "Real-time translation still fails on idioms.": "Dịch thời gian thực vẫn thua ở những câu thành ngữ.",
+    "The app works offline and syncs later.": "Ứng dụng chạy được khi ngoại tuyến rồi đồng bộ sau.",
+    "She goes offline every evening after seven.": "Cô ngắt mạng mỗi tối sau bảy giờ.",
+    "A high-tech solution rarely fixes a low-tech problem.": "Giải pháp công nghệ cao hiếm khi chữa được một vấn đề rất đời thường.",
+    "The park attracted six high-tech firms.": "Khu công nghệ đã thu hút sáu doanh nghiệp công nghệ cao.",
+    "Data-driven policing concentrates patrols unevenly.": "Công tác cảnh sát dựa trên dữ liệu khiến các đợt tuần tra phân bố không đều.",
+    "The council claims every decision is data-driven.": "Hội đồng nói mọi quyết định đều dựa trên dữ liệu.",
+    "Staff log in with a card and a code.": "Nhân viên đăng nhập bằng thẻ kèm một mã.",
+    "She could not log in to the portal.": "Cô không đăng nhập được vào cổng thông tin.",
+    "Always log out of a shared computer.": "Luôn đăng xuất khi dùng máy tính chung.",
+    "The system logs users out after ten minutes.": "Hệ thống tự đăng xuất sau mười phút.",
+    "Back up the drive before the upgrade.": "Sao lưu ổ đĩa trước khi nâng cấp.",
+    "He had not backed the files up for months.": "Anh đã mấy tháng không sao lưu tệp nào.",
+    "Engineers shut down the server for maintenance.": "Kỹ sư tắt máy chủ để bảo trì.",
+    "The regulator shut the exchange down overnight.": "Cơ quan quản lý cho sàn giao dịch ngừng hoạt động ngay trong đêm.",
+    "It takes ten minutes to set up the account.": "Mất mười phút để lập xong tài khoản.",
+    "They set the network up in a single afternoon.": "Họ lắp đặt xong mạng chỉ trong một buổi chiều.",
+    "Plug in the reader before opening the app.": "Cắm đầu đọc vào rồi mới mở ứng dụng.",
+    "He plugged the drive in and it failed.": "Anh cắm ổ cứng vào thì nó hỏng.",
+    "Switch off the router for thirty seconds.": "Tắt bộ phát ba mươi giây.",
+    "She switches her phone off during lessons.": "Cô tắt điện thoại trong giờ học.",
+    "The ministry rolled out the app in four provinces.": "Bộ đã triển khai ứng dụng ở bốn tỉnh.",
+    "They will roll the service out nationally in June.": "Họ sẽ triển khai dịch vụ ra cả nước vào tháng Sáu.",
+    "Users can opt out of personalised advertising.": "Người dùng có thể từ chối quảng cáo cá nhân hóa.",
+    "Only a tenth opted out of data sharing.": "Chỉ một phần mười từ chối chia sẻ dữ liệu.",
+    "Contactless payment caught on within two years.": "Thanh toán không tiếp xúc được ưa dùng chỉ sau hai năm.",
+    "Video calling never caught on with older users here.": "Gọi video ở đây chưa bao giờ phổ biến với người lớn tuổi.",
+    "The team came up with a fix in two days.": "Nhóm nghĩ ra cách khắc phục trong hai ngày.",
+    "Nobody has come up with a better measure.": "Chưa ai nghĩ ra được thước đo nào tốt hơn.",
+    "The old laptop takes a minute to boot up.": "Chiếc laptop cũ mất cả phút mới khởi động xong.",
+    "Boot the machine up in safe mode.": "Khởi động máy ở chế độ an toàn.",
+    "Sign out of every device if the phone is lost.": "Hãy đăng xuất khỏi mọi thiết bị nếu mất điện thoại.",
+    "He was signed out automatically.": "Anh bị tự động đăng xuất.",
+    "Patients turn to search engines before their doctor.": "Bệnh nhân tìm tới công cụ tìm kiếm trước cả bác sĩ.",
+    "Farmers turned to messaging groups for prices.": "Nông dân tìm tới các nhóm tin nhắn để hỏi giá.",
+    "Rural clinics rely on one satellite link.": "Trạm y tế xã chỉ trông vào một đường truyền vệ tinh.",
+    "Do not rely on a single backup.": "Đừng trông cậy vào mỗi một bản sao lưu.",
+    "The sheet keeps track of every licence.": "Bảng tính này theo dõi từng giấy phép một.",
+    "It is hard to keep track of so many passwords.": "Nhớ hết ngần ấy mật khẩu là việc khó.",
+    "Filters weed out most fake accounts.": "Bộ lọc loại bỏ phần lớn tài khoản giả.",
+    "The audit weeded out duplicate records.": "Đợt rà soát đã loại bỏ các hồ sơ trùng lặp.",
+    "She scrolls through the feed before sleeping.": "Cô lướt bảng tin trước khi ngủ.",
+    "Readers scroll through three screens before the point.": "Người đọc phải lướt ba màn hình mới tới ý chính.",
+    "The server carried on running with one disk failed.": "Máy chủ vẫn chạy tiếp dù một ổ đĩa đã hỏng.",
+    "Carry on testing until the error repeats.": "Cứ kiểm thử tiếp cho tới khi lỗi lặp lại.",
+    "Nobody could figure out why it failed at noon.": "Không ai hiểu nổi vì sao nó hỏng đúng giữa trưa.",
+    "She figured the pattern out from the logs.": "Cô lần ra quy luật đó từ nhật ký hệ thống.",
+    "The start-up grew from four people to four hundred.": "Công ty khởi nghiệp lớn từ bốn người lên bốn trăm người.",
+    "Most start-ups fail within three years.": "Phần lớn công ty khởi nghiệp thất bại trong vòng ba năm.",
+    "The prototype was printed in a university lab.": "Bản mẫu được in tại phòng thí nghiệm của trường đại học.",
+    "They tested three prototypes before choosing one.": "Họ thử ba bản mẫu rồi mới chọn một.",
+    "The firm holds eleven patents on the sensor.": "Công ty giữ mười một bằng sáng chế cho cảm biến này.",
+    "Filing a patent costs more than most inventors expect.": "Nộp đơn xin bằng sáng chế tốn kém hơn phần lớn nhà sáng chế tưởng.",
+    "The site licence covers every classroom.": "Giấy phép dùng chung áp dụng cho mọi phòng học.",
+    "They forgot to renew the licence.": "Họ quên gia hạn giấy phép.",
+    "A glitch delayed every payment by a day.": "Một trục trặc làm mọi khoản thanh toán chậm mất một ngày.",
+    "The glitch was fixed within an hour.": "Trục trặc đó được khắc phục trong vòng một tiếng.",
+    "The outage affected four million users.": "Sự cố mất dịch vụ ảnh hưởng tới bốn triệu người dùng.",
+    "A single cable caused the outage.": "Chỉ một sợi cáp gây ra toàn bộ sự cố.",
+    "Users reported the bug within minutes.": "Người dùng báo lỗi chỉ sau vài phút.",
+    "One bug survived six rounds of testing.": "Một lỗi sống sót qua sáu vòng kiểm thử.",
+    "The update broke the printer drivers.": "Bản cập nhật làm hỏng trình điều khiển máy in.",
+    "Install the update before connecting.": "Hãy cài bản cập nhật trước khi kết nối.",
+    "Doctors reach the records through one interface.": "Bác sĩ truy cập hồ sơ qua một giao diện duy nhất.",
+    "A badly designed interface causes real harm.": "Giao diện thiết kế tệ gây hại thật sự.",
+    "Uptake of the app was slow among older residents.": "Mức độ sử dụng ứng dụng tăng chậm ở người cao tuổi.",
+    "Free data increased uptake tenfold.": "Dữ liệu miễn phí làm mức sử dụng tăng gấp mười.",
+    "The institute stays at the cutting edge of battery research.": "Viện luôn ở tuyến đầu trong nghiên cứu về pin.",
+    "The hospital is at the cutting edge of imaging.": "Bệnh viện đi đầu về chẩn đoán hình ảnh.",
+    "The company stayed ahead of the curve by investing early.": "Công ty luôn đi trước một bước nhờ đầu tư sớm.",
+    "Few regulators are ahead of the curve on this.": "Ít cơ quan quản lý nào đi trước được trong chuyện này.",
+    "Researchers keep pushing the envelope on efficiency.": "Các nhà nghiên cứu liên tục đẩy giới hạn về hiệu suất.",
+    "The design pushes the envelope of what glass can do.": "Thiết kế này đẩy giới hạn của những gì kính làm được.",
+    "Cheap storage proved a game changer for solar.": "Lưu trữ giá rẻ hóa ra là bước ngoặt cho điện mặt trời.",
+    "Instant translation was a game changer for the helpline.": "Dịch tức thì là bước ngoặt cho tổng đài hỗ trợ.",
+    "The rollout had the usual teething problems.": "Đợt triển khai gặp đúng những trục trặc ban đầu quen thuộc.",
+    "Teething problems delayed the launch by a month.": "Những trục trặc ban đầu làm lùi ngày ra mắt một tháng.",
+    "Staff suffer from information overload by midweek.": "Giữa tuần là nhân viên đã quá tải thông tin.",
+    "Three dashboards caused information overload.": "Ba bảng điều khiển cùng lúc gây quá tải thông tin.",
+    "Records are available at the click of a button.": "Hồ sơ lấy được chỉ bằng một cú bấm.",
+    "Payments clear at the click of a button.": "Thanh toán xong chỉ bằng một cú bấm.",
+    "The clip went viral in a single night.": "Đoạn clip lan truyền chóng mặt chỉ trong một đêm.",
+    "Nobody can predict what will go viral.": "Không ai đoán được thứ gì sẽ lan truyền.",
+    "The paper forms are badly behind the times.": "Mấy tờ khai giấy đã lạc hậu nặng.",
+    "The department has fallen behind the times.": "Phòng ban này đã tụt lại so với thời đại.",
+    "Anonymity online is a double-edged sword.": "Ẩn danh trên mạng là con dao hai lưỡi.",
+    "Automation is a double-edged sword for small producers.": "Tự động hóa là con dao hai lưỡi với nhà sản xuất nhỏ.",
+    "There is no need to reinvent the wheel here.": "Chuyện này không cần phải phát minh lại bánh xe.",
+    "Each department reinvented the wheel separately.": "Mỗi phòng ban lại tự làm lại từ đầu cùng một thứ.",
+    "Privacy means something different in the digital age.": "Quyền riêng tư mang nghĩa khác trong thời đại số.",
+    "Libraries have found a role in the digital age.": "Thư viện đã tìm được vai trò của mình trong thời đại số.",
+    "Quantum computing threatens today's encryption.": "Máy tính lượng tử đe dọa cách mã hóa hiện nay.",
+    "Only a few labs work on quantum computing.": "Chỉ vài phòng thí nghiệm nghiên cứu máy tính lượng tử.",
+    "Surgeons rehearse operations in virtual reality.": "Bác sĩ phẫu thuật tập dượt ca mổ trong thực tế ảo.",
+    "Virtual reality still makes many users dizzy.": "Thực tế ảo vẫn làm nhiều người dùng chóng mặt.",
+    "Augmented reality labels each plant through the camera.": "Thực tế tăng cường chú thích từng loài cây qua ống kính.",
+    "Museums use augmented reality instead of printed guides.": "Bảo tàng dùng thực tế tăng cường thay cho tờ hướng dẫn in.",
+    "Biometric data cannot be changed once it leaks.": "Dữ liệu sinh trắc học đã lộ thì không đổi lại được.",
+    "Airports collect biometric data at the gate.": "Sân bay thu thập dữ liệu sinh trắc học ngay tại cửa.",
+    "The chatbot answers nine routine questions in ten.": "Trợ lý ảo trả lời được chín trên mười câu hỏi thường gặp.",
+    "Callers quickly learn how to escape the chatbot.": "Người gọi nhanh chóng học được cách thoát khỏi trợ lý ảo.",
+    "A voice assistant mishears regional accents.": "Trợ lý giọng nói hay nghe nhầm giọng địa phương.",
+    "She sets reminders through a voice assistant.": "Cô đặt lời nhắc bằng trợ lý giọng nói.",
+    "One search engine handles most of the world's queries.": "Một công cụ tìm kiếm xử lý phần lớn truy vấn của cả thế giới.",
+    "Clinics compete to rank in the search engine.": "Các phòng khám cạnh tranh nhau để lên đầu kết quả tìm kiếm.",
+    "Clearing search history does not delete it from the server.": "Xóa lịch sử tìm kiếm không xóa nó khỏi máy chủ.",
+    "Search history reveals more than a diary would.": "Lịch sử tìm kiếm tiết lộ nhiều hơn cả một cuốn nhật ký.",
+    "Filters catch almost all spam before delivery.": "Bộ lọc chặn gần hết thư rác trước khi nó tới nơi.",
+    "A compromised account sent spam to every contact.": "Một tài khoản bị chiếm đã gửi thư rác cho toàn bộ danh bạ.",
+    "The app store removed four hundred clones.": "Kho ứng dụng đã gỡ bốn trăm bản nhái.",
+    "Developers pay a fee to publish on the app store.": "Nhà phát triển trả phí để đăng ứng dụng lên kho.",
+    "In-app purchases target children most aggressively.": "Mua hàng trong ứng dụng nhắm vào trẻ em dữ dội nhất.",
+    "Parents can disable in-app purchases entirely.": "Phụ huynh có thể tắt hẳn tính năng mua trong ứng dụng.",
+    "The free trial converts one user in five.": "Bản dùng thử miễn phí giữ lại được một trong năm người dùng.",
+    "Remember to cancel the free trial before renewal.": "Nhớ hủy bản dùng thử miễn phí trước ngày gia hạn.",
+    "The paper put its investigations behind a paywall.": "Tờ báo đặt các bài điều tra sau bức tường thu phí.",
+    "Readers hit the paywall after three articles.": "Người đọc gặp tường thu phí sau ba bài.",
+    "Nobody reads the terms of service before accepting.": "Không ai đọc điều khoản dịch vụ trước khi bấm đồng ý.",
+    "The account was closed for breaching the terms of service.": "Tài khoản bị đóng vì vi phạm điều khoản dịch vụ.",
+    "The privacy policy runs to nine thousand words.": "Chính sách quyền riêng tư dài tới chín nghìn chữ.",
+    "They updated the privacy policy without telling users.": "Họ sửa chính sách quyền riêng tư mà không báo người dùng.",
+    "Targeted advertising pays for most free services.": "Quảng cáo nhắm đối tượng nuôi phần lớn các dịch vụ miễn phí.",
+    "The law bans targeted advertising to minors.": "Luật cấm quảng cáo nhắm vào trẻ vị thành niên.",
+    "The licence covers three devices per household.": "Giấy phép cho phép dùng trên ba thiết bị mỗi hộ.",
+    "Pair the device before the first use.": "Hãy ghép nối thiết bị trước lần dùng đầu tiên.",
+    "The drawer is full of gadgets nobody uses.": "Ngăn kéo đầy những món đồ công nghệ chẳng ai dùng.",
+    "He buys every new gadget on release day.": "Anh mua mọi món đồ công nghệ mới ngay ngày ra mắt.",
+    "Every nurse was issued a tablet.": "Mỗi điều dưỡng được cấp một máy tính bảng.",
+    "Children read more on a tablet than on paper.": "Trẻ em đọc trên máy tính bảng nhiều hơn đọc trên giấy.",
+    "Restarting the router fixes most slow connections.": "Khởi động lại bộ phát là xử lý được phần lớn trường hợp mạng chậm.",
+    "One router cannot cover a four-storey house.": "Một bộ phát không phủ nổi ngôi nhà bốn tầng.",
+    "Agents wear a headset for eight hours a day.": "Nhân viên tổng đài đeo tai nghe tám tiếng mỗi ngày.",
+    "The headset blocks most background noise.": "Tai nghe này chặn được phần lớn tiếng ồn xung quanh.",
+    "They upgraded the whole fleet to electric vans.": "Họ nâng cấp cả đội xe lên xe tải điện.",
+    "Upgrading the database took two nights.": "Nâng cấp cơ sở dữ liệu mất hai đêm.",
+    "The team deployed the fix to all regions.": "Nhóm đã đưa bản vá ra mọi khu vực.",
+    "Sensors were deployed along the whole line.": "Cảm biến được lắp dọc toàn tuyến.",
+    "Configure the firewall before going live.": "Hãy thiết lập tường lửa trước khi chạy chính thức.",
+    "The printer is configured to delete jobs nightly.": "Máy in được cài đặt để xóa lệnh in mỗi đêm.",
+    "Deleting the account does not delete the backups.": "Xóa tài khoản không xóa các bản sao lưu.",
+    "She deleted the draft by mistake.": "Cô lỡ tay xóa mất bản nháp.",
+    "Messages are archived for seven years.": "Tin nhắn được lưu trữ trong bảy năm.",
+    "The library archives every local newspaper.": "Thư viện lưu trữ mọi tờ báo địa phương.",
+    "Compressing the images halved the page weight.": "Nén ảnh lại đã giảm một nửa dung lượng trang.",
+    "The file is compressed before it is sent.": "Tệp được nén lại trước khi gửi đi.",
+    "Scan the code at the entrance.": "Quét mã ở cửa vào.",
+    "The system scans every attachment twice.": "Hệ thống quét mọi tệp đính kèm hai lần.",
+    "An operator can override the automatic brake.": "Người vận hành có thể bỏ qua phanh tự động.",
+    "The setting was overridden by the central policy.": "Thiết lập này bị chính sách trung tâm ghi đè.",
+    "Digital nomads pushed rents up in the old quarter.": "Dân du mục số đẩy giá thuê nhà ở khu phố cổ lên cao.",
+    "She has lived as a digital nomad since 2019.": "Cô sống như một người du mục số từ năm 2019.",
+    "Tech-savvy pupils help their own teachers.": "Học sinh rành công nghệ giúp lại chính thầy cô mình.",
+    "The audience is younger and more tech-savvy.": "Khán giả trẻ hơn và rành công nghệ hơn.",
+    "Bandwidth-heavy video crowds out everything else.": "Video ngốn băng thông chèn ép mọi thứ khác.",
+    "Avoid bandwidth-heavy tools on a shared line.": "Tránh dùng công cụ ngốn băng thông trên đường truyền dùng chung.",
+    "No cable is truly future-proof.": "Không sợi cáp nào thật sự bền với thời gian.",
+    "They future-proofed the building with spare ducts.": "Họ tính trước cho tương lai bằng cách chừa sẵn ống luồn dây."
+  }
+}

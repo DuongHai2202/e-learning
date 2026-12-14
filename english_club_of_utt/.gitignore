@@ -1,0 +1,28 @@
+# Dependencies & build artifacts
+node_modules/
+client/node_modules/
+client/.next/
+client/.next-dev/
+client/.next-*/
+client/out/
+client/build/
+dist/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Environment & secrets
+.env
+**/.env
+.env*.local
+server/.env
+
+# Local runtime/test workspace
+run_test/cache/
+run_test/logs/
+run_test/bin/
+run_test/scripts/
+.DS_Store
+Thumbs.db
+*.log

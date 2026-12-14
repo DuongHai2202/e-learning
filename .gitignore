@@ -2,6 +2,8 @@
 node_modules/
 client/node_modules/
 client/.next/
+client/.next-dev/
+client/.next-*/
 client/out/
 client/build/
 dist/
@@ -9,6 +11,8 @@ dist/
 *.dll
 *.so
 *.dylib
+*.tsbuildinfo
+.gocache_*/
 
 # Environment & secrets
 .env
@@ -16,8 +20,11 @@ dist/
 .env*.local
 server/.env
 
-# Local scratch & OS files
-scratch/
+# Local runtime/test workspace
+run_test/cache/
+run_test/logs/
+run_test/bin/
+run_test/scripts/
 .DS_Store
 Thumbs.db
 *.log

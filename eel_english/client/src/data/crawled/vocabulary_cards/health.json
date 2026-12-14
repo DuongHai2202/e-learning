@@ -1,0 +1,2636 @@
+{
+  "classes": [
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Collocation · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "public health",
+      "y tế công cộng",
+      "danh từ không đếm được; a public health + campaign/crisis",
+      [
+        "Public health improved faster than medicine in the last century.",
+        "Clean water is the oldest public health measure."
+      ],
+      "ˈpʌblɪk helθ",
+      0
+    ],
+    [
+      "healthcare system",
+      "hệ thống y tế",
+      "danh từ đếm được; fund/overload + a healthcare system",
+      [
+        "The healthcare system was overloaded within a fortnight.",
+        "No healthcare system can absorb unlimited demand."
+      ],
+      "ˈhelθkeə ˈsɪstəm",
+      0
+    ],
+    [
+      "primary care",
+      "chăm sóc sức khoẻ ban đầu",
+      "danh từ không đếm được; strengthen/access + primary care",
+      [
+        "Strong primary care keeps patients out of hospital.",
+        "Rural districts have one primary care centre each."
+      ],
+      "ˈpraɪməri keə",
+      0
+    ],
+    [
+      "hospital admission",
+      "ca nhập viện",
+      "danh từ đếm được; reduce/avoidable + hospital admissions",
+      [
+        "Winter hospital admissions doubled in a week.",
+        "Half of these admissions were avoidable."
+      ],
+      "ˈhɒspɪtl ədˈmɪʃn",
+      0
+    ],
+    [
+      "waiting list",
+      "danh sách chờ điều trị",
+      "danh từ đếm được; join/clear + a waiting list",
+      [
+        "The waiting list for hip surgery runs to two years.",
+        "Extra theatres cleared the waiting list by spring."
+      ],
+      "ˈweɪtɪŋ lɪst",
+      0
+    ],
+    [
+      "health insurance",
+      "bảo hiểm y tế",
+      "danh từ không đếm được; take out/be covered by + health insurance",
+      [
+        "Health insurance covers eighty per cent of the bill.",
+        "Informal workers rarely take out health insurance."
+      ],
+      "helθ ɪnˈʃʊərəns",
+      0
+    ],
+    [
+      "medical record",
+      "hồ sơ bệnh án",
+      "danh từ đếm được; access/share + a medical record",
+      [
+        "Doctors can now read a medical record from any clinic.",
+        "Medical records were lost in the flood."
+      ],
+      "ˈmedɪkl rɪˈkɔːd",
+      0
+    ],
+    [
+      "general practitioner",
+      "bác sĩ đa khoa",
+      "danh từ đếm được, viết tắt GP; register with/see + a general practitioner",
+      [
+        "Every household registers with a general practitioner.",
+        "She saw her general practitioner three times before referral."
+      ],
+      "ˈdʒenrəl prækˈtɪʃənə",
+      0
+    ],
+    [
+      "specialist referral",
+      "giấy chuyển tuyến chuyên khoa",
+      "danh từ đếm được; need/wait for + a specialist referral",
+      [
+        "A specialist referral takes six weeks on average.",
+        "He needed a specialist referral before any scan."
+      ],
+      "ˈspeʃəlɪst rɪˈfɜːrəl",
+      0
+    ],
+    [
+      "emergency department",
+      "khoa cấp cứu",
+      "danh từ đếm được; attend/overcrowd + the emergency department",
+      [
+        "The emergency department treats four hundred people a day.",
+        "Minor injuries overcrowd the emergency department."
+      ],
+      "ɪˈmɜːdʒənsi dɪˈpɑːtmənt",
+      0
+    ],
+    [
+      "intensive care",
+      "hồi sức tích cực",
+      "danh từ không đếm được; be in/need + intensive care",
+      [
+        "Only twelve intensive care beds served the whole province.",
+        "She spent nine days in intensive care."
+      ],
+      "ɪnˈtensɪv keə",
+      0
+    ],
+    [
+      "outpatient clinic",
+      "phòng khám ngoại trú",
+      "danh từ đếm được; run/attend + an outpatient clinic",
+      [
+        "The outpatient clinic runs three mornings a week.",
+        "Most follow-ups happen at an outpatient clinic."
+      ],
+      "ˈaʊtpeɪʃnt ˈklɪnɪk",
+      0
+    ],
+    [
+      "home care",
+      "chăm sóc tại nhà",
+      "danh từ không đếm được; provide/rely on + home care",
+      [
+        "Home care costs a fraction of a hospital bed.",
+        "Families provide most home care unpaid."
+      ],
+      "həʊm keə",
+      0
+    ],
+    [
+      "palliative care",
+      "chăm sóc giảm nhẹ",
+      "danh từ không đếm được; receive/expand + palliative care",
+      [
+        "Palliative care treats pain rather than the disease.",
+        "Only one hospice offers palliative care here."
+      ],
+      "ˈpæliətɪv keə",
+      0
+    ],
+    [
+      "universal coverage",
+      "bao phủ y tế toàn dân",
+      "danh từ không đếm được; achieve/move towards + universal coverage",
+      [
+        "Universal coverage still leaves gaps for migrants.",
+        "The country moved towards universal coverage in 2008."
+      ],
+      "ˌjuːnɪˈvɜːsl ˈkʌvərɪdʒ",
+      0
+    ],
+    [
+      "chronic illness",
+      "bệnh mạn tính",
+      "danh từ đếm được; live with/manage + a chronic illness",
+      [
+        "Millions live with a chronic illness for decades.",
+        "Chronic illness is managed, not cured."
+      ],
+      "ˈkrɒnɪk ˈɪlnəs",
+      0
+    ],
+    [
+      "infectious disease",
+      "bệnh truyền nhiễm",
+      "danh từ đếm được; contain/spread of + an infectious disease",
+      [
+        "Infectious disease spreads fastest in crowded housing.",
+        "Clean water stopped three infectious diseases at once."
+      ],
+      "ɪnˈfekʃəs dɪˈziːz",
+      0
+    ],
+    [
+      "epidemic",
+      "dịch bệnh",
+      "danh từ đếm được; contain/declare + an epidemic",
+      [
+        "The epidemic was contained within one district.",
+        "An epidemic of dengue followed the floods."
+      ],
+      "ˌepɪˈdemɪk",
+      1
+    ],
+    [
+      "pandemic",
+      "đại dịch",
+      "danh từ đếm được; declare/prepare for + a pandemic",
+      [
+        "No health service was prepared for a pandemic.",
+        "The pandemic exposed every weakness in supply chains."
+      ],
+      "pænˈdemɪk",
+      1
+    ],
+    [
+      "outbreak",
+      "ổ dịch, đợt bùng phát",
+      "danh từ đếm được; an outbreak of + N",
+      [
+        "An outbreak of measles closed two schools.",
+        "The outbreak was traced to a single market."
+      ],
+      "ˈaʊtbreɪk",
+      1
+    ],
+    [
+      "symptom",
+      "triệu chứng",
+      "danh từ đếm được; show/relieve + symptoms",
+      [
+        "Early symptoms are easy to mistake for flu.",
+        "The drug relieves symptoms without curing the cause."
+      ],
+      "ˈsɪmptəm",
+      1
+    ],
+    [
+      "diagnosis",
+      "sự chẩn đoán",
+      "số nhiều diagnoses; make/confirm + a diagnosis",
+      [
+        "An early diagnosis doubles the survival rate.",
+        "The diagnosis was confirmed by a second test."
+      ],
+      "ˌdaɪəɡˈnəʊsɪs",
+      1
+    ],
+    [
+      "prognosis",
+      "tiên lượng bệnh",
+      "số nhiều prognoses; a poor/improve + the prognosis",
+      [
+        "The prognosis depends on how early it is caught.",
+        "New drugs improved the prognosis considerably."
+      ],
+      "prɒɡˈnəʊsɪs",
+      1
+    ],
+    [
+      "side effect",
+      "tác dụng phụ",
+      "danh từ đếm được; cause/tolerate + side effects",
+      [
+        "The side effects wore off after a week.",
+        "Patients stop treatment because of side effects."
+      ],
+      "saɪd ɪˈfekt",
+      0
+    ],
+    [
+      "allergy",
+      "dị ứng",
+      "danh từ đếm được; have/develop + an allergy to + N",
+      [
+        "A third of children now have some allergy.",
+        "She developed an allergy to shellfish as an adult."
+      ],
+      "ˈælədʒi",
+      1
+    ],
+    [
+      "obesity",
+      "béo phì",
+      "danh từ không đếm được; childhood/tackle + obesity",
+      [
+        "Childhood obesity has tripled since 1990.",
+        "Sugar taxes alone will not tackle obesity."
+      ],
+      "əʊˈbiːsəti",
+      1
+    ],
+    [
+      "diabetes",
+      "bệnh tiểu đường",
+      "danh từ không đếm được; develop/manage + diabetes",
+      [
+        "Type two diabetes is largely preventable.",
+        "He manages his diabetes with diet alone."
+      ],
+      "ˌdaɪəˈbiːtiːz",
+      1
+    ],
+    [
+      "mental illness",
+      "bệnh tâm thần",
+      "đếm được hoặc không; live with/treat + mental illness",
+      [
+        "Mental illness accounts for a fifth of lost workdays.",
+        "Stigma stops people reporting mental illness."
+      ],
+      "ˈmentl ˈɪlnəs",
+      0
+    ],
+    [
+      "depression",
+      "trầm cảm",
+      "danh từ không đếm được; suffer from/treat + depression",
+      [
+        "Depression responds to therapy as well as medication.",
+        "He has suffered from depression since his twenties."
+      ],
+      "dɪˈpreʃn",
+      1
+    ],
+    [
+      "anxiety",
+      "lo âu",
+      "đếm được hoặc không; cope with/reduce + anxiety",
+      [
+        "Exam anxiety peaks in the final fortnight.",
+        "Breathing exercises reduce anxiety measurably."
+      ],
+      "æŋˈzaɪəti",
+      1
+    ],
+    [
+      "burnout",
+      "tình trạng kiệt sức vì công việc",
+      "danh từ không đếm được; suffer/lead to + burnout",
+      [
+        "Burnout drove a quarter of nurses out of the profession.",
+        "Long shifts lead to burnout within two years."
+      ],
+      "ˈbɜːnaʊt",
+      1
+    ],
+    [
+      "insomnia",
+      "chứng mất ngủ",
+      "danh từ không đếm được; suffer from/treat + insomnia",
+      [
+        "Shift workers report insomnia far more often.",
+        "Caffeine after noon worsens insomnia."
+      ],
+      "ɪnˈsɒmniə",
+      1
+    ],
+    [
+      "preventive care",
+      "y tế dự phòng",
+      "danh từ không đếm được; invest in/neglect + preventive care",
+      [
+        "Every unit spent on preventive care saves four later.",
+        "Preventive care is the first budget to be cut."
+      ],
+      "prɪˈventɪv keə",
+      0
+    ],
+    [
+      "vaccination",
+      "việc tiêm chủng",
+      "đếm được hoặc không; a vaccination + programme/rate",
+      [
+        "Vaccination wiped out smallpox entirely.",
+        "The vaccination rate fell below ninety per cent."
+      ],
+      "ˌvæksɪˈneɪʃn",
+      1
+    ],
+    [
+      "immunity",
+      "khả năng miễn dịch",
+      "danh từ không đếm được; build/lose + immunity",
+      [
+        "Immunity fades within a year for some strains.",
+        "Infection gives immunity at a far higher cost."
+      ],
+      "ɪˈmjuːnəti",
+      1
+    ],
+    [
+      "screening",
+      "việc sàng lọc, tầm soát",
+      "danh từ không đếm được; offer/attend + screening",
+      [
+        "Screening catches most cases before symptoms appear.",
+        "Only half of those invited attend screening."
+      ],
+      "ˈskriːnɪŋ",
+      1
+    ],
+    [
+      "balanced diet",
+      "chế độ ăn cân bằng",
+      "danh từ đếm được; eat/maintain + a balanced diet",
+      [
+        "A balanced diet costs more in food deserts.",
+        "She maintains a balanced diet on a tight budget."
+      ],
+      "ˈbælənst ˈdaɪət",
+      0
+    ],
+    [
+      "physical activity",
+      "hoạt động thể chất",
+      "danh từ không đếm được; increase/moderate + physical activity",
+      [
+        "Thirty minutes of physical activity a day is enough.",
+        "Physical activity falls sharply after the age of twelve."
+      ],
+      "ˈfɪzɪkl ækˈtɪvəti",
+      0
+    ],
+    [
+      "sedentary lifestyle",
+      "lối sống ít vận động",
+      "danh từ đếm được; lead/avoid + a sedentary lifestyle",
+      [
+        "Office work encourages a sedentary lifestyle.",
+        "A sedentary lifestyle harms the heart as much as smoking."
+      ],
+      "ˈsedntri ˈlaɪfstaɪl",
+      0
+    ],
+    [
+      "life expectancy",
+      "tuổi thọ trung bình",
+      "danh từ không đếm được; rise/gap in + life expectancy",
+      [
+        "Life expectancy rose by eleven years in a generation.",
+        "The gap in life expectancy between districts is nine years."
+      ],
+      "laɪf ɪkˈspektənsi",
+      0
+    ],
+    [
+      "infant mortality",
+      "tỉ lệ tử vong ở trẻ sơ sinh",
+      "danh từ không đếm được; reduce/infant mortality + rate",
+      [
+        "Infant mortality halved after the clinics opened.",
+        "Clean delivery rooms cut infant mortality fastest."
+      ],
+      "ˈɪnfənt mɔːˈtæləti",
+      0
+    ],
+    [
+      "substance abuse",
+      "lạm dụng chất gây nghiện",
+      "danh từ không đếm được; treat/tackle + substance abuse",
+      [
+        "Substance abuse is treated as illness, not crime, here.",
+        "The centre treats substance abuse without charge."
+      ],
+      "ˈsʌbstəns əˈbjuːs",
+      0
+    ],
+    [
+      "treatment",
+      "việc điều trị",
+      "đếm được hoặc không; receive/respond to + treatment",
+      [
+        "Treatment begins within an hour of admission.",
+        "Some tumours respond to treatment immediately."
+      ],
+      "ˈtriːtmənt",
+      1
+    ],
+    [
+      "medication",
+      "thuốc điều trị",
+      "đếm được hoặc không; take/adjust + medication",
+      [
+        "She takes three medications every morning.",
+        "The dose of medication was adjusted twice."
+      ],
+      "ˌmedɪˈkeɪʃn",
+      1
+    ],
+    [
+      "prescription",
+      "đơn thuốc",
+      "danh từ đếm được; write/collect + a prescription",
+      [
+        "The prescription lasts twenty-eight days.",
+        "Repeat prescriptions can be collected without an appointment."
+      ],
+      "prɪˈskrɪpʃn",
+      1
+    ],
+    [
+      "dosage",
+      "liều lượng",
+      "đếm được hoặc không; the correct/exceed + the dosage",
+      [
+        "The dosage depends on body weight.",
+        "Never exceed the stated dosage."
+      ],
+      "ˈdəʊsɪdʒ",
+      1
+    ],
+    [
+      "surgery",
+      "ca phẫu thuật",
+      "đếm được hoặc không; undergo/major + surgery",
+      [
+        "She underwent surgery on both knees.",
+        "Major surgery was avoided by early treatment."
+      ],
+      "ˈsɜːdʒəri",
+      1
+    ],
+    [
+      "therapy",
+      "liệu pháp",
+      "đếm được hoặc không; undergo/talking + therapy",
+      [
+        "Talking therapy is as effective as medication for mild cases.",
+        "He had therapy twice a week for a year."
+      ],
+      "ˈθerəpi",
+      1
+    ],
+    [
+      "rehabilitation",
+      "phục hồi chức năng",
+      "danh từ không đếm được; undergo/a rehabilitation + programme",
+      [
+        "Rehabilitation takes longer than the operation itself.",
+        "The ward has its own rehabilitation gym."
+      ],
+      "ˌriːəˌbɪlɪˈteɪʃn",
+      1
+    ],
+    [
+      "recovery",
+      "sự hồi phục",
+      "đếm được hoặc không; make/a full + recovery",
+      [
+        "He made a full recovery within three months.",
+        "Recovery is slower in older patients."
+      ],
+      "rɪˈkʌvəri",
+      1
+    ],
+    [
+      "antibiotic",
+      "thuốc kháng sinh",
+      "thường ở số nhiều; prescribe/overuse + antibiotics",
+      [
+        "Antibiotics do nothing for a viral infection.",
+        "Overusing antibiotics breeds resistant bacteria."
+      ],
+      "ˌæntibaɪˈɒtɪk",
+      1
+    ],
+    [
+      "painkiller",
+      "thuốc giảm đau",
+      "danh từ đếm được; take/strong + painkillers",
+      [
+        "Strong painkillers are kept behind the counter.",
+        "She took painkillers for a fortnight."
+      ],
+      "ˈpeɪnkɪlə",
+      1
+    ],
+    [
+      "vaccine",
+      "vắc-xin",
+      "danh từ đếm được; develop/roll out + a vaccine",
+      [
+        "The vaccine was developed in under a year.",
+        "Two doses of the vaccine give lasting protection."
+      ],
+      "ˈvæksiːn",
+      1
+    ],
+    [
+      "clinical trial",
+      "thử nghiệm lâm sàng",
+      "danh từ đếm được; run/take part in + a clinical trial",
+      [
+        "The clinical trial followed four thousand volunteers.",
+        "She took part in a clinical trial for two years."
+      ],
+      "ˈklɪnɪkl ˈtraɪəl",
+      0
+    ],
+    [
+      "health check",
+      "buổi khám sức khoẻ",
+      "danh từ đếm được; have/offer + a health check",
+      [
+        "Everyone over forty is offered a free health check.",
+        "A routine health check found the problem early."
+      ],
+      "helθ tʃek",
+      0
+    ],
+    [
+      "sleep hygiene",
+      "vệ sinh giấc ngủ",
+      "danh từ không đếm được; practise/poor + sleep hygiene",
+      [
+        "Poor sleep hygiene explains most daytime fatigue.",
+        "The clinic teaches sleep hygiene before prescribing."
+      ],
+      "sliːp ˈhaɪdʒiːn",
+      0
+    ],
+    [
+      "stress management",
+      "quản lí căng thẳng",
+      "danh từ không đếm được; teach/a stress management + course",
+      [
+        "Stress management is now part of staff training.",
+        "She took a stress management course after her illness."
+      ],
+      "stres ˈmænɪdʒmənt",
+      0
+    ],
+    [
+      "healthy ageing",
+      "già hoá khoẻ mạnh",
+      "danh từ không đếm được; promote/support + healthy ageing",
+      [
+        "Healthy ageing keeps older people out of institutions.",
+        "Walkable streets promote healthy ageing."
+      ],
+      "ˈhelθi ˈeɪdʒɪŋ",
+      0
+    ],
+    [
+      "smoking cessation",
+      "việc cai thuốc lá",
+      "danh từ không đếm được; a smoking cessation + service",
+      [
+        "Smoking cessation services double the chance of quitting.",
+        "Smoking cessation saves more lives than any drug here."
+      ],
+      "ˈsməʊkɪŋ seˈseɪʃn",
+      0
+    ],
+    [
+      "health literacy",
+      "năng lực hiểu thông tin y tế",
+      "danh từ không đếm được; improve/low + health literacy",
+      [
+        "Low health literacy leads to missed appointments.",
+        "Plain-language leaflets improve health literacy."
+      ],
+      "helθ ˈlɪtərəsi",
+      0
+    ],
+    [
+      "diagnose",
+      "chẩn đoán",
+      "diagnose + N; be diagnosed with + N",
+      [
+        "Doctors diagnose the condition with a single blood test.",
+        "She was diagnosed with asthma at six."
+      ],
+      "ˈdaɪəɡnəʊz",
+      2
+    ],
+    [
+      "treat",
+      "điều trị",
+      "treat + N + for/with + N",
+      [
+        "The clinic treats two hundred patients a day.",
+        "They treated the infection with a short course of antibiotics."
+      ],
+      "triːt",
+      2
+    ],
+    [
+      "prescribe",
+      "kê đơn",
+      "prescribe + N + for + N",
+      [
+        "Doctors prescribe antibiotics far too readily.",
+        "She was prescribed rest rather than drugs."
+      ],
+      "prɪˈskraɪb",
+      2
+    ],
+    [
+      "recover",
+      "hồi phục",
+      "recover from + N; danh từ recovery",
+      [
+        "Most patients recover within ten days.",
+        "He never fully recovered from the second operation."
+      ],
+      "rɪˈkʌvə",
+      2
+    ],
+    [
+      "relapse",
+      "tái phát, quay lại tình trạng cũ",
+      "relapse; cũng là danh từ đếm được",
+      [
+        "A third of patients relapse within a year.",
+        "She relapsed after leaving the programme."
+      ],
+      "rɪˈlæps",
+      2
+    ],
+    [
+      "immunise",
+      "tiêm chủng cho",
+      "immunise + sb + against + N; dạng Mỹ immunize",
+      [
+        "The campaign immunised nine million children.",
+        "Travellers are immunised against typhoid."
+      ],
+      "ˈɪmjunaɪz",
+      2
+    ],
+    [
+      "prevent",
+      "phòng ngừa",
+      "prevent + N; prevent sb from + V-ing",
+      [
+        "Handwashing prevents more infection than any drug.",
+        "Nothing prevented the outbreak from spreading."
+      ],
+      "prɪˈvent",
+      2
+    ],
+    [
+      "infect",
+      "lây bệnh, làm nhiễm trùng",
+      "infect + N; thường ở dạng bị động",
+      [
+        "One patient infected eleven others.",
+        "The wound became infected within a day."
+      ],
+      "ɪnˈfekt",
+      2
+    ],
+    [
+      "transmit",
+      "truyền, lây truyền",
+      "transmit + N; nhân đôi phụ âm: transmitted",
+      [
+        "The virus is transmitted through droplets.",
+        "Mosquitoes transmit the parasite between villages."
+      ],
+      "trænzˈmɪt",
+      2
+    ],
+    [
+      "cope",
+      "đối phó, chống chịu",
+      "cope with + N",
+      [
+        "Staff cannot cope with another winter like that.",
+        "She copes with the pain by swimming daily."
+      ],
+      "kəʊp",
+      2
+    ],
+    [
+      "suffer",
+      "chịu đựng, mắc phải",
+      "suffer from + N (bệnh); suffer + N (tổn thất)",
+      [
+        "He suffers from migraines twice a month.",
+        "The ward suffered a serious shortage of nurses."
+      ],
+      "ˈsʌfə",
+      2
+    ],
+    [
+      "admit",
+      "cho nhập viện",
+      "admit + sb + to + N; thường bị động",
+      [
+        "She was admitted to hospital on Sunday night.",
+        "The ward admits forty patients a week."
+      ],
+      "ədˈmɪt",
+      2
+    ],
+    [
+      "discharge",
+      "cho ra viện",
+      "discharge + sb + from + N; cũng là danh từ",
+      [
+        "He was discharged after four nights.",
+        "Patients are discharged too early to save beds."
+      ],
+      "dɪsˈtʃɑːdʒ",
+      2
+    ],
+    [
+      "refer",
+      "chuyển tuyến",
+      "refer + sb + to + N; nhân đôi phụ âm: referred",
+      [
+        "Her doctor referred her to a cardiologist.",
+        "Only a specialist can refer a patient for the scan."
+      ],
+      "rɪˈfɜː",
+      2
+    ],
+    [
+      "operate",
+      "phẫu thuật",
+      "operate on + N",
+      [
+        "Surgeons operated on the knee twice.",
+        "They decided not to operate at his age."
+      ],
+      "ˈɒpəreɪt",
+      2
+    ],
+    [
+      "cure",
+      "chữa khỏi",
+      "cure + N; cure sb of + N; cũng là danh từ",
+      [
+        "Antibiotics cured the infection in days.",
+        "No treatment cures the condition completely."
+      ],
+      "kjʊə",
+      2
+    ],
+    [
+      "heal",
+      "lành lại",
+      "heal; heal + N; danh từ healing",
+      [
+        "The wound healed without a scar.",
+        "Bone heals more slowly after sixty."
+      ],
+      "hiːl",
+      2
+    ],
+    [
+      "screen",
+      "sàng lọc, tầm soát (bệnh)",
+      "screen + sb + for + N",
+      [
+        "All newborns are screened for hearing loss.",
+        "The programme screens women every three years."
+      ],
+      "skriːn",
+      2
+    ],
+    [
+      "monitor blood pressure",
+      "theo dõi huyết áp",
+      "monitor + N (blood pressure, blood sugar)",
+      [
+        "Nurses monitor blood pressure at every visit.",
+        "He monitors blood pressure at home each morning."
+      ],
+      "ˈmɒnɪtə blʌd ˈpreʃə",
+      3
+    ],
+    [
+      "raise health awareness",
+      "nâng cao nhận thức về sức khoẻ",
+      "raise awareness of + N",
+      [
+        "The posters raise health awareness in six languages.",
+        "Street theatre raised health awareness faster than leaflets."
+      ],
+      "reɪz helθ əˈweənəs",
+      3
+    ],
+    [
+      "chronic",
+      "mạn tính, kéo dài",
+      "chronic + N (pain, illness, shortage)",
+      [
+        "Chronic pain is poorly understood and badly treated.",
+        "The ward faces a chronic shortage of beds."
+      ],
+      "ˈkrɒnɪk",
+      4
+    ],
+    [
+      "acute",
+      "cấp tính",
+      "acute + N (pain, shortage, phase)",
+      [
+        "Acute pain usually has an obvious cause.",
+        "The acute phase lasts about four days."
+      ],
+      "əˈkjuːt",
+      4
+    ],
+    [
+      "contagious",
+      "dễ lây",
+      "be contagious; highly contagious + N",
+      [
+        "Measles is contagious before any rash appears.",
+        "The strain proved highly contagious indoors."
+      ],
+      "kənˈteɪdʒəs",
+      4
+    ],
+    [
+      "terminal",
+      "giai đoạn cuối",
+      "terminal + N (illness, patient)",
+      [
+        "Terminal patients are offered a place at the hospice.",
+        "The diagnosis was terminal but not immediate."
+      ],
+      "ˈtɜːmɪnl",
+      4
+    ],
+    [
+      "nutritious",
+      "giàu dinh dưỡng",
+      "nutritious + N (meal, food)",
+      [
+        "A nutritious school meal lifts afternoon concentration.",
+        "Cheap food is rarely the most nutritious."
+      ],
+      "njuˈtrɪʃəs",
+      4
+    ],
+    [
+      "hygienic",
+      "hợp vệ sinh",
+      "hygienic + N (conditions, practice)",
+      [
+        "Hygienic conditions matter more than new equipment.",
+        "The kitchen was not hygienic enough to reopen."
+      ],
+      "haɪˈdʒiːnɪk",
+      4
+    ],
+    [
+      "immune",
+      "miễn dịch, miễn nhiễm",
+      "be immune to + N; the immune + system",
+      [
+        "Nobody is immune to this strain yet.",
+        "The drug suppresses the immune system."
+      ],
+      "ɪˈmjuːn",
+      4
+    ],
+    [
+      "fatal",
+      "gây tử vong",
+      "be fatal; a fatal + N (dose, accident)",
+      [
+        "Untreated, the infection is often fatal.",
+        "A fatal dose is only twice the normal one."
+      ],
+      "ˈfeɪtl",
+      4
+    ],
+    [
+      "preventable",
+      "có thể phòng ngừa",
+      "be preventable; preventable + N (death, disease)",
+      [
+        "Most of these deaths were entirely preventable.",
+        "Preventable illness fills a third of the beds."
+      ],
+      "prɪˈventəbl",
+      4
+    ],
+    [
+      "invasive",
+      "xâm lấn, can thiệp sâu",
+      "invasive + N (surgery, procedure)",
+      [
+        "Invasive surgery is now a last resort.",
+        "The test is quick and non-invasive."
+      ],
+      "ɪnˈveɪsɪv",
+      4
+    ],
+    [
+      "holistic",
+      "toàn diện, nhìn tổng thể",
+      "a holistic + N (approach, view)",
+      [
+        "A holistic approach treats sleep and diet together.",
+        "The clinic takes a holistic view of recovery."
+      ],
+      "həʊˈlɪstɪk",
+      4
+    ],
+    [
+      "overweight",
+      "thừa cân",
+      "be overweight; slightly/clinically + overweight",
+      [
+        "A third of adults here are clinically overweight.",
+        "He was overweight for most of his thirties."
+      ],
+      "ˌəʊvəˈweɪt",
+      4
+    ],
+    [
+      "malnourished",
+      "bị suy dinh dưỡng",
+      "be malnourished; severely malnourished + N",
+      [
+        "Severely malnourished children need specialist feeding.",
+        "One in ten pupils arrives malnourished."
+      ],
+      "ˌmælˈnʌrɪʃt",
+      4
+    ],
+    [
+      "resistant",
+      "kháng, chống lại",
+      "be resistant to + N",
+      [
+        "The bacteria are resistant to three antibiotics.",
+        "Some strains are resistant to every available drug."
+      ],
+      "rɪˈzɪstənt",
+      4
+    ],
+    [
+      "long-term",
+      "dài hạn",
+      "long-term + N (care, effect, condition)",
+      [
+        "Long-term care is the real cost of an ageing population.",
+        "The long-term effects are still unknown."
+      ],
+      "lɒŋ tɜːm",
+      4
+    ],
+    [
+      "come down with",
+      "bị mắc bệnh nhẹ",
+      "come down with + N; không tách được",
+      [
+        "Half the ward came down with flu.",
+        "He came down with something on the flight home."
+      ],
+      "kʌm daʊn wɪð",
+      5
+    ],
+    [
+      "get over",
+      "khỏi bệnh, vượt qua",
+      "get over + N; không tách được",
+      [
+        "It took her a month to get over the infection.",
+        "Most children get over it in a few days."
+      ],
+      "ɡet ˈəʊvə",
+      5
+    ],
+    [
+      "pass out",
+      "ngất xỉu",
+      "pass out; không có tân ngữ",
+      [
+        "He passed out in the queue from the heat.",
+        "She passed out twice before the diagnosis."
+      ],
+      "pɑːs aʊt",
+      5
+    ],
+    [
+      "cut out",
+      "kiêng hẳn, loại khỏi chế độ ăn",
+      "cut out + N hoặc cut + N + out; tách được",
+      [
+        "She cut out sugar completely for a month.",
+        "Cutting salt out lowered his blood pressure."
+      ],
+      "kʌt aʊt",
+      5
+    ],
+    [
+      "look after",
+      "chăm sóc",
+      "look after + N; không tách được",
+      [
+        "Daughters still look after most elderly parents.",
+        "He looks after his own dressings at home."
+      ],
+      "lʊk ˈɑːftə",
+      5
+    ],
+    [
+      "pick up",
+      "nhiễm phải; hồi phục dần",
+      "pick up + N hoặc pick + N + up; tách được",
+      [
+        "She picked up an infection in the waiting room.",
+        "His appetite picked up after the second week."
+      ],
+      "pɪk ʌp",
+      5
+    ],
+    [
+      "give up",
+      "từ bỏ thói quen",
+      "give up + N hoặc give + N + up; tách được",
+      [
+        "He gave up smoking at forty-two.",
+        "Giving up alcohol improved her sleep immediately."
+      ],
+      "ɡɪv ʌp",
+      5
+    ],
+    [
+      "wear off",
+      "hết tác dụng",
+      "wear off; không có tân ngữ",
+      [
+        "The anaesthetic wears off after an hour.",
+        "The side effects wore off by Friday."
+      ],
+      "weə ɒf",
+      5
+    ],
+    [
+      "flare up",
+      "bùng phát trở lại",
+      "flare up; cũng là danh từ: a flare-up",
+      [
+        "The rash flares up in cold weather.",
+        "Her asthma flared up during the harvest."
+      ],
+      "fleə ʌp",
+      5
+    ],
+    [
+      "break out",
+      "bùng phát dịch",
+      "break out; không có tân ngữ",
+      [
+        "Cholera broke out in the camps within days.",
+        "Fever broke out in three neighbouring villages."
+      ],
+      "breɪk aʊt",
+      5
+    ],
+    [
+      "put on weight",
+      "tăng cân",
+      "put on + N hoặc put + N + on; tách được",
+      [
+        "He put on weight steadily through his first winter here.",
+        "Patients often put weight on during treatment."
+      ],
+      "pʊt ɒn weɪt",
+      5
+    ],
+    [
+      "bounce back",
+      "hồi phục nhanh",
+      "bounce back from + N",
+      [
+        "Children bounce back from surgery surprisingly fast.",
+        "She bounced back after a fortnight's rest."
+      ],
+      "baʊns bæk",
+      5
+    ],
+    [
+      "check up on",
+      "kiểm tra xem có ổn không",
+      "check up on + sb; không tách được",
+      [
+        "A nurse checks up on him twice a week.",
+        "Neighbours check up on older residents in a heatwave."
+      ],
+      "tʃek ʌp ɒn",
+      5
+    ],
+    [
+      "under the weather",
+      "hơi mệt, không khoẻ",
+      "be/feel + under the weather",
+      [
+        "She felt under the weather for most of the week.",
+        "He has been a little under the weather since the trip."
+      ],
+      "ˈʌndə ðə ˈweðə",
+      6
+    ],
+    [
+      "on the mend",
+      "đang hồi phục",
+      "be + on the mend",
+      [
+        "The patient is on the mend at last.",
+        "Her mother is on the mend after the fall."
+      ],
+      "ɒn ðə mend",
+      6
+    ],
+    [
+      "in good shape",
+      "khoẻ mạnh, sung sức",
+      "be/stay + in good shape",
+      [
+        "At seventy he is still in good shape.",
+        "Daily walking keeps her in good shape."
+      ],
+      "ɪn ɡʊd ʃeɪp",
+      6
+    ],
+    [
+      "a clean bill of health",
+      "kết luận hoàn toàn khoẻ mạnh",
+      "give/be given + a clean bill of health",
+      [
+        "The scan gave him a clean bill of health.",
+        "She was given a clean bill of health after a year."
+      ],
+      "ə kliːn bɪl ɒv helθ",
+      6
+    ],
+    [
+      "back on one's feet",
+      "bình phục, khoẻ lại",
+      "be/get + back on one's feet",
+      [
+        "Physiotherapy got him back on his feet in six weeks.",
+        "She was back on her feet before the holidays."
+      ],
+      "bæk ɒn wʌnz fiːt",
+      6
+    ],
+    [
+      "kick the habit",
+      "bỏ được thói quen xấu",
+      "kick the habit (không đổi hình thức)",
+      [
+        "He finally kicked the habit at fifty.",
+        "Support groups help smokers kick the habit."
+      ],
+      "kɪk ðə ˈhæbɪt",
+      6
+    ],
+    [
+      "take its toll",
+      "gây tổn hại dần",
+      "take its toll on + N",
+      [
+        "Night shifts take their toll on the heart.",
+        "The epidemic took its toll on every clinic."
+      ],
+      "teɪk ɪts təʊl",
+      6
+    ],
+    [
+      "as fit as a fiddle",
+      "rất khoẻ mạnh",
+      "be + as fit as a fiddle",
+      [
+        "Her grandfather is as fit as a fiddle at eighty.",
+        "After six months of training he was as fit as a fiddle."
+      ],
+      "æz fɪt æz ə ˈfɪdl",
+      6
+    ],
+    [
+      "run-down",
+      "mệt mỏi, suy nhược",
+      "be/feel + run-down",
+      [
+        "She felt run-down for weeks before the diagnosis.",
+        "Students arrive run-down after the exam period."
+      ],
+      "rʌn daʊn",
+      6
+    ],
+    [
+      "a shot in the arm",
+      "cú hích tiếp thêm sức",
+      "be/give + a shot in the arm",
+      [
+        "The new ward was a shot in the arm for the whole district.",
+        "Extra funding gave the service a shot in the arm."
+      ],
+      "ə ʃɒt ɪn ðə ɑːm",
+      6
+    ],
+    [
+      "prevention is better than cure",
+      "phòng bệnh hơn chữa bệnh",
+      "câu thành ngữ dùng nguyên dạng",
+      [
+        "In public health, prevention is better than cure.",
+        "The slogan simply says that prevention is better than cure."
+      ],
+      "prɪˈvenʃn ɪz ˈbetə ðæn kjʊə",
+      6
+    ],
+    [
+      "nurse",
+      "điều dưỡng",
+      "danh từ đếm được; a staff/train + a nurse",
+      [
+        "One nurse covers twelve beds at night.",
+        "The hospital trains forty nurses a year."
+      ],
+      "nɜːs",
+      1
+    ],
+    [
+      "surgeon",
+      "bác sĩ phẫu thuật",
+      "danh từ đếm được; a consultant/qualify as + a surgeon",
+      [
+        "The surgeon explained both options clearly.",
+        "She qualified as a surgeon at thirty-one."
+      ],
+      "ˈsɜːdʒən",
+      1
+    ],
+    [
+      "paramedic",
+      "nhân viên cấp cứu",
+      "danh từ đếm được; a paramedic + crew/team",
+      [
+        "Paramedics reached the scene in eight minutes.",
+        "A paramedic crew stabilised him on the roadside."
+      ],
+      "ˌpærəˈmedɪk",
+      1
+    ],
+    [
+      "pharmacist",
+      "dược sĩ",
+      "danh từ đếm được; ask/consult + a pharmacist",
+      [
+        "Ask the pharmacist before mixing the two.",
+        "Pharmacists now give flu jabs here."
+      ],
+      "ˈfɑːməsɪst",
+      1
+    ],
+    [
+      "midwife",
+      "hộ sinh",
+      "số nhiều midwives; a community + midwife",
+      [
+        "A midwife attends every home birth.",
+        "Community midwives visit for ten days afterwards."
+      ],
+      "ˈmɪdwaɪf",
+      1
+    ],
+    [
+      "physiotherapist",
+      "kĩ thuật viên vật lí trị liệu",
+      "danh từ đếm được; see/be referred to + a physiotherapist",
+      [
+        "The physiotherapist gave him six exercises.",
+        "She was referred to a physiotherapist within a week."
+      ],
+      "ˌfɪziəʊˈθerəpɪst",
+      1
+    ],
+    [
+      "carer",
+      "người chăm sóc",
+      "danh từ đếm được; an unpaid/support + a carer",
+      [
+        "Unpaid carers save the system billions.",
+        "The allowance barely supports a full-time carer."
+      ],
+      "ˈkeərə",
+      1
+    ],
+    [
+      "donor",
+      "người hiến tặng",
+      "danh từ đếm được; a blood/an organ + donor",
+      [
+        "A single blood donor can help three patients.",
+        "The organ donor register now holds two million names."
+      ],
+      "ˈdəʊnə",
+      1
+    ],
+    [
+      "ward",
+      "khoa, buồng bệnh",
+      "danh từ đếm được; a maternity/close + a ward",
+      [
+        "The maternity ward has sixteen beds.",
+        "Two wards closed because of staff shortages."
+      ],
+      "wɔːd",
+      1
+    ],
+    [
+      "ambulance",
+      "xe cấp cứu",
+      "danh từ đếm được; call/an ambulance + crew",
+      [
+        "The ambulance arrived before the family did.",
+        "Call an ambulance if the pain spreads to the arm."
+      ],
+      "ˈæmbjələns",
+      1
+    ],
+    [
+      "pharmacy",
+      "nhà thuốc",
+      "danh từ đếm được; a late-night/collect from + a pharmacy",
+      [
+        "The pharmacy opens until midnight.",
+        "Repeat prescriptions are collected from any pharmacy."
+      ],
+      "ˈfɑːməsi",
+      1
+    ],
+    [
+      "ultrasound",
+      "siêu âm",
+      "đếm được hoặc không; have/book + an ultrasound",
+      [
+        "The ultrasound showed no further damage.",
+        "She waited five weeks for an ultrasound."
+      ],
+      "ˈʌltrəsaʊnd",
+      1
+    ],
+    [
+      "bed occupancy",
+      "công suất sử dụng giường bệnh",
+      "danh từ không đếm được; high/reduce + bed occupancy",
+      [
+        "Bed occupancy stayed above ninety per cent all winter.",
+        "Faster discharge reduces bed occupancy safely."
+      ],
+      "bed ˈɒkjəpənsi",
+      0
+    ],
+    [
+      "blood test",
+      "xét nghiệm máu",
+      "danh từ đếm được; take/order + a blood test",
+      [
+        "A simple blood test settled the question.",
+        "The doctor ordered a blood test the same morning."
+      ],
+      "blʌd test",
+      0
+    ],
+    [
+      "biopsy",
+      "sinh thiết",
+      "danh từ đếm được; take/perform + a biopsy",
+      [
+        "The biopsy came back clear.",
+        "They took a biopsy under local anaesthetic."
+      ],
+      "ˈbaɪɒpsi",
+      1
+    ],
+    [
+      "transplant",
+      "ca ghép tạng",
+      "danh từ đếm được; have/a kidney + transplant",
+      [
+        "He has been waiting two years for a transplant.",
+        "Kidney transplants last longer than dialysis."
+      ],
+      "ˈtrænsplɑːnt",
+      1
+    ],
+    [
+      "wheelchair",
+      "xe lăn",
+      "danh từ đếm được; use/be in + a wheelchair",
+      [
+        "Ramps let wheelchair users reach every floor.",
+        "She has used a wheelchair since the accident."
+      ],
+      "ˈwiːltʃeə",
+      1
+    ],
+    [
+      "bandage",
+      "băng gạc",
+      "danh từ đếm được; apply/change + a bandage",
+      [
+        "The bandage is changed every second day.",
+        "Apply a clean bandage and keep it dry."
+      ],
+      "ˈbændɪdʒ",
+      1
+    ],
+    [
+      "stitches",
+      "mũi khâu",
+      "danh từ số nhiều; have/remove + stitches",
+      [
+        "He needed nine stitches above the eye.",
+        "The stitches come out on Friday."
+      ],
+      "ˈstɪtʃɪz",
+      1
+    ],
+    [
+      "crutches",
+      "nạng chống",
+      "danh từ số nhiều; be on/walk with + crutches",
+      [
+        "She was on crutches for six weeks.",
+        "Walking with crutches on stairs is the hardest part."
+      ],
+      "ˈkrʌtʃɪz",
+      1
+    ],
+    [
+      "fever",
+      "sốt",
+      "đếm được hoặc không; have/run + a fever",
+      [
+        "The child ran a fever for three nights.",
+        "A high fever needs attention within hours."
+      ],
+      "ˈfiːvə",
+      1
+    ],
+    [
+      "cough",
+      "cơn ho",
+      "danh từ đếm được; have/a persistent + cough",
+      [
+        "A persistent cough should always be investigated.",
+        "The cough kept the whole ward awake."
+      ],
+      "kɒf",
+      1
+    ],
+    [
+      "rash",
+      "phát ban",
+      "danh từ đếm được; develop/come out in + a rash",
+      [
+        "A rash appeared on the second day.",
+        "She came out in a rash after the injection."
+      ],
+      "ræʃ",
+      1
+    ],
+    [
+      "swelling",
+      "sưng",
+      "đếm được hoặc không; reduce/cause + swelling",
+      [
+        "Ice reduces swelling in the first hour.",
+        "The swelling went down overnight."
+      ],
+      "ˈswelɪŋ",
+      1
+    ],
+    [
+      "fracture",
+      "gãy xương, nứt xương",
+      "danh từ đếm được; suffer/set + a fracture",
+      [
+        "He suffered a hairline fracture of the wrist.",
+        "The fracture was set without surgery."
+      ],
+      "ˈfræktʃə",
+      1
+    ],
+    [
+      "sprain",
+      "bong gân",
+      "danh từ đếm được; a mild/treat + a sprain",
+      [
+        "A sprain hurts more than a clean break at first.",
+        "Treat a sprain with rest and ice."
+      ],
+      "spreɪn",
+      1
+    ],
+    [
+      "concussion",
+      "chấn động não",
+      "đếm được hoặc không; suffer/assess + concussion",
+      [
+        "Players with concussion must leave the field.",
+        "She suffered concussion in the fall."
+      ],
+      "kənˈkʌʃn",
+      1
+    ],
+    [
+      "stroke",
+      "đột quỵ",
+      "danh từ đếm được; have/survive + a stroke",
+      [
+        "He had a stroke at fifty-eight.",
+        "Treating a stroke within an hour changes everything."
+      ],
+      "strəʊk",
+      1
+    ],
+    [
+      "heart attack",
+      "nhồi máu cơ tim",
+      "danh từ đếm được; have/survive + a heart attack",
+      [
+        "A heart attack rarely feels like the films.",
+        "Most patients now survive a first heart attack."
+      ],
+      "hɑːt əˈtæk",
+      0
+    ],
+    [
+      "cancer",
+      "ung thư",
+      "đếm được hoặc không; develop/treat + cancer",
+      [
+        "Lung cancer is still the commonest cause of death here.",
+        "The cancer was caught at an early stage."
+      ],
+      "ˈkænsə",
+      1
+    ],
+    [
+      "tumour",
+      "khối u",
+      "danh từ đếm được; remove/a benign + tumour",
+      [
+        "The tumour was benign and was removed.",
+        "Surgeons removed the tumour in four hours."
+      ],
+      "ˈtjuːmə",
+      1
+    ],
+    [
+      "asthma",
+      "hen suyễn",
+      "danh từ không đếm được; have/trigger + asthma",
+      [
+        "Traffic fumes trigger asthma within minutes.",
+        "One child in eleven has asthma here."
+      ],
+      "ˈæsmə",
+      1
+    ],
+    [
+      "arthritis",
+      "viêm khớp",
+      "danh từ không đếm được; have/be crippled by + arthritis",
+      [
+        "Arthritis made the stairs impossible.",
+        "She has arthritis in both hands."
+      ],
+      "ɑːˈθraɪtɪs",
+      1
+    ],
+    [
+      "dementia",
+      "sa sút trí tuệ",
+      "danh từ không đếm được; live with/early-stage + dementia",
+      [
+        "Living with dementia is hardest on the family.",
+        "Early-stage dementia is often mistaken for stress."
+      ],
+      "dɪˈmenʃə",
+      1
+    ],
+    [
+      "migraine",
+      "đau nửa đầu",
+      "danh từ đếm được; get/trigger + a migraine",
+      [
+        "Bright light triggers her migraines.",
+        "He gets a migraine about twice a month."
+      ],
+      "ˈmiːɡreɪn",
+      1
+    ],
+    [
+      "infection",
+      "sự nhiễm trùng",
+      "đếm được hoặc không; get/clear + an infection",
+      [
+        "The infection cleared after one course of tablets.",
+        "Hospital infections are the hardest to treat."
+      ],
+      "ɪnˈfekʃn",
+      1
+    ],
+    [
+      "wound",
+      "vết thương",
+      "danh từ đếm được; dress/clean + a wound",
+      [
+        "The wound was cleaned and dressed on the spot.",
+        "An open wound in this climate infects quickly."
+      ],
+      "wuːnd",
+      1
+    ],
+    [
+      "dehydration",
+      "mất nước",
+      "danh từ không đếm được; suffer from/prevent + dehydration",
+      [
+        "Dehydration kills more children than the virus itself.",
+        "A simple salt solution prevents dehydration."
+      ],
+      "ˌdiːhaɪˈdreɪʃn",
+      1
+    ],
+    [
+      "malnutrition",
+      "tình trạng suy dinh dưỡng",
+      "danh từ không đếm được; tackle/chronic + malnutrition",
+      [
+        "Chronic malnutrition stunts growth permanently.",
+        "School meals tackled malnutrition faster than clinics."
+      ],
+      "ˌmælnjuˈtrɪʃn",
+      1
+    ],
+    [
+      "addiction",
+      "sự nghiện",
+      "đếm được hoặc không; treat/an addiction to + N",
+      [
+        "Addiction is treated as a health problem, not a crime.",
+        "He sought help for an addiction to painkillers."
+      ],
+      "əˈdɪkʃn",
+      1
+    ],
+    [
+      "overdose",
+      "quá liều",
+      "danh từ đếm được; take/survive + an overdose",
+      [
+        "An overdose of this drug is reversible if treated fast.",
+        "She survived an accidental overdose."
+      ],
+      "ˈəʊvədəʊs",
+      1
+    ],
+    [
+      "sanitation",
+      "điều kiện vệ sinh môi trường",
+      "danh từ không đếm được; improve/basic + sanitation",
+      [
+        "Basic sanitation prevented more deaths than any vaccine.",
+        "A third of the district still lacks sanitation."
+      ],
+      "ˌsænɪˈteɪʃn",
+      1
+    ],
+    [
+      "nutrition",
+      "dinh dưỡng",
+      "danh từ không đếm được; improve/poor + nutrition",
+      [
+        "Poor nutrition in the first year has lifelong effects.",
+        "The programme improved nutrition in forty schools."
+      ],
+      "njuˈtrɪʃn",
+      1
+    ],
+    [
+      "calorie",
+      "ca-lo",
+      "thường ở số nhiều; count/burn + calories",
+      [
+        "Labels now show calories per portion.",
+        "Walking burns fewer calories than most people assume."
+      ],
+      "ˈkæləri",
+      1
+    ],
+    [
+      "protein",
+      "chất đạm",
+      "đếm được hoặc không; a source of/enough + protein",
+      [
+        "Beans are the cheapest source of protein here.",
+        "Older patients often eat too little protein."
+      ],
+      "ˈprəʊtiːn",
+      1
+    ],
+    [
+      "vitamin",
+      "vi-ta-min",
+      "danh từ đếm được; take/be deficient in + a vitamin",
+      [
+        "Many office workers are deficient in vitamin D.",
+        "She takes a vitamin supplement in winter."
+      ],
+      "ˈvɪtəmɪn",
+      1
+    ],
+    [
+      "fibre",
+      "chất xơ",
+      "danh từ không đếm được; eat/high in + fibre",
+      [
+        "Brown rice is higher in fibre than white.",
+        "Most adults eat half the fibre they need."
+      ],
+      "ˈfaɪbə",
+      1
+    ],
+    [
+      "portion size",
+      "khẩu phần",
+      "danh từ đếm được; reduce/control + portion size",
+      [
+        "Portion sizes have doubled since the 1980s.",
+        "Smaller plates control portion size without effort."
+      ],
+      "ˈpɔːʃn saɪz",
+      0
+    ],
+    [
+      "food label",
+      "nhãn thực phẩm",
+      "danh từ đếm được; read/a clear + food label",
+      [
+        "Clear food labels change what shoppers buy.",
+        "Few customers read the food label closely."
+      ],
+      "fuːd ˈleɪbl",
+      0
+    ],
+    [
+      "medical attention",
+      "sự chăm sóc y tế",
+      "danh từ không đếm được; seek/need + medical attention",
+      [
+        "Seek medical attention if the fever returns.",
+        "He needed medical attention within the hour."
+      ],
+      "ˈmedɪkl əˈtenʃn",
+      0
+    ],
+    [
+      "health risk",
+      "nguy cơ với sức khoẻ",
+      "danh từ đếm được; pose/reduce + a health risk",
+      [
+        "Damp housing poses a serious health risk.",
+        "Helmets reduce the health risk dramatically."
+      ],
+      "helθ rɪsk",
+      0
+    ],
+    [
+      "risk factor",
+      "yếu tố nguy cơ",
+      "danh từ đếm được; a major/identify + a risk factor",
+      [
+        "Smoking remains the largest single risk factor.",
+        "The study identified four risk factors."
+      ],
+      "rɪsk ˈfæktə",
+      0
+    ],
+    [
+      "hospital bed",
+      "giường bệnh",
+      "danh từ đếm được; free up/occupy + a hospital bed",
+      [
+        "Each delayed discharge blocks a hospital bed.",
+        "The province has two hospital beds per thousand people."
+      ],
+      "ˈhɒspɪtl bed",
+      0
+    ],
+    [
+      "staff shortage",
+      "tình trạng thiếu nhân lực",
+      "danh từ đếm được; face/ease + a staff shortage",
+      [
+        "A staff shortage closed the night clinic.",
+        "Better pay would ease the staff shortage."
+      ],
+      "stɑːf ˈʃɔːtɪdʒ",
+      0
+    ],
+    [
+      "health worker",
+      "nhân viên y tế",
+      "danh từ đếm được; a frontline/train + a health worker",
+      [
+        "Village health workers reach places clinics cannot.",
+        "Frontline health workers were vaccinated first."
+      ],
+      "helθ ˈwɜːkə",
+      0
+    ],
+    [
+      "care home",
+      "nhà dưỡng lão",
+      "danh từ đếm được; move into/run + a care home",
+      [
+        "Her father moved into a care home last spring.",
+        "The care home looks after thirty residents."
+      ],
+      "keə həʊm",
+      0
+    ],
+    [
+      "early intervention",
+      "can thiệp sớm",
+      "danh từ không đếm được; an early intervention + service",
+      [
+        "Early intervention halves the long-term cost.",
+        "The early intervention team visits within a week."
+      ],
+      "ˈɜːli ˌɪntəˈvenʃn",
+      0
+    ],
+    [
+      "informed consent",
+      "sự đồng ý sau khi được giải thích",
+      "danh từ không đếm được; obtain/give + informed consent",
+      [
+        "Surgeons must obtain informed consent in writing.",
+        "She gave informed consent after a long discussion."
+      ],
+      "ɪnˈfɔːmd kənˈsent",
+      0
+    ],
+    [
+      "patient confidentiality",
+      "bảo mật thông tin bệnh nhân",
+      "danh từ không đếm được; respect/breach + patient confidentiality",
+      [
+        "Patient confidentiality survives the patient's death.",
+        "Discussing a case in the lift breaches patient confidentiality."
+      ],
+      "ˈpeɪʃnt ˌkɒnfɪˌdenʃiˈæləti",
+      0
+    ],
+    [
+      "quality of life",
+      "chất lượng sống",
+      "danh từ không đếm được; improve/measure + quality of life",
+      [
+        "The operation improved her quality of life enormously.",
+        "Trials now measure quality of life, not just survival."
+      ],
+      "ˈkwɒləti ɒv laɪf",
+      0
+    ],
+    [
+      "mental health support",
+      "hỗ trợ sức khoẻ tâm thần",
+      "danh từ không đếm được; provide/access + mental health support",
+      [
+        "Schools now provide mental health support on site.",
+        "Young men are least likely to access mental health support."
+      ],
+      "ˈmentl helθ səˈpɔːt",
+      0
+    ],
+    [
+      "peer support",
+      "hỗ trợ đồng đẳng",
+      "danh từ không đếm được; offer/a peer support + group",
+      [
+        "Peer support groups outlast most funded projects.",
+        "The clinic offers peer support after discharge."
+      ],
+      "pɪə səˈpɔːt",
+      0
+    ],
+    [
+      "donate",
+      "hiến tặng",
+      "donate + N; donate sth to + N",
+      [
+        "He has donated blood forty times.",
+        "Families donate organs in the worst hour of their lives."
+      ],
+      "dəʊˈneɪt",
+      2
+    ],
+    [
+      "vaccinate",
+      "tiêm vắc-xin",
+      "vaccinate + sb + against + N",
+      [
+        "Nurses vaccinated the whole village in two days.",
+        "Children are vaccinated against measles at one."
+      ],
+      "ˈvæksɪneɪt",
+      2
+    ],
+    [
+      "sanitise",
+      "khử khuẩn",
+      "sanitise + N; dạng Mỹ sanitize",
+      [
+        "Staff sanitise their hands between every patient.",
+        "Surfaces are sanitised twice a shift."
+      ],
+      "ˈsænɪtaɪz",
+      2
+    ],
+    [
+      "exercise",
+      "tập luyện",
+      "exercise; cũng là danh từ: take exercise",
+      [
+        "She exercises for half an hour each morning.",
+        "Patients are told to exercise gently at first."
+      ],
+      "ˈeksəsaɪz",
+      2
+    ],
+    [
+      "stretch",
+      "kéo giãn cơ",
+      "stretch; stretch + N",
+      [
+        "Stretch for five minutes before running.",
+        "He stretches his back every hour at the desk."
+      ],
+      "stretʃ",
+      2
+    ],
+    [
+      "breathe",
+      "hít thở",
+      "breathe in/out; danh từ breath",
+      [
+        "Breathe out slowly through the mouth.",
+        "She could not breathe lying down."
+      ],
+      "briːð",
+      2
+    ],
+    [
+      "swallow",
+      "nuốt",
+      "swallow + N",
+      [
+        "Swallow the tablet whole with water.",
+        "He found it painful to swallow for a week."
+      ],
+      "ˈswɒləʊ",
+      2
+    ],
+    [
+      "inhale",
+      "hít vào",
+      "inhale + N; đối lập exhale",
+      [
+        "Patients inhale the drug through a mask.",
+        "Workers inhaled dust for twenty years."
+      ],
+      "ɪnˈheɪl",
+      2
+    ],
+    [
+      "resuscitate",
+      "hồi sức cấp cứu",
+      "resuscitate + sb",
+      [
+        "Bystanders resuscitated him before the ambulance came.",
+        "Staff are retrained to resuscitate every year."
+      ],
+      "rɪˈsʌsɪteɪt",
+      2
+    ],
+    [
+      "frail",
+      "yếu ớt, ốm yếu",
+      "frail + N; be frail",
+      [
+        "Frail patients lose muscle within days in bed.",
+        "She became frail after the second winter."
+      ],
+      "freɪl",
+      4
+    ],
+    [
+      "bedridden",
+      "phải nằm liệt giường",
+      "be bedridden",
+      [
+        "He was bedridden for the last two months.",
+        "Bedridden patients need turning every few hours."
+      ],
+      "ˈbedrɪdn",
+      4
+    ],
+    [
+      "sterile",
+      "vô trùng",
+      "sterile + N (equipment, conditions)",
+      [
+        "Every instrument must be sterile before use.",
+        "The dressing is kept in a sterile pack."
+      ],
+      "ˈsteraɪl",
+      4
+    ],
+    [
+      "swollen",
+      "bị sưng",
+      "swollen + N; be swollen",
+      [
+        "Her ankle was badly swollen by evening.",
+        "Swollen glands often follow a throat infection."
+      ],
+      "ˈswəʊlən",
+      4
+    ],
+    [
+      "sore",
+      "đau, rát",
+      "sore + N (throat, muscles); be sore",
+      [
+        "A sore throat was the only early sign.",
+        "His legs were sore for days afterwards."
+      ],
+      "sɔː",
+      4
+    ],
+    [
+      "dizzy",
+      "choáng, chóng mặt",
+      "feel/be + dizzy",
+      [
+        "She felt dizzy on standing up.",
+        "Dizzy spells can signal low blood pressure."
+      ],
+      "ˈdɪzi",
+      4
+    ],
+    [
+      "exhausted",
+      "kiệt sức",
+      "be exhausted; completely exhausted",
+      [
+        "Staff were exhausted by the third wave.",
+        "He arrived home exhausted every night."
+      ],
+      "ɪɡˈzɔːstɪd",
+      4
+    ],
+    [
+      "underweight",
+      "thiếu cân",
+      "be underweight; severely underweight",
+      [
+        "A fifth of the babies were underweight at birth.",
+        "She was severely underweight on admission."
+      ],
+      "ˌʌndəˈweɪt",
+      4
+    ],
+    [
+      "life-threatening",
+      "đe doạ tính mạng",
+      "life-threatening + N (condition, injury)",
+      [
+        "The reaction can be life-threatening within minutes.",
+        "None of the injuries was life-threatening."
+      ],
+      "laɪf ˈθretnɪŋ",
+      4
+    ],
+    [
+      "well-being",
+      "sự khoẻ mạnh, hạnh phúc",
+      "danh từ không đếm được; promote/physical + well-being",
+      [
+        "Green space improves well-being more than any app.",
+        "The policy covers both physical and mental well-being."
+      ],
+      "wel ˈbiːɪŋ",
+      1
+    ]
+  ],
+  "translations": {
+    "Public health improved faster than medicine in the last century.": "Thế kỷ trước, y tế công cộng tiến nhanh hơn cả y học.",
+    "Clean water is the oldest public health measure.": "Nước sạch là biện pháp y tế công cộng lâu đời nhất.",
+    "The healthcare system was overloaded within a fortnight.": "Hệ thống y tế quá tải chỉ trong hai tuần.",
+    "No healthcare system can absorb unlimited demand.": "Không hệ thống y tế nào gánh nổi nhu cầu vô hạn.",
+    "Strong primary care keeps patients out of hospital.": "Chăm sóc ban đầu vững thì bệnh nhân không phải vào viện.",
+    "Rural districts have one primary care centre each.": "Mỗi huyện miền núi chỉ có một trạm chăm sóc ban đầu.",
+    "Winter hospital admissions doubled in a week.": "Số ca nhập viện mùa đông tăng gấp đôi trong một tuần.",
+    "Half of these admissions were avoidable.": "Một nửa số ca nhập viện này lẽ ra tránh được.",
+    "The waiting list for hip surgery runs to two years.": "Danh sách chờ mổ khớp háng kéo dài tới hai năm.",
+    "Extra theatres cleared the waiting list by spring.": "Mở thêm phòng mổ đã giải quyết hết danh sách chờ trước mùa xuân.",
+    "Health insurance covers eighty per cent of the bill.": "Bảo hiểm y tế chi trả tám mươi phần trăm hóa đơn.",
+    "Informal workers rarely take out health insurance.": "Lao động tự do hiếm khi mua bảo hiểm y tế.",
+    "Doctors can now read a medical record from any clinic.": "Bác sĩ nay đọc được hồ sơ bệnh án từ bất kỳ phòng khám nào.",
+    "Medical records were lost in the flood.": "Hồ sơ bệnh án bị mất trong trận lụt.",
+    "Every household registers with a general practitioner.": "Mỗi hộ gia đình đăng ký với một bác sĩ gia đình.",
+    "She saw her general practitioner three times before referral.": "Cô khám bác sĩ gia đình ba lần trước khi được chuyển tuyến.",
+    "A specialist referral takes six weeks on average.": "Chuyển tuyến tới bác sĩ chuyên khoa trung bình mất sáu tuần.",
+    "He needed a specialist referral before any scan.": "Anh phải có giấy chuyển tuyến chuyên khoa mới được chụp chiếu.",
+    "The emergency department treats four hundred people a day.": "Khoa cấp cứu tiếp nhận bốn trăm người mỗi ngày.",
+    "Minor injuries overcrowd the emergency department.": "Các ca thương tích nhẹ làm khoa cấp cứu quá tải.",
+    "Only twelve intensive care beds served the whole province.": "Cả tỉnh chỉ có mười hai giường hồi sức tích cực.",
+    "She spent nine days in intensive care.": "Cô nằm hồi sức tích cực chín ngày.",
+    "The outpatient clinic runs three mornings a week.": "Phòng khám ngoại trú làm việc ba buổi sáng mỗi tuần.",
+    "Most follow-ups happen at an outpatient clinic.": "Phần lớn các lần tái khám diễn ra ở phòng khám ngoại trú.",
+    "Home care costs a fraction of a hospital bed.": "Chăm sóc tại nhà rẻ hơn hẳn một giường bệnh viện.",
+    "Families provide most home care unpaid.": "Gia đình đảm nhận phần lớn việc chăm sóc tại nhà mà không được trả công.",
+    "Palliative care treats pain rather than the disease.": "Chăm sóc giảm nhẹ chữa cơn đau chứ không chữa căn bệnh.",
+    "Only one hospice offers palliative care here.": "Ở đây chỉ một cơ sở cung cấp chăm sóc giảm nhẹ.",
+    "Universal coverage still leaves gaps for migrants.": "Bao phủ toàn dân vẫn để lọt người lao động nhập cư.",
+    "The country moved towards universal coverage in 2008.": "Nước này tiến tới bao phủ y tế toàn dân từ năm 2008.",
+    "Millions live with a chronic illness for decades.": "Hàng triệu người sống chung với bệnh mạn tính suốt nhiều thập niên.",
+    "Chronic illness is managed, not cured.": "Bệnh mạn tính được kiểm soát chứ không chữa khỏi.",
+    "Infectious disease spreads fastest in crowded housing.": "Bệnh truyền nhiễm lây nhanh nhất ở những khu nhà chật chội.",
+    "Clean water stopped three infectious diseases at once.": "Nước sạch chặn đứng ba bệnh truyền nhiễm cùng một lúc.",
+    "The epidemic was contained within one district.": "Dịch bệnh được khống chế trong phạm vi một huyện.",
+    "An epidemic of dengue followed the floods.": "Một đợt dịch sốt xuất huyết bùng lên sau trận lụt.",
+    "No health service was prepared for a pandemic.": "Không ngành y tế nào chuẩn bị sẵn cho một đại dịch.",
+    "The pandemic exposed every weakness in supply chains.": "Đại dịch phơi bày mọi điểm yếu của chuỗi cung ứng.",
+    "An outbreak of measles closed two schools.": "Một ổ dịch sởi khiến hai trường phải đóng cửa.",
+    "The outbreak was traced to a single market.": "Ổ dịch được truy ra từ một khu chợ duy nhất.",
+    "Early symptoms are easy to mistake for flu.": "Triệu chứng ban đầu rất dễ nhầm với cúm.",
+    "The drug relieves symptoms without curing the cause.": "Thuốc làm dịu triệu chứng chứ không chữa được nguyên nhân.",
+    "An early diagnosis doubles the survival rate.": "Chẩn đoán sớm làm tỷ lệ sống sót tăng gấp đôi.",
+    "The diagnosis was confirmed by a second test.": "Chẩn đoán được khẳng định bằng một xét nghiệm thứ hai.",
+    "The prognosis depends on how early it is caught.": "Tiên lượng phụ thuộc vào việc phát hiện sớm tới đâu.",
+    "New drugs improved the prognosis considerably.": "Thuốc mới đã cải thiện tiên lượng rất nhiều.",
+    "The side effects wore off after a week.": "Tác dụng phụ hết sau một tuần.",
+    "Patients stop treatment because of side effects.": "Bệnh nhân bỏ điều trị vì tác dụng phụ.",
+    "A third of children now have some allergy.": "Một phần ba trẻ em hiện mắc một dạng dị ứng nào đó.",
+    "She developed an allergy to shellfish as an adult.": "Cô bị dị ứng hải sản khi đã trưởng thành.",
+    "Childhood obesity has tripled since 1990.": "Béo phì ở trẻ em đã tăng gấp ba kể từ năm 1990.",
+    "Sugar taxes alone will not tackle obesity.": "Chỉ đánh thuế đường thì không xử lý được béo phì.",
+    "Type two diabetes is largely preventable.": "Tiểu đường tuýp hai phần lớn là phòng ngừa được.",
+    "He manages his diabetes with diet alone.": "Anh kiểm soát bệnh tiểu đường chỉ bằng ăn uống.",
+    "Mental illness accounts for a fifth of lost workdays.": "Bệnh tâm thần chiếm một phần năm số ngày công bị mất.",
+    "Stigma stops people reporting mental illness.": "Định kiến khiến người ta không dám nói ra bệnh tâm thần.",
+    "Depression responds to therapy as well as medication.": "Trầm cảm đáp ứng với trị liệu tâm lý tốt ngang với dùng thuốc.",
+    "He has suffered from depression since his twenties.": "Anh mắc trầm cảm từ tuổi hai mươi.",
+    "Exam anxiety peaks in the final fortnight.": "Lo âu trước kỳ thi lên đỉnh điểm vào hai tuần cuối.",
+    "Breathing exercises reduce anxiety measurably.": "Bài tập thở làm giảm lo âu một cách đo được.",
+    "Burnout drove a quarter of nurses out of the profession.": "Kiệt sức nghề nghiệp đã đẩy một phần tư điều dưỡng bỏ nghề.",
+    "Long shifts lead to burnout within two years.": "Ca trực dài dẫn tới kiệt sức chỉ trong hai năm.",
+    "Shift workers report insomnia far more often.": "Người làm ca báo mất ngủ nhiều hơn hẳn.",
+    "Caffeine after noon worsens insomnia.": "Cà phê sau buổi trưa làm chứng mất ngủ nặng thêm.",
+    "Every unit spent on preventive care saves four later.": "Mỗi đồng chi cho dự phòng tiết kiệm được bốn đồng về sau.",
+    "Preventive care is the first budget to be cut.": "Chăm sóc dự phòng là khoản ngân sách bị cắt đầu tiên.",
+    "Vaccination wiped out smallpox entirely.": "Tiêm chủng đã xóa sổ hoàn toàn bệnh đậu mùa.",
+    "The vaccination rate fell below ninety per cent.": "Tỷ lệ tiêm chủng tụt xuống dưới chín mươi phần trăm.",
+    "Immunity fades within a year for some strains.": "Miễn dịch phai đi trong vòng một năm với một số chủng.",
+    "Infection gives immunity at a far higher cost.": "Nhiễm bệnh cũng cho miễn dịch, nhưng với cái giá đắt hơn nhiều.",
+    "Screening catches most cases before symptoms appear.": "Tầm soát phát hiện phần lớn ca bệnh trước khi có triệu chứng.",
+    "Only half of those invited attend screening.": "Chỉ một nửa số người được mời đi tầm soát.",
+    "A balanced diet costs more in food deserts.": "Chế độ ăn cân đối tốn kém hơn ở những nơi khó mua thực phẩm tươi.",
+    "She maintains a balanced diet on a tight budget.": "Cô vẫn giữ chế độ ăn cân đối dù túi tiền eo hẹp.",
+    "Thirty minutes of physical activity a day is enough.": "Ba mươi phút vận động mỗi ngày là đủ.",
+    "Physical activity falls sharply after the age of twelve.": "Mức vận động giảm mạnh sau tuổi mười hai.",
+    "Office work encourages a sedentary lifestyle.": "Công việc văn phòng khiến người ta ít vận động.",
+    "A sedentary lifestyle harms the heart as much as smoking.": "Lối sống ít vận động hại tim ngang với hút thuốc.",
+    "Life expectancy rose by eleven years in a generation.": "Tuổi thọ tăng mười một năm chỉ trong một thế hệ.",
+    "The gap in life expectancy between districts is nine years.": "Chênh lệch tuổi thọ giữa các quận lên tới chín năm.",
+    "Infant mortality halved after the clinics opened.": "Tỷ lệ tử vong ở trẻ sơ sinh giảm một nửa sau khi các trạm y tế mở.",
+    "Clean delivery rooms cut infant mortality fastest.": "Phòng sinh sạch sẽ làm giảm tử vong sơ sinh nhanh nhất.",
+    "Substance abuse is treated as illness, not crime, here.": "Ở đây, lạm dụng chất gây nghiện được coi là bệnh chứ không phải tội.",
+    "The centre treats substance abuse without charge.": "Trung tâm điều trị lạm dụng chất gây nghiện miễn phí.",
+    "Treatment begins within an hour of admission.": "Việc điều trị bắt đầu trong vòng một giờ sau khi nhập viện.",
+    "Some tumours respond to treatment immediately.": "Một số khối u đáp ứng điều trị ngay lập tức.",
+    "She takes three medications every morning.": "Sáng nào cô cũng uống ba loại thuốc.",
+    "The dose of medication was adjusted twice.": "Liều thuốc đã được điều chỉnh hai lần.",
+    "The prescription lasts twenty-eight days.": "Đơn thuốc dùng trong hai mươi tám ngày.",
+    "Repeat prescriptions can be collected without an appointment.": "Đơn thuốc nhắc lại có thể lấy mà không cần hẹn khám.",
+    "The dosage depends on body weight.": "Liều lượng tùy theo cân nặng.",
+    "Never exceed the stated dosage.": "Tuyệt đối không dùng quá liều đã ghi.",
+    "She underwent surgery on both knees.": "Cô đã phẫu thuật cả hai đầu gối.",
+    "Major surgery was avoided by early treatment.": "Nhờ điều trị sớm mà tránh được một ca đại phẫu.",
+    "Talking therapy is as effective as medication for mild cases.": "Với ca nhẹ, trị liệu bằng trò chuyện hiệu quả ngang dùng thuốc.",
+    "He had therapy twice a week for a year.": "Anh trị liệu hai lần mỗi tuần suốt một năm.",
+    "Rehabilitation takes longer than the operation itself.": "Phục hồi chức năng mất nhiều thời gian hơn chính ca mổ.",
+    "The ward has its own rehabilitation gym.": "Khoa có phòng tập phục hồi chức năng riêng.",
+    "He made a full recovery within three months.": "Anh hồi phục hoàn toàn trong vòng ba tháng.",
+    "Recovery is slower in older patients.": "Người lớn tuổi hồi phục chậm hơn.",
+    "Antibiotics do nothing for a viral infection.": "Kháng sinh không có tác dụng gì với nhiễm virus.",
+    "Overusing antibiotics breeds resistant bacteria.": "Lạm dụng kháng sinh tạo ra vi khuẩn kháng thuốc.",
+    "Strong painkillers are kept behind the counter.": "Thuốc giảm đau mạnh được để sau quầy.",
+    "She took painkillers for a fortnight.": "Cô uống thuốc giảm đau suốt hai tuần.",
+    "The vaccine was developed in under a year.": "Vắc-xin được phát triển trong chưa đầy một năm.",
+    "Two doses of the vaccine give lasting protection.": "Hai liều vắc-xin cho khả năng bảo vệ lâu dài.",
+    "The clinical trial followed four thousand volunteers.": "Thử nghiệm lâm sàng theo dõi bốn nghìn người tình nguyện.",
+    "She took part in a clinical trial for two years.": "Cô tham gia một thử nghiệm lâm sàng suốt hai năm.",
+    "Everyone over forty is offered a free health check.": "Mọi người trên bốn mươi tuổi được khám sức khỏe miễn phí.",
+    "A routine health check found the problem early.": "Một lần khám sức khỏe định kỳ đã phát hiện sớm vấn đề.",
+    "Poor sleep hygiene explains most daytime fatigue.": "Vệ sinh giấc ngủ kém giải thích phần lớn tình trạng mệt mỏi ban ngày.",
+    "The clinic teaches sleep hygiene before prescribing.": "Phòng khám dạy vệ sinh giấc ngủ trước khi kê đơn.",
+    "Stress management is now part of staff training.": "Quản lý căng thẳng nay là một phần trong đào tạo nhân viên.",
+    "She took a stress management course after her illness.": "Cô học một khóa quản lý căng thẳng sau trận ốm.",
+    "Healthy ageing keeps older people out of institutions.": "Già hóa khỏe mạnh giúp người cao tuổi không phải vào viện dưỡng lão.",
+    "Walkable streets promote healthy ageing.": "Đường phố đi bộ được thì thúc đẩy già hóa khỏe mạnh.",
+    "Smoking cessation services double the chance of quitting.": "Dịch vụ cai thuốc lá làm tăng gấp đôi khả năng bỏ được.",
+    "Smoking cessation saves more lives than any drug here.": "Ở đây, cai thuốc lá cứu được nhiều mạng hơn bất kỳ loại thuốc nào.",
+    "Low health literacy leads to missed appointments.": "Hiểu biết y tế kém dẫn tới việc bỏ lỡ lịch hẹn khám.",
+    "Plain-language leaflets improve health literacy.": "Tờ rơi viết dễ hiểu giúp nâng hiểu biết y tế.",
+    "Doctors diagnose the condition with a single blood test.": "Bác sĩ chẩn đoán bệnh này chỉ bằng một lần xét nghiệm máu.",
+    "She was diagnosed with asthma at six.": "Cô được chẩn đoán hen suyễn từ năm sáu tuổi.",
+    "The clinic treats two hundred patients a day.": "Phòng khám tiếp nhận hai trăm bệnh nhân mỗi ngày.",
+    "They treated the infection with a short course of antibiotics.": "Họ điều trị nhiễm trùng bằng một đợt kháng sinh ngắn.",
+    "Doctors prescribe antibiotics far too readily.": "Bác sĩ kê kháng sinh quá dễ dãi.",
+    "She was prescribed rest rather than drugs.": "Cô được chỉ định nghỉ ngơi chứ không phải uống thuốc.",
+    "Most patients recover within ten days.": "Phần lớn bệnh nhân hồi phục trong vòng mười ngày.",
+    "He never fully recovered from the second operation.": "Anh không bao giờ hồi phục hoàn toàn sau ca mổ thứ hai.",
+    "A third of patients relapse within a year.": "Một phần ba bệnh nhân tái phát trong vòng một năm.",
+    "She relapsed after leaving the programme.": "Cô tái phát sau khi rời chương trình điều trị.",
+    "The campaign immunised nine million children.": "Chiến dịch đã tiêm chủng cho chín triệu trẻ em.",
+    "Travellers are immunised against typhoid.": "Khách du lịch được tiêm phòng thương hàn.",
+    "Handwashing prevents more infection than any drug.": "Rửa tay ngăn được nhiều ca nhiễm hơn bất kỳ loại thuốc nào.",
+    "Nothing prevented the outbreak from spreading.": "Không gì ngăn được ổ dịch lan rộng.",
+    "One patient infected eleven others.": "Một bệnh nhân đã lây cho mười một người khác.",
+    "The wound became infected within a day.": "Vết thương nhiễm trùng chỉ sau một ngày.",
+    "The virus is transmitted through droplets.": "Virus lây qua giọt bắn.",
+    "Mosquitoes transmit the parasite between villages.": "Muỗi truyền ký sinh trùng từ làng này sang làng khác.",
+    "Staff cannot cope with another winter like that.": "Nhân viên y tế không chịu nổi thêm một mùa đông như thế nữa.",
+    "She copes with the pain by swimming daily.": "Cô chịu đựng cơn đau bằng cách bơi mỗi ngày.",
+    "He suffers from migraines twice a month.": "Anh bị đau nửa đầu hai lần mỗi tháng.",
+    "The ward suffered a serious shortage of nurses.": "Khoa thiếu điều dưỡng trầm trọng.",
+    "She was admitted to hospital on Sunday night.": "Cô nhập viện tối Chủ nhật.",
+    "The ward admits forty patients a week.": "Khoa tiếp nhận bốn mươi bệnh nhân mỗi tuần.",
+    "He was discharged after four nights.": "Anh xuất viện sau bốn đêm.",
+    "Patients are discharged too early to save beds.": "Bệnh nhân bị cho xuất viện quá sớm để nhường giường.",
+    "Her doctor referred her to a cardiologist.": "Bác sĩ chuyển cô sang khám chuyên khoa tim.",
+    "Only a specialist can refer a patient for the scan.": "Chỉ bác sĩ chuyên khoa mới chỉ định được ca chụp này.",
+    "Surgeons operated on the knee twice.": "Bác sĩ phẫu thuật đã mổ đầu gối ấy hai lần.",
+    "They decided not to operate at his age.": "Họ quyết định không mổ, vì tuổi ông đã cao.",
+    "Antibiotics cured the infection in days.": "Kháng sinh chữa khỏi nhiễm trùng chỉ trong vài ngày.",
+    "No treatment cures the condition completely.": "Không cách điều trị nào chữa khỏi hẳn bệnh này.",
+    "The wound healed without a scar.": "Vết thương lành mà không để lại sẹo.",
+    "Bone heals more slowly after sixty.": "Sau sáu mươi tuổi, xương lành chậm hơn.",
+    "All newborns are screened for hearing loss.": "Mọi trẻ sơ sinh đều được sàng lọc khiếm thính.",
+    "The programme screens women every three years.": "Chương trình sàng lọc cho phụ nữ ba năm một lần.",
+    "Nurses monitor blood pressure at every visit.": "Điều dưỡng đo huyết áp ở mỗi lần khám.",
+    "He monitors blood pressure at home each morning.": "Sáng nào anh cũng tự đo huyết áp ở nhà.",
+    "The posters raise health awareness in six languages.": "Áp phích nâng cao nhận thức sức khỏe bằng sáu thứ tiếng.",
+    "Street theatre raised health awareness faster than leaflets.": "Kịch đường phố nâng nhận thức sức khỏe nhanh hơn tờ rơi.",
+    "Chronic pain is poorly understood and badly treated.": "Đau mạn tính bị hiểu sai và điều trị kém.",
+    "The ward faces a chronic shortage of beds.": "Khoa thiếu giường bệnh triền miên.",
+    "Acute pain usually has an obvious cause.": "Đau cấp tính thường có nguyên nhân rõ ràng.",
+    "The acute phase lasts about four days.": "Giai đoạn cấp kéo dài khoảng bốn ngày.",
+    "Measles is contagious before any rash appears.": "Sởi lây ngay từ trước khi nổi ban.",
+    "The strain proved highly contagious indoors.": "Chủng này lây rất mạnh trong không gian kín.",
+    "Terminal patients are offered a place at the hospice.": "Bệnh nhân giai đoạn cuối được mời tới cơ sở chăm sóc cuối đời.",
+    "The diagnosis was terminal but not immediate.": "Chẩn đoán là giai đoạn cuối nhưng chưa phải nguy kịch ngay.",
+    "A nutritious school meal lifts afternoon concentration.": "Bữa ăn học đường đủ dinh dưỡng giúp buổi chiều tập trung hơn.",
+    "Cheap food is rarely the most nutritious.": "Thức ăn rẻ hiếm khi là thức ăn bổ dưỡng nhất.",
+    "Hygienic conditions matter more than new equipment.": "Điều kiện vệ sinh quan trọng hơn thiết bị mới.",
+    "The kitchen was not hygienic enough to reopen.": "Bếp chưa đủ vệ sinh để được mở lại.",
+    "Nobody is immune to this strain yet.": "Chưa ai miễn dịch với chủng này.",
+    "The drug suppresses the immune system.": "Loại thuốc này ức chế hệ miễn dịch.",
+    "Untreated, the infection is often fatal.": "Không điều trị thì nhiễm trùng này thường gây tử vong.",
+    "A fatal dose is only twice the normal one.": "Liều gây chết chỉ gấp đôi liều bình thường.",
+    "Most of these deaths were entirely preventable.": "Phần lớn những cái chết này hoàn toàn phòng tránh được.",
+    "Preventable illness fills a third of the beds.": "Bệnh phòng tránh được chiếm một phần ba số giường.",
+    "Invasive surgery is now a last resort.": "Phẫu thuật xâm lấn nay là lựa chọn cuối cùng.",
+    "The test is quick and non-invasive.": "Xét nghiệm này nhanh và không xâm lấn.",
+    "A holistic approach treats sleep and diet together.": "Cách tiếp cận toàn diện xử lý cả giấc ngủ lẫn ăn uống.",
+    "The clinic takes a holistic view of recovery.": "Phòng khám nhìn quá trình hồi phục một cách toàn diện.",
+    "A third of adults here are clinically overweight.": "Một phần ba người lớn ở đây thừa cân theo tiêu chuẩn y khoa.",
+    "He was overweight for most of his thirties.": "Anh thừa cân suốt phần lớn tuổi ba mươi.",
+    "Severely malnourished children need specialist feeding.": "Trẻ suy dinh dưỡng nặng cần chế độ ăn chuyên biệt.",
+    "One in ten pupils arrives malnourished.": "Cứ mười học sinh thì có một em tới trường trong tình trạng suy dinh dưỡng.",
+    "The bacteria are resistant to three antibiotics.": "Vi khuẩn này kháng ba loại kháng sinh.",
+    "Some strains are resistant to every available drug.": "Một số chủng kháng mọi loại thuốc hiện có.",
+    "Long-term care is the real cost of an ageing population.": "Chăm sóc dài hạn mới là cái giá thật của một dân số già.",
+    "The long-term effects are still unknown.": "Những ảnh hưởng lâu dài thì vẫn chưa rõ.",
+    "Half the ward came down with flu.": "Nửa khoa đổ bệnh cúm.",
+    "He came down with something on the flight home.": "Anh đổ bệnh trên chuyến bay về.",
+    "It took her a month to get over the infection.": "Cô mất cả tháng mới khỏi hẳn đợt nhiễm trùng.",
+    "Most children get over it in a few days.": "Phần lớn trẻ em khỏi trong vài ngày.",
+    "He passed out in the queue from the heat.": "Anh ngất ngay trong hàng chờ vì nắng nóng.",
+    "She passed out twice before the diagnosis.": "Cô ngất hai lần trước khi được chẩn đoán.",
+    "She cut out sugar completely for a month.": "Cô cắt hẳn đường suốt một tháng.",
+    "Cutting salt out lowered his blood pressure.": "Bỏ muối đã làm huyết áp của anh hạ xuống.",
+    "Daughters still look after most elderly parents.": "Con gái vẫn là người chăm sóc phần lớn cha mẹ già.",
+    "He looks after his own dressings at home.": "Anh tự thay băng ở nhà.",
+    "She picked up an infection in the waiting room.": "Cô nhiễm bệnh ngay trong phòng chờ.",
+    "His appetite picked up after the second week.": "Anh ăn uống khá dần lên từ tuần thứ hai.",
+    "He gave up smoking at forty-two.": "Anh bỏ thuốc lá năm bốn mươi hai tuổi.",
+    "Giving up alcohol improved her sleep immediately.": "Bỏ rượu giúp cô ngủ ngon hơn ngay lập tức.",
+    "The anaesthetic wears off after an hour.": "Thuốc tê hết tác dụng sau một tiếng.",
+    "The side effects wore off by Friday.": "Tác dụng phụ hết hẳn vào thứ Sáu.",
+    "The rash flares up in cold weather.": "Vết phát ban nổi lên khi trời lạnh.",
+    "Her asthma flared up during the harvest.": "Hen của cô bùng lên vào mùa gặt.",
+    "Cholera broke out in the camps within days.": "Dịch tả bùng phát trong các trại chỉ sau vài ngày.",
+    "Fever broke out in three neighbouring villages.": "Sốt bùng lên ở ba làng lân cận.",
+    "He put on weight steadily through his first winter here.": "Anh lên cân đều suốt mùa đông đầu tiên ở đây.",
+    "Patients often put weight on during treatment.": "Bệnh nhân thường lên cân trong quá trình điều trị.",
+    "Children bounce back from surgery surprisingly fast.": "Trẻ em hồi phục sau phẫu thuật nhanh đến bất ngờ.",
+    "She bounced back after a fortnight's rest.": "Cô khỏe lại sau hai tuần nghỉ ngơi.",
+    "A nurse checks up on him twice a week.": "Một điều dưỡng ghé thăm anh hai lần mỗi tuần.",
+    "Neighbours check up on older residents in a heatwave.": "Hàng xóm ghé xem người già thế nào trong đợt nắng nóng.",
+    "She felt under the weather for most of the week.": "Cô thấy người không khỏe suốt gần cả tuần.",
+    "He has been a little under the weather since the trip.": "Anh hơi mệt trong người kể từ chuyến đi.",
+    "The patient is on the mend at last.": "Bệnh nhân cuối cùng cũng đang khá lên.",
+    "Her mother is on the mend after the fall.": "Mẹ cô đang hồi phục sau cú ngã.",
+    "At seventy he is still in good shape.": "Bảy mươi tuổi ông vẫn còn khỏe mạnh.",
+    "Daily walking keeps her in good shape.": "Đi bộ mỗi ngày giữ cho cô khỏe khoắn.",
+    "The scan gave him a clean bill of health.": "Kết quả chụp chiếu cho thấy anh hoàn toàn khỏe mạnh.",
+    "She was given a clean bill of health after a year.": "Sau một năm, cô được kết luận hoàn toàn bình thường.",
+    "Physiotherapy got him back on his feet in six weeks.": "Vật lý trị liệu giúp anh đi lại được sau sáu tuần.",
+    "She was back on her feet before the holidays.": "Cô đi lại được trước kỳ nghỉ.",
+    "He finally kicked the habit at fifty.": "Cuối cùng ông cũng bỏ được thói quen ấy ở tuổi năm mươi.",
+    "Support groups help smokers kick the habit.": "Các nhóm hỗ trợ giúp người hút thuốc bỏ được thói quen.",
+    "Night shifts take their toll on the heart.": "Làm ca đêm bào mòn trái tim.",
+    "The epidemic took its toll on every clinic.": "Trận dịch để lại hậu quả nặng nề cho mọi phòng khám.",
+    "Her grandfather is as fit as a fiddle at eighty.": "Tám mươi tuổi mà ông cô vẫn khỏe như vâm.",
+    "After six months of training he was as fit as a fiddle.": "Sau sáu tháng tập luyện, anh khỏe như vâm.",
+    "She felt run-down for weeks before the diagnosis.": "Cô thấy người uể oải suốt nhiều tuần trước khi được chẩn đoán.",
+    "Students arrive run-down after the exam period.": "Sinh viên tới nơi trong tình trạng bơ phờ sau mùa thi.",
+    "The new ward was a shot in the arm for the whole district.": "Khoa mới mở là một liều thuốc bổ cho cả huyện.",
+    "Extra funding gave the service a shot in the arm.": "Khoản kinh phí bổ sung đã tiếp sức cho dịch vụ này.",
+    "In public health, prevention is better than cure.": "Trong y tế công cộng, phòng bệnh hơn chữa bệnh.",
+    "The slogan simply says that prevention is better than cure.": "Khẩu hiệu chỉ nói đúng một điều: phòng bệnh hơn chữa bệnh.",
+    "One nurse covers twelve beds at night.": "Ban đêm, một điều dưỡng trông mười hai giường.",
+    "The hospital trains forty nurses a year.": "Bệnh viện đào tạo bốn mươi điều dưỡng mỗi năm.",
+    "The surgeon explained both options clearly.": "Bác sĩ phẫu thuật giải thích rõ cả hai lựa chọn.",
+    "She qualified as a surgeon at thirty-one.": "Cô lấy bằng bác sĩ phẫu thuật năm ba mươi mốt tuổi.",
+    "Paramedics reached the scene in eight minutes.": "Nhân viên cấp cứu tới hiện trường trong tám phút.",
+    "A paramedic crew stabilised him on the roadside.": "Một kíp cấp cứu đã giữ được mạng anh ngay bên lề đường.",
+    "Ask the pharmacist before mixing the two.": "Hỏi dược sĩ trước khi uống chung hai thứ này.",
+    "Pharmacists now give flu jabs here.": "Ở đây dược sĩ nay cũng tiêm phòng cúm.",
+    "A midwife attends every home birth.": "Mỗi ca sinh tại nhà đều có một nữ hộ sinh.",
+    "Community midwives visit for ten days afterwards.": "Nữ hộ sinh cộng đồng tới thăm trong mười ngày sau đó.",
+    "The physiotherapist gave him six exercises.": "Kỹ thuật viên vật lý trị liệu giao cho anh sáu bài tập.",
+    "She was referred to a physiotherapist within a week.": "Cô được chuyển tới kỹ thuật viên vật lý trị liệu trong vòng một tuần.",
+    "Unpaid carers save the system billions.": "Người chăm sóc không lương giúp hệ thống tiết kiệm hàng tỷ.",
+    "The allowance barely supports a full-time carer.": "Khoản trợ cấp vừa đủ nuôi một người chăm sóc toàn thời gian.",
+    "A single blood donor can help three patients.": "Một người hiến máu có thể cứu giúp ba bệnh nhân.",
+    "The organ donor register now holds two million names.": "Danh sách đăng ký hiến tạng nay có hai triệu người.",
+    "The maternity ward has sixteen beds.": "Khoa sản có mười sáu giường.",
+    "Two wards closed because of staff shortages.": "Hai khoa phải đóng vì thiếu nhân lực.",
+    "The ambulance arrived before the family did.": "Xe cấp cứu tới trước cả người nhà.",
+    "Call an ambulance if the pain spreads to the arm.": "Gọi xe cấp cứu nếu cơn đau lan xuống cánh tay.",
+    "The pharmacy opens until midnight.": "Nhà thuốc mở tới nửa đêm.",
+    "Repeat prescriptions are collected from any pharmacy.": "Đơn thuốc nhắc lại lấy được ở bất kỳ nhà thuốc nào.",
+    "The ultrasound showed no further damage.": "Siêu âm cho thấy không có tổn thương gì thêm.",
+    "She waited five weeks for an ultrasound.": "Cô chờ năm tuần mới được siêu âm.",
+    "Bed occupancy stayed above ninety per cent all winter.": "Công suất giường bệnh trên chín mươi phần trăm suốt mùa đông.",
+    "Faster discharge reduces bed occupancy safely.": "Cho xuất viện nhanh hơn sẽ giảm áp lực giường bệnh một cách an toàn.",
+    "A simple blood test settled the question.": "Một xét nghiệm máu đơn giản đã giải tỏa mọi nghi ngờ.",
+    "The doctor ordered a blood test the same morning.": "Bác sĩ chỉ định xét nghiệm máu ngay sáng hôm đó.",
+    "The biopsy came back clear.": "Kết quả sinh thiết hoàn toàn bình thường.",
+    "They took a biopsy under local anaesthetic.": "Họ sinh thiết dưới gây tê tại chỗ.",
+    "He has been waiting two years for a transplant.": "Anh chờ ghép tạng đã hai năm.",
+    "Kidney transplants last longer than dialysis.": "Ghép thận bền hơn chạy thận.",
+    "Ramps let wheelchair users reach every floor.": "Đường dốc giúp người dùng xe lăn lên được mọi tầng.",
+    "She has used a wheelchair since the accident.": "Cô dùng xe lăn từ sau vụ tai nạn.",
+    "The bandage is changed every second day.": "Băng được thay hai ngày một lần.",
+    "Apply a clean bandage and keep it dry.": "Băng lại bằng băng sạch và giữ cho khô.",
+    "He needed nine stitches above the eye.": "Anh phải khâu chín mũi trên mắt.",
+    "The stitches come out on Friday.": "Thứ Sáu là cắt chỉ.",
+    "She was on crutches for six weeks.": "Cô chống nạng suốt sáu tuần.",
+    "Walking with crutches on stairs is the hardest part.": "Chống nạng đi cầu thang mới là phần khó nhất.",
+    "The child ran a fever for three nights.": "Đứa bé sốt suốt ba đêm.",
+    "A high fever needs attention within hours.": "Sốt cao cần được xử lý trong vòng vài giờ.",
+    "A persistent cough should always be investigated.": "Ho dai dẳng thì luôn phải đi khám.",
+    "The cough kept the whole ward awake.": "Tiếng ho khiến cả khoa không ngủ được.",
+    "A rash appeared on the second day.": "Ban nổi lên vào ngày thứ hai.",
+    "She came out in a rash after the injection.": "Cô nổi ban sau mũi tiêm.",
+    "Ice reduces swelling in the first hour.": "Chườm đá làm giảm sưng trong giờ đầu.",
+    "The swelling went down overnight.": "Chỗ sưng xẹp xuống sau một đêm.",
+    "He suffered a hairline fracture of the wrist.": "Anh bị rạn xương cổ tay.",
+    "The fracture was set without surgery.": "Chỗ gãy được nắn mà không cần mổ.",
+    "A sprain hurts more than a clean break at first.": "Lúc đầu, bong gân còn đau hơn gãy xương dứt khoát.",
+    "Treat a sprain with rest and ice.": "Xử lý bong gân bằng nghỉ ngơi và chườm đá.",
+    "Players with concussion must leave the field.": "Cầu thủ bị chấn động não phải rời sân.",
+    "She suffered concussion in the fall.": "Cô bị chấn động não trong cú ngã.",
+    "He had a stroke at fifty-eight.": "Ông bị đột quỵ năm năm mươi tám tuổi.",
+    "Treating a stroke within an hour changes everything.": "Xử lý đột quỵ trong vòng một giờ là thay đổi tất cả.",
+    "A heart attack rarely feels like the films.": "Cơn nhồi máu cơ tim hiếm khi giống như trên phim.",
+    "Most patients now survive a first heart attack.": "Phần lớn bệnh nhân nay sống sót qua cơn nhồi máu đầu tiên.",
+    "Lung cancer is still the commonest cause of death here.": "Ung thư phổi vẫn là nguyên nhân tử vong hàng đầu ở đây.",
+    "The cancer was caught at an early stage.": "Ung thư được phát hiện ở giai đoạn sớm.",
+    "The tumour was benign and was removed.": "Khối u lành tính và đã được cắt bỏ.",
+    "Surgeons removed the tumour in four hours.": "Bác sĩ phẫu thuật cắt khối u trong bốn tiếng.",
+    "Traffic fumes trigger asthma within minutes.": "Khói xe làm cơn hen bùng phát chỉ trong vài phút.",
+    "One child in eleven has asthma here.": "Ở đây cứ mười một trẻ thì có một em bị hen.",
+    "Arthritis made the stairs impossible.": "Viêm khớp khiến việc lên cầu thang thành bất khả thi.",
+    "She has arthritis in both hands.": "Cô bị viêm khớp ở cả hai bàn tay.",
+    "Living with dementia is hardest on the family.": "Sống chung với sa sút trí tuệ là gánh nặng nhất với gia đình.",
+    "Early-stage dementia is often mistaken for stress.": "Sa sút trí tuệ giai đoạn đầu thường bị nhầm là căng thẳng.",
+    "Bright light triggers her migraines.": "Ánh sáng chói làm cô lên cơn đau nửa đầu.",
+    "He gets a migraine about twice a month.": "Anh bị đau nửa đầu khoảng hai lần mỗi tháng.",
+    "The infection cleared after one course of tablets.": "Nhiễm trùng khỏi sau một đợt thuốc viên.",
+    "Hospital infections are the hardest to treat.": "Nhiễm trùng bệnh viện là loại khó chữa nhất.",
+    "The wound was cleaned and dressed on the spot.": "Vết thương được rửa và băng ngay tại chỗ.",
+    "An open wound in this climate infects quickly.": "Ở khí hậu này, vết thương hở nhiễm trùng rất nhanh.",
+    "Dehydration kills more children than the virus itself.": "Mất nước giết nhiều trẻ em hơn chính con virus.",
+    "A simple salt solution prevents dehydration.": "Một dung dịch muối đơn giản ngăn được mất nước.",
+    "Chronic malnutrition stunts growth permanently.": "Suy dinh dưỡng kéo dài làm trẻ còi cọc vĩnh viễn.",
+    "School meals tackled malnutrition faster than clinics.": "Bữa ăn học đường xử lý suy dinh dưỡng nhanh hơn các trạm y tế.",
+    "Addiction is treated as a health problem, not a crime.": "Nghiện được coi là vấn đề sức khỏe chứ không phải tội phạm.",
+    "He sought help for an addiction to painkillers.": "Anh đi tìm trợ giúp vì nghiện thuốc giảm đau.",
+    "An overdose of this drug is reversible if treated fast.": "Quá liều loại thuốc này vẫn cứu được nếu xử lý nhanh.",
+    "She survived an accidental overdose.": "Cô sống sót sau một lần vô tình uống quá liều.",
+    "Basic sanitation prevented more deaths than any vaccine.": "Vệ sinh cơ bản ngăn được nhiều cái chết hơn bất kỳ vắc-xin nào.",
+    "A third of the district still lacks sanitation.": "Một phần ba huyện vẫn chưa có công trình vệ sinh.",
+    "Poor nutrition in the first year has lifelong effects.": "Dinh dưỡng kém trong năm đầu đời để lại hậu quả suốt đời.",
+    "The programme improved nutrition in forty schools.": "Chương trình đã cải thiện dinh dưỡng ở bốn mươi trường.",
+    "Labels now show calories per portion.": "Nhãn hàng nay ghi rõ lượng calo mỗi khẩu phần.",
+    "Walking burns fewer calories than most people assume.": "Đi bộ đốt ít calo hơn phần lớn mọi người tưởng.",
+    "Beans are the cheapest source of protein here.": "Đậu là nguồn đạm rẻ nhất ở đây.",
+    "Older patients often eat too little protein.": "Bệnh nhân lớn tuổi thường ăn quá ít đạm.",
+    "Many office workers are deficient in vitamin D.": "Nhiều người làm văn phòng thiếu vitamin D.",
+    "She takes a vitamin supplement in winter.": "Mùa đông cô uống thêm vitamin bổ sung.",
+    "Brown rice is higher in fibre than white.": "Gạo lứt nhiều chất xơ hơn gạo trắng.",
+    "Most adults eat half the fibre they need.": "Phần lớn người lớn chỉ ăn được một nửa lượng chất xơ cần thiết.",
+    "Portion sizes have doubled since the 1980s.": "Khẩu phần ăn đã tăng gấp đôi so với thập niên 1980.",
+    "Smaller plates control portion size without effort.": "Dùng đĩa nhỏ hơn là kiểm soát được khẩu phần mà chẳng tốn sức.",
+    "Clear food labels change what shoppers buy.": "Nhãn thực phẩm rõ ràng làm thay đổi thứ người ta mua.",
+    "Few customers read the food label closely.": "Ít khách hàng đọc kỹ nhãn thực phẩm.",
+    "Seek medical attention if the fever returns.": "Hãy đi khám nếu cơn sốt quay lại.",
+    "He needed medical attention within the hour.": "Anh cần được chăm sóc y tế ngay trong giờ đó.",
+    "Damp housing poses a serious health risk.": "Nhà ẩm thấp gây rủi ro sức khỏe nghiêm trọng.",
+    "Helmets reduce the health risk dramatically.": "Mũ bảo hiểm làm giảm rủi ro sức khỏe rất nhiều.",
+    "Smoking remains the largest single risk factor.": "Hút thuốc vẫn là yếu tố nguy cơ đơn lẻ lớn nhất.",
+    "The study identified four risk factors.": "Nghiên cứu xác định được bốn yếu tố nguy cơ.",
+    "Each delayed discharge blocks a hospital bed.": "Mỗi ca chậm xuất viện là một giường bệnh bị giữ lại.",
+    "The province has two hospital beds per thousand people.": "Tỉnh này có hai giường bệnh trên một nghìn dân.",
+    "A staff shortage closed the night clinic.": "Thiếu nhân lực khiến phòng khám đêm phải đóng.",
+    "Better pay would ease the staff shortage.": "Lương khá hơn sẽ bớt được tình trạng thiếu nhân lực.",
+    "Village health workers reach places clinics cannot.": "Y tế thôn bản tới được những nơi phòng khám không tới nổi.",
+    "Frontline health workers were vaccinated first.": "Nhân viên y tế tuyến đầu được tiêm phòng trước tiên.",
+    "Her father moved into a care home last spring.": "Cha cô vào viện dưỡng lão từ mùa xuân năm ngoái.",
+    "The care home looks after thirty residents.": "Viện dưỡng lão chăm sóc ba mươi cụ.",
+    "Early intervention halves the long-term cost.": "Can thiệp sớm giảm một nửa chi phí về lâu dài.",
+    "The early intervention team visits within a week.": "Đội can thiệp sớm tới thăm trong vòng một tuần.",
+    "Surgeons must obtain informed consent in writing.": "Bác sĩ phẫu thuật phải có văn bản đồng ý sau khi đã giải thích.",
+    "She gave informed consent after a long discussion.": "Cô ký giấy đồng ý sau một cuộc trao đổi dài.",
+    "Patient confidentiality survives the patient's death.": "Bí mật bệnh nhân vẫn còn giá trị sau khi người bệnh qua đời.",
+    "Discussing a case in the lift breaches patient confidentiality.": "Bàn về một ca bệnh ngay trong thang máy là vi phạm bí mật bệnh nhân.",
+    "The operation improved her quality of life enormously.": "Ca mổ đã cải thiện chất lượng sống của cô rất nhiều.",
+    "Trials now measure quality of life, not just survival.": "Các thử nghiệm nay đo cả chất lượng sống chứ không chỉ thời gian sống.",
+    "Schools now provide mental health support on site.": "Nhà trường nay có hỗ trợ tâm lý ngay tại chỗ.",
+    "Young men are least likely to access mental health support.": "Nam thanh niên là nhóm ít tìm tới hỗ trợ tâm lý nhất.",
+    "Peer support groups outlast most funded projects.": "Các nhóm hỗ trợ đồng đẳng tồn tại lâu hơn phần lớn dự án được tài trợ.",
+    "The clinic offers peer support after discharge.": "Phòng khám có hỗ trợ đồng đẳng sau khi xuất viện.",
+    "He has donated blood forty times.": "Anh đã hiến máu bốn mươi lần.",
+    "Families donate organs in the worst hour of their lives.": "Các gia đình hiến tạng vào đúng giờ phút đau đớn nhất đời họ.",
+    "Nurses vaccinated the whole village in two days.": "Điều dưỡng tiêm phòng cho cả làng trong hai ngày.",
+    "Children are vaccinated against measles at one.": "Trẻ được tiêm phòng sởi lúc một tuổi.",
+    "Staff sanitise their hands between every patient.": "Nhân viên y tế sát khuẩn tay sau mỗi bệnh nhân.",
+    "Surfaces are sanitised twice a shift.": "Bề mặt được khử khuẩn hai lần mỗi ca trực.",
+    "She exercises for half an hour each morning.": "Sáng nào cô cũng tập nửa tiếng.",
+    "Patients are told to exercise gently at first.": "Bệnh nhân được dặn tập nhẹ nhàng trong thời gian đầu.",
+    "Stretch for five minutes before running.": "Khởi động giãn cơ năm phút trước khi chạy.",
+    "He stretches his back every hour at the desk.": "Mỗi tiếng anh lại giãn lưng một lần khi ngồi bàn giấy.",
+    "Breathe out slowly through the mouth.": "Thở ra từ từ bằng miệng.",
+    "She could not breathe lying down.": "Cô không thở được khi nằm.",
+    "Swallow the tablet whole with water.": "Nuốt nguyên viên thuốc với nước.",
+    "He found it painful to swallow for a week.": "Anh nuốt đau suốt một tuần.",
+    "Patients inhale the drug through a mask.": "Bệnh nhân hít thuốc qua mặt nạ.",
+    "Workers inhaled dust for twenty years.": "Công nhân hít bụi suốt hai mươi năm.",
+    "Bystanders resuscitated him before the ambulance came.": "Người đi đường đã hồi sức cho anh trước khi xe cấp cứu tới.",
+    "Staff are retrained to resuscitate every year.": "Nhân viên được tập huấn lại kỹ năng hồi sức hằng năm.",
+    "Frail patients lose muscle within days in bed.": "Bệnh nhân yếu mất cơ chỉ sau vài ngày nằm liệt giường.",
+    "She became frail after the second winter.": "Cô yếu hẳn đi sau mùa đông thứ hai.",
+    "He was bedridden for the last two months.": "Ông nằm liệt giường suốt hai tháng cuối.",
+    "Bedridden patients need turning every few hours.": "Bệnh nhân nằm liệt giường cần được trở mình vài giờ một lần.",
+    "Every instrument must be sterile before use.": "Mọi dụng cụ đều phải vô trùng trước khi dùng.",
+    "The dressing is kept in a sterile pack.": "Băng gạc được giữ trong gói vô trùng.",
+    "Her ankle was badly swollen by evening.": "Mắt cá chân cô sưng to vào buổi tối.",
+    "Swollen glands often follow a throat infection.": "Sưng hạch thường xuất hiện sau một đợt viêm họng.",
+    "A sore throat was the only early sign.": "Đau họng là dấu hiệu sớm duy nhất.",
+    "His legs were sore for days afterwards.": "Chân anh đau nhức mấy ngày sau đó.",
+    "She felt dizzy on standing up.": "Cô thấy chóng mặt khi đứng dậy.",
+    "Dizzy spells can signal low blood pressure.": "Những cơn chóng mặt có thể là dấu hiệu huyết áp thấp.",
+    "Staff were exhausted by the third wave.": "Nhân viên y tế kiệt sức khi tới làn sóng thứ ba.",
+    "He arrived home exhausted every night.": "Tối nào anh cũng về nhà trong tình trạng kiệt sức.",
+    "A fifth of the babies were underweight at birth.": "Một phần năm số trẻ sơ sinh nhẹ cân khi chào đời.",
+    "She was severely underweight on admission.": "Cô bị thiếu cân nghiêm trọng lúc nhập viện.",
+    "The reaction can be life-threatening within minutes.": "Phản ứng này có thể nguy hiểm tính mạng chỉ trong vài phút.",
+    "None of the injuries was life-threatening.": "Không vết thương nào nguy hiểm tới tính mạng.",
+    "Green space improves well-being more than any app.": "Không gian xanh cải thiện sức khỏe tinh thần hơn mọi ứng dụng.",
+    "The policy covers both physical and mental well-being.": "Chính sách bao gồm cả sức khỏe thể chất lẫn tinh thần."
+  }
+}

@@ -1,0 +1,2636 @@
+{
+  "classes": [
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Collocation · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "climate change",
+      "biến đổi khí hậu",
+      "danh từ không đếm được; tackle/adapt to/accelerate + climate change",
+      [
+        "Climate change is already reshaping the rice calendar.",
+        "No single country can tackle climate change alone."
+      ],
+      "ˈklaɪmət tʃeɪndʒ",
+      0
+    ],
+    [
+      "global warming",
+      "sự nóng lên toàn cầu",
+      "danh từ không đếm được; slow/contribute to + global warming",
+      [
+        "Global warming has pushed average temperatures up by one degree.",
+        "Burning coal contributes directly to global warming."
+      ],
+      "ˈɡləʊbl ˈwɔːmɪŋ",
+      0
+    ],
+    [
+      "greenhouse gas",
+      "khí gây hiệu ứng nhà kính",
+      "thường ở số nhiều; emit/cut + greenhouse gases",
+      [
+        "Agriculture emits more greenhouse gases than aviation.",
+        "The plan cuts greenhouse gases by a third."
+      ],
+      "ˈɡriːnhaʊs ɡæs",
+      0
+    ],
+    [
+      "carbon emissions",
+      "lượng phát thải carbon",
+      "danh từ số nhiều; reduce/offset + carbon emissions",
+      [
+        "Carbon emissions fell during the lockdown.",
+        "The airline offsets its carbon emissions by planting trees."
+      ],
+      "ˈkɑːbən ɪˈmɪʃnz",
+      0
+    ],
+    [
+      "carbon footprint",
+      "dấu chân carbon",
+      "danh từ đếm được; have/shrink + a carbon footprint",
+      [
+        "Air freight has an enormous carbon footprint.",
+        "Eating less meat shrinks a household's carbon footprint."
+      ],
+      "ˈkɑːbən ˈfʊtprɪnt",
+      0
+    ],
+    [
+      "extreme weather",
+      "thời tiết cực đoan",
+      "danh từ không đếm được; extreme weather + events",
+      [
+        "Extreme weather now hits the region twice a year.",
+        "Insurers have raised premiums because of extreme weather."
+      ],
+      "ɪkˈstriːm ˈweðə",
+      0
+    ],
+    [
+      "heatwave",
+      "đợt nắng nóng kéo dài",
+      "danh từ đếm được; a heatwave + hits/breaks",
+      [
+        "A heatwave closed schools across the north.",
+        "The city recorded its longest heatwave on record."
+      ],
+      "ˈhiːtweɪv",
+      1
+    ],
+    [
+      "drought",
+      "hạn hán",
+      "đếm được hoặc không; suffer/be hit by + drought",
+      [
+        "Three years of drought emptied the reservoirs.",
+        "Farmers in the highlands were hit hardest by the drought."
+      ],
+      "draʊt",
+      1
+    ],
+    [
+      "flash flooding",
+      "lũ quét",
+      "danh từ không đếm được; cause/be prone to + flash flooding",
+      [
+        "Concrete surfaces make flash flooding worse.",
+        "The valley is prone to flash flooding in September."
+      ],
+      "flæʃ ˈflʌdɪŋ",
+      0
+    ],
+    [
+      "rising sea levels",
+      "mực nước biển dâng",
+      "danh từ số nhiều; threaten/be displaced by + rising sea levels",
+      [
+        "Rising sea levels threaten the entire delta.",
+        "Whole villages have moved inland because of rising sea levels."
+      ],
+      "ˈraɪzɪŋ siː ˈlevlz",
+      0
+    ],
+    [
+      "ocean acidification",
+      "hiện tượng axit hoá đại dương",
+      "danh từ không đếm được; cause/accelerate + ocean acidification",
+      [
+        "Ocean acidification dissolves the shells of young oysters.",
+        "Extra carbon dioxide accelerates ocean acidification."
+      ],
+      "ˈəʊʃn əˌsɪdɪfɪˈkeɪʃn",
+      0
+    ],
+    [
+      "desertification",
+      "hiện tượng hoang mạc hoá",
+      "danh từ không đếm được; halt/lead to + desertification",
+      [
+        "Overgrazing leads to desertification within a decade.",
+        "Tree belts have halted desertification along the border."
+      ],
+      "dɪˌzɜːtɪfɪˈkeɪʃn",
+      1
+    ],
+    [
+      "soil erosion",
+      "xói mòn đất",
+      "danh từ không đếm được; prevent/accelerate + soil erosion",
+      [
+        "Removing hedgerows accelerates soil erosion.",
+        "Terracing prevents soil erosion on steep slopes."
+      ],
+      "sɔɪl ɪˈrəʊʒn",
+      0
+    ],
+    [
+      "air pollution",
+      "ô nhiễm không khí",
+      "danh từ không đếm được; reduce/be exposed to + air pollution",
+      [
+        "Air pollution shortens life expectancy in the capital.",
+        "Children near main roads are exposed to the worst air pollution."
+      ],
+      "eə pəˈluːʃn",
+      0
+    ],
+    [
+      "water pollution",
+      "ô nhiễm nguồn nước",
+      "danh từ không đếm được; cause/monitor + water pollution",
+      [
+        "Untreated sewage causes most water pollution here.",
+        "Volunteers monitor water pollution in the estuary."
+      ],
+      "ˈwɔːtə pəˈluːʃn",
+      0
+    ],
+    [
+      "noise pollution",
+      "ô nhiễm tiếng ồn",
+      "danh từ không đếm được; suffer from/limit + noise pollution",
+      [
+        "Residents near the airport suffer from noise pollution.",
+        "A night-flight ban would limit noise pollution."
+      ],
+      "nɔɪz pəˈluːʃn",
+      0
+    ],
+    [
+      "light pollution",
+      "ô nhiễm ánh sáng",
+      "danh từ không đếm được; reduce/be affected by + light pollution",
+      [
+        "Light pollution hides all but the brightest stars.",
+        "Migrating birds are badly affected by light pollution."
+      ],
+      "laɪt pəˈluːʃn",
+      0
+    ],
+    [
+      "smog",
+      "khói mù ô nhiễm",
+      "danh từ không đếm được; thick/be covered in + smog",
+      [
+        "Thick smog closed the motorway for two days.",
+        "The city sits under smog for most of the winter."
+      ],
+      "smɒɡ",
+      1
+    ],
+    [
+      "acid rain",
+      "mưa axit",
+      "danh từ không đếm được; cause/be damaged by + acid rain",
+      [
+        "Acid rain stripped the leaves from entire forests.",
+        "Limestone buildings are slowly damaged by acid rain."
+      ],
+      "ˈæsɪd reɪn",
+      0
+    ],
+    [
+      "carbon dioxide",
+      "khí CO2",
+      "danh từ không đếm được; absorb/release + carbon dioxide",
+      [
+        "Forests absorb carbon dioxide as they grow.",
+        "Cement production releases huge amounts of carbon dioxide."
+      ],
+      "ˈkɑːbən daɪˈɒksaɪd",
+      0
+    ],
+    [
+      "renewable energy",
+      "năng lượng tái tạo",
+      "danh từ không đếm được; invest in/switch to + renewable energy",
+      [
+        "Renewable energy now supplies a third of the grid.",
+        "The province switched to renewable energy in five years."
+      ],
+      "rɪˈnjuːəbl ˈenədʒi",
+      0
+    ],
+    [
+      "fossil fuel",
+      "nhiên liệu hoá thạch",
+      "thường ở số nhiều; burn/move away from + fossil fuels",
+      [
+        "Fossil fuels still dominate heavy industry.",
+        "Moving away from fossil fuels requires new storage."
+      ],
+      "ˈfɒsl ˈfjuːəl",
+      0
+    ],
+    [
+      "solar power",
+      "điện mặt trời",
+      "danh từ không đếm được; generate/run on + solar power",
+      [
+        "Rooftop panels generate solar power for the whole block.",
+        "The pumping station runs entirely on solar power."
+      ],
+      "ˈsəʊlə ˈpaʊə",
+      0
+    ],
+    [
+      "wind farm",
+      "trang trại điện gió",
+      "danh từ đếm được; build/oppose + a wind farm",
+      [
+        "An offshore wind farm will power sixty thousand homes.",
+        "Local residents opposed the wind farm on visual grounds."
+      ],
+      "wɪnd fɑːm",
+      0
+    ],
+    [
+      "hydropower",
+      "thuỷ điện",
+      "danh từ không đếm được; rely on/expand + hydropower",
+      [
+        "The country relies on hydropower for most of its electricity.",
+        "Expanding hydropower floods farmland upstream."
+      ],
+      "ˈhaɪdrəʊpaʊə",
+      1
+    ],
+    [
+      "nuclear power",
+      "năng lượng hạt nhân",
+      "danh từ không đếm được; phase out/debate + nuclear power",
+      [
+        "Nuclear power produces no carbon while it runs.",
+        "Germany decided to phase out nuclear power entirely."
+      ],
+      "ˈnjuːkliə ˈpaʊə",
+      0
+    ],
+    [
+      "energy efficiency",
+      "hiệu quả sử dụng năng lượng",
+      "danh từ không đếm được; improve/standards for + energy efficiency",
+      [
+        "Insulation is the cheapest route to energy efficiency.",
+        "New appliances must meet strict energy efficiency standards."
+      ],
+      "ˈenədʒi ɪˈfɪʃnsi",
+      0
+    ],
+    [
+      "energy consumption",
+      "mức tiêu thụ năng lượng",
+      "danh từ không đếm được; cut/measure + energy consumption",
+      [
+        "Household energy consumption peaks in January.",
+        "Smart meters let families measure energy consumption hourly."
+      ],
+      "ˈenədʒi kənˈsʌmpʃn",
+      0
+    ],
+    [
+      "natural resources",
+      "tài nguyên thiên nhiên",
+      "danh từ số nhiều; exploit/manage + natural resources",
+      [
+        "The delta's natural resources support millions of people.",
+        "Natural resources are being exploited faster than they recover."
+      ],
+      "ˈnætʃrəl rɪˈzɔːsɪz",
+      0
+    ],
+    [
+      "power grid",
+      "lưới điện",
+      "danh từ đếm được; upgrade/connect to + the power grid",
+      [
+        "The old power grid cannot absorb so much solar output.",
+        "Remote villages were connected to the power grid last year."
+      ],
+      "ˈpaʊə ɡrɪd",
+      0
+    ],
+    [
+      "biodiversity",
+      "đa dạng sinh học",
+      "danh từ không đếm được; protect/loss of + biodiversity",
+      [
+        "Biodiversity is highest where habitats remain unbroken.",
+        "The loss of biodiversity is hardest to reverse."
+      ],
+      "ˌbaɪəʊdaɪˈvɜːsəti",
+      1
+    ],
+    [
+      "ecosystem",
+      "hệ sinh thái",
+      "danh từ đếm được; a fragile/restore + an ecosystem",
+      [
+        "Mangroves form one of the richest ecosystems on the coast.",
+        "It takes decades to restore a damaged ecosystem."
+      ],
+      "ˈiːkəʊsɪstəm",
+      1
+    ],
+    [
+      "habitat loss",
+      "mất môi trường sống",
+      "danh từ không đếm được; cause/slow + habitat loss",
+      [
+        "Habitat loss drives more extinctions than hunting.",
+        "Road building causes habitat loss far from the road itself."
+      ],
+      "ˈhæbɪtæt lɒs",
+      0
+    ],
+    [
+      "deforestation",
+      "phá rừng",
+      "danh từ không đếm được; halt/rate of + deforestation",
+      [
+        "Deforestation has slowed but not stopped.",
+        "Cattle farming drives most deforestation in the basin."
+      ],
+      "diːˌfɒrɪˈsteɪʃn",
+      1
+    ],
+    [
+      "reforestation",
+      "trồng lại rừng",
+      "danh từ không đếm được; a reforestation + programme/scheme",
+      [
+        "A reforestation programme planted two million saplings.",
+        "Reforestation works only if the species suit the soil."
+      ],
+      "riːˌfɒrɪˈsteɪʃn",
+      1
+    ],
+    [
+      "endangered species",
+      "loài nguy cấp",
+      "số ít và số nhiều viết giống nhau; protect/list as + an endangered species",
+      [
+        "The river dolphin is now an endangered species.",
+        "Trade in endangered species is banned under the convention."
+      ],
+      "ɪnˈdeɪndʒəd ˈspiːʃiːz",
+      0
+    ],
+    [
+      "extinction",
+      "sự tuyệt chủng",
+      "đếm được hoặc không; face/be driven to + extinction",
+      [
+        "Three frog species face extinction within a decade.",
+        "Hunting drove the bird to extinction by 1900."
+      ],
+      "ɪkˈstɪŋkʃn",
+      1
+    ],
+    [
+      "nature reserve",
+      "khu bảo tồn thiên nhiên",
+      "danh từ đếm được; establish/visit + a nature reserve",
+      [
+        "The wetland became a nature reserve in 1998.",
+        "A nature reserve protects the last patch of old forest."
+      ],
+      "ˈneɪtʃə rɪˈzɜːv",
+      0
+    ],
+    [
+      "wildlife corridor",
+      "hành lang động vật hoang dã",
+      "danh từ đếm được; create/restore + a wildlife corridor",
+      [
+        "A wildlife corridor links the two forest blocks.",
+        "Creating wildlife corridors reduces road deaths."
+      ],
+      "ˈwaɪldlaɪf ˈkɒrɪdɔː",
+      0
+    ],
+    [
+      "wetland",
+      "vùng đất ngập nước",
+      "thường ở số nhiều; drain/protect + wetlands",
+      [
+        "Wetlands store carbon far better than dry grassland.",
+        "Half the country's wetlands were drained for rice."
+      ],
+      "ˈwetlənd",
+      1
+    ],
+    [
+      "coral reef",
+      "rạn san hô",
+      "danh từ đếm được; bleach/protect + a coral reef",
+      [
+        "Warmer water has bleached most of the coral reef.",
+        "Fishing is banned over the inner coral reef."
+      ],
+      "ˈkɒrəl riːf",
+      0
+    ],
+    [
+      "food chain",
+      "chuỗi thức ăn",
+      "danh từ đếm được; enter/disrupt + the food chain",
+      [
+        "Plastic particles now enter the food chain at every level.",
+        "Removing one predator disrupts the whole food chain."
+      ],
+      "fuːd tʃeɪn",
+      0
+    ],
+    [
+      "invasive species",
+      "loài ngoại lai xâm hại",
+      "số ít và số nhiều giống nhau; introduce/control + an invasive species",
+      [
+        "An invasive species can empty a lake within years.",
+        "Controlling invasive species costs the park service millions."
+      ],
+      "ɪnˈveɪsɪv ˈspiːʃiːz",
+      0
+    ],
+    [
+      "carbon sink",
+      "bể hấp thụ carbon",
+      "danh từ đếm được; act as/destroy + a carbon sink",
+      [
+        "Peat bogs act as a huge carbon sink.",
+        "Draining the marsh destroyed a natural carbon sink."
+      ],
+      "ˈkɑːbən sɪŋk",
+      0
+    ],
+    [
+      "green space",
+      "không gian xanh",
+      "đếm được hoặc không; create/lack + green space",
+      [
+        "The district has less green space than any other.",
+        "Creating green space lowers summer temperatures."
+      ],
+      "ɡriːn speɪs",
+      0
+    ],
+    [
+      "waste management",
+      "quản lí chất thải",
+      "danh từ không đếm được; improve/invest in + waste management",
+      [
+        "Waste management swallows a fifth of the city budget.",
+        "Better waste management would cut methane sharply."
+      ],
+      "weɪst ˈmænɪdʒmənt",
+      0
+    ],
+    [
+      "landfill",
+      "bãi chôn lấp rác",
+      "đếm được hoặc không; send sth to/divert sth from + landfill",
+      [
+        "Two thirds of household rubbish still goes to landfill.",
+        "The scheme diverts food waste from landfill."
+      ],
+      "ˈlændfɪl",
+      1
+    ],
+    [
+      "single-use plastic",
+      "nhựa dùng một lần",
+      "đếm được hoặc không; ban/phase out + single-use plastic",
+      [
+        "Single-use plastic was banned in all state offices.",
+        "Supermarkets agreed to phase out single-use plastic bags."
+      ],
+      "ˈsɪŋɡl juːs ˈplæstɪk",
+      0
+    ],
+    [
+      "packaging",
+      "bao bì",
+      "danh từ không đếm được; excessive/reduce + packaging",
+      [
+        "Excessive packaging accounts for a third of the bin.",
+        "The brand reduced packaging by switching to paper."
+      ],
+      "ˈpækɪdʒɪŋ",
+      1
+    ],
+    [
+      "composting",
+      "việc ủ phân hữu cơ",
+      "danh từ không đếm được; home/promote + composting",
+      [
+        "Home composting removes most food waste from the bin.",
+        "The council promotes composting with free bins."
+      ],
+      "ˈkɒmpɒstɪŋ",
+      1
+    ],
+    [
+      "e-waste",
+      "rác thải điện tử",
+      "danh từ không đếm được; export/recycle + e-waste",
+      [
+        "E-waste is the fastest growing waste stream.",
+        "Rich countries still export e-waste to poorer ones."
+      ],
+      "iː weɪst",
+      1
+    ],
+    [
+      "circular economy",
+      "kinh tế tuần hoàn",
+      "danh từ đếm được, thường số ít; move towards/build + a circular economy",
+      [
+        "A circular economy treats waste as raw material.",
+        "The strategy moves the industry towards a circular economy."
+      ],
+      "ˈsɜːkjələ ɪˈkɒnəmi",
+      0
+    ],
+    [
+      "carbon tax",
+      "thuế carbon",
+      "danh từ đếm được; introduce/oppose + a carbon tax",
+      [
+        "A carbon tax makes polluting fuels more expensive.",
+        "Industry lobbied hard against the carbon tax."
+      ],
+      "ˈkɑːbən tæks",
+      0
+    ],
+    [
+      "environmental regulation",
+      "quy định về môi trường",
+      "đếm được hoặc không; tighten/comply with + environmental regulation",
+      [
+        "Environmental regulation forced the plant to install filters.",
+        "Small firms struggle to comply with environmental regulation."
+      ],
+      "ɪnˌvaɪrənˈmentl ˌreɡjuˈleɪʃn",
+      0
+    ],
+    [
+      "emissions target",
+      "mục tiêu giảm phát thải",
+      "danh từ đếm được; set/miss + an emissions target",
+      [
+        "The country set an emissions target for 2040.",
+        "Most members missed their emissions target by a wide margin."
+      ],
+      "ɪˈmɪʃnz ˈtɑːɡɪt",
+      0
+    ],
+    [
+      "climate agreement",
+      "thoả thuận về khí hậu",
+      "danh từ đếm được; sign/withdraw from + a climate agreement",
+      [
+        "Nearly two hundred states signed the climate agreement.",
+        "Withdrawing from the climate agreement cost it credibility."
+      ],
+      "ˈklaɪmət əˈɡriːmənt",
+      0
+    ],
+    [
+      "environmental impact",
+      "tác động môi trường",
+      "đếm được hoặc không; assess/minimise + environmental impact",
+      [
+        "Every large project must assess its environmental impact.",
+        "The design minimises environmental impact during construction."
+      ],
+      "ɪnˌvaɪrənˈmentl ˈɪmpækt",
+      0
+    ],
+    [
+      "conservation effort",
+      "hoạt động bảo tồn",
+      "danh từ đếm được; support/undermine + conservation efforts",
+      [
+        "Conservation efforts brought the crane population back.",
+        "Illegal logging undermines every conservation effort."
+      ],
+      "ˌkɒnsəˈveɪʃn ˈefət",
+      0
+    ],
+    [
+      "sustainable development",
+      "phát triển bền vững",
+      "danh từ không đếm được; pursue/a model of + sustainable development",
+      [
+        "Sustainable development balances growth against limits.",
+        "The province is held up as a model of sustainable development."
+      ],
+      "səˈsteɪnəbl dɪˈveləpmənt",
+      0
+    ],
+    [
+      "low-emission zone",
+      "vùng phát thải thấp",
+      "danh từ đếm được; introduce/enter + a low-emission zone",
+      [
+        "A low-emission zone cut roadside nitrogen by a fifth.",
+        "Older lorries pay to enter the low-emission zone."
+      ],
+      "ləʊ ɪˈmɪʃn zəʊn",
+      0
+    ],
+    [
+      "emit",
+      "thải ra, phát ra",
+      "emit + N; nhân đôi phụ âm: emitting, emitted",
+      [
+        "Cement kilns emit more carbon than aircraft.",
+        "The engine emits almost no particulates."
+      ],
+      "ɪˈmɪt",
+      2
+    ],
+    [
+      "pollute",
+      "làm ô nhiễm",
+      "pollute + N; danh từ pollution, pollutant",
+      [
+        "Runoff from the farm pollutes the stream every spring.",
+        "Older boats pollute the harbour badly."
+      ],
+      "pəˈluːt",
+      2
+    ],
+    [
+      "conserve",
+      "tiết kiệm; bảo tồn",
+      "conserve + N (energy, water, habitat)",
+      [
+        "Simple habits conserve a surprising amount of water.",
+        "The trust was set up to conserve ancient woodland."
+      ],
+      "kənˈsɜːv",
+      2
+    ],
+    [
+      "preserve",
+      "bảo tồn nguyên trạng",
+      "preserve + N; preserve sth for + N",
+      [
+        "The law preserves the dunes for future generations.",
+        "Cold water preserved the wreck almost intact."
+      ],
+      "prɪˈzɜːv",
+      2
+    ],
+    [
+      "restore",
+      "phục hồi",
+      "restore + N; restore sth to + N",
+      [
+        "Volunteers restored the hedgerow over two winters.",
+        "The project restored the river to its old course."
+      ],
+      "rɪˈstɔː",
+      2
+    ],
+    [
+      "deplete",
+      "làm cạn kiệt",
+      "deplete + N; thường ở dạng bị động",
+      [
+        "Intensive fishing has depleted every local stock.",
+        "Groundwater is being depleted faster than it refills."
+      ],
+      "dɪˈpliːt",
+      2
+    ],
+    [
+      "recycle",
+      "tái chế",
+      "recycle + N; danh từ recycling",
+      [
+        "The plant recycles glass into building material.",
+        "Only a quarter of plastic is actually recycled."
+      ],
+      "ˌriːˈsaɪkl",
+      2
+    ],
+    [
+      "offset",
+      "bù trừ",
+      "offset + N; dạng quá khứ giữ nguyên offset",
+      [
+        "Planting trees cannot offset all the flights.",
+        "The company offset its emissions by funding solar panels."
+      ],
+      "ˈɒfset",
+      2
+    ],
+    [
+      "mitigate",
+      "giảm nhẹ tác hại",
+      "mitigate + N (risk, impact, damage)",
+      [
+        "Sea walls mitigate the damage but do not stop it.",
+        "Shade trees mitigate the worst of the heat."
+      ],
+      "ˈmɪtɪɡeɪt",
+      2
+    ],
+    [
+      "contaminate",
+      "làm nhiễm bẩn, nhiễm độc",
+      "contaminate + N; thường ở dạng bị động",
+      [
+        "Lead pipes contaminated the drinking water.",
+        "The soil is contaminated to a depth of two metres."
+      ],
+      "kənˈtæmɪneɪt",
+      2
+    ],
+    [
+      "degrade",
+      "làm suy thoái; phân huỷ",
+      "degrade + N; cũng tự thân: the plastic degrades slowly",
+      [
+        "Repeated ploughing degrades the topsoil.",
+        "This packaging degrades within six months."
+      ],
+      "dɪˈɡreɪd",
+      2
+    ],
+    [
+      "absorb",
+      "hấp thụ",
+      "absorb + N (carbon, water, heat)",
+      [
+        "Wetlands absorb floodwater before it reaches the town.",
+        "Dark roofs absorb heat all afternoon."
+      ],
+      "əbˈzɔːb",
+      2
+    ],
+    [
+      "harvest",
+      "thu hoạch, khai thác",
+      "harvest + N; cũng là danh từ đếm được",
+      [
+        "Villagers harvest rainwater through the wet season.",
+        "The forest is harvested on a thirty-year cycle."
+      ],
+      "ˈhɑːvɪst",
+      2
+    ],
+    [
+      "dispose of",
+      "xử lí, thải bỏ",
+      "dispose of + N; không tách được",
+      [
+        "Hospitals must dispose of sharps separately.",
+        "Paint cannot be disposed of with household waste."
+      ],
+      "dɪˈspəʊz ɒv",
+      3
+    ],
+    [
+      "cut down on",
+      "giảm bớt",
+      "cut down on + N; không tách được",
+      [
+        "Households were asked to cut down on bottled water.",
+        "Cutting down on red meat lowers emissions quickly."
+      ],
+      "kʌt daʊn ɒn",
+      3
+    ],
+    [
+      "phase out",
+      "loại bỏ dần",
+      "phase out + N hoặc phase + N + out; tách được",
+      [
+        "The city will phase out diesel buses by 2030.",
+        "Incandescent bulbs were phased out a decade ago."
+      ],
+      "feɪz aʊt",
+      3
+    ],
+    [
+      "run out of",
+      "cạn, hết",
+      "run out of + N; không tách được",
+      [
+        "Two districts ran out of water in August.",
+        "We are running out of time to limit the rise."
+      ],
+      "rʌn aʊt ɒv",
+      3
+    ],
+    [
+      "use up",
+      "dùng hết",
+      "use up + N hoặc use + N + up; tách được",
+      [
+        "A single wash uses up forty litres.",
+        "They used up the whole year's quota by May."
+      ],
+      "juːs ʌp",
+      3
+    ],
+    [
+      "die out",
+      "dần biến mất, tuyệt chủng",
+      "die out; không có tân ngữ",
+      [
+        "The local bee population is dying out.",
+        "Several dialects of birdsong have died out here."
+      ],
+      "daɪ aʊt",
+      3
+    ],
+    [
+      "wipe out",
+      "xoá sổ, tiêu diệt",
+      "wipe out + N hoặc wipe + N + out; tách được",
+      [
+        "One storm wiped out the entire oyster crop.",
+        "Disease nearly wiped the species out in 1980."
+      ],
+      "waɪp aʊt",
+      3
+    ],
+    [
+      "clean up",
+      "làm sạch, dọn dẹp",
+      "clean up + N hoặc clean + N + up; tách được",
+      [
+        "Volunteers cleaned up four tonnes of litter.",
+        "Someone has to clean the beach up after the festival."
+      ],
+      "kliːn ʌp",
+      3
+    ],
+    [
+      "soak up",
+      "thấm hút",
+      "soak up + N hoặc soak + N + up; tách được",
+      [
+        "Peat soaks up rain like a sponge.",
+        "Street trees soak up a surprising volume of runoff."
+      ],
+      "səʊk ʌp",
+      3
+    ],
+    [
+      "build up",
+      "tích tụ dần",
+      "build up; build up + N; tách được khi có tân ngữ",
+      [
+        "Nitrates build up in the soil over years.",
+        "Pressure has built up for stronger limits."
+      ],
+      "bɪld ʌp",
+      3
+    ],
+    [
+      "give off",
+      "toả ra",
+      "give off + N hoặc give + N + off; tách được",
+      [
+        "Decomposing waste gives off methane.",
+        "The reaction gives off a faint smell of sulphur."
+      ],
+      "ɡɪv ɒf",
+      3
+    ],
+    [
+      "set aside",
+      "dành riêng ra",
+      "set aside + N hoặc set + N + aside; tách được",
+      [
+        "The estate set aside a third of its land for wildlife.",
+        "Funds were set aside for flood defences."
+      ],
+      "set əˈsaɪd",
+      3
+    ],
+    [
+      "sustainable",
+      "bền vững",
+      "sustainable + N; be sustainable in the long term",
+      [
+        "Only sustainable fishing quotas protect the stock.",
+        "The current rate of pumping is not sustainable."
+      ],
+      "səˈsteɪnəbl",
+      4
+    ],
+    [
+      "eco-friendly",
+      "thân thiện với môi trường",
+      "eco-friendly + N; luôn có gạch nối",
+      [
+        "Eco-friendly detergents cost a little more.",
+        "The hotel advertises itself as eco-friendly."
+      ],
+      "ˈiːkəʊ ˈfrendli",
+      4
+    ],
+    [
+      "renewable",
+      "có thể tái tạo",
+      "renewable + N (energy, source)",
+      [
+        "Wind is the cheapest renewable source here.",
+        "Half the fleet now runs on renewable fuel."
+      ],
+      "rɪˈnjuːəbl",
+      4
+    ],
+    [
+      "biodegradable",
+      "có thể phân huỷ sinh học",
+      "biodegradable + N",
+      [
+        "Biodegradable bags still need oxygen to break down.",
+        "The cups are fully biodegradable."
+      ],
+      "ˌbaɪəʊdɪˈɡreɪdəbl",
+      4
+    ],
+    [
+      "carbon-neutral",
+      "trung hoà carbon",
+      "carbon-neutral + N; become carbon-neutral by + năm",
+      [
+        "The campus aims to be carbon-neutral by 2035.",
+        "A carbon-neutral factory still emits during construction."
+      ],
+      "ˈkɑːbən ˈnjuːtrəl",
+      4
+    ],
+    [
+      "toxic",
+      "độc hại",
+      "toxic + N; be toxic to + N",
+      [
+        "Toxic sludge leaked into the canal.",
+        "The dye is toxic to fish at very low concentrations."
+      ],
+      "ˈtɒksɪk",
+      4
+    ],
+    [
+      "hazardous",
+      "nguy hiểm, có hại",
+      "hazardous + N (waste, substance)",
+      [
+        "Hazardous waste needs a separate licence.",
+        "Old batteries count as hazardous material."
+      ],
+      "ˈhæzədəs",
+      4
+    ],
+    [
+      "scarce",
+      "khan hiếm",
+      "be scarce; become increasingly scarce",
+      [
+        "Fresh water is scarce for four months a year.",
+        "Timber became scarce after the ban."
+      ],
+      "skeəs",
+      4
+    ],
+    [
+      "abundant",
+      "dồi dào",
+      "be abundant; abundant + N",
+      [
+        "Sunlight is abundant but storage is not.",
+        "Fish were once abundant in these shallows."
+      ],
+      "əˈbʌndənt",
+      4
+    ],
+    [
+      "fragile",
+      "mong manh, dễ bị tổn hại",
+      "a fragile + N (ecosystem, balance)",
+      [
+        "The dune system is extremely fragile.",
+        "Tourism threatens a fragile balance."
+      ],
+      "ˈfrædʒaɪl",
+      4
+    ],
+    [
+      "pristine",
+      "còn nguyên sơ",
+      "pristine + N (forest, beach, condition)",
+      [
+        "Few pristine rivers remain in the lowlands.",
+        "The reef was pristine until the port opened."
+      ],
+      "ˈprɪstiːn",
+      4
+    ],
+    [
+      "arid",
+      "khô cằn",
+      "arid + N (region, climate, land)",
+      [
+        "Arid land spreads a few kilometres each year.",
+        "Crops were bred for an arid climate."
+      ],
+      "ˈærɪd",
+      4
+    ],
+    [
+      "organic",
+      "hữu cơ, không dùng hoá chất",
+      "organic + N (farming, produce, waste)",
+      [
+        "Organic farming uses no synthetic pesticides.",
+        "Organic waste makes up half the bin by weight."
+      ],
+      "ɔːˈɡænɪk",
+      4
+    ],
+    [
+      "low-carbon",
+      "phát thải carbon thấp",
+      "low-carbon + N (economy, technology)",
+      [
+        "The grant supports low-carbon technology.",
+        "A low-carbon economy still needs steel and cement."
+      ],
+      "ləʊ ˈkɑːbən",
+      4
+    ],
+    [
+      "vulnerable",
+      "dễ bị tổn thương",
+      "be vulnerable to + N",
+      [
+        "Coastal towns are vulnerable to storm surges.",
+        "Shallow wells are vulnerable to contamination."
+      ],
+      "ˈvʌlnərəbl",
+      4
+    ],
+    [
+      "irreversible",
+      "không thể đảo ngược",
+      "irreversible + N (damage, loss, change)",
+      [
+        "Beyond that point the damage is irreversible.",
+        "Soil loss on this scale is effectively irreversible."
+      ],
+      "ˌɪrɪˈvɜːsəbl",
+      4
+    ],
+    [
+      "widespread",
+      "trên diện rộng, rộng rãi",
+      "widespread + N (flooding, damage, use)",
+      [
+        "Widespread flooding closed the railway for a week.",
+        "There is widespread support for the ban."
+      ],
+      "ˈwaɪdspred",
+      4
+    ],
+    [
+      "man-made",
+      "do con người tạo ra",
+      "man-made + N; đối lập với natural",
+      [
+        "Most of the lake is man-made.",
+        "The crisis is man-made and therefore solvable."
+      ],
+      "mæn meɪd",
+      4
+    ],
+    [
+      "energy-intensive",
+      "tiêu tốn nhiều năng lượng",
+      "energy-intensive + N (industry, process)",
+      [
+        "Aluminium smelting is highly energy-intensive.",
+        "Energy-intensive industry moved to cheaper regions."
+      ],
+      "ˈenədʒi ɪnˈtensɪv",
+      4
+    ],
+    [
+      "self-sufficient",
+      "tự cung tự cấp",
+      "be self-sufficient in + N",
+      [
+        "The island is self-sufficient in electricity.",
+        "No city can be self-sufficient in food."
+      ],
+      "self səˈfɪʃnt",
+      4
+    ],
+    [
+      "emission",
+      "sự phát thải",
+      "thường ở số nhiều; cut/verify + emissions",
+      [
+        "Emissions from shipping are rarely counted.",
+        "Independent auditors verify the emissions."
+      ],
+      "ɪˈmɪʃn",
+      1
+    ],
+    [
+      "pollutant",
+      "chất gây ô nhiễm",
+      "danh từ đếm được; release/filter out + a pollutant",
+      [
+        "The filter removes the heaviest pollutants.",
+        "Nitrogen dioxide is the main pollutant here."
+      ],
+      "pəˈluːtənt",
+      1
+    ],
+    [
+      "sewage",
+      "nước thải sinh hoạt",
+      "danh từ không đếm được; treat/discharge + sewage",
+      [
+        "Raw sewage was discharged into the bay.",
+        "The works treat sewage for a million residents."
+      ],
+      "ˈsuːɪdʒ",
+      1
+    ],
+    [
+      "runoff",
+      "nước chảy tràn bề mặt",
+      "danh từ không đếm được; agricultural/reduce + runoff",
+      [
+        "Agricultural runoff feeds the algal bloom.",
+        "Buffer strips reduce runoff into the stream."
+      ],
+      "ˈrʌnɒf",
+      1
+    ],
+    [
+      "groundwater",
+      "nước ngầm",
+      "danh từ không đếm được; extract/pollute + groundwater",
+      [
+        "Groundwater supplies two thirds of the district.",
+        "Too much groundwater is extracted each dry season."
+      ],
+      "ˈɡraʊndwɔːtə",
+      1
+    ],
+    [
+      "reservoir",
+      "hồ chứa nước",
+      "danh từ đếm được; fill/drain + a reservoir",
+      [
+        "The reservoir fell to a fifth of capacity.",
+        "A new reservoir would flood three villages."
+      ],
+      "ˈrezəvwɑː",
+      1
+    ],
+    [
+      "catchment",
+      "lưu vực (sông, hồ)",
+      "danh từ đếm được; a river/upper + catchment",
+      [
+        "Logging in the upper catchment worsened the floods.",
+        "The whole catchment drains into one estuary."
+      ],
+      "ˈkætʃmənt",
+      1
+    ],
+    [
+      "drought resistance",
+      "khả năng chịu hạn",
+      "danh từ không đếm được; breed for/improve + drought resistance",
+      [
+        "The new variety was bred for drought resistance.",
+        "Mulching improves drought resistance in vegetables."
+      ],
+      "draʊt rɪˈzɪstəns",
+      0
+    ],
+    [
+      "crop failure",
+      "mất mùa",
+      "đếm được hoặc không; suffer/risk + crop failure",
+      [
+        "Two successive crop failures emptied the stores.",
+        "Late rain risks total crop failure."
+      ],
+      "krɒp ˈfeɪljə",
+      0
+    ],
+    [
+      "food security",
+      "an ninh lương thực",
+      "danh từ không đếm được; threaten/strengthen + food security",
+      [
+        "Drought threatens food security across the region.",
+        "Local storage strengthens food security in bad years."
+      ],
+      "fuːd sɪˈkjʊərəti",
+      0
+    ],
+    [
+      "carbon capture",
+      "thu giữ carbon",
+      "danh từ không đếm được; carbon capture and storage",
+      [
+        "Carbon capture is still expensive at scale.",
+        "The plant tests carbon capture on one chimney."
+      ],
+      "ˈkɑːbən ˈkæptʃə",
+      0
+    ],
+    [
+      "climate refugee",
+      "người tị nạn khí hậu",
+      "danh từ đếm được, thường số nhiều",
+      [
+        "Climate refugees already outnumber war refugees.",
+        "The delta may produce a million climate refugees."
+      ],
+      "ˈklaɪmət ˌrefjuˈdʒiː",
+      0
+    ],
+    [
+      "green belt",
+      "vành đai xanh quanh thành phố",
+      "danh từ đếm được; protect/build on + the green belt",
+      [
+        "The green belt stopped the city sprawling further.",
+        "Developers want permission to build on the green belt."
+      ],
+      "ɡriːn belt",
+      0
+    ],
+    [
+      "carbon credit",
+      "tín chỉ carbon",
+      "danh từ đếm được; buy/trade + carbon credits",
+      [
+        "Airlines buy carbon credits to meet their targets.",
+        "Carbon credits only work if the forest survives."
+      ],
+      "ˈkɑːbən ˈkredɪt",
+      0
+    ],
+    [
+      "environmental activist",
+      "nhà hoạt động môi trường",
+      "danh từ đếm được",
+      [
+        "Environmental activists occupied the site for a month.",
+        "She became an environmental activist at nineteen."
+      ],
+      "ɪnˌvaɪrənˈmentl ˈæktɪvɪst",
+      0
+    ],
+    [
+      "climate denial",
+      "sự phủ nhận biến đổi khí hậu",
+      "danh từ không đếm được; fund/confront + climate denial",
+      [
+        "Climate denial was funded for decades.",
+        "Teachers now have to confront climate denial in class."
+      ],
+      "ˈklaɪmət dɪˈnaɪəl",
+      0
+    ],
+    [
+      "clean-up operation",
+      "công tác khắc phục ô nhiễm",
+      "danh từ đếm được; launch/fund + a clean-up operation",
+      [
+        "The clean-up operation lasted eight months.",
+        "Who pays for the clean-up operation remains unclear."
+      ],
+      "kliːn ʌp ˌɒpəˈreɪʃn",
+      0
+    ],
+    [
+      "carbon offsetting",
+      "việc bù trừ carbon",
+      "danh từ không đếm được; rely on/criticise + carbon offsetting",
+      [
+        "Carbon offsetting lets firms delay real cuts.",
+        "The airline relies heavily on carbon offsetting."
+      ],
+      "ˈkɑːbən ˈɒfsetɪŋ",
+      0
+    ],
+    [
+      "energy transition",
+      "quá trình chuyển đổi năng lượng",
+      "danh từ đếm được, thường số ít; manage/fund + the energy transition",
+      [
+        "The energy transition will take two decades.",
+        "Workers need retraining during the energy transition."
+      ],
+      "ˈenədʒi trænˈzɪʃn",
+      0
+    ],
+    [
+      "weather pattern",
+      "hình thái thời tiết",
+      "danh từ đếm được; shift/disrupt + weather patterns",
+      [
+        "Weather patterns have shifted north since the 1990s.",
+        "Warm oceans disrupt long-standing weather patterns."
+      ],
+      "ˈweðə ˈpætn",
+      0
+    ],
+    [
+      "tipping point",
+      "điểm tới hạn",
+      "danh từ đếm được; reach/pass + a tipping point",
+      [
+        "The ice sheet may already have passed a tipping point.",
+        "Scientists disagree about where the tipping point lies."
+      ],
+      "ˈtɪpɪŋ pɔɪnt",
+      0
+    ],
+    [
+      "sea defence",
+      "đê biển, công trình chắn biển",
+      "thường ở số nhiều; build/strengthen + sea defences",
+      [
+        "Sea defences protect eighty thousand homes.",
+        "The town strengthened its sea defences after the surge."
+      ],
+      "siː dɪˈfens",
+      0
+    ],
+    [
+      "rainwater harvesting",
+      "thu gom nước mưa",
+      "danh từ không đếm được; install/promote + rainwater harvesting",
+      [
+        "Rainwater harvesting cut mains use by a third.",
+        "Every new school installs rainwater harvesting."
+      ],
+      "ˈreɪnwɔːtə ˈhɑːvɪstɪŋ",
+      0
+    ],
+    [
+      "species richness",
+      "độ phong phú loài",
+      "danh từ không đếm được; measure/decline in + species richness",
+      [
+        "Species richness peaks along the forest edge.",
+        "Surveys measure species richness every spring."
+      ],
+      "ˈspiːʃiːz ˈrɪtʃnəs",
+      0
+    ],
+    [
+      "carbon intensity",
+      "cường độ phát thải carbon",
+      "danh từ không đếm được; reduce/the carbon intensity of + N",
+      [
+        "The carbon intensity of the grid halved in ten years.",
+        "Rail freight has a low carbon intensity."
+      ],
+      "ˈkɑːbən ɪnˈtensəti",
+      0
+    ],
+    [
+      "raise awareness",
+      "nâng cao nhận thức",
+      "raise awareness of/about + N",
+      [
+        "The campaign raised awareness of plastic in rivers.",
+        "Schools raise awareness about recycling from year one."
+      ],
+      "reɪz əˈweənəs",
+      5
+    ],
+    [
+      "impose a ban",
+      "ban hành lệnh cấm",
+      "impose a ban on + N",
+      [
+        "The city imposed a ban on open burning.",
+        "A ban was imposed on fishing during the spawning season."
+      ],
+      "ɪmˈpəʊz ə bæn",
+      5
+    ],
+    [
+      "meet a target",
+      "đạt chỉ tiêu",
+      "meet/miss/set + a target",
+      [
+        "Only two regions met their recycling target.",
+        "The country will miss its 2030 target."
+      ],
+      "miːt ə ˈtɑːɡɪt",
+      5
+    ],
+    [
+      "take action",
+      "hành động, có biện pháp xử lí",
+      "take action on/against + N",
+      [
+        "Voters want the government to take action on air quality.",
+        "The agency took action against three factories."
+      ],
+      "teɪk ˈækʃn",
+      5
+    ],
+    [
+      "protect habitats",
+      "bảo vệ môi trường sống",
+      "protect + N + from + N",
+      [
+        "The park protects habitats from development.",
+        "Fencing protects nesting habitats from grazing."
+      ],
+      "prəˈtekt ˈhæbɪtæts",
+      5
+    ],
+    [
+      "generate electricity",
+      "sản xuất điện",
+      "generate + N (electricity, power, waste)",
+      [
+        "The dam generates electricity for four provinces.",
+        "Turbines generate electricity even at low wind speeds."
+      ],
+      "ˈdʒenəreɪt ɪˌlekˈtrɪsəti",
+      5
+    ],
+    [
+      "reduce reliance on",
+      "giảm sự phụ thuộc vào",
+      "reduce reliance on + N",
+      [
+        "The plan reduces reliance on imported coal.",
+        "Solar panels reduce reliance on the grid."
+      ],
+      "rɪˈdjuːs rɪˈlaɪəns ɒn",
+      5
+    ],
+    [
+      "tackle pollution",
+      "xử lí ô nhiễm",
+      "tackle + N (pollution, waste, congestion)",
+      [
+        "No single measure can tackle pollution on its own.",
+        "The committee was set up to tackle river pollution."
+      ],
+      "ˈtækl pəˈluːʃn",
+      5
+    ],
+    [
+      "restore balance",
+      "lập lại cân bằng",
+      "restore balance to + N",
+      [
+        "Removing the dam restored balance to the river.",
+        "Reintroducing wolves restored balance to the valley."
+      ],
+      "rɪˈstɔː ˈbæləns",
+      5
+    ],
+    [
+      "monitor water quality",
+      "theo dõi chất lượng nước",
+      "monitor + N (quality, levels, emissions)",
+      [
+        "Sensors monitor water quality every fifteen minutes.",
+        "Volunteers monitor water quality in twelve streams."
+      ],
+      "ˈmɒnɪtə ˈwɔːtə ˈkwɒləti",
+      5
+    ],
+    [
+      "go green",
+      "sống xanh, chuyển đổi xanh",
+      "go green (không có tân ngữ)",
+      [
+        "More households are trying to go green.",
+        "The company went green mainly for the publicity."
+      ],
+      "ɡəʊ ɡriːn",
+      6
+    ],
+    [
+      "the tip of the iceberg",
+      "phần nổi của tảng băng chìm",
+      "be only/just + the tip of the iceberg",
+      [
+        "Visible litter is only the tip of the iceberg.",
+        "These fines are just the tip of the iceberg."
+      ],
+      "ðə tɪp ɒv ðə ˈaɪsbɜːɡ",
+      6
+    ],
+    [
+      "a drop in the ocean",
+      "muối bỏ bể",
+      "be + a drop in the ocean",
+      [
+        "One local scheme is a drop in the ocean.",
+        "The donation is a drop in the ocean compared with the need."
+      ],
+      "ə drɒp ɪn ðə ˈəʊʃn",
+      6
+    ],
+    [
+      "weather the storm",
+      "vượt qua sóng gió (giai đoạn khó khăn)",
+      "weather the storm (không đổi hình thức)",
+      [
+        "Coastal farmers somehow weathered the storm.",
+        "Small firms weathered the storm better than expected."
+      ],
+      "ˈweðə ðə stɔːm",
+      6
+    ],
+    [
+      "a breath of fresh air",
+      "điều mới mẻ, dễ chịu",
+      "be + a breath of fresh air",
+      [
+        "The new policy was a breath of fresh air.",
+        "Her honesty was a breath of fresh air at the hearing."
+      ],
+      "ə breθ ɒv freʃ eə",
+      6
+    ],
+    [
+      "cost the earth",
+      "tốn rất nhiều tiền",
+      "cost the earth (không đổi hình thức)",
+      [
+        "Replacing the whole fleet would cost the earth.",
+        "Solar panels no longer cost the earth."
+      ],
+      "kɒst ðə ɜːθ",
+      6
+    ],
+    [
+      "in deep water",
+      "gặp rắc rối lớn",
+      "be/land + in deep water",
+      [
+        "The company is in deep water over the spill.",
+        "The minister landed in deep water after the leak."
+      ],
+      "ɪn diːp ˈwɔːtə",
+      6
+    ],
+    [
+      "come rain or shine",
+      "bất kể thời tiết thế nào",
+      "come rain or shine (đứng cuối câu)",
+      [
+        "The volunteers plant trees come rain or shine.",
+        "The market opens at six come rain or shine."
+      ],
+      "kʌm reɪn ɔː ʃaɪn",
+      6
+    ],
+    [
+      "a force of nature",
+      "sức mạnh không gì cản nổi",
+      "be + a force of nature",
+      [
+        "The monsoon is a force of nature, not a problem to solve.",
+        "She was a force of nature in the campaign."
+      ],
+      "ə fɔːs ɒv ˈneɪtʃə",
+      6
+    ],
+    [
+      "clear the air",
+      "giải toả căng thẳng, hiểu lầm",
+      "clear the air (không đổi hình thức)",
+      [
+        "A public meeting helped clear the air.",
+        "The report cleared the air about the leak."
+      ],
+      "klɪə ðə eə",
+      6
+    ],
+    [
+      "ozone layer",
+      "tầng ozon",
+      "danh từ số ít với the; damage/repair + the ozone layer",
+      [
+        "The ozone layer is slowly repairing itself.",
+        "Banned refrigerants had thinned the ozone layer."
+      ],
+      "ˈəʊzəʊn ˈleɪə",
+      0
+    ],
+    [
+      "greenhouse effect",
+      "hiệu ứng nhà kính",
+      "danh từ số ít với the; strengthen/explain + the greenhouse effect",
+      [
+        "The greenhouse effect keeps the planet habitable.",
+        "Extra gases strengthen the greenhouse effect."
+      ],
+      "ˈɡriːnhaʊs ɪˈfekt",
+      0
+    ],
+    [
+      "methane",
+      "khí metan",
+      "danh từ không đếm được; release/capture + methane",
+      [
+        "Rice paddies release large volumes of methane.",
+        "The landfill now captures methane for electricity."
+      ],
+      "ˈmiːθeɪn",
+      1
+    ],
+    [
+      "particulate matter",
+      "bụi mịn",
+      "danh từ không đếm được; measure/inhale + particulate matter",
+      [
+        "Particulate matter penetrates deep into the lungs.",
+        "Monitors measure particulate matter at street level."
+      ],
+      "pɑːˈtɪkjələt ˈmætə",
+      0
+    ],
+    [
+      "fertiliser",
+      "phân bón",
+      "đếm được hoặc không; apply/overuse + fertiliser",
+      [
+        "Too much fertiliser washes straight into the river.",
+        "Farmers apply fertiliser twice in the growing season."
+      ],
+      "ˈfɜːtɪlaɪzə",
+      1
+    ],
+    [
+      "pesticide",
+      "thuốc trừ sâu",
+      "thường ở số nhiều; spray/ban + pesticides",
+      [
+        "Three pesticides were banned after the bee surveys.",
+        "Pesticides drift far beyond the sprayed field."
+      ],
+      "ˈpestɪsaɪd",
+      1
+    ],
+    [
+      "irrigation",
+      "việc tưới tiêu",
+      "danh từ không đếm được; drip/expand + irrigation",
+      [
+        "Drip irrigation halves the water a crop needs.",
+        "Irrigation turned the plain into farmland."
+      ],
+      "ˌɪrɪˈɡeɪʃn",
+      1
+    ],
+    [
+      "monoculture",
+      "độc canh",
+      "đếm được hoặc không; rely on/move away from + monoculture",
+      [
+        "Monoculture leaves a crop defenceless against disease.",
+        "The estate moved away from monoculture in 2010."
+      ],
+      "ˈmɒnəʊkʌltʃə",
+      1
+    ],
+    [
+      "crop rotation",
+      "luân canh cây trồng",
+      "danh từ không đếm được; practise/introduce + crop rotation",
+      [
+        "Crop rotation restores nitrogen without fertiliser.",
+        "The cooperative introduced crop rotation last season."
+      ],
+      "krɒp rəʊˈteɪʃn",
+      0
+    ],
+    [
+      "overfishing",
+      "đánh bắt cá quá mức",
+      "danh từ không đếm được; curb/be caused by + overfishing",
+      [
+        "Overfishing emptied the bay within a generation.",
+        "Quotas were set to curb overfishing."
+      ],
+      "ˌəʊvəˈfɪʃɪŋ",
+      1
+    ],
+    [
+      "poaching",
+      "săn bắt trái phép",
+      "danh từ không đếm được; combat/a rise in + poaching",
+      [
+        "Poaching rose sharply when patrols were cut.",
+        "Rangers combat poaching with night patrols."
+      ],
+      "ˈpəʊtʃɪŋ",
+      1
+    ],
+    [
+      "illegal logging",
+      "khai thác gỗ trái phép",
+      "danh từ không đếm được; crack down on + illegal logging",
+      [
+        "Illegal logging strips the slopes above the village.",
+        "Satellite images expose illegal logging within days."
+      ],
+      "ɪˈliːɡl ˈlɒɡɪŋ",
+      0
+    ],
+    [
+      "oil spill",
+      "sự cố tràn dầu",
+      "danh từ đếm được; cause/contain + an oil spill",
+      [
+        "The oil spill coated sixty kilometres of coast.",
+        "Booms contained the oil spill within a day."
+      ],
+      "ɔɪl spɪl",
+      0
+    ],
+    [
+      "nuclear waste",
+      "chất thải hạt nhân",
+      "danh từ không đếm được; store/dispose of + nuclear waste",
+      [
+        "Nuclear waste stays dangerous for millennia.",
+        "No country has solved how to store nuclear waste."
+      ],
+      "ˈnjuːkliə weɪst",
+      0
+    ],
+    [
+      "microplastic",
+      "hạt vi nhựa",
+      "thường ở số nhiều; ingest/detect + microplastics",
+      [
+        "Microplastics have been found in rainwater.",
+        "Shellfish ingest microplastics with their food."
+      ],
+      "ˈmaɪkrəʊplæstɪk",
+      1
+    ],
+    [
+      "water table",
+      "mực nước ngầm",
+      "danh từ số ít với the; fall/recharge + the water table",
+      [
+        "The water table has fallen eight metres since 1990.",
+        "Wet-season flooding recharges the water table."
+      ],
+      "ˈwɔːtə ˈteɪbl",
+      0
+    ],
+    [
+      "heat island",
+      "đảo nhiệt (vùng nóng hơn xung quanh)",
+      "danh từ đếm được; create/cool + an urban heat island",
+      [
+        "Asphalt and glass create an urban heat island.",
+        "Street trees cool the heat island by several degrees."
+      ],
+      "hiːt ˈaɪlənd",
+      0
+    ],
+    [
+      "air quality",
+      "chất lượng không khí",
+      "danh từ không đếm được; improve/monitor + air quality",
+      [
+        "Air quality improves within days of a traffic ban.",
+        "Schools now check air quality before outdoor lessons."
+      ],
+      "eə ˈkwɒləti",
+      0
+    ],
+    [
+      "land use",
+      "(mục đích) sử dụng đất",
+      "danh từ không đếm được; change in/plan + land use",
+      [
+        "Changes in land use explain most of the carbon loss.",
+        "The council plans land use for twenty years ahead."
+      ],
+      "lænd juːs",
+      0
+    ],
+    [
+      "raw material",
+      "nguyên liệu thô (một loại cụ thể)",
+      "thường ở số nhiều; extract/import + raw materials",
+      [
+        "Recycling turns waste back into raw material.",
+        "The factory imports most of its raw materials."
+      ],
+      "rɔː məˈtɪəriəl",
+      0
+    ],
+    [
+      "by-product",
+      "sản phẩm phụ",
+      "danh từ đếm được; a by-product of + N",
+      [
+        "Methane is a by-product of digestion.",
+        "The heat is a useful by-product of generation."
+      ],
+      "baɪ ˈprɒdʌkt",
+      1
+    ],
+    [
+      "drainage",
+      "hệ thống thoát nước",
+      "danh từ không đếm được; improve/block + drainage",
+      [
+        "Blocked drainage turned the street into a river.",
+        "Improving drainage cost less than a flood wall."
+      ],
+      "ˈdreɪnɪdʒ",
+      1
+    ],
+    [
+      "rewilding",
+      "tái hoang dã (phục hồi tự nhiên)",
+      "danh từ không đếm được; a rewilding + project/scheme",
+      [
+        "Rewilding returned beavers to the catchment.",
+        "A rewilding project now covers the whole estate."
+      ],
+      "riːˈwaɪldɪŋ",
+      1
+    ],
+    [
+      "seed bank",
+      "ngân hàng hạt giống",
+      "danh từ đếm được; store sth in/build + a seed bank",
+      [
+        "The seed bank stores forty thousand varieties.",
+        "A national seed bank protects local rice strains."
+      ],
+      "siːd bæŋk",
+      0
+    ],
+    [
+      "breeding season",
+      "mùa sinh sản",
+      "danh từ đếm được; during/disturb + the breeding season",
+      [
+        "Access is closed during the breeding season.",
+        "Jet skis disturb the breeding season on the sandbanks."
+      ],
+      "ˈbriːdɪŋ ˈsiːzn",
+      0
+    ],
+    [
+      "migration route",
+      "đường di cư",
+      "danh từ đếm được; follow/block + a migration route",
+      [
+        "The dam blocked an ancient migration route.",
+        "Geese follow the same migration route each autumn."
+      ],
+      "maɪˈɡreɪʃn ruːt",
+      0
+    ],
+    [
+      "dump",
+      "đổ bừa, đổ trộm (rác thải)",
+      "dump + N (waste, rubbish); nhân đôi phụ âm",
+      [
+        "Contractors dumped rubble in the stream bed.",
+        "Chemicals were dumped at sea for decades."
+      ],
+      "dʌmp",
+      2
+    ],
+    [
+      "leak",
+      "rò rỉ",
+      "leak + into/from + N; cũng là danh từ đếm được",
+      [
+        "Diesel leaked into the groundwater for months.",
+        "The pipeline leaks at three separate joints."
+      ],
+      "liːk",
+      2
+    ],
+    [
+      "spill",
+      "tràn, làm đổ",
+      "spill + N; quá khứ spilled hoặc spilt",
+      [
+        "The tanker spilled four thousand tonnes.",
+        "Slurry spilled from the tank into the ditch."
+      ],
+      "spɪl",
+      2
+    ],
+    [
+      "drain",
+      "tiêu nước, làm cạn",
+      "drain + N; drain sth into + N",
+      [
+        "Farmers drained the marsh to plant maize.",
+        "The whole valley drains into one small river."
+      ],
+      "dreɪn",
+      2
+    ],
+    [
+      "erode",
+      "làm xói mòn",
+      "erode + N; thường ở dạng bị động",
+      [
+        "Waves erode the cliff by a metre each year.",
+        "The path has been eroded down to bare rock."
+      ],
+      "ɪˈrəʊd",
+      2
+    ],
+    [
+      "melt",
+      "tan chảy",
+      "melt; melt + N; danh từ: meltwater",
+      [
+        "Glaciers melt earlier every spring.",
+        "Warm rain melted the snowpack in two days."
+      ],
+      "melt",
+      2
+    ],
+    [
+      "thaw",
+      "tan băng, rã đông",
+      "thaw; cũng là danh từ: an early thaw",
+      [
+        "Permafrost is thawing across the north.",
+        "An early thaw released stored methane."
+      ],
+      "θɔː",
+      2
+    ],
+    [
+      "bloom",
+      "bùng phát, nở rộ",
+      "bloom; cũng là danh từ: an algal bloom",
+      [
+        "Algae bloom whenever nitrates spike.",
+        "The lake blooms green by midsummer."
+      ],
+      "bluːm",
+      2
+    ],
+    [
+      "breed",
+      "sinh sản; nhân giống",
+      "breed; breed + N; quá khứ bred",
+      [
+        "Terns breed on only two islands here.",
+        "Scientists bred a rice variety that tolerates salt."
+      ],
+      "briːd",
+      2
+    ],
+    [
+      "migrate",
+      "di cư",
+      "migrate to/from + N; danh từ migration",
+      [
+        "Storks migrate south in late September.",
+        "Fish can no longer migrate upstream."
+      ],
+      "maɪˈɡreɪt",
+      2
+    ],
+    [
+      "graze",
+      "chăn thả, gặm cỏ",
+      "graze; graze + N (land, animals)",
+      [
+        "Sheep graze the uplands all summer.",
+        "Overgrazing has stripped the hillside bare."
+      ],
+      "ɡreɪz",
+      2
+    ],
+    [
+      "plough",
+      "cày đất",
+      "plough + N; dạng Mỹ viết plow",
+      [
+        "Ploughing wet soil destroys its structure.",
+        "The field is ploughed only once a year now."
+      ],
+      "plaʊ",
+      2
+    ],
+    [
+      "irrigate",
+      "tưới nước",
+      "irrigate + N (land, crops)",
+      [
+        "Canals irrigate forty thousand hectares.",
+        "The orchard is irrigated at night to cut evaporation."
+      ],
+      "ˈɪrɪɡeɪt",
+      2
+    ],
+    [
+      "seasonal",
+      "theo mùa",
+      "seasonal + N (flooding, work, variation)",
+      [
+        "Seasonal flooding brings silt to the fields.",
+        "Demand for water is strongly seasonal."
+      ],
+      "ˈsiːzənl",
+      4
+    ],
+    [
+      "coastal",
+      "ven biển",
+      "coastal + N (erosion, town, waters)",
+      [
+        "Coastal erosion has taken two rows of houses.",
+        "Coastal waters warm faster than the open sea."
+      ],
+      "ˈkəʊstl",
+      4
+    ],
+    [
+      "tropical",
+      "nhiệt đới",
+      "tropical + N (forest, storm, climate)",
+      [
+        "Tropical forest stores more carbon per hectare.",
+        "A tropical storm crossed the coast on Tuesday."
+      ],
+      "ˈtrɒpɪkl",
+      4
+    ],
+    [
+      "barren",
+      "cằn cỗi, không trồng được",
+      "barren + N (land, soil, hillside)",
+      [
+        "Salt left the paddy barren for a decade.",
+        "Barren slopes are the first to slip in heavy rain."
+      ],
+      "ˈbærən",
+      4
+    ],
+    [
+      "dense",
+      "dày đặc",
+      "dense + N (forest, smoke, population)",
+      [
+        "Dense forest once covered the whole ridge.",
+        "Dense smoke closed the airport."
+      ],
+      "dens",
+      4
+    ],
+    [
+      "carbon-free",
+      "không phát thải carbon",
+      "carbon-free + N (electricity, source)",
+      [
+        "Nuclear and wind are both carbon-free at the point of use.",
+        "A fully carbon-free grid needs cheap storage."
+      ],
+      "ˈkɑːbən friː",
+      4
+    ],
+    [
+      "far-reaching",
+      "có ảnh hưởng sâu rộng",
+      "far-reaching + N (consequences, reform)",
+      [
+        "The ban had far-reaching consequences for farming.",
+        "Far-reaching reform of water pricing is overdue."
+      ],
+      "fɑː ˈriːtʃɪŋ",
+      4
+    ],
+    [
+      "lose biodiversity",
+      "mất đa dạng sinh học",
+      "lose + N; danh từ loss",
+      [
+        "Lowland meadows lose biodiversity faster than uplands.",
+        "The lake lost most of its biodiversity in ten years."
+      ],
+      "luːz ˌbaɪəʊdaɪˈvɜːsəti",
+      5
+    ],
+    [
+      "set a precedent",
+      "tạo tiền lệ",
+      "set a precedent for + N",
+      [
+        "The ruling sets a precedent for future spills.",
+        "Compensating the village set an important precedent."
+      ],
+      "set ə ˈpresɪdənt",
+      5
+    ],
+    [
+      "draw up a plan",
+      "lập kế hoạch",
+      "draw up + N (a plan, a list, a contract)",
+      [
+        "The agency drew up a plan for the whole catchment.",
+        "Each district draws up its own flood plan."
+      ],
+      "drɔː ʌp ə plæn",
+      5
+    ],
+    [
+      "strike a balance",
+      "tìm điểm cân bằng",
+      "strike a balance between A and B",
+      [
+        "The policy strikes a balance between jobs and clean air.",
+        "Planners must strike a balance between housing and green space."
+      ],
+      "straɪk ə ˈbæləns",
+      5
+    ]
+  ],
+  "translations": {
+    "Climate change is already reshaping the rice calendar.": "Biến đổi khí hậu đang làm thay đổi cả lịch gieo cấy lúa.",
+    "No single country can tackle climate change alone.": "Không một quốc gia nào ứng phó nổi biến đổi khí hậu một mình.",
+    "Global warming has pushed average temperatures up by one degree.": "Hiện tượng nóng lên toàn cầu đã đẩy nhiệt độ trung bình lên một độ.",
+    "Burning coal contributes directly to global warming.": "Đốt than góp phần trực tiếp vào sự nóng lên toàn cầu.",
+    "Agriculture emits more greenhouse gases than aviation.": "Nông nghiệp thải nhiều khí nhà kính hơn cả ngành hàng không.",
+    "The plan cuts greenhouse gases by a third.": "Kế hoạch này cắt giảm một phần ba lượng khí nhà kính.",
+    "Carbon emissions fell during the lockdown.": "Lượng phát thải carbon giảm xuống trong đợt giãn cách.",
+    "The airline offsets its carbon emissions by planting trees.": "Hãng hàng không bù đắp lượng phát thải carbon bằng cách trồng cây.",
+    "Air freight has an enormous carbon footprint.": "Vận tải hàng không để lại dấu chân carbon khổng lồ.",
+    "Eating less meat shrinks a household's carbon footprint.": "Ăn ít thịt lại làm giảm dấu chân carbon của cả gia đình.",
+    "Extreme weather now hits the region twice a year.": "Thời tiết cực đoan giờ ập vào vùng này hai lần mỗi năm.",
+    "Insurers have raised premiums because of extreme weather.": "Các hãng bảo hiểm đã nâng phí vì thời tiết cực đoan.",
+    "A heatwave closed schools across the north.": "Một đợt nắng nóng khiến trường học khắp miền bắc phải đóng cửa.",
+    "The city recorded its longest heatwave on record.": "Thành phố ghi nhận đợt nắng nóng dài nhất từ trước đến nay.",
+    "Three years of drought emptied the reservoirs.": "Ba năm hạn hán làm cạn sạch các hồ chứa.",
+    "Farmers in the highlands were hit hardest by the drought.": "Nông dân vùng cao chịu thiệt nặng nhất trong đợt hạn hán.",
+    "Concrete surfaces make flash flooding worse.": "Mặt bê tông làm lũ quét thêm dữ dội.",
+    "The valley is prone to flash flooding in September.": "Thung lũng này hay có lũ quét vào tháng Chín.",
+    "Rising sea levels threaten the entire delta.": "Nước biển dâng đe dọa cả vùng đồng bằng.",
+    "Whole villages have moved inland because of rising sea levels.": "Nhiều làng đã dời sâu vào đất liền vì nước biển dâng.",
+    "Ocean acidification dissolves the shells of young oysters.": "Axit hóa đại dương làm tan vỏ của hàu non.",
+    "Extra carbon dioxide accelerates ocean acidification.": "Lượng khí carbonic dư thừa đẩy nhanh quá trình axit hóa đại dương.",
+    "Overgrazing leads to desertification within a decade.": "Chăn thả quá mức dẫn tới sa mạc hóa chỉ trong một thập niên.",
+    "Tree belts have halted desertification along the border.": "Các đai rừng đã chặn được sa mạc hóa dọc biên giới.",
+    "Removing hedgerows accelerates soil erosion.": "Phá bỏ hàng rào cây làm đất xói mòn nhanh hơn.",
+    "Terracing prevents soil erosion on steep slopes.": "Làm ruộng bậc thang ngăn được xói mòn đất trên sườn dốc.",
+    "Air pollution shortens life expectancy in the capital.": "Ô nhiễm không khí rút ngắn tuổi thọ ở thủ đô.",
+    "Children near main roads are exposed to the worst air pollution.": "Trẻ em sống gần đường lớn hứng chịu không khí ô nhiễm nặng nhất.",
+    "Untreated sewage causes most water pollution here.": "Nước thải chưa xử lý là nguyên nhân chính gây ô nhiễm nước ở đây.",
+    "Volunteers monitor water pollution in the estuary.": "Tình nguyện viên theo dõi mức ô nhiễm nước ở vùng cửa sông.",
+    "Residents near the airport suffer from noise pollution.": "Người dân quanh sân bay khổ vì ô nhiễm tiếng ồn.",
+    "A night-flight ban would limit noise pollution.": "Cấm bay đêm sẽ hạn chế được ô nhiễm tiếng ồn.",
+    "Light pollution hides all but the brightest stars.": "Ô nhiễm ánh sáng che khuất mọi ngôi sao trừ những ngôi sáng nhất.",
+    "Migrating birds are badly affected by light pollution.": "Chim di cư bị ô nhiễm ánh sáng ảnh hưởng nặng.",
+    "Thick smog closed the motorway for two days.": "Sương mù ô nhiễm dày đặc khiến đường cao tốc đóng hai ngày.",
+    "The city sits under smog for most of the winter.": "Thành phố chìm trong khói mù suốt phần lớn mùa đông.",
+    "Acid rain stripped the leaves from entire forests.": "Mưa axit làm trụi lá cả những cánh rừng.",
+    "Limestone buildings are slowly damaged by acid rain.": "Công trình bằng đá vôi bị mưa axit ăn mòn dần.",
+    "Forests absorb carbon dioxide as they grow.": "Rừng hấp thụ khí carbonic trong quá trình lớn lên.",
+    "Cement production releases huge amounts of carbon dioxide.": "Sản xuất xi măng thải ra lượng khí carbonic rất lớn.",
+    "Renewable energy now supplies a third of the grid.": "Năng lượng tái tạo nay cung cấp một phần ba điện lưới.",
+    "The province switched to renewable energy in five years.": "Tỉnh này chuyển sang năng lượng tái tạo trong năm năm.",
+    "Fossil fuels still dominate heavy industry.": "Nhiên liệu hóa thạch vẫn chiếm ưu thế trong công nghiệp nặng.",
+    "Moving away from fossil fuels requires new storage.": "Rời bỏ nhiên liệu hóa thạch đòi hỏi cách lưu trữ điện mới.",
+    "Rooftop panels generate solar power for the whole block.": "Các tấm pin trên mái tạo ra điện mặt trời cho cả khu nhà.",
+    "The pumping station runs entirely on solar power.": "Trạm bơm chạy hoàn toàn bằng điện mặt trời.",
+    "An offshore wind farm will power sixty thousand homes.": "Một trang trại gió ngoài khơi sẽ cấp điện cho sáu mươi nghìn hộ.",
+    "Local residents opposed the wind farm on visual grounds.": "Người dân địa phương phản đối trang trại gió vì lý do cảnh quan.",
+    "The country relies on hydropower for most of its electricity.": "Nước này dựa vào thủy điện cho phần lớn lượng điện.",
+    "Expanding hydropower floods farmland upstream.": "Mở rộng thủy điện làm ngập đất canh tác ở thượng nguồn.",
+    "Nuclear power produces no carbon while it runs.": "Điện hạt nhân không thải carbon trong lúc vận hành.",
+    "Germany decided to phase out nuclear power entirely.": "Đức quyết định loại bỏ hoàn toàn điện hạt nhân.",
+    "Insulation is the cheapest route to energy efficiency.": "Cách nhiệt là con đường rẻ nhất để tiết kiệm năng lượng.",
+    "New appliances must meet strict energy efficiency standards.": "Thiết bị mới phải đạt chuẩn hiệu suất năng lượng nghiêm ngặt.",
+    "Household energy consumption peaks in January.": "Mức tiêu thụ điện của hộ gia đình cao nhất vào tháng Giêng.",
+    "Smart meters let families measure energy consumption hourly.": "Công tơ thông minh cho phép đo mức tiêu thụ điện theo từng giờ.",
+    "The delta's natural resources support millions of people.": "Tài nguyên thiên nhiên của vùng đồng bằng nuôi sống hàng triệu người.",
+    "Natural resources are being exploited faster than they recover.": "Tài nguyên thiên nhiên đang bị khai thác nhanh hơn khả năng phục hồi.",
+    "The old power grid cannot absorb so much solar output.": "Lưới điện cũ không tiếp nhận nổi ngần ấy điện mặt trời.",
+    "Remote villages were connected to the power grid last year.": "Các bản làng xa đã được nối vào lưới điện năm ngoái.",
+    "Biodiversity is highest where habitats remain unbroken.": "Đa dạng sinh học cao nhất ở những nơi môi trường sống còn liền mạch.",
+    "The loss of biodiversity is hardest to reverse.": "Mất đa dạng sinh học là thứ khó đảo ngược nhất.",
+    "Mangroves form one of the richest ecosystems on the coast.": "Rừng ngập mặn là một trong những hệ sinh thái giàu có nhất ven biển.",
+    "It takes decades to restore a damaged ecosystem.": "Phải mất hàng chục năm mới phục hồi được một hệ sinh thái bị tổn hại.",
+    "Habitat loss drives more extinctions than hunting.": "Mất môi trường sống gây tuyệt chủng nhiều hơn cả săn bắn.",
+    "Road building causes habitat loss far from the road itself.": "Làm đường gây mất môi trường sống ở cả những nơi cách xa con đường.",
+    "Deforestation has slowed but not stopped.": "Nạn phá rừng đã chậm lại nhưng chưa dừng.",
+    "Cattle farming drives most deforestation in the basin.": "Chăn nuôi bò là nguyên nhân chính của nạn phá rừng trong lưu vực.",
+    "A reforestation programme planted two million saplings.": "Một chương trình tái trồng rừng đã trồng hai triệu cây giống.",
+    "Reforestation works only if the species suit the soil.": "Tái trồng rừng chỉ có kết quả nếu chọn đúng loài hợp với đất.",
+    "The river dolphin is now an endangered species.": "Cá heo sông nay là loài có nguy cơ tuyệt chủng.",
+    "Trade in endangered species is banned under the convention.": "Buôn bán các loài nguy cấp bị cấm theo công ước.",
+    "Three frog species face extinction within a decade.": "Ba loài ếch đứng trước nguy cơ tuyệt chủng trong vòng một thập niên.",
+    "Hunting drove the bird to extinction by 1900.": "Săn bắn đã làm loài chim này tuyệt chủng vào năm 1900.",
+    "The wetland became a nature reserve in 1998.": "Vùng đất ngập nước trở thành khu bảo tồn thiên nhiên năm 1998.",
+    "A nature reserve protects the last patch of old forest.": "Khu bảo tồn giữ được mảng rừng già cuối cùng.",
+    "A wildlife corridor links the two forest blocks.": "Một hành lang sinh thái nối hai mảng rừng với nhau.",
+    "Creating wildlife corridors reduces road deaths.": "Tạo hành lang sinh thái làm giảm số thú chết vì xe cộ.",
+    "Wetlands store carbon far better than dry grassland.": "Đất ngập nước giữ carbon tốt hơn hẳn đồng cỏ khô.",
+    "Half the country's wetlands were drained for rice.": "Một nửa diện tích đất ngập nước của cả nước đã bị tháo nước để trồng lúa.",
+    "Warmer water has bleached most of the coral reef.": "Nước ấm lên đã tẩy trắng phần lớn rạn san hô.",
+    "Fishing is banned over the inner coral reef.": "Đánh bắt bị cấm ở khu vực rạn san hô phía trong.",
+    "Plastic particles now enter the food chain at every level.": "Hạt nhựa nay lọt vào chuỗi thức ăn ở mọi tầng.",
+    "Removing one predator disrupts the whole food chain.": "Mất đi một loài săn mồi là cả chuỗi thức ăn đảo lộn.",
+    "An invasive species can empty a lake within years.": "Một loài ngoại lai xâm hại có thể làm trống cả hồ chỉ trong vài năm.",
+    "Controlling invasive species costs the park service millions.": "Kiểm soát các loài ngoại lai xâm hại tốn của ban quản lý vườn hàng triệu.",
+    "Peat bogs act as a huge carbon sink.": "Các vùng than bùn đóng vai trò bể chứa carbon khổng lồ.",
+    "Draining the marsh destroyed a natural carbon sink.": "Tháo nước đầm lầy là phá đi một bể chứa carbon tự nhiên.",
+    "The district has less green space than any other.": "Quận này có ít không gian xanh hơn mọi quận khác.",
+    "Creating green space lowers summer temperatures.": "Tạo thêm không gian xanh làm hạ nhiệt độ mùa hè.",
+    "Waste management swallows a fifth of the city budget.": "Quản lý rác thải ngốn một phần năm ngân sách thành phố.",
+    "Better waste management would cut methane sharply.": "Quản lý rác tốt hơn sẽ cắt giảm mạnh khí mê-tan.",
+    "Two thirds of household rubbish still goes to landfill.": "Hai phần ba rác sinh hoạt vẫn ra bãi chôn lấp.",
+    "The scheme diverts food waste from landfill.": "Chương trình này đưa rác thực phẩm ra khỏi bãi chôn lấp.",
+    "Single-use plastic was banned in all state offices.": "Nhựa dùng một lần bị cấm ở mọi công sở nhà nước.",
+    "Supermarkets agreed to phase out single-use plastic bags.": "Các siêu thị đồng ý loại bỏ dần túi nhựa dùng một lần.",
+    "Excessive packaging accounts for a third of the bin.": "Bao bì quá mức chiếm một phần ba thùng rác.",
+    "The brand reduced packaging by switching to paper.": "Nhãn hàng đã giảm bao bì bằng cách chuyển sang giấy.",
+    "Home composting removes most food waste from the bin.": "Ủ phân tại nhà lấy đi phần lớn rác thực phẩm khỏi thùng rác.",
+    "The council promotes composting with free bins.": "Hội đồng khuyến khích ủ phân bằng cách phát thùng miễn phí.",
+    "E-waste is the fastest growing waste stream.": "Rác thải điện tử là dòng rác tăng nhanh nhất.",
+    "Rich countries still export e-waste to poorer ones.": "Các nước giàu vẫn xuất rác thải điện tử sang nước nghèo hơn.",
+    "A circular economy treats waste as raw material.": "Kinh tế tuần hoàn coi rác là nguyên liệu đầu vào.",
+    "The strategy moves the industry towards a circular economy.": "Chiến lược này đưa ngành tiến dần tới kinh tế tuần hoàn.",
+    "A carbon tax makes polluting fuels more expensive.": "Thuế carbon làm nhiên liệu gây ô nhiễm trở nên đắt hơn.",
+    "Industry lobbied hard against the carbon tax.": "Giới công nghiệp vận động hành lang quyết liệt chống thuế carbon.",
+    "Environmental regulation forced the plant to install filters.": "Quy định về môi trường buộc nhà máy phải lắp bộ lọc.",
+    "Small firms struggle to comply with environmental regulation.": "Doanh nghiệp nhỏ chật vật tuân thủ quy định về môi trường.",
+    "The country set an emissions target for 2040.": "Nước này đặt mục tiêu phát thải cho năm 2040.",
+    "Most members missed their emissions target by a wide margin.": "Phần lớn thành viên không đạt mục tiêu phát thải, còn cách rất xa.",
+    "Nearly two hundred states signed the climate agreement.": "Gần hai trăm quốc gia đã ký thỏa thuận khí hậu.",
+    "Withdrawing from the climate agreement cost it credibility.": "Rút khỏi thỏa thuận khí hậu khiến nước này mất uy tín.",
+    "Every large project must assess its environmental impact.": "Mọi dự án lớn đều phải đánh giá tác động môi trường.",
+    "The design minimises environmental impact during construction.": "Thiết kế này giảm thiểu tác động môi trường trong lúc thi công.",
+    "Conservation efforts brought the crane population back.": "Nỗ lực bảo tồn đã đưa đàn sếu trở lại.",
+    "Illegal logging undermines every conservation effort.": "Khai thác gỗ trái phép phá hỏng mọi nỗ lực bảo tồn.",
+    "Sustainable development balances growth against limits.": "Phát triển bền vững cân bằng giữa tăng trưởng và giới hạn.",
+    "The province is held up as a model of sustainable development.": "Tỉnh này được nêu làm hình mẫu phát triển bền vững.",
+    "A low-emission zone cut roadside nitrogen by a fifth.": "Vùng phát thải thấp đã giảm một phần năm lượng nitơ ven đường.",
+    "Older lorries pay to enter the low-emission zone.": "Xe tải đời cũ phải trả phí khi vào vùng phát thải thấp.",
+    "Cement kilns emit more carbon than aircraft.": "Lò nung xi măng thải nhiều carbon hơn cả máy bay.",
+    "The engine emits almost no particulates.": "Động cơ này gần như không thải hạt bụi.",
+    "Runoff from the farm pollutes the stream every spring.": "Nước thải từ trang trại làm bẩn con suối mỗi mùa xuân.",
+    "Older boats pollute the harbour badly.": "Tàu thuyền cũ gây ô nhiễm nặng cho cảng.",
+    "Simple habits conserve a surprising amount of water.": "Vài thói quen đơn giản lại tiết kiệm được lượng nước đáng kể.",
+    "The trust was set up to conserve ancient woodland.": "Quỹ được lập ra để giữ gìn những cánh rừng cổ.",
+    "The law preserves the dunes for future generations.": "Luật bảo tồn các cồn cát cho thế hệ sau.",
+    "Cold water preserved the wreck almost intact.": "Nước lạnh đã giữ xác tàu đắm gần như nguyên vẹn.",
+    "Volunteers restored the hedgerow over two winters.": "Tình nguyện viên phục hồi hàng rào cây trong hai mùa đông.",
+    "The project restored the river to its old course.": "Dự án đã trả dòng sông về lòng cũ.",
+    "Intensive fishing has depleted every local stock.": "Đánh bắt tận diệt đã làm cạn kiệt mọi đàn cá địa phương.",
+    "Groundwater is being depleted faster than it refills.": "Nước ngầm đang bị rút nhanh hơn tốc độ bổ sung.",
+    "The plant recycles glass into building material.": "Nhà máy tái chế thủy tinh thành vật liệu xây dựng.",
+    "Only a quarter of plastic is actually recycled.": "Chỉ một phần tư lượng nhựa thực sự được tái chế.",
+    "Planting trees cannot offset all the flights.": "Trồng cây không bù nổi lượng phát thải của tất cả các chuyến bay.",
+    "The company offset its emissions by funding solar panels.": "Công ty bù đắp phát thải bằng cách tài trợ lắp pin mặt trời.",
+    "Sea walls mitigate the damage but do not stop it.": "Đê biển giảm nhẹ thiệt hại chứ không ngăn được.",
+    "Shade trees mitigate the worst of the heat.": "Cây bóng mát làm dịu bớt cái nóng gay gắt nhất.",
+    "Lead pipes contaminated the drinking water.": "Ống chì làm nhiễm độc nước uống.",
+    "The soil is contaminated to a depth of two metres.": "Đất bị nhiễm bẩn sâu tới hai mét.",
+    "Repeated ploughing degrades the topsoil.": "Cày xới liên tục làm thoái hóa lớp đất mặt.",
+    "This packaging degrades within six months.": "Loại bao bì này phân hủy trong vòng sáu tháng.",
+    "Wetlands absorb floodwater before it reaches the town.": "Đất ngập nước hút nước lũ trước khi nó tràn vào thị trấn.",
+    "Dark roofs absorb heat all afternoon.": "Mái nhà màu tối hút nhiệt suốt cả buổi chiều.",
+    "Villagers harvest rainwater through the wet season.": "Dân làng hứng nước mưa suốt mùa mưa.",
+    "The forest is harvested on a thirty-year cycle.": "Rừng được khai thác theo chu kỳ ba mươi năm.",
+    "Hospitals must dispose of sharps separately.": "Bệnh viện phải xử lý riêng vật sắc nhọn y tế.",
+    "Paint cannot be disposed of with household waste.": "Không được bỏ sơn chung với rác sinh hoạt.",
+    "Households were asked to cut down on bottled water.": "Các hộ được đề nghị giảm bớt dùng nước đóng chai.",
+    "Cutting down on red meat lowers emissions quickly.": "Giảm ăn thịt đỏ làm hạ phát thải rất nhanh.",
+    "The city will phase out diesel buses by 2030.": "Thành phố sẽ loại bỏ dần xe buýt chạy dầu trước năm 2030.",
+    "Incandescent bulbs were phased out a decade ago.": "Bóng đèn sợi đốt đã bị loại bỏ từ một thập niên trước.",
+    "Two districts ran out of water in August.": "Hai quận cạn nước vào tháng Tám.",
+    "We are running out of time to limit the rise.": "Chúng ta sắp hết thời gian để kìm mức tăng nhiệt độ.",
+    "A single wash uses up forty litres.": "Một lần giặt ngốn hết bốn mươi lít nước.",
+    "They used up the whole year's quota by May.": "Họ dùng hết hạn ngạch của cả năm ngay từ tháng Năm.",
+    "The local bee population is dying out.": "Đàn ong ở đây đang chết dần.",
+    "Several dialects of birdsong have died out here.": "Vài kiểu hót của chim đã biến mất khỏi vùng này.",
+    "One storm wiped out the entire oyster crop.": "Một trận bão quét sạch cả vụ hàu.",
+    "Disease nearly wiped the species out in 1980.": "Dịch bệnh gần như xóa sổ loài này vào năm 1980.",
+    "Volunteers cleaned up four tonnes of litter.": "Tình nguyện viên đã dọn bốn tấn rác.",
+    "Someone has to clean the beach up after the festival.": "Phải có người dọn bãi biển sau lễ hội.",
+    "Peat soaks up rain like a sponge.": "Than bùn hút nước mưa như một miếng bọt biển.",
+    "Street trees soak up a surprising volume of runoff.": "Cây trên phố hút một lượng nước chảy tràn đáng ngạc nhiên.",
+    "Nitrates build up in the soil over years.": "Nitrat tích tụ trong đất qua nhiều năm.",
+    "Pressure has built up for stronger limits.": "Áp lực đòi siết chặt giới hạn ngày càng dồn lại.",
+    "Decomposing waste gives off methane.": "Rác đang phân hủy thải ra khí mê-tan.",
+    "The reaction gives off a faint smell of sulphur.": "Phản ứng này tỏa ra mùi lưu huỳnh thoang thoảng.",
+    "The estate set aside a third of its land for wildlife.": "Điền trang dành riêng một phần ba đất cho động vật hoang dã.",
+    "Funds were set aside for flood defences.": "Một khoản kinh phí được dành riêng cho công trình chống lũ.",
+    "Only sustainable fishing quotas protect the stock.": "Chỉ hạn ngạch đánh bắt bền vững mới giữ được đàn cá.",
+    "The current rate of pumping is not sustainable.": "Tốc độ bơm hút hiện nay là không bền vững.",
+    "Eco-friendly detergents cost a little more.": "Chất tẩy rửa thân thiện với môi trường đắt hơn một chút.",
+    "The hotel advertises itself as eco-friendly.": "Khách sạn tự quảng bá là thân thiện với môi trường.",
+    "Wind is the cheapest renewable source here.": "Gió là nguồn tái tạo rẻ nhất ở đây.",
+    "Half the fleet now runs on renewable fuel.": "Một nửa đội xe nay chạy bằng nhiên liệu tái tạo.",
+    "Biodegradable bags still need oxygen to break down.": "Túi phân hủy sinh học vẫn cần oxy mới phân rã được.",
+    "The cups are fully biodegradable.": "Những chiếc cốc này phân hủy sinh học hoàn toàn.",
+    "The campus aims to be carbon-neutral by 2035.": "Khuôn viên trường đặt mục tiêu trung hòa carbon trước năm 2035.",
+    "A carbon-neutral factory still emits during construction.": "Nhà máy trung hòa carbon vẫn phát thải trong lúc xây dựng.",
+    "Toxic sludge leaked into the canal.": "Bùn độc rò rỉ ra con kênh.",
+    "The dye is toxic to fish at very low concentrations.": "Loại thuốc nhuộm này độc với cá ngay ở nồng độ rất thấp.",
+    "Hazardous waste needs a separate licence.": "Chất thải nguy hại cần giấy phép riêng.",
+    "Old batteries count as hazardous material.": "Pin cũ được xếp vào loại vật liệu nguy hại.",
+    "Fresh water is scarce for four months a year.": "Nước ngọt khan hiếm suốt bốn tháng mỗi năm.",
+    "Timber became scarce after the ban.": "Gỗ trở nên khan hiếm sau lệnh cấm.",
+    "Sunlight is abundant but storage is not.": "Nắng thì dồi dào nhưng chỗ trữ điện thì không.",
+    "Fish were once abundant in these shallows.": "Cá từng rất dồi dào ở vùng nước nông này.",
+    "The dune system is extremely fragile.": "Hệ cồn cát ở đây cực kỳ mong manh.",
+    "Tourism threatens a fragile balance.": "Du lịch đe dọa một thế cân bằng mong manh.",
+    "Few pristine rivers remain in the lowlands.": "Ít con sông nào ở vùng đồng bằng còn nguyên sơ.",
+    "The reef was pristine until the port opened.": "Rạn san hô vẫn nguyên sơ cho tới khi cảng mở.",
+    "Arid land spreads a few kilometres each year.": "Đất khô cằn lan thêm vài cây số mỗi năm.",
+    "Crops were bred for an arid climate.": "Cây trồng được lai tạo cho khí hậu khô hạn.",
+    "Organic farming uses no synthetic pesticides.": "Canh tác hữu cơ không dùng thuốc trừ sâu tổng hợp.",
+    "Organic waste makes up half the bin by weight.": "Rác hữu cơ chiếm một nửa trọng lượng thùng rác.",
+    "The grant supports low-carbon technology.": "Khoản tài trợ hỗ trợ công nghệ phát thải thấp.",
+    "A low-carbon economy still needs steel and cement.": "Nền kinh tế phát thải thấp vẫn cần thép và xi măng.",
+    "Coastal towns are vulnerable to storm surges.": "Các thị trấn ven biển dễ tổn thương trước nước dâng do bão.",
+    "Shallow wells are vulnerable to contamination.": "Giếng nông dễ bị nhiễm bẩn.",
+    "Beyond that point the damage is irreversible.": "Vượt qua ngưỡng đó thì thiệt hại không thể đảo ngược.",
+    "Soil loss on this scale is effectively irreversible.": "Mất đất ở quy mô này coi như không thể phục hồi.",
+    "Widespread flooding closed the railway for a week.": "Ngập lụt trên diện rộng khiến tuyến đường sắt đóng một tuần.",
+    "There is widespread support for the ban.": "Lệnh cấm này được ủng hộ rộng rãi.",
+    "Most of the lake is man-made.": "Phần lớn cái hồ này là do người tạo ra.",
+    "The crisis is man-made and therefore solvable.": "Khủng hoảng này do con người gây ra, nên con người giải quyết được.",
+    "Aluminium smelting is highly energy-intensive.": "Luyện nhôm tiêu tốn rất nhiều năng lượng.",
+    "Energy-intensive industry moved to cheaper regions.": "Ngành tiêu tốn năng lượng đã dời sang những vùng rẻ hơn.",
+    "The island is self-sufficient in electricity.": "Hòn đảo tự túc được về điện.",
+    "No city can be self-sufficient in food.": "Không thành phố nào tự túc được lương thực.",
+    "Emissions from shipping are rarely counted.": "Phát thải từ vận tải biển hiếm khi được tính vào.",
+    "Independent auditors verify the emissions.": "Kiểm toán viên độc lập xác minh lượng phát thải.",
+    "The filter removes the heaviest pollutants.": "Bộ lọc giữ lại những chất ô nhiễm nặng nhất.",
+    "Nitrogen dioxide is the main pollutant here.": "Nitơ đioxit là chất gây ô nhiễm chính ở đây.",
+    "Raw sewage was discharged into the bay.": "Nước thải chưa xử lý bị xả thẳng ra vịnh.",
+    "The works treat sewage for a million residents.": "Nhà máy xử lý nước thải cho một triệu dân.",
+    "Agricultural runoff feeds the algal bloom.": "Nước chảy tràn từ đồng ruộng nuôi lớn đợt tảo nở hoa.",
+    "Buffer strips reduce runoff into the stream.": "Dải cây đệm làm giảm lượng nước chảy tràn vào suối.",
+    "Groundwater supplies two thirds of the district.": "Nước ngầm cung cấp hai phần ba lượng nước của huyện.",
+    "Too much groundwater is extracted each dry season.": "Mỗi mùa khô, nước ngầm bị khai thác quá nhiều.",
+    "The reservoir fell to a fifth of capacity.": "Hồ chứa tụt xuống còn một phần năm dung tích.",
+    "A new reservoir would flood three villages.": "Một hồ chứa mới sẽ làm ngập ba ngôi làng.",
+    "Logging in the upper catchment worsened the floods.": "Khai thác gỗ ở thượng nguồn làm lũ thêm nặng.",
+    "The whole catchment drains into one estuary.": "Cả lưu vực đều đổ về một cửa sông.",
+    "The new variety was bred for drought resistance.": "Giống mới được lai tạo để chịu hạn.",
+    "Mulching improves drought resistance in vegetables.": "Phủ gốc giúp rau chịu hạn tốt hơn.",
+    "Two successive crop failures emptied the stores.": "Hai vụ mất mùa liên tiếp làm trống kho lương.",
+    "Late rain risks total crop failure.": "Mưa muộn có nguy cơ làm mất trắng cả vụ.",
+    "Drought threatens food security across the region.": "Hạn hán đe dọa an ninh lương thực cả vùng.",
+    "Local storage strengthens food security in bad years.": "Kho dự trữ tại chỗ củng cố an ninh lương thực trong những năm mất mùa.",
+    "Carbon capture is still expensive at scale.": "Thu giữ carbon vẫn còn đắt khi làm ở quy mô lớn.",
+    "The plant tests carbon capture on one chimney.": "Nhà máy thử nghiệm thu giữ carbon ở một ống khói.",
+    "Climate refugees already outnumber war refugees.": "Người tị nạn khí hậu nay đã đông hơn người tị nạn chiến tranh.",
+    "The delta may produce a million climate refugees.": "Vùng đồng bằng có thể sinh ra một triệu người tị nạn khí hậu.",
+    "The green belt stopped the city sprawling further.": "Vành đai xanh đã chặn thành phố lan rộng thêm.",
+    "Developers want permission to build on the green belt.": "Giới đầu tư muốn được phép xây trên vành đai xanh.",
+    "Airlines buy carbon credits to meet their targets.": "Các hãng bay mua tín chỉ carbon để đạt chỉ tiêu.",
+    "Carbon credits only work if the forest survives.": "Tín chỉ carbon chỉ có ý nghĩa nếu rừng còn sống.",
+    "Environmental activists occupied the site for a month.": "Các nhà hoạt động môi trường chiếm giữ khu đất suốt một tháng.",
+    "She became an environmental activist at nineteen.": "Cô trở thành nhà hoạt động môi trường từ năm mười chín tuổi.",
+    "Climate denial was funded for decades.": "Việc phủ nhận biến đổi khí hậu được tài trợ suốt nhiều thập niên.",
+    "Teachers now have to confront climate denial in class.": "Giáo viên giờ phải đối mặt với chuyện phủ nhận khí hậu ngay trong lớp.",
+    "The clean-up operation lasted eight months.": "Chiến dịch dọn dẹp kéo dài tám tháng.",
+    "Who pays for the clean-up operation remains unclear.": "Ai trả tiền cho chiến dịch dọn dẹp thì vẫn chưa rõ.",
+    "Carbon offsetting lets firms delay real cuts.": "Bù trừ carbon cho phép doanh nghiệp trì hoãn việc cắt giảm thật.",
+    "The airline relies heavily on carbon offsetting.": "Hãng bay dựa rất nhiều vào bù trừ carbon.",
+    "The energy transition will take two decades.": "Chuyển đổi năng lượng sẽ mất hai thập niên.",
+    "Workers need retraining during the energy transition.": "Người lao động cần được đào tạo lại trong quá trình chuyển đổi năng lượng.",
+    "Weather patterns have shifted north since the 1990s.": "Hình thái thời tiết đã dịch lên phía bắc từ thập niên 1990.",
+    "Warm oceans disrupt long-standing weather patterns.": "Đại dương ấm lên làm đảo lộn những hình thái thời tiết lâu đời.",
+    "The ice sheet may already have passed a tipping point.": "Dải băng có lẽ đã vượt qua điểm tới hạn.",
+    "Scientists disagree about where the tipping point lies.": "Các nhà khoa học chưa thống nhất điểm tới hạn nằm ở đâu.",
+    "Sea defences protect eighty thousand homes.": "Công trình chắn biển bảo vệ tám mươi nghìn ngôi nhà.",
+    "The town strengthened its sea defences after the surge.": "Thị trấn gia cố công trình chắn biển sau đợt nước dâng.",
+    "Rainwater harvesting cut mains use by a third.": "Hứng nước mưa đã giảm một phần ba lượng nước máy phải dùng.",
+    "Every new school installs rainwater harvesting.": "Mọi trường mới xây đều lắp hệ thống hứng nước mưa.",
+    "Species richness peaks along the forest edge.": "Độ phong phú loài cao nhất ở vùng rìa rừng.",
+    "Surveys measure species richness every spring.": "Các đợt khảo sát đo độ phong phú loài vào mỗi mùa xuân.",
+    "The carbon intensity of the grid halved in ten years.": "Cường độ phát thải carbon của lưới điện giảm một nửa trong mười năm.",
+    "Rail freight has a low carbon intensity.": "Vận tải đường sắt có cường độ phát thải thấp.",
+    "The campaign raised awareness of plastic in rivers.": "Chiến dịch đã nâng nhận thức về rác nhựa trên sông.",
+    "Schools raise awareness about recycling from year one.": "Trường học nâng nhận thức về tái chế ngay từ lớp một.",
+    "The city imposed a ban on open burning.": "Thành phố ban lệnh cấm đốt lộ thiên.",
+    "A ban was imposed on fishing during the spawning season.": "Lệnh cấm đánh bắt được ban hành trong mùa cá sinh sản.",
+    "Only two regions met their recycling target.": "Chỉ hai vùng đạt chỉ tiêu tái chế.",
+    "The country will miss its 2030 target.": "Nước này sẽ không đạt mục tiêu năm 2030.",
+    "Voters want the government to take action on air quality.": "Cử tri muốn chính phủ hành động về chất lượng không khí.",
+    "The agency took action against three factories.": "Cơ quan chức năng đã xử lý ba nhà máy.",
+    "The park protects habitats from development.": "Công viên bảo vệ môi trường sống khỏi bị xây dựng lấn chiếm.",
+    "Fencing protects nesting habitats from grazing.": "Hàng rào bảo vệ nơi làm tổ khỏi bị gia súc giẫm đạp.",
+    "The dam generates electricity for four provinces.": "Đập thủy điện phát điện cho bốn tỉnh.",
+    "Turbines generate electricity even at low wind speeds.": "Tua bin phát điện được cả khi gió nhẹ.",
+    "The plan reduces reliance on imported coal.": "Kế hoạch này giảm lệ thuộc vào than nhập khẩu.",
+    "Solar panels reduce reliance on the grid.": "Pin mặt trời giảm lệ thuộc vào điện lưới.",
+    "No single measure can tackle pollution on its own.": "Không biện pháp đơn lẻ nào xử lý được ô nhiễm.",
+    "The committee was set up to tackle river pollution.": "Ủy ban được lập ra để xử lý ô nhiễm sông.",
+    "Removing the dam restored balance to the river.": "Phá bỏ con đập đã trả lại thế cân bằng cho dòng sông.",
+    "Reintroducing wolves restored balance to the valley.": "Việc đưa sói trở lại đã lập lại cân bằng cho thung lũng.",
+    "Sensors monitor water quality every fifteen minutes.": "Cảm biến theo dõi chất lượng nước mười lăm phút một lần.",
+    "Volunteers monitor water quality in twelve streams.": "Tình nguyện viên theo dõi chất lượng nước ở mười hai con suối.",
+    "More households are trying to go green.": "Ngày càng nhiều hộ gia đình cố sống xanh hơn.",
+    "The company went green mainly for the publicity.": "Công ty chuyển sang hướng xanh chủ yếu để đánh bóng tên tuổi.",
+    "Visible litter is only the tip of the iceberg.": "Rác nhìn thấy được mới chỉ là phần nổi của tảng băng.",
+    "These fines are just the tip of the iceberg.": "Mấy khoản phạt này mới chỉ là phần nổi của tảng băng.",
+    "One local scheme is a drop in the ocean.": "Một chương trình địa phương chỉ như muối bỏ bể.",
+    "The donation is a drop in the ocean compared with the need.": "Khoản quyên góp chỉ như muối bỏ bể so với nhu cầu.",
+    "Coastal farmers somehow weathered the storm.": "Nông dân ven biển rồi cũng trụ được qua cơn bão.",
+    "Small firms weathered the storm better than expected.": "Doanh nghiệp nhỏ trụ qua sóng gió tốt hơn dự đoán.",
+    "The new policy was a breath of fresh air.": "Chính sách mới như một luồng gió mới.",
+    "Her honesty was a breath of fresh air at the hearing.": "Sự thẳng thắn của cô là một luồng gió mới tại phiên điều trần.",
+    "Replacing the whole fleet would cost the earth.": "Thay cả đội xe thì tốn kém khủng khiếp.",
+    "Solar panels no longer cost the earth.": "Pin mặt trời giờ không còn đắt đỏ nữa.",
+    "The company is in deep water over the spill.": "Công ty đang gặp rắc rối lớn vì vụ tràn dầu.",
+    "The minister landed in deep water after the leak.": "Ông bộ trưởng lâm vào rắc rối sau vụ rò rỉ.",
+    "The volunteers plant trees come rain or shine.": "Tình nguyện viên trồng cây bất kể mưa nắng.",
+    "The market opens at six come rain or shine.": "Chợ mở từ sáu giờ, mưa nắng gì cũng vậy.",
+    "The monsoon is a force of nature, not a problem to solve.": "Gió mùa là một sức mạnh của tự nhiên, không phải bài toán để giải.",
+    "She was a force of nature in the campaign.": "Cô là một nguồn sức mạnh không gì cản nổi trong chiến dịch.",
+    "A public meeting helped clear the air.": "Một cuộc họp dân đã giúp làm sáng tỏ mọi chuyện.",
+    "The report cleared the air about the leak.": "Báo cáo đã làm sáng tỏ vụ rò rỉ.",
+    "The ozone layer is slowly repairing itself.": "Tầng ozon đang tự phục hồi dần.",
+    "Banned refrigerants had thinned the ozone layer.": "Những chất làm lạnh đã bị cấm từng làm mỏng tầng ozon.",
+    "The greenhouse effect keeps the planet habitable.": "Hiệu ứng nhà kính giữ cho hành tinh này ở được.",
+    "Extra gases strengthen the greenhouse effect.": "Khí thải thêm vào làm hiệu ứng nhà kính mạnh lên.",
+    "Rice paddies release large volumes of methane.": "Ruộng lúa thải ra lượng khí mê-tan rất lớn.",
+    "The landfill now captures methane for electricity.": "Bãi rác nay thu khí mê-tan để phát điện.",
+    "Particulate matter penetrates deep into the lungs.": "Bụi mịn len sâu vào trong phổi.",
+    "Monitors measure particulate matter at street level.": "Các trạm quan trắc đo bụi mịn ngay tầm mặt đường.",
+    "Too much fertiliser washes straight into the river.": "Bón phân quá tay thì phân trôi thẳng xuống sông.",
+    "Farmers apply fertiliser twice in the growing season.": "Nông dân bón phân hai lần trong vụ.",
+    "Three pesticides were banned after the bee surveys.": "Ba loại thuốc trừ sâu bị cấm sau các đợt khảo sát đàn ong.",
+    "Pesticides drift far beyond the sprayed field.": "Thuốc trừ sâu bay xa khỏi thửa ruộng được phun.",
+    "Drip irrigation halves the water a crop needs.": "Tưới nhỏ giọt giảm một nửa lượng nước cây trồng cần.",
+    "Irrigation turned the plain into farmland.": "Thủy lợi đã biến vùng đồng bằng này thành đất canh tác.",
+    "Monoculture leaves a crop defenceless against disease.": "Độc canh khiến cây trồng không chống đỡ nổi dịch bệnh.",
+    "The estate moved away from monoculture in 2010.": "Điền trang bỏ lối độc canh từ năm 2010.",
+    "Crop rotation restores nitrogen without fertiliser.": "Luân canh trả lại đạm cho đất mà không cần phân bón.",
+    "The cooperative introduced crop rotation last season.": "Hợp tác xã đưa luân canh vào áp dụng từ vụ trước.",
+    "Overfishing emptied the bay within a generation.": "Đánh bắt quá mức làm trống cả vịnh chỉ trong một thế hệ.",
+    "Quotas were set to curb overfishing.": "Hạn ngạch được đặt ra để kìm nạn đánh bắt quá mức.",
+    "Poaching rose sharply when patrols were cut.": "Nạn săn trộm tăng vọt khi các đợt tuần tra bị cắt giảm.",
+    "Rangers combat poaching with night patrols.": "Kiểm lâm chống săn trộm bằng những đợt tuần đêm.",
+    "Illegal logging strips the slopes above the village.": "Khai thác gỗ trái phép làm trụi các sườn dốc phía trên làng.",
+    "Satellite images expose illegal logging within days.": "Ảnh vệ tinh phát hiện khai thác gỗ trái phép chỉ sau vài ngày.",
+    "The oil spill coated sixty kilometres of coast.": "Vụ tràn dầu phủ kín sáu mươi cây số bờ biển.",
+    "Booms contained the oil spill within a day.": "Phao quây đã khoanh được vệt dầu loang trong vòng một ngày.",
+    "Nuclear waste stays dangerous for millennia.": "Chất thải hạt nhân còn nguy hiểm suốt hàng nghìn năm.",
+    "No country has solved how to store nuclear waste.": "Chưa nước nào giải được bài toán cất giữ chất thải hạt nhân.",
+    "Microplastics have been found in rainwater.": "Người ta đã tìm thấy vi nhựa trong nước mưa.",
+    "Shellfish ingest microplastics with their food.": "Động vật có vỏ nuốt vi nhựa lẫn trong thức ăn.",
+    "The water table has fallen eight metres since 1990.": "Mực nước ngầm đã tụt tám mét kể từ năm 1990.",
+    "Wet-season flooding recharges the water table.": "Ngập lụt mùa mưa bổ sung lại mực nước ngầm.",
+    "Asphalt and glass create an urban heat island.": "Nhựa đường và kính tạo nên đảo nhiệt đô thị.",
+    "Street trees cool the heat island by several degrees.": "Cây trên phố làm dịu đảo nhiệt xuống vài độ.",
+    "Air quality improves within days of a traffic ban.": "Chất lượng không khí cải thiện chỉ vài ngày sau lệnh cấm xe.",
+    "Schools now check air quality before outdoor lessons.": "Trường học nay kiểm tra chất lượng không khí trước giờ học ngoài trời.",
+    "Changes in land use explain most of the carbon loss.": "Thay đổi trong sử dụng đất giải thích phần lớn lượng carbon mất đi.",
+    "The council plans land use for twenty years ahead.": "Hội đồng quy hoạch sử dụng đất cho hai mươi năm tới.",
+    "Recycling turns waste back into raw material.": "Tái chế biến rác trở lại thành nguyên liệu.",
+    "The factory imports most of its raw materials.": "Nhà máy nhập phần lớn nguyên liệu thô.",
+    "Methane is a by-product of digestion.": "Khí mê-tan là sản phẩm phụ của quá trình tiêu hóa.",
+    "The heat is a useful by-product of generation.": "Nhiệt tỏa ra là một sản phẩm phụ có ích của việc phát điện.",
+    "Blocked drainage turned the street into a river.": "Cống tắc biến con phố thành dòng sông.",
+    "Improving drainage cost less than a flood wall.": "Cải tạo hệ thống thoát nước rẻ hơn xây một bức tường chắn lũ.",
+    "Rewilding returned beavers to the catchment.": "Dự án hoang dã hóa đã đưa hải ly trở lại lưu vực.",
+    "A rewilding project now covers the whole estate.": "Một dự án hoang dã hóa nay phủ khắp điền trang.",
+    "The seed bank stores forty thousand varieties.": "Ngân hàng hạt giống lưu giữ bốn mươi nghìn giống.",
+    "A national seed bank protects local rice strains.": "Ngân hàng hạt giống quốc gia bảo tồn các giống lúa bản địa.",
+    "Access is closed during the breeding season.": "Khu vực này đóng cửa trong mùa sinh sản.",
+    "Jet skis disturb the breeding season on the sandbanks.": "Mô tô nước quấy phá mùa sinh sản trên các bãi cát.",
+    "The dam blocked an ancient migration route.": "Con đập chặn mất một tuyến di cư lâu đời.",
+    "Geese follow the same migration route each autumn.": "Đàn ngỗng theo đúng tuyến di cư ấy vào mỗi mùa thu.",
+    "Contractors dumped rubble in the stream bed.": "Nhà thầu đổ xà bần xuống lòng suối.",
+    "Chemicals were dumped at sea for decades.": "Hóa chất bị đổ ra biển suốt nhiều thập niên.",
+    "Diesel leaked into the groundwater for months.": "Dầu diesel rò xuống nước ngầm suốt mấy tháng.",
+    "The pipeline leaks at three separate joints.": "Đường ống rò ở ba mối nối khác nhau.",
+    "The tanker spilled four thousand tonnes.": "Con tàu làm tràn bốn nghìn tấn.",
+    "Slurry spilled from the tank into the ditch.": "Nước thải chăn nuôi tràn từ bể ra mương.",
+    "Farmers drained the marsh to plant maize.": "Nông dân tháo nước đầm lầy để trồng ngô.",
+    "The whole valley drains into one small river.": "Cả thung lũng đổ nước về một con sông nhỏ.",
+    "Waves erode the cliff by a metre each year.": "Sóng bào mòn vách đá mỗi năm một mét.",
+    "The path has been eroded down to bare rock.": "Lối mòn đã bị bào tới trơ đá.",
+    "Glaciers melt earlier every spring.": "Sông băng tan sớm hơn vào mỗi mùa xuân.",
+    "Warm rain melted the snowpack in two days.": "Mưa ấm làm tan lớp tuyết tích chỉ trong hai ngày.",
+    "Permafrost is thawing across the north.": "Tầng đất đóng băng vĩnh cửu đang tan khắp miền bắc.",
+    "An early thaw released stored methane.": "Một đợt tan băng sớm đã giải phóng lượng mê-tan tích tụ.",
+    "Algae bloom whenever nitrates spike.": "Tảo nở hoa mỗi khi nồng độ nitrat tăng vọt.",
+    "The lake blooms green by midsummer.": "Mặt hồ xanh rợp tảo vào giữa hè.",
+    "Terns breed on only two islands here.": "Nhạn biển chỉ sinh sản ở hai hòn đảo tại đây.",
+    "Scientists bred a rice variety that tolerates salt.": "Các nhà khoa học đã lai tạo một giống lúa chịu mặn.",
+    "Storks migrate south in late September.": "Cò di cư về phương nam vào cuối tháng Chín.",
+    "Fish can no longer migrate upstream.": "Cá không còn ngược dòng lên được nữa.",
+    "Sheep graze the uplands all summer.": "Cừu gặm cỏ trên vùng cao suốt mùa hè.",
+    "Overgrazing has stripped the hillside bare.": "Chăn thả quá mức đã làm sườn đồi trơ trụi.",
+    "Ploughing wet soil destroys its structure.": "Cày đất ướt làm hỏng kết cấu của đất.",
+    "The field is ploughed only once a year now.": "Giờ thửa ruộng này mỗi năm chỉ cày một lần.",
+    "Canals irrigate forty thousand hectares.": "Kênh mương tưới cho bốn mươi nghìn héc ta.",
+    "The orchard is irrigated at night to cut evaporation.": "Vườn cây được tưới vào ban đêm để giảm bốc hơi.",
+    "Seasonal flooding brings silt to the fields.": "Ngập lụt theo mùa mang phù sa về đồng.",
+    "Demand for water is strongly seasonal.": "Nhu cầu nước thay đổi rất rõ theo mùa.",
+    "Coastal erosion has taken two rows of houses.": "Xói lở bờ biển đã cuốn đi hai dãy nhà.",
+    "Coastal waters warm faster than the open sea.": "Vùng nước ven bờ ấm lên nhanh hơn ngoài khơi.",
+    "Tropical forest stores more carbon per hectare.": "Rừng nhiệt đới giữ được nhiều carbon hơn trên mỗi héc ta.",
+    "A tropical storm crossed the coast on Tuesday.": "Một cơn bão nhiệt đới đổ bộ vào bờ hôm thứ Ba.",
+    "Salt left the paddy barren for a decade.": "Muối làm thửa ruộng bạc màu suốt một thập niên.",
+    "Barren slopes are the first to slip in heavy rain.": "Sườn đồi trơ trụi là nơi sạt đầu tiên khi mưa lớn.",
+    "Dense forest once covered the whole ridge.": "Rừng rậm từng phủ kín cả dải núi.",
+    "Dense smoke closed the airport.": "Khói dày đặc khiến sân bay phải đóng cửa.",
+    "Nuclear and wind are both carbon-free at the point of use.": "Điện hạt nhân và điện gió đều không thải carbon lúc sử dụng.",
+    "A fully carbon-free grid needs cheap storage.": "Một lưới điện hoàn toàn không carbon cần chỗ trữ điện rẻ.",
+    "The ban had far-reaching consequences for farming.": "Lệnh cấm để lại hệ quả sâu rộng cho ngành nông nghiệp.",
+    "Far-reaching reform of water pricing is overdue.": "Một cuộc cải cách sâu rộng về giá nước lẽ ra phải làm từ lâu.",
+    "Lowland meadows lose biodiversity faster than uplands.": "Đồng cỏ vùng thấp mất đa dạng sinh học nhanh hơn vùng cao.",
+    "The lake lost most of its biodiversity in ten years.": "Hồ này mất phần lớn đa dạng sinh học chỉ trong mười năm.",
+    "The ruling sets a precedent for future spills.": "Phán quyết tạo tiền lệ cho các vụ tràn dầu sau này.",
+    "Compensating the village set an important precedent.": "Việc đền bù cho dân làng đã tạo một tiền lệ quan trọng.",
+    "The agency drew up a plan for the whole catchment.": "Cơ quan chức năng lập kế hoạch cho cả lưu vực.",
+    "Each district draws up its own flood plan.": "Mỗi huyện tự lập kế hoạch chống lũ của mình.",
+    "The policy strikes a balance between jobs and clean air.": "Chính sách này dung hòa giữa việc làm và không khí sạch.",
+    "Planners must strike a balance between housing and green space.": "Nhà quy hoạch phải dung hòa giữa nhà ở và không gian xanh."
+  }
+}

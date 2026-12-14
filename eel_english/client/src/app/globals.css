@@ -1,0 +1,202 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Typography is language-aware: Vietnamese gets a clear, diacritic-friendly
+   sans; English gets a tighter editorial sans. Tailwind font utilities read
+   these variables, so the whole app changes together when the learner toggles
+   VI / EN. */
+:root {
+  --font-body: 'Noto Sans', 'Segoe UI', sans-serif;
+  --font-display: 'Noto Sans', 'Segoe UI', sans-serif;
+  --font-reading: 'Noto Sans', 'Segoe UI', sans-serif;
+}
+
+html[data-language="en"] {
+  --font-body: 'DM Sans', 'Inter', system-ui, sans-serif;
+  --font-display: 'DM Sans', 'Inter', system-ui, sans-serif;
+  --font-reading: 'DM Sans', 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  html[data-text-size="s"] {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  html[data-text-size="m"] {
+    font-size: 16.5px;
+    line-height: 1.68;
+  }
+  html[data-text-size="l"] {
+    font-size: 18.5px;
+    line-height: 1.74;
+  }
+
+  body {
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    background-color: #F4F8F7;
+    color: #183033;
+    font-size: 1rem;
+    line-height: 1.6;
+    letter-spacing: -0.005em;
+  }
+
+  .dark body {
+    background-color: #0F1C20;
+    color: #E8F0EE;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    line-height: 1.26;
+  }
+}
+
+/* The product uses a text-first interface. Keep controls explicit and remove
+   decorative icon glyphs so labels remain readable at every breakpoint. */
+svg.lucide {
+  display: none !important;
+}
+
+button:has(> svg.lucide:only-child)::after {
+  content: attr(aria-label);
+  font-size: 0.8rem;
+  line-height: 1.25;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+button:has(> svg.lucide:only-child)[title]::after {
+  content: attr(title);
+}
+
+/* The header theme switch is intentionally icon-only. Keep the global
+   text-first fallback for legacy icon buttons, but make this explicit control
+   render as a clean visual button with its label available to assistive tech
+   and as a native tooltip. */
+button.icon-control > svg.lucide {
+  display: block !important;
+  flex: 0 0 auto;
+}
+
+button.icon-control:has(> svg.lucide:only-child)::after {
+  content: none;
+  display: none;
+}
+
+/* Meaningful controls keep their visual icon. The old text-first fallback is
+   still preserved for legacy icon-only buttons, while close/open/auth actions
+   explicitly opt in with `icon-visible`. */
+.icon-visible > svg.lucide,
+.icon-visible svg.lucide,
+.auth-page svg.auth-icon {
+  display: block !important;
+  flex: 0 0 auto;
+}
+
+button.icon-visible:has(> svg.lucide:only-child)::after {
+  content: none;
+  display: none;
+}
+
+/* Readability floor for compact utility labels. The interface uses these
+   tokens in status chips and coach diagnostics; keeping them above 12px makes
+   the dense learning screens easier to scan without enlarging headings. */
+@layer utilities {
+  .text-\[9px\] {
+    font-size: 0.7rem;
+    line-height: 1.35;
+  }
+
+  .text-\[10px\] {
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+
+  .text-\[11px\] {
+    font-size: 0.8125rem;
+    line-height: 1.45;
+  }
+
+  .text-xs {
+    font-size: 0.8125rem;
+    line-height: 1.5;
+  }
+}
+
+/* English Learning Utility Components */
+@layer components {
+  /* Phonetic IPA transcript badge */
+  .ipa-badge {
+    @apply font-mono text-[13px] tracking-wide text-accent-700 dark:text-accent-200 bg-accent-50 dark:bg-accent-700/20 px-2.5 py-0.5 rounded-md border border-accent-200 dark:border-accent-700/30 inline-flex items-center gap-1;
+  }
+
+  /* Warm Editorial Card */
+  .card-editorial {
+    @apply bg-editorial-creamSoft dark:bg-editorial-darkSoft border border-editorial-sand/90 dark:border-editorial-sandDark rounded-2xl shadow-editorial transition-all;
+  }
+
+  /* Older modules use this name; keep the same surface language everywhere. */
+  .academic-card {
+    @apply bg-editorial-creamSoft dark:bg-editorial-darkSoft border border-editorial-sand/90 dark:border-editorial-sandDark rounded-2xl shadow-editorial transition-all;
+  }
+}
+
+@layer base {
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid theme('colors.accent.400');
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: theme('colors.accent.200');
+    color: theme('colors.editorial.ink');
+  }
+}
+
+/* Sound wave animation for audio playback */
+@keyframes soundwave {
+  0%, 100% { height: 4px; }
+  50% { height: 16px; }
+}
+
+.soundwave-bar {
+  animation: soundwave 0.8s ease-in-out infinite;
+}
+.soundwave-bar:nth-child(2) { animation-delay: 0.12s; }
+.soundwave-bar:nth-child(3) { animation-delay: 0.24s; }
+.soundwave-bar:nth-child(4) { animation-delay: 0.36s; }
+
+/* Custom clean scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}

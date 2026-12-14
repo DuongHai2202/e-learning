@@ -1,0 +1,30 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>ECU — English Club of UTT</title>
+  <desc>ECU English Club of UTT circular navy and cyan mark.</desc>
+  <defs>
+    <radialGradient id="ecu-surface" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(82 54) rotate(52) scale(224)">
+      <stop stop-color="#17264D"/>
+      <stop offset="1" stop-color="#07142E"/>
+    </radialGradient>
+    <linearGradient id="ecu-ring" x1="40" y1="26" x2="218" y2="234" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#008CD1"/>
+      <stop offset="0.52" stop-color="#0A4D9B"/>
+      <stop offset="1" stop-color="#0073B5"/>
+    </linearGradient>
+    <linearGradient id="ecu-mark" x1="70" y1="78" x2="166" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B8FFF0"/>
+      <stop offset="1" stop-color="#10C9D5"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="119" fill="#07142E" stroke="#061022" stroke-width="3"/>
+  <circle cx="128" cy="128" r="111" fill="url(#ecu-surface)" stroke="url(#ecu-ring)" stroke-width="7"/>
+  <g stroke="url(#ecu-mark)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M69 95H137L119 113H87L69 95Z"/>
+    <path d="M72 95L97 119L72 143H137"/>
+    <path d="M137 95L112 119L137 143H72"/>
+    <path d="M82 151H151"/>
+    <path d="M74 160H144"/>
+  </g>
+  <text x="151" y="126" fill="#F6FAFF" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="300" letter-spacing="1">ECU</text>
+  <text x="128" y="184" fill="#66D5D9" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" text-anchor="middle">ENGLISH CLUB OF UTT</text>
+</svg>

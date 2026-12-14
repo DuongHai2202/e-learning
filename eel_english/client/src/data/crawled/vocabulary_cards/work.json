@@ -1,0 +1,2637 @@
+{
+  "classes": [
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Collocation · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "labour market",
+      "thị trường lao động",
+      "danh từ đếm được, thường số ít; enter/a tight + labour market",
+      [
+        "The labour market tightened as migration slowed.",
+        "Graduates enter the labour market with heavy debt."
+      ],
+      "ˈleɪbə ˈmɑːkɪt",
+      0
+    ],
+    [
+      "workforce",
+      "lực lượng lao động",
+      "danh từ đếm được; a skilled/shrink + the workforce",
+      [
+        "Half the workforce is over fifty.",
+        "The factory cut its workforce by a third."
+      ],
+      "ˈwɜːkfɔːs",
+      1
+    ],
+    [
+      "labour shortage",
+      "tình trạng thiếu lao động",
+      "danh từ đếm được; face/ease + a labour shortage",
+      [
+        "Farms face a labour shortage every harvest.",
+        "Higher wages eased the labour shortage within months."
+      ],
+      "ˈleɪbə ˈʃɔːtɪdʒ",
+      0
+    ],
+    [
+      "skills shortage",
+      "thiếu hụt kĩ năng",
+      "danh từ đếm được; a skills shortage + in + N",
+      [
+        "There is a skills shortage in every technical trade.",
+        "Training schemes address the skills shortage slowly."
+      ],
+      "skɪlz ˈʃɔːtɪdʒ",
+      0
+    ],
+    [
+      "unemployment rate",
+      "tỉ lệ thất nghiệp",
+      "danh từ đếm được; the unemployment rate + rises/falls",
+      [
+        "The unemployment rate fell below four per cent.",
+        "A low unemployment rate hides a lot of part-time work."
+      ],
+      "ˌʌnɪmˈplɔɪmənt reɪt",
+      0
+    ],
+    [
+      "job vacancy",
+      "vị trí tuyển dụng còn trống",
+      "danh từ đếm được; advertise/fill + a job vacancy",
+      [
+        "The hospital advertised ninety job vacancies.",
+        "Most job vacancies here are never advertised publicly."
+      ],
+      "dʒɒb ˈveɪkənsi",
+      0
+    ],
+    [
+      "job security",
+      "sự ổn định việc làm",
+      "danh từ không đếm được; offer/lack + job security",
+      [
+        "Public service offers job security rather than high pay.",
+        "Delivery riders have almost no job security."
+      ],
+      "dʒɒb sɪˈkjʊərəti",
+      0
+    ],
+    [
+      "informal economy",
+      "khu vực kinh tế phi chính thức",
+      "danh từ đếm được, thường số ít; work in + the informal economy",
+      [
+        "A third of workers earn their living in the informal economy.",
+        "The informal economy pays no tax and offers no pension."
+      ],
+      "ɪnˈfɔːml ɪˈkɒnəmi",
+      0
+    ],
+    [
+      "gig economy",
+      "nền kinh tế việc làm tự do",
+      "danh từ đếm được, thường số ít; work in/regulate + the gig economy",
+      [
+        "The gig economy shifts every risk onto the worker.",
+        "Courts have started to regulate the gig economy."
+      ],
+      "ɡɪɡ ɪˈkɒnəmi",
+      0
+    ],
+    [
+      "zero-hours contract",
+      "hợp đồng không cam kết giờ làm",
+      "danh từ đếm được; be on/ban + a zero-hours contract",
+      [
+        "She was on a zero-hours contract for two years.",
+        "Several countries have banned zero-hours contracts."
+      ],
+      "ˈzɪərəʊ ˈaʊəz ˈkɒntrækt",
+      0
+    ],
+    [
+      "permanent contract",
+      "hợp đồng không xác định thời hạn",
+      "danh từ đếm được; offer/be given + a permanent contract",
+      [
+        "After eighteen months he was given a permanent contract.",
+        "Few new jobs come with a permanent contract."
+      ],
+      "ˈpɜːmənənt ˈkɒntrækt",
+      0
+    ],
+    [
+      "fixed-term contract",
+      "hợp đồng xác định thời hạn",
+      "danh từ đếm được; sign/renew + a fixed-term contract",
+      [
+        "Researchers move from one fixed-term contract to the next.",
+        "The fixed-term contract was not renewed."
+      ],
+      "fɪkst tɜːm ˈkɒntrækt",
+      0
+    ],
+    [
+      "probation period",
+      "thời gian thử việc",
+      "danh từ đếm được; serve/pass + a probation period",
+      [
+        "The probation period lasts three months.",
+        "She passed her probation period without a review."
+      ],
+      "prəˈbeɪʃn ˈpɪəriəd",
+      0
+    ],
+    [
+      "notice period",
+      "thời hạn báo trước (khi nghỉ việc)",
+      "danh từ đếm được; work/serve + a notice period",
+      [
+        "His notice period is a full month.",
+        "She worked her notice period before moving."
+      ],
+      "ˈnəʊtɪs ˈpɪəriəd",
+      0
+    ],
+    [
+      "redundancy",
+      "sự cắt giảm nhân sự",
+      "đếm được hoặc không; face/voluntary + redundancy",
+      [
+        "Forty staff faced redundancy in the autumn.",
+        "He took voluntary redundancy at fifty-five."
+      ],
+      "rɪˈdʌndənsi",
+      1
+    ],
+    [
+      "recruitment",
+      "việc tuyển dụng",
+      "danh từ không đếm được; a recruitment + drive/freeze",
+      [
+        "A recruitment freeze left every department short.",
+        "Recruitment takes three months from advert to start date."
+      ],
+      "rɪˈkruːtmənt",
+      1
+    ],
+    [
+      "staff retention",
+      "việc giữ chân nhân viên",
+      "danh từ không đếm được; improve/poor + staff retention",
+      [
+        "Flexible hours improved staff retention immediately.",
+        "Poor staff retention costs more than higher pay would."
+      ],
+      "stɑːf rɪˈtenʃn",
+      0
+    ],
+    [
+      "job application",
+      "đơn xin việc",
+      "danh từ đếm được; submit/reject + a job application",
+      [
+        "She submitted forty job applications in one month.",
+        "Most job applications are filtered by software first."
+      ],
+      "dʒɒb ˌæplɪˈkeɪʃn",
+      0
+    ],
+    [
+      "covering letter",
+      "thư xin việc (gửi kèm CV)",
+      "danh từ đếm được; write/tailor + a covering letter",
+      [
+        "A tailored covering letter beats a long one.",
+        "He wrote a fresh covering letter for every role."
+      ],
+      "ˈkʌvərɪŋ ˈletə",
+      0
+    ],
+    [
+      "curriculum vitae",
+      "bản lí lịch, CV",
+      "danh từ đếm được, viết tắt CV; update/send + a curriculum vitae",
+      [
+        "Her curriculum vitae runs to two pages only.",
+        "Update your curriculum vitae before you need it."
+      ],
+      "kəˈrɪkjələm ˈviːtaɪ",
+      0,
+      "Anh-Anh (viết tắt CV); Anh-Mỹ gọi là résumé."
+    ],
+    [
+      "job interview",
+      "buổi phỏng vấn xin việc",
+      "danh từ đếm được; attend/prepare for + a job interview",
+      [
+        "He had four job interviews in a single week.",
+        "Preparing for a job interview takes a full evening."
+      ],
+      "dʒɒb ˈɪntəvjuː",
+      0
+    ],
+    [
+      "shortlist",
+      "danh sách ứng viên vào vòng trong",
+      "danh từ đếm được; draw up/make + the shortlist",
+      [
+        "Six candidates made the shortlist.",
+        "The panel drew up a shortlist on Friday."
+      ],
+      "ˈʃɔːtlɪst",
+      1
+    ],
+    [
+      "job description",
+      "bản mô tả công việc",
+      "danh từ đếm được; write/match + a job description",
+      [
+        "The job description had not been updated since 2014.",
+        "Nothing in her work matched the job description."
+      ],
+      "dʒɒb dɪˈskrɪpʃn",
+      0
+    ],
+    [
+      "reference",
+      "thư giới thiệu (của người tham khảo)",
+      "danh từ đếm được; provide/check + a reference",
+      [
+        "Two references are taken up before any offer.",
+        "His former manager provided a glowing reference."
+      ],
+      "ˈrefrəns",
+      1
+    ],
+    [
+      "career path",
+      "lộ trình nghề nghiệp",
+      "danh từ đếm được; follow/a clear + career path",
+      [
+        "Nursing offers a clear career path.",
+        "She left a safe career path to start a workshop."
+      ],
+      "kəˈrɪə pɑːθ",
+      0
+    ],
+    [
+      "career break",
+      "quãng nghỉ trong sự nghiệp",
+      "danh từ đếm được; take/return from + a career break",
+      [
+        "She took a career break to care for her father.",
+        "Returning from a career break is hardest after five years."
+      ],
+      "kəˈrɪə breɪk",
+      0
+    ],
+    [
+      "promotion",
+      "sự thăng chức",
+      "đếm được hoặc không; get/be passed over for + promotion",
+      [
+        "He got a promotion within a year.",
+        "She was passed over for promotion twice."
+      ],
+      "prəˈməʊʃn",
+      1
+    ],
+    [
+      "performance review",
+      "buổi đánh giá hiệu suất",
+      "danh từ đếm được; have/conduct + a performance review",
+      [
+        "The performance review happens every six months.",
+        "Managers conduct a performance review with each team member."
+      ],
+      "pəˈfɔːməns rɪˈvjuː",
+      0
+    ],
+    [
+      "line manager",
+      "cấp quản lí trực tiếp",
+      "danh từ đếm được; report to/a supportive + line manager",
+      [
+        "Every new starter reports to one line manager.",
+        "A supportive line manager matters more than the salary."
+      ],
+      "laɪn ˈmænɪdʒə",
+      0
+    ],
+    [
+      "graduate scheme",
+      "chương trình tuyển dụng người mới tốt nghiệp",
+      "danh từ đếm được; apply for/join + a graduate scheme",
+      [
+        "The graduate scheme takes thirty people a year.",
+        "She joined a graduate scheme straight from university."
+      ],
+      "ˈɡrædʒuət skiːm",
+      0
+    ],
+    [
+      "trainee",
+      "nhân viên tập sự",
+      "danh từ đếm được; take on/a management + trainee",
+      [
+        "The firm takes on twelve trainees each autumn.",
+        "Trainees rotate through four departments."
+      ],
+      "ˌtreɪˈniː",
+      1
+    ],
+    [
+      "salary",
+      "tiền lương (cố định hằng tháng)",
+      "danh từ đếm được; earn/negotiate + a salary",
+      [
+        "The salary is paid on the last working day.",
+        "She negotiated a higher salary before accepting."
+      ],
+      "ˈsæləri",
+      1
+    ],
+    [
+      "wage",
+      "tiền công (trả theo giờ, tuần)",
+      "thường ở số nhiều; pay/cut + wages",
+      [
+        "Wages have not kept pace with rents.",
+        "The company cut wages rather than jobs."
+      ],
+      "weɪdʒ",
+      1
+    ],
+    [
+      "minimum wage",
+      "lương tối thiểu",
+      "danh từ đếm được, thường số ít; raise/earn + the minimum wage",
+      [
+        "The minimum wage rose twice in one year.",
+        "A million people earn the minimum wage or less."
+      ],
+      "ˈmɪnɪməm weɪdʒ",
+      0
+    ],
+    [
+      "living wage",
+      "mức lương đủ sống",
+      "danh từ đếm được, thường số ít; pay/campaign for + a living wage",
+      [
+        "The council pays every contractor a living wage.",
+        "Campaigners calculate the living wage city by city."
+      ],
+      "ˈlɪvɪŋ weɪdʒ",
+      0
+    ],
+    [
+      "pay rise",
+      "đợt tăng lương",
+      "danh từ đếm được; ask for/award + a pay rise",
+      [
+        "She asked for a pay rise after the audit.",
+        "Staff were awarded a two per cent pay rise."
+      ],
+      "peɪ raɪz",
+      0
+    ],
+    [
+      "bonus",
+      "khoản thưởng",
+      "danh từ đếm được; receive/withhold + a bonus",
+      [
+        "The annual bonus depends on team results.",
+        "Bonuses were withheld across the whole division."
+      ],
+      "ˈbəʊnəs",
+      1
+    ],
+    [
+      "commission",
+      "hoa hồng",
+      "danh từ không đếm được (nghĩa này); work on/earn + commission",
+      [
+        "Sales staff work mainly on commission.",
+        "He earns more in commission than in basic pay."
+      ],
+      "kəˈmɪʃn",
+      1
+    ],
+    [
+      "overtime",
+      "làm thêm giờ",
+      "danh từ không đếm được; work/be paid + overtime",
+      [
+        "Nurses worked unpaid overtime all winter.",
+        "Overtime is paid at time and a half."
+      ],
+      "ˈəʊvətaɪm",
+      1
+    ],
+    [
+      "pension",
+      "lương hưu",
+      "danh từ đếm được; draw/contribute to + a pension",
+      [
+        "He draws a pension from two employers.",
+        "Few informal workers contribute to a pension."
+      ],
+      "ˈpenʃn",
+      1
+    ],
+    [
+      "sick pay",
+      "lương nghỉ ốm",
+      "danh từ không đếm được; receive/statutory + sick pay",
+      [
+        "Statutory sick pay starts on the fourth day.",
+        "Agency staff receive no sick pay at all."
+      ],
+      "sɪk peɪ",
+      0
+    ],
+    [
+      "parental leave",
+      "nghỉ phép chăm con",
+      "danh từ không đếm được; take/shared + parental leave",
+      [
+        "Shared parental leave is still rarely used by fathers.",
+        "She took nine months of parental leave."
+      ],
+      "pəˈrentl liːv",
+      0
+    ],
+    [
+      "annual leave",
+      "phép năm",
+      "danh từ không đếm được; take/carry over + annual leave",
+      [
+        "Staff may carry over five days of annual leave.",
+        "He took his annual leave in two blocks."
+      ],
+      "ˈænjuəl liːv",
+      0
+    ],
+    [
+      "benefits package",
+      "gói phúc lợi",
+      "danh từ đếm được; offer/a generous + benefits package",
+      [
+        "The benefits package includes dental cover.",
+        "A generous benefits package offsets a modest salary."
+      ],
+      "ˈbenɪfɪts ˈpækɪdʒ",
+      0
+    ],
+    [
+      "payslip",
+      "phiếu lương",
+      "danh từ đếm được; check/issue + a payslip",
+      [
+        "Always check the payslip against your hours.",
+        "Payslips are issued electronically now."
+      ],
+      "ˈpeɪslɪp",
+      1
+    ],
+    [
+      "income tax",
+      "thuế thu nhập",
+      "danh từ không đếm được; pay/deduct + income tax",
+      [
+        "Income tax is deducted before the salary arrives.",
+        "Freelancers pay income tax twice a year."
+      ],
+      "ˈɪnkʌm tæks",
+      0
+    ],
+    [
+      "workplace",
+      "nơi làm việc",
+      "danh từ đếm được; a safe/in the + workplace",
+      [
+        "Bullying in the workplace is badly under-reported.",
+        "The workplace was redesigned around quiet rooms."
+      ],
+      "ˈwɜːkpleɪs",
+      1
+    ],
+    [
+      "company culture",
+      "văn hoá doanh nghiệp",
+      "danh từ đếm được; build/a toxic + company culture",
+      [
+        "Company culture is set by what managers tolerate.",
+        "A toxic company culture drives out the best staff."
+      ],
+      "ˈkʌmpəni ˈkʌltʃə",
+      0
+    ],
+    [
+      "teamwork",
+      "tinh thần làm việc nhóm",
+      "danh từ không đếm được; rely on/good + teamwork",
+      [
+        "The operation relies on teamwork rather than heroics.",
+        "Good teamwork saved the project after the setback."
+      ],
+      "ˈtiːmwɜːk",
+      1
+    ],
+    [
+      "hierarchy",
+      "hệ thống cấp bậc",
+      "danh từ đếm được; a flat/climb + the hierarchy",
+      [
+        "A flat hierarchy speeds up decisions.",
+        "She climbed the hierarchy in under a decade."
+      ],
+      "ˈhaɪərɑːki",
+      1
+    ],
+    [
+      "micromanagement",
+      "quản lí vi mô",
+      "danh từ không đếm được; avoid/suffer + micromanagement",
+      [
+        "Micromanagement destroys initiative within weeks.",
+        "Remote teams suffer less micromanagement, not more."
+      ],
+      "ˌmaɪkrəʊˈmænɪdʒmənt",
+      1
+    ],
+    [
+      "work-life balance",
+      "cân bằng công việc và cuộc sống",
+      "danh từ không đếm được; maintain/improve + work-life balance",
+      [
+        "Shift patterns make work-life balance impossible.",
+        "She moved jobs purely for a better work-life balance."
+      ],
+      "wɜːk laɪf ˈbæləns",
+      0
+    ],
+    [
+      "flexible working",
+      "làm việc linh hoạt",
+      "danh từ không đếm được; request/allow + flexible working",
+      [
+        "Flexible working kept many parents in the workforce.",
+        "Staff can request flexible working after six months."
+      ],
+      "ˈfleksəbl ˈwɜːkɪŋ",
+      0
+    ],
+    [
+      "open-plan office",
+      "văn phòng mở",
+      "danh từ đếm được; work in/an open-plan office",
+      [
+        "Concentration falls in an open-plan office.",
+        "They divided the open-plan office with planting."
+      ],
+      "ˈəʊpən plæn ˈɒfɪs",
+      0
+    ],
+    [
+      "staff turnover",
+      "tỉ lệ nhân viên nghỉ việc",
+      "danh từ không đếm được; high/reduce + staff turnover",
+      [
+        "Staff turnover reached forty per cent a year.",
+        "Better induction reduced staff turnover sharply."
+      ],
+      "stɑːf ˈtɜːnəʊvə",
+      0
+    ],
+    [
+      "morale",
+      "tinh thần làm việc (tập thể)",
+      "danh từ không đếm được; boost/low + morale",
+      [
+        "Morale collapsed after the second restructuring.",
+        "A simple thank-you boosts morale more than vouchers."
+      ],
+      "məˈrɑːl",
+      1
+    ],
+    [
+      "job satisfaction",
+      "mức độ hài lòng với công việc",
+      "danh từ không đếm được; high/measure + job satisfaction",
+      [
+        "Job satisfaction is highest among the lowest paid here.",
+        "The survey measures job satisfaction every spring."
+      ],
+      "dʒɒb ˌsætɪsˈfækʃn",
+      0
+    ],
+    [
+      "skills gap",
+      "khoảng cách kĩ năng",
+      "danh từ đếm được; close/identify + a skills gap",
+      [
+        "The skills gap widens fastest in construction.",
+        "Apprenticeships close the skills gap cheaply."
+      ],
+      "skɪlz ɡæp",
+      0
+    ],
+    [
+      "job sharing",
+      "chia sẻ một vị trí công việc",
+      "danh từ không đếm được; a job sharing + arrangement",
+      [
+        "Job sharing kept two experienced nurses on the ward.",
+        "The pair have a job sharing arrangement."
+      ],
+      "dʒɒb ˈʃeərɪŋ",
+      0
+    ],
+    [
+      "self-employment",
+      "việc tự làm chủ",
+      "danh từ không đếm được; move into/rise in + self-employment",
+      [
+        "Self-employment rose through the whole decade.",
+        "He moved into self-employment after redundancy."
+      ],
+      "self ɪmˈplɔɪmənt",
+      1
+    ],
+    [
+      "apply",
+      "ứng tuyển, nộp đơn",
+      "apply for + N (công việc); apply to + N (tổ chức)",
+      [
+        "She applied for nine posts before the interview.",
+        "He applied to three hospitals in the same week."
+      ],
+      "əˈplaɪ",
+      2
+    ],
+    [
+      "recruit",
+      "tuyển dụng",
+      "recruit + N; danh từ recruitment, a recruit",
+      [
+        "The service recruits two hundred drivers a year.",
+        "They recruited locally to cut turnover."
+      ],
+      "rɪˈkruːt",
+      2
+    ],
+    [
+      "hire",
+      "thuê người làm",
+      "hire + N; hire sb as + N",
+      [
+        "The firm hired her as a junior analyst.",
+        "They hire extra staff every December."
+      ],
+      "ˈhaɪə",
+      2
+    ],
+    [
+      "employ",
+      "sử dụng lao động",
+      "employ + N; danh từ employment, employer, employee",
+      [
+        "The plant employs four hundred people.",
+        "She has been employed there since 2016."
+      ],
+      "ɪmˈplɔɪ",
+      2
+    ],
+    [
+      "resign",
+      "từ chức, xin thôi việc",
+      "resign; resign from + N",
+      [
+        "He resigned two days after the audit.",
+        "She resigned from the board but kept her shares."
+      ],
+      "rɪˈzaɪn",
+      2
+    ],
+    [
+      "retire",
+      "nghỉ hưu",
+      "retire; retire from + N; danh từ retirement",
+      [
+        "Most teachers here retire at sixty.",
+        "He retired from the force after thirty years."
+      ],
+      "rɪˈtaɪə",
+      2
+    ],
+    [
+      "dismiss",
+      "sa thải",
+      "dismiss + sb; thường ở dạng bị động",
+      [
+        "Two managers were dismissed for gross misconduct.",
+        "Nobody can be dismissed without a hearing."
+      ],
+      "dɪsˈmɪs",
+      2
+    ],
+    [
+      "promote",
+      "đề bạt, thăng chức",
+      "promote + sb + to + N; thường bị động",
+      [
+        "She was promoted to head of department.",
+        "They promote from within wherever possible."
+      ],
+      "prəˈməʊt",
+      2
+    ],
+    [
+      "delegate",
+      "phân công, giao quyền",
+      "delegate + N + to + sb",
+      [
+        "Good managers delegate the detail and keep the judgement.",
+        "He delegated the rota to his deputy."
+      ],
+      "ˈdelɪɡeɪt",
+      2
+    ],
+    [
+      "negotiate",
+      "thương lượng",
+      "negotiate + N; negotiate with + sb",
+      [
+        "The union negotiated a four per cent rise.",
+        "She negotiated with two employers at once."
+      ],
+      "nɪˈɡəʊʃieɪt",
+      2
+    ],
+    [
+      "commute",
+      "đi làm xa hằng ngày",
+      "commute to/from + N; cũng là danh từ: a long commute",
+      [
+        "He commutes ninety minutes each way.",
+        "Thousands commute into the city from the delta."
+      ],
+      "kəˈmjuːt",
+      2
+    ],
+    [
+      "freelance",
+      "làm việc tự do",
+      "freelance for + N; cũng là tính từ: a freelance editor",
+      [
+        "She freelances for three publishers.",
+        "He freelanced for a year before being hired."
+      ],
+      "ˈfriːlɑːns",
+      2
+    ],
+    [
+      "outsource",
+      "thuê ngoài",
+      "outsource + N + to + N",
+      [
+        "The council outsourced its payroll to a private firm.",
+        "Cleaning has been outsourced since 2012."
+      ],
+      "ˈaʊtsɔːs",
+      2
+    ],
+    [
+      "downsize",
+      "thu hẹp quy mô nhân sự",
+      "downsize; downsize + N",
+      [
+        "The group downsized twice in three years.",
+        "They downsized the London office by half."
+      ],
+      "ˈdaʊnsaɪz",
+      2
+    ],
+    [
+      "restructure",
+      "tái cấu trúc",
+      "restructure + N; danh từ restructuring",
+      [
+        "Management restructured the whole division.",
+        "The department was restructured without consultation."
+      ],
+      "ˌriːˈstrʌktʃə",
+      2
+    ],
+    [
+      "upskill",
+      "nâng cao tay nghề",
+      "upskill + sb; upskill in + N",
+      [
+        "The grant upskills workers in older industries.",
+        "She upskilled in data analysis while working nights."
+      ],
+      "ˈʌpskɪl",
+      2
+    ],
+    [
+      "collaborate",
+      "hợp tác làm việc",
+      "collaborate with + sb + on + N",
+      [
+        "Two teams collaborated on the redesign.",
+        "He collaborates with a lab in Singapore."
+      ],
+      "kəˈlæbəreɪt",
+      2
+    ],
+    [
+      "supervise staff",
+      "giám sát nhân viên",
+      "supervise + N; danh từ supervision",
+      [
+        "She supervises staff across three sites.",
+        "A single foreman supervises staff on the night shift."
+      ],
+      "ˈsuːpəvaɪz stɑːf",
+      3
+    ],
+    [
+      "report to",
+      "chịu sự quản lí của",
+      "report to + sb; không tách được",
+      [
+        "Six analysts report to one director.",
+        "She reports to the finance department now."
+      ],
+      "rɪˈpɔːt tuː",
+      4
+    ],
+    [
+      "self-employed",
+      "tự làm chủ",
+      "be self-employed; a self-employed + N",
+      [
+        "A fifth of the workforce is self-employed.",
+        "Self-employed drivers pay their own insurance."
+      ],
+      "self ɪmˈplɔɪd",
+      5
+    ],
+    [
+      "unemployed",
+      "thất nghiệp",
+      "be unemployed; the long-term + unemployed",
+      [
+        "He was unemployed for eleven months.",
+        "The long-term unemployed need more than a jobs fair."
+      ],
+      "ˌʌnɪmˈplɔɪd",
+      5
+    ],
+    [
+      "overqualified",
+      "có bằng cấp vượt yêu cầu",
+      "be overqualified for + N",
+      [
+        "Many graduates are overqualified for the work available.",
+        "She was told she was overqualified for the post."
+      ],
+      "ˌəʊvəˈkwɒlɪfaɪd",
+      5
+    ],
+    [
+      "understaffed",
+      "thiếu nhân sự",
+      "be understaffed; chronically understaffed",
+      [
+        "The ward is chronically understaffed at weekends.",
+        "Understaffed teams make more mistakes."
+      ],
+      "ˌʌndəˈstɑːft",
+      5
+    ],
+    [
+      "rewarding",
+      "bổ ích, mang lại sự hài lòng",
+      "a rewarding + N (career, job)",
+      [
+        "Teaching is rewarding but exhausting.",
+        "She finds the work rewarding despite the pay."
+      ],
+      "rɪˈwɔːdɪŋ",
+      5
+    ],
+    [
+      "repetitive",
+      "lặp đi lặp lại",
+      "repetitive + N (task, work, strain)",
+      [
+        "Repetitive work causes injury as surely as heavy lifting.",
+        "The task is repetitive but requires accuracy."
+      ],
+      "rɪˈpetətɪv",
+      5
+    ],
+    [
+      "stressful",
+      "gây căng thẳng",
+      "be stressful; a stressful + N",
+      [
+        "Air traffic control is the most stressful job on the list.",
+        "The first fortnight was extremely stressful."
+      ],
+      "ˈstresfl",
+      5
+    ],
+    [
+      "flexible",
+      "linh hoạt",
+      "flexible + N (hours, working)",
+      [
+        "Flexible hours suit carers and students alike.",
+        "The rota is flexible within limits."
+      ],
+      "ˈfleksəbl",
+      5
+    ],
+    [
+      "temporary",
+      "tạm thời",
+      "temporary + N (contract, staff, post)",
+      [
+        "Temporary staff covered the whole summer.",
+        "The post is temporary but may be extended."
+      ],
+      "ˈtempərəri",
+      5
+    ],
+    [
+      "competitive",
+      "cạnh tranh",
+      "competitive + N (salary, market, field)",
+      [
+        "The salary is competitive for the region.",
+        "Publishing is a famously competitive field."
+      ],
+      "kəmˈpetətɪv",
+      5
+    ],
+    [
+      "entry-level",
+      "dành cho người mới vào nghề",
+      "entry-level + N (job, post, salary)",
+      [
+        "Entry-level jobs now demand two years of experience.",
+        "The entry-level salary has barely moved."
+      ],
+      "ˈentri ˈlevl",
+      5
+    ],
+    [
+      "take on",
+      "tuyển (người); nhận làm (việc)",
+      "take on + N hoặc take + N + on; tách được",
+      [
+        "The bakery took on four school leavers.",
+        "She took too much on in her first month."
+      ],
+      "teɪk ɒn",
+      4
+    ],
+    [
+      "lay off",
+      "cho thôi việc (do cắt giảm)",
+      "lay off + N hoặc lay + N + off; tách được",
+      [
+        "The yard laid off ninety workers.",
+        "Nobody was laid off during the refit."
+      ],
+      "leɪ ɒf",
+      4
+    ],
+    [
+      "step down",
+      "từ chức, rút lui",
+      "step down; step down as + N",
+      [
+        "The chair stepped down after eight years.",
+        "He stepped down as treasurer in March."
+      ],
+      "step daʊn",
+      4
+    ],
+    [
+      "fill in",
+      "làm thay tạm thời; điền vào mẫu",
+      "fill in for + sb; fill in + N (a form)",
+      [
+        "She filled in for the receptionist all week.",
+        "Fill in the form before you join the queue."
+      ],
+      "fɪl ɪn",
+      4
+    ],
+    [
+      "hand over",
+      "bàn giao",
+      "hand over + N hoặc hand + N + over; tách được",
+      [
+        "He handed over the files on his last afternoon.",
+        "Shifts hand over at seven exactly."
+      ],
+      "hænd ˈəʊvə",
+      4
+    ],
+    [
+      "call in sick",
+      "gọi báo nghỉ ốm",
+      "call in sick; không có tân ngữ",
+      [
+        "Three drivers called in sick on the same morning.",
+        "She has never called in sick in nine years."
+      ],
+      "kɔːl ɪn sɪk",
+      4
+    ],
+    [
+      "sign off",
+      "phê duyệt, kí duyệt",
+      "sign off + N hoặc sign + N + off; tách được",
+      [
+        "The director signs off every invoice personally.",
+        "He signed the accounts off on Friday."
+      ],
+      "saɪn ɒf",
+      4
+    ],
+    [
+      "clock in",
+      "bấm thẻ vào làm",
+      "clock in; clock off khi ra",
+      [
+        "Staff clock in at the gate, not the office.",
+        "She clocked in late twice that week."
+      ],
+      "klɒk ɪn",
+      4
+    ],
+    [
+      "take over",
+      "tiếp quản",
+      "take over + N hoặc take + N + over; tách được",
+      [
+        "A larger group took over the chain in 2019.",
+        "Her deputy took over while she was away."
+      ],
+      "teɪk ˈəʊvə",
+      4
+    ],
+    [
+      "stand in for",
+      "thay thế tạm thời",
+      "stand in for + sb; không tách được",
+      [
+        "A locum stood in for the usual doctor.",
+        "He stood in for the chair at short notice."
+      ],
+      "stænd ɪn fɔː",
+      4
+    ],
+    [
+      "get ahead",
+      "thăng tiến, thành đạt",
+      "get ahead; get ahead of + N",
+      [
+        "You cannot get ahead here without a second language.",
+        "She got ahead by taking the jobs nobody wanted."
+      ],
+      "ɡet əˈhed",
+      4
+    ],
+    [
+      "go freelance",
+      "chuyển sang làm tự do",
+      "go freelance; không có tân ngữ",
+      [
+        "He went freelance after his second child.",
+        "Going freelance halved her income for a year."
+      ],
+      "ɡəʊ ˈfriːlɑːns",
+      4
+    ],
+    [
+      "put in hours",
+      "bỏ thời gian, công sức",
+      "put in + N (hours, effort); tách được",
+      [
+        "Trainees put in sixty hours a week.",
+        "She put the hours in and got the licence."
+      ],
+      "pʊt ɪn ˈaʊəz",
+      4
+    ],
+    [
+      "climb the career ladder",
+      "thăng tiến trong sự nghiệp",
+      "climb + the career ladder",
+      [
+        "He climbed the career ladder without a degree.",
+        "Women still climb the career ladder more slowly here."
+      ],
+      "klaɪm ðə kəˈrɪə ˈlædə",
+      6
+    ],
+    [
+      "a dead-end job",
+      "công việc không có triển vọng",
+      "be in/leave + a dead-end job",
+      [
+        "She left a dead-end job to retrain.",
+        "A dead-end job pays the rent and nothing more."
+      ],
+      "ə ded end dʒɒb",
+      6
+    ],
+    [
+      "land a job",
+      "kiếm được việc",
+      "land + a job + at/with + N",
+      [
+        "He landed a job with the ferry company.",
+        "She landed a job three days after graduating."
+      ],
+      "lænd ə dʒɒb",
+      6
+    ],
+    [
+      "pull one's weight",
+      "làm đủ phần việc của mình",
+      "pull one's weight (không đổi hình thức)",
+      [
+        "Everyone on the shift pulls their weight.",
+        "One person not pulling their weight sours the whole team."
+      ],
+      "pʊl wʌnz weɪt",
+      6
+    ],
+    [
+      "go the extra mile",
+      "làm hơn mức yêu cầu",
+      "go the extra mile (for + sb)",
+      [
+        "The ward staff went the extra mile every night.",
+        "She goes the extra mile for difficult customers."
+      ],
+      "ɡəʊ ðə ˈekstrə maɪl",
+      6
+    ],
+    [
+      "be snowed under",
+      "ngập đầu trong công việc",
+      "be snowed under with + N",
+      [
+        "The office is snowed under with claims.",
+        "I was snowed under for the whole quarter."
+      ],
+      "biː snəʊd ˈʌndə",
+      6
+    ],
+    [
+      "think on one's feet",
+      "ứng biến nhanh",
+      "think on one's feet",
+      [
+        "Receptionists have to think on their feet all day.",
+        "He thinks on his feet better than he writes."
+      ],
+      "θɪŋk ɒn wʌnz fiːt",
+      6
+    ],
+    [
+      "call it a day",
+      "dừng tay, thôi làm",
+      "call it a day (không đổi hình thức)",
+      [
+        "They called it a day at eight in the evening.",
+        "After thirty years he decided to call it a day."
+      ],
+      "kɔːl ɪt ə deɪ",
+      6
+    ],
+    [
+      "the nine-to-five",
+      "công việc giờ hành chính",
+      "work/escape + the nine-to-five",
+      [
+        "She escaped the nine-to-five by going freelance.",
+        "The nine-to-five no longer describes most jobs."
+      ],
+      "ðə naɪn tuː faɪv",
+      6
+    ],
+    [
+      "a stepping stone",
+      "bước đệm",
+      "be/use sth as + a stepping stone to + N",
+      [
+        "The internship was a stepping stone to a permanent post.",
+        "He used the role as a stepping stone."
+      ],
+      "ə ˈstepɪŋ stəʊn",
+      6
+    ],
+    [
+      "job hopping",
+      "nhảy việc",
+      "danh từ không đếm được; frequent + job hopping",
+      [
+        "Job hopping is no longer read as disloyalty.",
+        "Frequent job hopping raised her salary quickly."
+      ],
+      "dʒɒb ˈhɒpɪŋ",
+      0
+    ],
+    [
+      "glass ceiling",
+      "rào cản vô hình trong thăng tiến",
+      "danh từ đếm được, thường số ít; hit/break + the glass ceiling",
+      [
+        "She hit the glass ceiling at middle management.",
+        "Quotas were introduced to break the glass ceiling."
+      ],
+      "ɡlɑːs ˈsiːlɪŋ",
+      0
+    ],
+    [
+      "golden handshake",
+      "khoản trợ cấp thôi việc hậu hĩnh",
+      "danh từ đếm được; receive/a generous + golden handshake",
+      [
+        "The outgoing chief received a golden handshake.",
+        "A golden handshake of that size caused an outcry."
+      ],
+      "ˈɡəʊldən ˈhændʃeɪk",
+      0
+    ],
+    [
+      "shift work",
+      "làm việc theo ca",
+      "danh từ không đếm được; do/the effects of + shift work",
+      [
+        "Shift work disrupts sleep for years afterwards.",
+        "She has done shift work since she was twenty."
+      ],
+      "ʃɪft wɜːk",
+      0
+    ],
+    [
+      "manual labour",
+      "lao động chân tay",
+      "danh từ không đếm được; do/heavy + manual labour",
+      [
+        "Heavy manual labour wears out the back by fifty.",
+        "He did manual labour on building sites for a decade."
+      ],
+      "ˈmænjuəl ˈleɪbə",
+      0
+    ],
+    [
+      "white-collar worker",
+      "nhân viên văn phòng (cổ cồn trắng)",
+      "danh từ đếm được; đối lập blue-collar worker",
+      [
+        "White-collar workers were the first to work from home.",
+        "The strike involved both white-collar and manual staff."
+      ],
+      "waɪt ˈkɒlə ˈwɜːkə",
+      0
+    ],
+    [
+      "blue-collar worker",
+      "công nhân (cổ cồn xanh)",
+      "danh từ đếm được; đối lập white-collar worker",
+      [
+        "Blue-collar workers bore the brunt of automation.",
+        "The town was built around blue-collar work."
+      ],
+      "bluː ˈkɒlə ˈwɜːkə",
+      0
+    ],
+    [
+      "job market",
+      "thị trường việc làm",
+      "danh từ đếm được, thường số ít; enter/a crowded + job market",
+      [
+        "The job market for translators has shrunk.",
+        "She entered a crowded job market in 2009."
+      ],
+      "dʒɒb ˈmɑːkɪt",
+      0
+    ],
+    [
+      "employability",
+      "khả năng được tuyển dụng",
+      "danh từ không đếm được; improve/boost + employability",
+      [
+        "A placement year improves employability more than grades.",
+        "The course is sold on employability alone."
+      ],
+      "ɪmˌplɔɪəˈbɪləti",
+      1
+    ],
+    [
+      "work experience",
+      "kinh nghiệm làm việc",
+      "danh từ không đếm được; gain/relevant + work experience",
+      [
+        "She gained work experience in two clinics.",
+        "Relevant work experience now counts as much as a degree."
+      ],
+      "wɜːk ɪkˈspɪəriəns",
+      0
+    ],
+    [
+      "candidate",
+      "ứng viên",
+      "danh từ đếm được; a strong/interview + a candidate",
+      [
+        "Four candidates were interviewed on the same day.",
+        "The strongest candidate withdrew at the last minute."
+      ],
+      "ˈkændɪdət",
+      1
+    ],
+    [
+      "applicant",
+      "người nộp đơn",
+      "danh từ đếm được; a successful/reject + an applicant",
+      [
+        "Nine hundred applicants chased eleven places.",
+        "Successful applicants hear within a fortnight."
+      ],
+      "ˈæplɪkənt",
+      1
+    ],
+    [
+      "employer",
+      "người sử dụng lao động",
+      "danh từ đếm được; a former/the largest + employer",
+      [
+        "The port is the largest employer in the province.",
+        "Her former employer gave the reference."
+      ],
+      "ɪmˈplɔɪə",
+      1
+    ],
+    [
+      "employee",
+      "nhân viên, người lao động",
+      "danh từ đếm được; a full-time/long-serving + employee",
+      [
+        "Every employee gets the same travel allowance.",
+        "Long-serving employees were offered shares."
+      ],
+      "ɪmˈplɔɪiː",
+      1
+    ],
+    [
+      "colleague",
+      "đồng nghiệp",
+      "danh từ đếm được; a former/a senior + colleague",
+      [
+        "A colleague covered her shift without being asked.",
+        "He still meets former colleagues once a year."
+      ],
+      "ˈkɒliːɡ",
+      1
+    ],
+    [
+      "deadline",
+      "thời hạn hoàn thành",
+      "danh từ đếm được; meet/miss/a tight + deadline",
+      [
+        "They met every deadline that quarter.",
+        "A tight deadline ruins the editing stage."
+      ],
+      "ˈdedlaɪn",
+      1
+    ],
+    [
+      "target",
+      "chỉ tiêu",
+      "danh từ đếm được; set/hit/miss + a target",
+      [
+        "The team hit its sales target in November.",
+        "Unrealistic targets push people to cut corners."
+      ],
+      "ˈtɑːɡɪt",
+      1
+    ],
+    [
+      "productivity",
+      "năng suất",
+      "danh từ không đếm được; raise/low + productivity",
+      [
+        "Productivity rose after the shifts were shortened.",
+        "Low productivity here is a management problem."
+      ],
+      "ˌprɒdʌkˈtɪvəti",
+      1
+    ],
+    [
+      "output",
+      "sản lượng, khối lượng công việc",
+      "danh từ không đếm được; increase/measure + output",
+      [
+        "Output per worker doubled in five years.",
+        "You cannot measure output by hours at a desk."
+      ],
+      "ˈaʊtpʊt",
+      1
+    ],
+    [
+      "appraisal",
+      "buổi đánh giá nhân viên",
+      "danh từ đếm được; have/an annual + appraisal",
+      [
+        "His annual appraisal lasted twenty minutes.",
+        "Appraisals should not be the only feedback anyone gets."
+      ],
+      "əˈpreɪzl",
+      1
+    ],
+    [
+      "induction",
+      "buổi định hướng cho người mới",
+      "danh từ đếm được hoặc không; an induction + day/programme",
+      [
+        "Induction covers safety before anything else.",
+        "The induction day was the only training she received."
+      ],
+      "ɪnˈdʌkʃn",
+      1
+    ],
+    [
+      "job rotation",
+      "việc luân chuyển vị trí",
+      "danh từ không đếm được; introduce/through + job rotation",
+      [
+        "Job rotation keeps the night team from stagnating.",
+        "The depot introduced job rotation every quarter."
+      ],
+      "dʒɒb rəʊˈteɪʃn",
+      0
+    ],
+    [
+      "job title",
+      "chức danh",
+      "danh từ đếm được; a vague/change + a job title",
+      [
+        "Her job title changed but the work did not.",
+        "Vague job titles make pay comparisons impossible."
+      ],
+      "dʒɒb ˈtaɪtl",
+      0
+    ],
+    [
+      "remit",
+      "phạm vi trách nhiệm",
+      "danh từ đếm được; be within/fall outside + sb's remit",
+      [
+        "Staffing falls outside her remit.",
+        "The inquiry has a narrow remit."
+      ],
+      "ˈriːmɪt",
+      1
+    ],
+    [
+      "responsibility",
+      "trách nhiệm",
+      "đếm được hoặc không; take/share + responsibility for + N",
+      [
+        "He took responsibility for the error at once.",
+        "Responsibility for the rota is shared."
+      ],
+      "rɪˌspɒnsəˈbɪləti",
+      1
+    ],
+    [
+      "accountability",
+      "trách nhiệm giải trình",
+      "danh từ không đếm được; demand/clear + accountability",
+      [
+        "Nobody could identify where accountability lay.",
+        "The report demands clearer accountability."
+      ],
+      "əˌkaʊntəˈbɪləti",
+      1
+    ],
+    [
+      "autonomy",
+      "quyền tự chủ (trong công việc)",
+      "danh từ không đếm được; have/give sb + autonomy",
+      [
+        "Teachers have less autonomy than they did.",
+        "The role gives her real autonomy over the budget."
+      ],
+      "ɔːˈtɒnəmi",
+      1
+    ],
+    [
+      "initiative",
+      "tinh thần chủ động",
+      "danh từ không đếm được (nghĩa này); show/use + initiative",
+      [
+        "She showed initiative on her second day.",
+        "Scripts leave no room for initiative."
+      ],
+      "ɪˈnɪʃətɪv",
+      1
+    ],
+    [
+      "work ethic",
+      "ý thức làm việc chăm chỉ",
+      "danh từ đếm được, thường số ít; a strong + work ethic",
+      [
+        "He has a strong work ethic and poor boundaries.",
+        "A good work ethic is not the same as long hours."
+      ],
+      "wɜːk ˈeθɪk",
+      0
+    ],
+    [
+      "professionalism",
+      "tính chuyên nghiệp",
+      "danh từ không đếm được; show/lack + professionalism",
+      [
+        "The crew showed real professionalism under pressure.",
+        "Professionalism is judged in the difficult moments."
+      ],
+      "prəˈfeʃənəlɪzəm",
+      1
+    ],
+    [
+      "portfolio",
+      "hồ sơ tác phẩm",
+      "danh từ đếm được; build/present + a portfolio",
+      [
+        "Designers are hired on their portfolio, not their CV.",
+        "She built a portfolio while still studying."
+      ],
+      "pɔːtˈfəʊliəʊ",
+      1
+    ],
+    [
+      "networking",
+      "việc mở rộng quan hệ nghề nghiệp",
+      "danh từ không đếm được; a networking + event",
+      [
+        "Half the posts here are filled through networking.",
+        "He dislikes networking but does it anyway."
+      ],
+      "ˈnetwɜːkɪŋ",
+      1
+    ],
+    [
+      "trade union",
+      "công đoàn",
+      "danh từ đếm được; join/recognise + a trade union",
+      [
+        "Two thirds of the staff joined the trade union.",
+        "The firm refuses to recognise any trade union."
+      ],
+      "treɪd ˈjuːniən",
+      0
+    ],
+    [
+      "collective bargaining",
+      "thương lượng tập thể",
+      "danh từ không đếm được; through + collective bargaining",
+      [
+        "Pay is set through collective bargaining.",
+        "Collective bargaining covers fewer workers each decade."
+      ],
+      "kəˈlektɪv ˈbɑːɡɪnɪŋ",
+      0
+    ],
+    [
+      "strike",
+      "cuộc đình công",
+      "danh từ đếm được; go on/call off + a strike",
+      [
+        "Drivers went on strike for three days.",
+        "The strike was called off at midnight."
+      ],
+      "straɪk",
+      1
+    ],
+    [
+      "industrial action",
+      "hoạt động đình công, lãn công",
+      "danh từ không đếm được; take/threaten + industrial action",
+      [
+        "Staff voted to take industrial action.",
+        "Industrial action was threatened but never began."
+      ],
+      "ɪnˈdʌstriəl ˈækʃn",
+      0
+    ],
+    [
+      "picket line",
+      "hàng rào người đình công",
+      "danh từ đếm được; cross/stand on + a picket line",
+      [
+        "Nobody crossed the picket line that morning.",
+        "She stood on the picket line in the rain."
+      ],
+      "ˈpɪkɪt laɪn",
+      0
+    ],
+    [
+      "grievance",
+      "khiếu nại trong công việc",
+      "danh từ đếm được; raise/a formal + grievance",
+      [
+        "He raised a formal grievance against his manager.",
+        "Grievances are heard by an independent panel."
+      ],
+      "ˈɡriːvəns",
+      1
+    ],
+    [
+      "employment tribunal",
+      "toà án lao động",
+      "danh từ đếm được; take sb to/win at + an employment tribunal",
+      [
+        "She took the company to an employment tribunal.",
+        "The employment tribunal found in his favour."
+      ],
+      "ɪmˈplɔɪmənt traɪˈbjuːnl",
+      0
+    ],
+    [
+      "health and safety",
+      "an toàn, vệ sinh lao động",
+      "danh từ không đếm được; health and safety + rules/training",
+      [
+        "Health and safety training is repeated every year.",
+        "The site was closed on health and safety grounds."
+      ],
+      "helθ ænd ˈseɪfti",
+      0
+    ],
+    [
+      "risk assessment",
+      "đánh giá rủi ro",
+      "danh từ đếm được; carry out/complete + a risk assessment",
+      [
+        "A risk assessment is carried out before every lift.",
+        "The risk assessment had been copied from another site."
+      ],
+      "rɪsk əˈsesmənt",
+      0
+    ],
+    [
+      "protective equipment",
+      "thiết bị bảo hộ",
+      "danh từ không đếm được; wear/supply + protective equipment",
+      [
+        "Protective equipment is supplied free.",
+        "Nobody on the roof was wearing protective equipment."
+      ],
+      "prəˈtektɪv ɪˈkwɪpmənt",
+      0
+    ],
+    [
+      "occupational hazard",
+      "rủi ro nghề nghiệp",
+      "danh từ đếm được; a common/treat sth as + an occupational hazard",
+      [
+        "Deafness is an occupational hazard in the trade.",
+        "Late nights are an occupational hazard for reporters."
+      ],
+      "ˌɒkjuˈpeɪʃənl ˈhæzəd",
+      0
+    ],
+    [
+      "whistleblower",
+      "người tố giác sai phạm",
+      "danh từ đếm được; protect/a + whistleblower",
+      [
+        "The whistleblower lost her job within a month.",
+        "The law protects whistleblowers in theory only."
+      ],
+      "ˈwɪslbləʊə",
+      1
+    ],
+    [
+      "code of conduct",
+      "quy tắc ứng xử",
+      "danh từ đếm được; breach/sign + a code of conduct",
+      [
+        "Every contractor signs the code of conduct.",
+        "He breached the code of conduct twice."
+      ],
+      "kəʊd ɒv kənˈdʌkt",
+      0
+    ],
+    [
+      "confidentiality agreement",
+      "cam kết bảo mật",
+      "danh từ đếm được; sign/be bound by + a confidentiality agreement",
+      [
+        "Staff sign a confidentiality agreement on day one.",
+        "She is bound by a confidentiality agreement."
+      ],
+      "ˌkɒnfɪˌdenʃiˈæləti əˈɡriːmənt",
+      0
+    ],
+    [
+      "four-day week",
+      "tuần làm việc bốn ngày",
+      "danh từ đếm được; trial/move to + a four-day week",
+      [
+        "The council trialled a four-day week for a year.",
+        "Output held steady under the four-day week."
+      ],
+      "fɔː deɪ wiːk",
+      0
+    ],
+    [
+      "hybrid working",
+      "làm việc kết hợp (văn phòng, từ xa)",
+      "danh từ không đếm được; adopt/a hybrid working + model",
+      [
+        "Hybrid working means two days in the office.",
+        "They adopted hybrid working permanently."
+      ],
+      "ˈhaɪbrɪd ˈwɜːkɪŋ",
+      0
+    ],
+    [
+      "hot-desking",
+      "dùng chỗ ngồi luân phiên",
+      "danh từ không đếm được; introduce + hot-desking",
+      [
+        "Hot-desking saved rent and cost goodwill.",
+        "The floor was redesigned for hot-desking."
+      ],
+      "hɒt ˈdeskɪŋ",
+      1
+    ],
+    [
+      "coworking space",
+      "không gian làm việc chung",
+      "danh từ đếm được; rent/work from + a coworking space",
+      [
+        "She rents a desk in a coworking space.",
+        "Coworking spaces filled the empty shop units."
+      ],
+      "ˌkəʊˈwɜːkɪŋ speɪs",
+      0
+    ],
+    [
+      "secondment",
+      "sự biệt phái (điều động tạm thời)",
+      "danh từ đếm được; be on/a six-month + secondment",
+      [
+        "He is on secondment to the ministry.",
+        "A six-month secondment turned into a transfer."
+      ],
+      "sɪˈkɒndmənt",
+      1
+    ],
+    [
+      "sabbatical",
+      "kì nghỉ phép dài hạn",
+      "danh từ đếm được; take/be on + a sabbatical",
+      [
+        "She took a sabbatical to finish the book.",
+        "Sabbaticals are unpaid after the first term."
+      ],
+      "səˈbætɪkl",
+      1
+    ],
+    [
+      "relocation",
+      "việc chuyển nơi làm việc",
+      "danh từ đếm được hoặc không; a relocation + package/allowance",
+      [
+        "The relocation package covers three months of rent.",
+        "Relocation was the condition of the promotion."
+      ],
+      "ˌriːləʊˈkeɪʃn",
+      1
+    ],
+    [
+      "work permit",
+      "giấy phép lao động",
+      "danh từ đếm được; apply for/hold + a work permit",
+      [
+        "He holds a work permit valid for two years.",
+        "Applying for a work permit takes four months."
+      ],
+      "wɜːk pəˈmɪt",
+      0
+    ],
+    [
+      "labour law",
+      "luật lao động",
+      "danh từ đếm được hoặc không; breach/tighten + labour law",
+      [
+        "Labour law was tightened after the fire.",
+        "The agency breached labour law repeatedly."
+      ],
+      "ˈleɪbə lɔː",
+      0
+    ],
+    [
+      "employment contract",
+      "hợp đồng lao động",
+      "danh từ đếm được; sign/a clause in + an employment contract",
+      [
+        "Read the employment contract before you sign it.",
+        "One clause in the employment contract is unlawful."
+      ],
+      "ɪmˈplɔɪmənt ˈkɒntrækt",
+      0
+    ],
+    [
+      "trial shift",
+      "ca làm thử",
+      "danh từ đếm được; do/an unpaid + trial shift",
+      [
+        "Unpaid trial shifts are common in kitchens.",
+        "She did a trial shift on the Saturday."
+      ],
+      "ˈtraɪəl ʃɪft",
+      0
+    ],
+    [
+      "headhunter",
+      "chuyên viên săn đầu người",
+      "danh từ đếm được; be approached by + a headhunter",
+      [
+        "A headhunter approached her twice that year.",
+        "Headhunters work only at the top of the scale."
+      ],
+      "ˈhedhʌntə",
+      1
+    ],
+    [
+      "recruitment agency",
+      "công ti tuyển dụng",
+      "danh từ đếm được; register with/use + a recruitment agency",
+      [
+        "He registered with three recruitment agencies.",
+        "The hospital uses a recruitment agency for night cover."
+      ],
+      "rɪˈkruːtmənt ˈeɪdʒənsi",
+      0
+    ],
+    [
+      "job fair",
+      "hội chợ việc làm",
+      "danh từ đếm được; attend/hold + a job fair",
+      [
+        "The college holds a job fair every February.",
+        "She attended the job fair and left with two interviews."
+      ],
+      "dʒɒb feə",
+      0
+    ],
+    [
+      "aptitude test",
+      "bài kiểm tra năng lực",
+      "danh từ đếm được; sit/pass + an aptitude test",
+      [
+        "Every applicant sits an aptitude test first.",
+        "He passed the aptitude test but failed the interview."
+      ],
+      "ˈæptɪtjuːd test",
+      0
+    ],
+    [
+      "assessment centre",
+      "vòng đánh giá tập trung",
+      "danh từ đếm được; attend/a one-day + assessment centre",
+      [
+        "The assessment centre lasts a full day.",
+        "Candidates attend an assessment centre in groups of eight."
+      ],
+      "əˈsesmənt ˈsentə",
+      0
+    ],
+    [
+      "onboarding",
+      "quy trình hội nhập nhân viên mới",
+      "danh từ không đếm được; improve/an onboarding + process",
+      [
+        "Onboarding here takes a single afternoon.",
+        "Better onboarding cut early resignations by half."
+      ],
+      "ˈɒnbɔːdɪŋ",
+      1
+    ],
+    [
+      "exit interview",
+      "phỏng vấn khi rời công ti",
+      "danh từ đếm được; conduct/hold + an exit interview",
+      [
+        "Her exit interview changed nothing.",
+        "Exit interviews are held with every leaver."
+      ],
+      "ˈeksɪt ˈɪntəvjuː",
+      0
+    ],
+    [
+      "appoint",
+      "bổ nhiệm",
+      "appoint + sb + as/to + N; thường bị động",
+      [
+        "She was appointed as acting head in July.",
+        "They appointed an outsider to the role."
+      ],
+      "əˈpɔɪnt",
+      2
+    ],
+    [
+      "redeploy",
+      "điều chuyển sang việc khác",
+      "redeploy + sb + to + N",
+      [
+        "Forty staff were redeployed rather than dismissed.",
+        "The council redeployed her to the housing team."
+      ],
+      "ˌriːdɪˈplɔɪ",
+      2
+    ],
+    [
+      "shadow",
+      "theo sát để học việc",
+      "shadow + sb; cũng là danh từ job shadowing",
+      [
+        "New recruits shadow a senior nurse for a week.",
+        "He shadowed the duty manager every Friday."
+      ],
+      "ˈʃædəʊ",
+      2
+    ],
+    [
+      "moonlight",
+      "làm thêm việc tay trái",
+      "moonlight as + N",
+      [
+        "Several drivers moonlight as couriers.",
+        "She moonlighted as a tutor for two years."
+      ],
+      "ˈmuːnlaɪt",
+      2
+    ],
+    [
+      "retrain",
+      "học nghề mới, đào tạo lại",
+      "retrain; retrain as + N",
+      [
+        "He retrained as an electrician at forty.",
+        "Miners were promised funds to retrain."
+      ],
+      "ˌriːˈtreɪn",
+      2
+    ],
+    [
+      "headhunt",
+      "săn đầu người",
+      "headhunt + sb; thường bị động",
+      [
+        "She was headhunted by a rival firm.",
+        "They headhunt engineers straight out of the labs."
+      ],
+      "ˈhedhʌnt",
+      2
+    ],
+    [
+      "knuckle down",
+      "dốc sức làm việc",
+      "knuckle down; knuckle down to + N",
+      [
+        "He knuckled down after the first warning.",
+        "The team knuckled down to the backlog."
+      ],
+      "ˈnʌkl daʊn",
+      4
+    ],
+    [
+      "muck in",
+      "xắn tay cùng làm",
+      "muck in; muck in with + sb",
+      [
+        "Everyone mucks in when a delivery arrives.",
+        "The manager mucked in with the cleaning."
+      ],
+      "mʌk ɪn",
+      4
+    ],
+    [
+      "step up",
+      "nhận thêm trọng trách",
+      "step up; step up to + N",
+      [
+        "Two juniors stepped up while she was ill.",
+        "He stepped up to the deputy role overnight."
+      ],
+      "step ʌp",
+      4
+    ],
+    [
+      "pitch in",
+      "góp sức",
+      "pitch in; pitch in with + N",
+      [
+        "Neighbours pitched in during the harvest.",
+        "Everyone pitched in with the stocktake."
+      ],
+      "pɪtʃ ɪn",
+      4
+    ],
+    [
+      "bow out",
+      "rút lui",
+      "bow out; bow out of + N",
+      [
+        "She bowed out after the merger.",
+        "He bowed out of the race for chair."
+      ],
+      "baʊ aʊt",
+      4
+    ],
+    [
+      "clock off",
+      "bấm thẻ ra về",
+      "clock off; đối lập clock in",
+      [
+        "Nobody clocks off before the handover.",
+        "They clocked off at three on Fridays."
+      ],
+      "klɒk ɒf",
+      4
+    ],
+    [
+      "take time off",
+      "nghỉ làm một thời gian",
+      "take time off (work); tách được",
+      [
+        "She took time off after the funeral.",
+        "He has taken no time off since January."
+      ],
+      "teɪk taɪm ɒf",
+      4
+    ],
+    [
+      "salaried",
+      "ăn lương cố định",
+      "a salaried + N (post, employee)",
+      [
+        "A salaried post brought stability at last.",
+        "Salaried staff do not record their hours."
+      ],
+      "ˈsælərid",
+      5
+    ],
+    [
+      "casual",
+      "thời vụ, không thường xuyên",
+      "casual + N (work, labour, staff)",
+      [
+        "Casual work pays the fare and little else.",
+        "The farm employs casual labour in August."
+      ],
+      "ˈkæʒuəl",
+      5
+    ],
+    [
+      "part-time",
+      "làm việc bán thời gian",
+      "part-time + N; cũng là trạng từ work part-time",
+      [
+        "Two part-time posts replaced one full job.",
+        "She works part-time while studying."
+      ],
+      "pɑːt taɪm",
+      5
+    ],
+    [
+      "full-time",
+      "làm việc toàn thời gian",
+      "full-time + N; cũng là trạng từ work full-time",
+      [
+        "He returned to full-time work in April.",
+        "Only full-time staff join the pension scheme."
+      ],
+      "fʊl taɪm",
+      5
+    ],
+    [
+      "redundant",
+      "bị cắt giảm (cho thôi việc)",
+      "be made redundant",
+      [
+        "Ninety workers were made redundant.",
+        "She was made redundant three weeks before Christmas."
+      ],
+      "rɪˈdʌndənt",
+      5
+    ],
+    [
+      "overworked",
+      "làm việc quá sức",
+      "be overworked; overworked and underpaid",
+      [
+        "The ward is overworked and understaffed.",
+        "Overworked staff make avoidable errors."
+      ],
+      "ˌəʊvəˈwɜːkt",
+      5
+    ],
+    [
+      "underpaid",
+      "được trả lương quá thấp",
+      "be underpaid; badly underpaid",
+      [
+        "Carers remain badly underpaid.",
+        "She was underpaid for a year before noticing."
+      ],
+      "ˌʌndəˈpeɪd",
+      5
+    ],
+    [
+      "client-facing",
+      "làm việc trực tiếp với khách hàng",
+      "a client-facing + N (role, post)",
+      [
+        "Her first client-facing role terrified her.",
+        "Client-facing staff are trained for a fortnight."
+      ],
+      "ˈklaɪənt ˈfeɪsɪŋ",
+      5
+    ],
+    [
+      "a baptism of fire",
+      "màn thử lửa đầu tiên",
+      "be/have + a baptism of fire",
+      [
+        "His first shift was a baptism of fire.",
+        "She had a baptism of fire in the complaints team."
+      ],
+      "ə ˈbæptɪzəm ɒv ˈfaɪə",
+      6
+    ],
+    [
+      "hit the ground running",
+      "bắt nhịp công việc ngay",
+      "hit the ground running",
+      [
+        "He hit the ground running in his first week.",
+        "A good handover lets a successor hit the ground running."
+      ],
+      "hɪt ðə ɡraʊnd ˈrʌnɪŋ",
+      6
+    ]
+  ],
+  "translations": {
+    "The labour market tightened as migration slowed.": "Thị trường lao động thắt lại khi dòng nhập cư chậm đi.",
+    "Graduates enter the labour market with heavy debt.": "Sinh viên tốt nghiệp bước vào thị trường lao động với khoản nợ nặng.",
+    "Half the workforce is over fifty.": "Một nửa lực lượng lao động đã ngoài năm mươi.",
+    "The factory cut its workforce by a third.": "Nhà máy cắt giảm một phần ba lực lượng lao động.",
+    "Farms face a labour shortage every harvest.": "Các nông trại thiếu nhân công vào mỗi vụ thu hoạch.",
+    "Higher wages eased the labour shortage within months.": "Lương cao hơn đã giải tỏa tình trạng thiếu nhân công chỉ trong vài tháng.",
+    "There is a skills shortage in every technical trade.": "Nghề kỹ thuật nào cũng thiếu lao động có tay nghề.",
+    "Training schemes address the skills shortage slowly.": "Các chương trình đào tạo giải quyết tình trạng thiếu tay nghề một cách chậm chạp.",
+    "The unemployment rate fell below four per cent.": "Tỷ lệ thất nghiệp giảm xuống dưới bốn phần trăm.",
+    "A low unemployment rate hides a lot of part-time work.": "Tỷ lệ thất nghiệp thấp che giấu rất nhiều việc làm bán thời gian.",
+    "The hospital advertised ninety job vacancies.": "Bệnh viện đăng tuyển chín mươi vị trí trống.",
+    "Most job vacancies here are never advertised publicly.": "Phần lớn vị trí tuyển dụng ở đây không bao giờ được đăng công khai.",
+    "Public service offers job security rather than high pay.": "Khu vực công cho sự ổn định việc làm chứ không cho lương cao.",
+    "Delivery riders have almost no job security.": "Tài xế giao hàng gần như không có gì bảo đảm công việc.",
+    "A third of workers earn their living in the informal economy.": "Một phần ba người lao động kiếm sống trong khu vực phi chính thức.",
+    "The informal economy pays no tax and offers no pension.": "Khu vực phi chính thức không đóng thuế và không có lương hưu.",
+    "The gig economy shifts every risk onto the worker.": "Kinh tế gig đẩy mọi rủi ro sang phía người lao động.",
+    "Courts have started to regulate the gig economy.": "Tòa án đã bắt đầu đưa kinh tế gig vào khuôn khổ.",
+    "She was on a zero-hours contract for two years.": "Cô làm theo hợp đồng không giờ cố định suốt hai năm.",
+    "Several countries have banned zero-hours contracts.": "Nhiều nước đã cấm loại hợp đồng không giờ cố định.",
+    "After eighteen months he was given a permanent contract.": "Sau mười tám tháng, anh được ký hợp đồng chính thức.",
+    "Few new jobs come with a permanent contract.": "Ít việc làm mới nào đi kèm hợp đồng chính thức.",
+    "Researchers move from one fixed-term contract to the next.": "Các nhà nghiên cứu chuyển từ hợp đồng có thời hạn này sang hợp đồng khác.",
+    "The fixed-term contract was not renewed.": "Hợp đồng có thời hạn đã không được gia hạn.",
+    "The probation period lasts three months.": "Thời gian thử việc kéo dài ba tháng.",
+    "She passed her probation period without a review.": "Cô qua thời gian thử việc mà không có buổi đánh giá nào.",
+    "His notice period is a full month.": "Thời gian báo trước của anh là trọn một tháng.",
+    "She worked her notice period before moving.": "Cô làm hết thời gian báo trước rồi mới chuyển đi.",
+    "Forty staff faced redundancy in the autumn.": "Bốn mươi nhân viên đối mặt với nguy cơ bị cắt giảm vào mùa thu.",
+    "He took voluntary redundancy at fifty-five.": "Ông xin nghỉ việc theo diện tự nguyện ở tuổi năm mươi lăm.",
+    "A recruitment freeze left every department short.": "Lệnh ngừng tuyển dụng khiến phòng ban nào cũng thiếu người.",
+    "Recruitment takes three months from advert to start date.": "Tuyển dụng mất ba tháng tính từ lúc đăng tin tới ngày đi làm.",
+    "Flexible hours improved staff retention immediately.": "Giờ giấc linh hoạt đã giữ chân nhân viên tốt hơn hẳn ngay lập tức.",
+    "Poor staff retention costs more than higher pay would.": "Giữ chân nhân viên kém còn tốn hơn là tăng lương.",
+    "She submitted forty job applications in one month.": "Cô nộp bốn mươi hồ sơ xin việc trong một tháng.",
+    "Most job applications are filtered by software first.": "Phần lớn hồ sơ xin việc bị phần mềm lọc trước tiên.",
+    "A tailored covering letter beats a long one.": "Một lá thư xin việc viết riêng cho vị trí đó hơn hẳn một lá thư dài.",
+    "He wrote a fresh covering letter for every role.": "Anh viết thư xin việc mới cho từng vị trí.",
+    "Her curriculum vitae runs to two pages only.": "Sơ yếu lý lịch của cô chỉ gói trong hai trang.",
+    "Update your curriculum vitae before you need it.": "Hãy cập nhật sơ yếu lý lịch trước khi bạn cần tới nó.",
+    "He had four job interviews in a single week.": "Anh có bốn buổi phỏng vấn trong một tuần.",
+    "Preparing for a job interview takes a full evening.": "Chuẩn bị cho một buổi phỏng vấn mất trọn một buổi tối.",
+    "Six candidates made the shortlist.": "Sáu ứng viên lọt vào danh sách rút gọn.",
+    "The panel drew up a shortlist on Friday.": "Hội đồng lập danh sách rút gọn vào thứ Sáu.",
+    "The job description had not been updated since 2014.": "Bản mô tả công việc chưa được cập nhật từ năm 2014.",
+    "Nothing in her work matched the job description.": "Không việc nào cô làm khớp với bản mô tả công việc.",
+    "Two references are taken up before any offer.": "Hai thư giới thiệu được xác minh trước khi có bất kỳ lời mời nào.",
+    "His former manager provided a glowing reference.": "Người quản lý cũ đã viết cho anh một thư giới thiệu rất tốt.",
+    "Nursing offers a clear career path.": "Nghề điều dưỡng có lộ trình nghề nghiệp rõ ràng.",
+    "She left a safe career path to start a workshop.": "Cô rời một lộ trình nghề nghiệp an toàn để mở xưởng riêng.",
+    "She took a career break to care for her father.": "Cô tạm nghỉ việc để chăm sóc cha.",
+    "Returning from a career break is hardest after five years.": "Quay lại sau một quãng nghỉ dài khó nhất là khi đã nghỉ năm năm.",
+    "He got a promotion within a year.": "Anh được thăng chức chỉ sau một năm.",
+    "She was passed over for promotion twice.": "Cô bị bỏ qua trong hai đợt xét thăng chức.",
+    "The performance review happens every six months.": "Kỳ đánh giá hiệu quả công việc diễn ra sáu tháng một lần.",
+    "Managers conduct a performance review with each team member.": "Quản lý đánh giá hiệu quả công việc với từng thành viên trong nhóm.",
+    "Every new starter reports to one line manager.": "Mỗi người mới vào đều báo cáo cho một quản lý trực tiếp.",
+    "A supportive line manager matters more than the salary.": "Một người quản lý biết nâng đỡ còn quan trọng hơn mức lương.",
+    "The graduate scheme takes thirty people a year.": "Chương trình tuyển sinh viên mới nhận ba mươi người mỗi năm.",
+    "She joined a graduate scheme straight from university.": "Cô vào chương trình dành cho sinh viên mới tốt nghiệp ngay sau khi ra trường.",
+    "The firm takes on twelve trainees each autumn.": "Công ty nhận mười hai thực tập sinh vào mỗi mùa thu.",
+    "Trainees rotate through four departments.": "Thực tập sinh luân chuyển qua bốn phòng ban.",
+    "The salary is paid on the last working day.": "Lương được trả vào ngày làm việc cuối cùng.",
+    "She negotiated a higher salary before accepting.": "Cô thương lượng mức lương cao hơn trước khi nhận việc.",
+    "Wages have not kept pace with rents.": "Tiền lương không theo kịp giá thuê nhà.",
+    "The company cut wages rather than jobs.": "Công ty chọn cắt lương thay vì cắt người.",
+    "The minimum wage rose twice in one year.": "Lương tối thiểu tăng hai lần chỉ trong một năm.",
+    "A million people earn the minimum wage or less.": "Một triệu người có thu nhập ở mức lương tối thiểu hoặc thấp hơn.",
+    "The council pays every contractor a living wage.": "Hội đồng trả cho mọi nhà thầu mức lương đủ sống.",
+    "Campaigners calculate the living wage city by city.": "Các nhà vận động tính mức lương đủ sống cho từng thành phố.",
+    "She asked for a pay rise after the audit.": "Cô đề nghị tăng lương sau đợt kiểm toán.",
+    "Staff were awarded a two per cent pay rise.": "Nhân viên được tăng lương hai phần trăm.",
+    "The annual bonus depends on team results.": "Thưởng cuối năm phụ thuộc vào kết quả của cả nhóm.",
+    "Bonuses were withheld across the whole division.": "Tiền thưởng bị giữ lại trên toàn bộ khối.",
+    "Sales staff work mainly on commission.": "Nhân viên bán hàng sống chủ yếu bằng hoa hồng.",
+    "He earns more in commission than in basic pay.": "Anh kiếm từ hoa hồng nhiều hơn từ lương cứng.",
+    "Nurses worked unpaid overtime all winter.": "Điều dưỡng làm thêm giờ không công suốt mùa đông.",
+    "Overtime is paid at time and a half.": "Giờ làm thêm được trả gấp rưỡi.",
+    "He draws a pension from two employers.": "Ông nhận lương hưu từ hai nơi làm việc cũ.",
+    "Few informal workers contribute to a pension.": "Ít lao động phi chính thức nào đóng góp vào quỹ hưu trí.",
+    "Statutory sick pay starts on the fourth day.": "Chế độ ốm đau theo luật bắt đầu tính từ ngày thứ tư.",
+    "Agency staff receive no sick pay at all.": "Lao động thời vụ không được trả gì khi nghỉ ốm.",
+    "Shared parental leave is still rarely used by fathers.": "Chế độ nghỉ chăm con chia đôi vẫn hiếm được người cha sử dụng.",
+    "She took nine months of parental leave.": "Cô nghỉ chín tháng để chăm con.",
+    "Staff may carry over five days of annual leave.": "Nhân viên được chuyển sang năm sau tối đa năm ngày phép.",
+    "He took his annual leave in two blocks.": "Anh chia phép năm thành hai đợt.",
+    "The benefits package includes dental cover.": "Gói phúc lợi bao gồm cả bảo hiểm nha khoa.",
+    "A generous benefits package offsets a modest salary.": "Gói phúc lợi hào phóng bù lại cho mức lương vừa phải.",
+    "Always check the payslip against your hours.": "Luôn đối chiếu phiếu lương với số giờ bạn đã làm.",
+    "Payslips are issued electronically now.": "Phiếu lương giờ được phát qua mạng.",
+    "Income tax is deducted before the salary arrives.": "Thuế thu nhập bị trừ trước khi lương về tới tay.",
+    "Freelancers pay income tax twice a year.": "Người làm tự do nộp thuế thu nhập hai lần một năm.",
+    "Bullying in the workplace is badly under-reported.": "Nạn bắt nạt nơi làm việc bị trình báo ít hơn thực tế rất nhiều.",
+    "The workplace was redesigned around quiet rooms.": "Nơi làm việc được thiết kế lại quanh các phòng yên tĩnh.",
+    "Company culture is set by what managers tolerate.": "Văn hóa công ty được định hình bởi những gì cấp quản lý cho qua.",
+    "A toxic company culture drives out the best staff.": "Văn hóa công ty độc hại đẩy những người giỏi nhất ra đi.",
+    "The operation relies on teamwork rather than heroics.": "Công việc dựa vào sự phối hợp nhóm chứ không dựa vào vài cá nhân xuất chúng.",
+    "Good teamwork saved the project after the setback.": "Phối hợp nhóm tốt đã cứu dự án sau cú vấp.",
+    "A flat hierarchy speeds up decisions.": "Bộ máy ít tầng nấc giúp ra quyết định nhanh hơn.",
+    "She climbed the hierarchy in under a decade.": "Cô leo hết các nấc thang chức vụ trong chưa đầy một thập niên.",
+    "Micromanagement destroys initiative within weeks.": "Quản lý vi mô giết chết tinh thần chủ động chỉ trong vài tuần.",
+    "Remote teams suffer less micromanagement, not more.": "Nhóm làm từ xa chịu ít sự quản lý vi mô hơn chứ không nhiều hơn.",
+    "Shift patterns make work-life balance impossible.": "Lịch làm theo ca khiến cân bằng công việc và cuộc sống thành bất khả thi.",
+    "She moved jobs purely for a better work-life balance.": "Cô đổi việc chỉ để có cân bằng công việc và cuộc sống tốt hơn.",
+    "Flexible working kept many parents in the workforce.": "Làm việc linh hoạt đã giữ được nhiều người làm cha mẹ ở lại thị trường lao động.",
+    "Staff can request flexible working after six months.": "Nhân viên được đề nghị làm việc linh hoạt sau sáu tháng.",
+    "Concentration falls in an open-plan office.": "Khả năng tập trung giảm xuống trong văn phòng không vách ngăn.",
+    "They divided the open-plan office with planting.": "Họ chia văn phòng không vách ngăn bằng những chậu cây.",
+    "Staff turnover reached forty per cent a year.": "Tỷ lệ nhân viên nghỉ việc lên tới bốn mươi phần trăm mỗi năm.",
+    "Better induction reduced staff turnover sharply.": "Khâu hướng dẫn người mới tốt hơn đã giảm mạnh tỷ lệ nghỉ việc.",
+    "Morale collapsed after the second restructuring.": "Tinh thần nhân viên sụp đổ sau đợt tái cơ cấu thứ hai.",
+    "A simple thank-you boosts morale more than vouchers.": "Một lời cảm ơn giản dị nâng tinh thần hơn cả phiếu quà tặng.",
+    "Job satisfaction is highest among the lowest paid here.": "Ở đây, mức hài lòng với công việc cao nhất lại ở nhóm lương thấp nhất.",
+    "The survey measures job satisfaction every spring.": "Khảo sát đo mức hài lòng với công việc vào mỗi mùa xuân.",
+    "The skills gap widens fastest in construction.": "Khoảng cách tay nghề giãn nhanh nhất trong ngành xây dựng.",
+    "Apprenticeships close the skills gap cheaply.": "Học nghề thu hẹp khoảng cách tay nghề với chi phí thấp.",
+    "Job sharing kept two experienced nurses on the ward.": "Chia sẻ công việc đã giữ được hai điều dưỡng giàu kinh nghiệm ở lại khoa.",
+    "The pair have a job sharing arrangement.": "Hai người có thỏa thuận chia sẻ một vị trí công việc.",
+    "Self-employment rose through the whole decade.": "Số người tự kinh doanh tăng suốt cả thập niên.",
+    "He moved into self-employment after redundancy.": "Anh chuyển sang tự kinh doanh sau khi bị cắt giảm.",
+    "She applied for nine posts before the interview.": "Cô nộp đơn vào chín vị trí trước khi được gọi phỏng vấn.",
+    "He applied to three hospitals in the same week.": "Anh nộp đơn vào ba bệnh viện trong cùng một tuần.",
+    "The service recruits two hundred drivers a year.": "Đơn vị này tuyển hai trăm tài xế mỗi năm.",
+    "They recruited locally to cut turnover.": "Họ tuyển người địa phương để giảm tỷ lệ nghỉ việc.",
+    "The firm hired her as a junior analyst.": "Công ty nhận cô vào làm chuyên viên phân tích tập sự.",
+    "They hire extra staff every December.": "Họ tuyển thêm người vào mỗi tháng Mười hai.",
+    "The plant employs four hundred people.": "Nhà máy tạo việc làm cho bốn trăm người.",
+    "She has been employed there since 2016.": "Cô làm việc ở đó từ năm 2016.",
+    "He resigned two days after the audit.": "Anh nộp đơn xin nghỉ hai ngày sau đợt kiểm toán.",
+    "She resigned from the board but kept her shares.": "Cô rời hội đồng quản trị nhưng vẫn giữ cổ phần.",
+    "Most teachers here retire at sixty.": "Phần lớn giáo viên ở đây nghỉ hưu ở tuổi sáu mươi.",
+    "He retired from the force after thirty years.": "Ông nghỉ hưu khỏi lực lượng sau ba mươi năm công tác.",
+    "Two managers were dismissed for gross misconduct.": "Hai quản lý bị sa thải vì vi phạm nghiêm trọng.",
+    "Nobody can be dismissed without a hearing.": "Không ai bị sa thải mà không qua một phiên xem xét.",
+    "She was promoted to head of department.": "Cô được đề bạt làm trưởng phòng.",
+    "They promote from within wherever possible.": "Họ đề bạt người trong nội bộ bất cứ khi nào có thể.",
+    "Good managers delegate the detail and keep the judgement.": "Người quản lý giỏi giao lại phần chi tiết và giữ lại phần phán đoán.",
+    "He delegated the rota to his deputy.": "Anh giao việc xếp ca cho cấp phó.",
+    "The union negotiated a four per cent rise.": "Công đoàn thương lượng được mức tăng bốn phần trăm.",
+    "She negotiated with two employers at once.": "Cô thương lượng với hai nhà tuyển dụng cùng lúc.",
+    "He commutes ninety minutes each way.": "Anh đi làm mất chín mươi phút mỗi chiều.",
+    "Thousands commute into the city from the delta.": "Hàng nghìn người từ vùng đồng bằng đi làm vào thành phố.",
+    "She freelances for three publishers.": "Cô làm tự do cho ba nhà xuất bản.",
+    "He freelanced for a year before being hired.": "Anh làm tự do một năm trước khi được nhận vào chính thức.",
+    "The council outsourced its payroll to a private firm.": "Hội đồng thuê ngoài khâu tính lương cho một công ty tư nhân.",
+    "Cleaning has been outsourced since 2012.": "Khâu vệ sinh đã được thuê ngoài từ năm 2012.",
+    "The group downsized twice in three years.": "Tập đoàn thu hẹp quy mô hai lần trong ba năm.",
+    "They downsized the London office by half.": "Họ cắt giảm một nửa quy mô văn phòng London.",
+    "Management restructured the whole division.": "Ban lãnh đạo tái cơ cấu toàn bộ khối.",
+    "The department was restructured without consultation.": "Phòng ban bị tái cơ cấu mà không hỏi ý kiến ai.",
+    "The grant upskills workers in older industries.": "Khoản tài trợ nâng tay nghề cho người lao động trong các ngành cũ.",
+    "She upskilled in data analysis while working nights.": "Cô học thêm kỹ năng phân tích dữ liệu trong lúc vẫn làm ca đêm.",
+    "Two teams collaborated on the redesign.": "Hai nhóm phối hợp với nhau trong đợt thiết kế lại.",
+    "He collaborates with a lab in Singapore.": "Anh hợp tác với một phòng thí nghiệm ở Singapore.",
+    "She supervises staff across three sites.": "Cô giám sát nhân viên ở cả ba cơ sở.",
+    "A single foreman supervises staff on the night shift.": "Một quản đốc duy nhất giám sát nhân viên ca đêm.",
+    "Six analysts report to one director.": "Sáu chuyên viên phân tích báo cáo cho một giám đốc.",
+    "She reports to the finance department now.": "Giờ cô trực thuộc phòng tài chính.",
+    "A fifth of the workforce is self-employed.": "Một phần năm lực lượng lao động là người tự kinh doanh.",
+    "Self-employed drivers pay their own insurance.": "Tài xế tự kinh doanh tự trả bảo hiểm cho mình.",
+    "He was unemployed for eleven months.": "Anh thất nghiệp suốt mười một tháng.",
+    "The long-term unemployed need more than a jobs fair.": "Người thất nghiệp dài hạn cần nhiều thứ hơn là một hội chợ việc làm.",
+    "Many graduates are overqualified for the work available.": "Nhiều sinh viên tốt nghiệp thừa bằng cấp so với công việc đang có.",
+    "She was told she was overqualified for the post.": "Cô được bảo rằng mình thừa tiêu chuẩn cho vị trí đó.",
+    "The ward is chronically understaffed at weekends.": "Khoa thiếu người triền miên vào cuối tuần.",
+    "Understaffed teams make more mistakes.": "Nhóm thiếu người thì sai sót nhiều hơn.",
+    "Teaching is rewarding but exhausting.": "Dạy học là nghề đáng giá nhưng vắt kiệt sức.",
+    "She finds the work rewarding despite the pay.": "Cô thấy công việc đáng giá dù lương không cao.",
+    "Repetitive work causes injury as surely as heavy lifting.": "Việc lặp đi lặp lại gây chấn thương chẳng kém gì khuân vác nặng.",
+    "The task is repetitive but requires accuracy.": "Công việc lặp đi lặp lại nhưng đòi hỏi độ chính xác.",
+    "Air traffic control is the most stressful job on the list.": "Kiểm soát không lưu là nghề căng thẳng nhất trong danh sách.",
+    "The first fortnight was extremely stressful.": "Hai tuần đầu căng thẳng vô cùng.",
+    "Flexible hours suit carers and students alike.": "Giờ giấc linh hoạt hợp với cả người chăm sóc gia đình lẫn sinh viên.",
+    "The rota is flexible within limits.": "Lịch trực linh hoạt trong một giới hạn nhất định.",
+    "Temporary staff covered the whole summer.": "Nhân viên thời vụ trám chỗ suốt cả mùa hè.",
+    "The post is temporary but may be extended.": "Vị trí này là tạm thời nhưng có thể được gia hạn.",
+    "The salary is competitive for the region.": "Mức lương cạnh tranh so với mặt bằng trong vùng.",
+    "Publishing is a famously competitive field.": "Xuất bản là lĩnh vực nổi tiếng cạnh tranh.",
+    "Entry-level jobs now demand two years of experience.": "Việc làm cho người mới ra trường giờ đòi hai năm kinh nghiệm.",
+    "The entry-level salary has barely moved.": "Lương khởi điểm gần như không nhúc nhích.",
+    "The bakery took on four school leavers.": "Tiệm bánh nhận bốn học sinh vừa rời ghế nhà trường.",
+    "She took too much on in her first month.": "Cô ôm quá nhiều việc trong tháng đầu tiên.",
+    "The yard laid off ninety workers.": "Xưởng cho chín mươi công nhân nghỉ việc.",
+    "Nobody was laid off during the refit.": "Không ai bị cho nghỉ trong đợt đại tu.",
+    "The chair stepped down after eight years.": "Chủ tịch từ chức sau tám năm.",
+    "He stepped down as treasurer in March.": "Anh thôi giữ chức thủ quỹ vào tháng Ba.",
+    "She filled in for the receptionist all week.": "Cô trực thay lễ tân suốt cả tuần.",
+    "Fill in the form before you join the queue.": "Điền vào mẫu đơn trước khi xếp hàng.",
+    "He handed over the files on his last afternoon.": "Anh bàn giao hồ sơ vào buổi chiều cuối cùng.",
+    "Shifts hand over at seven exactly.": "Các ca bàn giao đúng bảy giờ.",
+    "Three drivers called in sick on the same morning.": "Ba tài xế gọi báo ốm trong cùng một buổi sáng.",
+    "She has never called in sick in nine years.": "Chín năm nay cô chưa từng gọi báo ốm.",
+    "The director signs off every invoice personally.": "Giám đốc tự tay duyệt từng hóa đơn.",
+    "He signed the accounts off on Friday.": "Ông duyệt xong sổ sách vào thứ Sáu.",
+    "Staff clock in at the gate, not the office.": "Nhân viên quẹt thẻ ở cổng chứ không ở văn phòng.",
+    "She clocked in late twice that week.": "Tuần đó cô đi làm muộn hai lần.",
+    "A larger group took over the chain in 2019.": "Một tập đoàn lớn hơn đã tiếp quản chuỗi cửa hàng năm 2019.",
+    "Her deputy took over while she was away.": "Cấp phó của cô tạm nắm quyền trong lúc cô đi vắng.",
+    "A locum stood in for the usual doctor.": "Một bác sĩ thay thế trực thay cho bác sĩ thường ngày.",
+    "He stood in for the chair at short notice.": "Anh ngồi thay ghế chủ tọa trong tình huống gấp.",
+    "You cannot get ahead here without a second language.": "Ở đây không có ngoại ngữ thứ hai thì không tiến thân được.",
+    "She got ahead by taking the jobs nobody wanted.": "Cô tiến thân bằng cách nhận những việc chẳng ai muốn làm.",
+    "He went freelance after his second child.": "Anh chuyển sang làm tự do sau khi có đứa con thứ hai.",
+    "Going freelance halved her income for a year.": "Chuyển sang làm tự do khiến thu nhập của cô giảm một nửa trong một năm.",
+    "Trainees put in sixty hours a week.": "Thực tập sinh làm sáu mươi tiếng mỗi tuần.",
+    "She put the hours in and got the licence.": "Cô bỏ đủ số giờ ra và lấy được chứng chỉ.",
+    "He climbed the career ladder without a degree.": "Anh leo lên các nấc thang sự nghiệp mà không có bằng đại học.",
+    "Women still climb the career ladder more slowly here.": "Ở đây phụ nữ vẫn thăng tiến chậm hơn.",
+    "She left a dead-end job to retrain.": "Cô bỏ một công việc không lối thoát để đi học nghề mới.",
+    "A dead-end job pays the rent and nothing more.": "Công việc không lối thoát đủ trả tiền nhà, không hơn.",
+    "He landed a job with the ferry company.": "Anh kiếm được một chân ở công ty phà.",
+    "She landed a job three days after graduating.": "Cô kiếm được việc chỉ ba ngày sau khi tốt nghiệp.",
+    "Everyone on the shift pulls their weight.": "Mọi người trong ca đều làm đúng phần của mình.",
+    "One person not pulling their weight sours the whole team.": "Chỉ một người không làm đủ phần mình là cả nhóm sinh chuyện.",
+    "The ward staff went the extra mile every night.": "Nhân viên trong khoa đêm nào cũng làm quá phần việc được giao.",
+    "She goes the extra mile for difficult customers.": "Cô chịu khó hơn mức cần thiết với những khách khó tính.",
+    "The office is snowed under with claims.": "Văn phòng ngập trong hồ sơ yêu cầu bồi thường.",
+    "I was snowed under for the whole quarter.": "Tôi ngập đầu trong công việc suốt cả quý.",
+    "Receptionists have to think on their feet all day.": "Lễ tân phải ứng biến tại chỗ suốt cả ngày.",
+    "He thinks on his feet better than he writes.": "Anh ứng biến giỏi hơn là viết lách.",
+    "They called it a day at eight in the evening.": "Họ nghỉ tay lúc tám giờ tối.",
+    "After thirty years he decided to call it a day.": "Sau ba mươi năm, ông quyết định dừng lại.",
+    "She escaped the nine-to-five by going freelance.": "Cô thoát khỏi lịch làm hành chính bằng cách ra làm tự do.",
+    "The nine-to-five no longer describes most jobs.": "Lịch làm tám tiếng hành chính không còn đúng với phần lớn công việc nữa.",
+    "The internship was a stepping stone to a permanent post.": "Kỳ thực tập là bàn đạp để vào vị trí chính thức.",
+    "He used the role as a stepping stone.": "Anh dùng vị trí đó làm bàn đạp.",
+    "Job hopping is no longer read as disloyalty.": "Nhảy việc nhiều không còn bị đọc là thiếu trung thành.",
+    "Frequent job hopping raised her salary quickly.": "Nhảy việc liên tục giúp lương của cô tăng nhanh.",
+    "She hit the glass ceiling at middle management.": "Cô chạm trần vô hình ở cấp quản lý trung gian.",
+    "Quotas were introduced to break the glass ceiling.": "Hạn ngạch được đặt ra để phá vỡ cái trần vô hình ấy.",
+    "The outgoing chief received a golden handshake.": "Vị giám đốc sắp rời ghế nhận một khoản bồi thường hậu hĩnh.",
+    "A golden handshake of that size caused an outcry.": "Khoản bồi thường lớn như vậy đã gây phẫn nộ.",
+    "Shift work disrupts sleep for years afterwards.": "Làm ca đảo lộn giấc ngủ nhiều năm về sau.",
+    "She has done shift work since she was twenty.": "Cô làm ca từ năm hai mươi tuổi.",
+    "Heavy manual labour wears out the back by fifty.": "Lao động chân tay nặng làm hỏng lưng trước tuổi năm mươi.",
+    "He did manual labour on building sites for a decade.": "Anh làm lao động chân tay ở công trường suốt một thập niên.",
+    "White-collar workers were the first to work from home.": "Nhân viên văn phòng là nhóm đầu tiên được làm việc tại nhà.",
+    "The strike involved both white-collar and manual staff.": "Cuộc đình công có cả nhân viên văn phòng lẫn công nhân.",
+    "Blue-collar workers bore the brunt of automation.": "Công nhân là nhóm hứng chịu nặng nhất từ tự động hóa.",
+    "The town was built around blue-collar work.": "Thị trấn này được dựng lên quanh những công việc lao động chân tay.",
+    "The job market for translators has shrunk.": "Thị trường việc làm cho phiên dịch đã thu hẹp lại.",
+    "She entered a crowded job market in 2009.": "Cô bước vào một thị trường việc làm chật chội năm 2009.",
+    "A placement year improves employability more than grades.": "Một năm đi thực tập nâng khả năng xin việc hơn cả điểm số.",
+    "The course is sold on employability alone.": "Khóa học được quảng bá chỉ bằng khả năng xin được việc.",
+    "She gained work experience in two clinics.": "Cô tích lũy kinh nghiệm làm việc ở hai phòng khám.",
+    "Relevant work experience now counts as much as a degree.": "Kinh nghiệm làm việc đúng ngành giờ có giá ngang tấm bằng.",
+    "Four candidates were interviewed on the same day.": "Bốn ứng viên được phỏng vấn trong cùng một ngày.",
+    "The strongest candidate withdrew at the last minute.": "Ứng viên mạnh nhất rút lui vào phút chót.",
+    "Nine hundred applicants chased eleven places.": "Chín trăm người nộp đơn tranh mười một suất.",
+    "Successful applicants hear within a fortnight.": "Người trúng tuyển sẽ nhận hồi âm trong vòng hai tuần.",
+    "The port is the largest employer in the province.": "Cảng là nơi sử dụng nhiều lao động nhất tỉnh.",
+    "Her former employer gave the reference.": "Nơi làm việc cũ của cô đã viết thư giới thiệu.",
+    "Every employee gets the same travel allowance.": "Mọi nhân viên đều nhận cùng một mức phụ cấp đi lại.",
+    "Long-serving employees were offered shares.": "Nhân viên gắn bó lâu năm được đề nghị mua cổ phần.",
+    "A colleague covered her shift without being asked.": "Một đồng nghiệp trực thay ca cho cô mà không cần ai nhờ.",
+    "He still meets former colleagues once a year.": "Anh vẫn gặp lại đồng nghiệp cũ mỗi năm một lần.",
+    "They met every deadline that quarter.": "Quý đó họ kịp mọi hạn chót.",
+    "A tight deadline ruins the editing stage.": "Hạn chót quá gấp làm hỏng khâu biên tập.",
+    "The team hit its sales target in November.": "Nhóm đạt chỉ tiêu doanh số vào tháng Mười một.",
+    "Unrealistic targets push people to cut corners.": "Chỉ tiêu phi thực tế đẩy người ta tới chỗ làm ẩu.",
+    "Productivity rose after the shifts were shortened.": "Năng suất tăng lên sau khi rút ngắn ca làm.",
+    "Low productivity here is a management problem.": "Năng suất thấp ở đây là vấn đề của khâu quản lý.",
+    "Output per worker doubled in five years.": "Sản lượng trên mỗi lao động tăng gấp đôi trong năm năm.",
+    "You cannot measure output by hours at a desk.": "Không thể đo kết quả bằng số giờ ngồi ở bàn.",
+    "His annual appraisal lasted twenty minutes.": "Buổi đánh giá hằng năm của anh kéo dài hai mươi phút.",
+    "Appraisals should not be the only feedback anyone gets.": "Đánh giá hằng năm không nên là phản hồi duy nhất mà người ta nhận được.",
+    "Induction covers safety before anything else.": "Buổi hướng dẫn người mới nói về an toàn trước tiên.",
+    "The induction day was the only training she received.": "Ngày hướng dẫn đầu tiên là buổi đào tạo duy nhất cô nhận được.",
+    "Job rotation keeps the night team from stagnating.": "Luân chuyển công việc giúp nhóm trực đêm không bị trì trệ.",
+    "The depot introduced job rotation every quarter.": "Kho hàng áp dụng luân chuyển công việc mỗi quý.",
+    "Her job title changed but the work did not.": "Chức danh của cô thay đổi nhưng công việc thì không.",
+    "Vague job titles make pay comparisons impossible.": "Chức danh mơ hồ khiến việc so sánh lương trở nên bất khả thi.",
+    "Staffing falls outside her remit.": "Nhân sự nằm ngoài phạm vi trách nhiệm của cô.",
+    "The inquiry has a narrow remit.": "Cuộc điều tra có phạm vi rất hẹp.",
+    "He took responsibility for the error at once.": "Anh nhận trách nhiệm về sai sót ngay lập tức.",
+    "Responsibility for the rota is shared.": "Trách nhiệm xếp ca được chia sẻ giữa nhiều người.",
+    "Nobody could identify where accountability lay.": "Không ai xác định được trách nhiệm giải trình thuộc về đâu.",
+    "The report demands clearer accountability.": "Báo cáo đòi hỏi trách nhiệm giải trình rõ ràng hơn.",
+    "Teachers have less autonomy than they did.": "Giáo viên có ít quyền tự chủ hơn trước.",
+    "The role gives her real autonomy over the budget.": "Vị trí này cho cô quyền tự chủ thật sự với ngân sách.",
+    "She showed initiative on her second day.": "Cô thể hiện tinh thần chủ động ngay ngày thứ hai.",
+    "Scripts leave no room for initiative.": "Kịch bản có sẵn không chừa chỗ cho sự chủ động.",
+    "He has a strong work ethic and poor boundaries.": "Anh có tinh thần làm việc rất cao và ranh giới rất kém.",
+    "A good work ethic is not the same as long hours.": "Tinh thần làm việc tốt không đồng nghĩa với làm nhiều giờ.",
+    "The crew showed real professionalism under pressure.": "Cả kíp thể hiện tính chuyên nghiệp thật sự dưới áp lực.",
+    "Professionalism is judged in the difficult moments.": "Tính chuyên nghiệp được đánh giá trong những lúc khó khăn.",
+    "Designers are hired on their portfolio, not their CV.": "Nhà thiết kế được tuyển dựa trên hồ sơ năng lực, không phải sơ yếu lý lịch.",
+    "She built a portfolio while still studying.": "Cô xây dựng hồ sơ năng lực ngay từ khi còn đi học.",
+    "Half the posts here are filled through networking.": "Một nửa vị trí ở đây được lấp qua quan hệ quen biết.",
+    "He dislikes networking but does it anyway.": "Anh không thích giao thiệp xã giao nhưng vẫn phải làm.",
+    "Two thirds of the staff joined the trade union.": "Hai phần ba nhân viên tham gia công đoàn.",
+    "The firm refuses to recognise any trade union.": "Công ty từ chối công nhận bất kỳ công đoàn nào.",
+    "Pay is set through collective bargaining.": "Lương được định qua thương lượng tập thể.",
+    "Collective bargaining covers fewer workers each decade.": "Thương lượng tập thể bao phủ ngày càng ít người lao động qua mỗi thập niên.",
+    "Drivers went on strike for three days.": "Tài xế đình công ba ngày.",
+    "The strike was called off at midnight.": "Cuộc đình công được hủy vào lúc nửa đêm.",
+    "Staff voted to take industrial action.": "Nhân viên bỏ phiếu tiến hành đấu tranh lao động.",
+    "Industrial action was threatened but never began.": "Người ta dọa đấu tranh lao động nhưng rốt cuộc không làm.",
+    "Nobody crossed the picket line that morning.": "Sáng hôm đó không ai vượt qua hàng rào người biểu tình.",
+    "She stood on the picket line in the rain.": "Cô đứng trong hàng ngũ biểu tình giữa trời mưa.",
+    "He raised a formal grievance against his manager.": "Anh làm đơn khiếu nại chính thức về người quản lý của mình.",
+    "Grievances are heard by an independent panel.": "Khiếu nại được một hội đồng độc lập xem xét.",
+    "She took the company to an employment tribunal.": "Cô kiện công ty ra tòa lao động.",
+    "The employment tribunal found in his favour.": "Tòa lao động xử anh thắng.",
+    "Health and safety training is repeated every year.": "Tập huấn an toàn lao động được lặp lại hằng năm.",
+    "The site was closed on health and safety grounds.": "Công trường bị đóng vì lý do an toàn lao động.",
+    "A risk assessment is carried out before every lift.": "Đánh giá rủi ro được thực hiện trước mỗi lần cẩu.",
+    "The risk assessment had been copied from another site.": "Bản đánh giá rủi ro được chép lại từ một công trường khác.",
+    "Protective equipment is supplied free.": "Trang bị bảo hộ được cấp miễn phí.",
+    "Nobody on the roof was wearing protective equipment.": "Không ai trên mái nhà đeo trang bị bảo hộ.",
+    "Deafness is an occupational hazard in the trade.": "Điếc là rủi ro nghề nghiệp trong nghề này.",
+    "Late nights are an occupational hazard for reporters.": "Thức khuya là rủi ro nghề nghiệp của phóng viên.",
+    "The whistleblower lost her job within a month.": "Người tố giác mất việc chỉ trong một tháng.",
+    "The law protects whistleblowers in theory only.": "Luật bảo vệ người tố giác nhưng chỉ trên giấy.",
+    "Every contractor signs the code of conduct.": "Mọi nhà thầu đều ký vào bộ quy tắc ứng xử.",
+    "He breached the code of conduct twice.": "Anh vi phạm quy tắc ứng xử hai lần.",
+    "Staff sign a confidentiality agreement on day one.": "Nhân viên ký cam kết bảo mật ngay ngày đầu tiên.",
+    "She is bound by a confidentiality agreement.": "Cô bị ràng buộc bởi một cam kết bảo mật.",
+    "The council trialled a four-day week for a year.": "Hội đồng thí điểm tuần làm việc bốn ngày suốt một năm.",
+    "Output held steady under the four-day week.": "Sản lượng vẫn giữ nguyên trong chế độ bốn ngày một tuần.",
+    "Hybrid working means two days in the office.": "Làm việc kết hợp nghĩa là hai ngày lên văn phòng.",
+    "They adopted hybrid working permanently.": "Họ áp dụng hẳn chế độ làm việc kết hợp.",
+    "Hot-desking saved rent and cost goodwill.": "Bàn làm việc luân phiên tiết kiệm tiền thuê nhưng mất lòng người.",
+    "The floor was redesigned for hot-desking.": "Cả tầng được thiết kế lại cho chế độ bàn luân phiên.",
+    "She rents a desk in a coworking space.": "Cô thuê một chỗ ngồi trong không gian làm việc chung.",
+    "Coworking spaces filled the empty shop units.": "Không gian làm việc chung lấp đầy những mặt bằng bỏ trống.",
+    "He is on secondment to the ministry.": "Anh đang được biệt phái sang bộ.",
+    "A six-month secondment turned into a transfer.": "Sáu tháng biệt phái hóa ra thành chuyển hẳn.",
+    "She took a sabbatical to finish the book.": "Cô xin nghỉ dài hạn để viết nốt cuốn sách.",
+    "Sabbaticals are unpaid after the first term.": "Nghỉ dài hạn không còn được trả lương sau học kỳ đầu.",
+    "The relocation package covers three months of rent.": "Gói hỗ trợ chuyển chỗ ở chi trả ba tháng tiền thuê nhà.",
+    "Relocation was the condition of the promotion.": "Chuyển chỗ ở là điều kiện kèm theo của đợt thăng chức.",
+    "He holds a work permit valid for two years.": "Anh có giấy phép lao động còn hiệu lực hai năm.",
+    "Applying for a work permit takes four months.": "Xin giấy phép lao động mất bốn tháng.",
+    "Labour law was tightened after the fire.": "Luật lao động được siết chặt sau vụ cháy.",
+    "The agency breached labour law repeatedly.": "Công ty môi giới vi phạm luật lao động nhiều lần.",
+    "Read the employment contract before you sign it.": "Hãy đọc hợp đồng lao động trước khi ký.",
+    "One clause in the employment contract is unlawful.": "Một điều khoản trong hợp đồng lao động là trái luật.",
+    "Unpaid trial shifts are common in kitchens.": "Ca làm thử không lương rất phổ biến trong các bếp ăn.",
+    "She did a trial shift on the Saturday.": "Cô làm thử một ca vào thứ Bảy.",
+    "A headhunter approached her twice that year.": "Một người săn đầu người tìm tới cô hai lần trong năm đó.",
+    "Headhunters work only at the top of the scale.": "Người săn đầu người chỉ làm việc ở nhóm vị trí cao nhất.",
+    "He registered with three recruitment agencies.": "Anh đăng ký với ba công ty môi giới việc làm.",
+    "The hospital uses a recruitment agency for night cover.": "Bệnh viện dùng công ty môi giới để tìm người trực đêm.",
+    "The college holds a job fair every February.": "Trường tổ chức hội chợ việc làm vào mỗi tháng Hai.",
+    "She attended the job fair and left with two interviews.": "Cô dự hội chợ việc làm và ra về với hai lịch phỏng vấn.",
+    "Every applicant sits an aptitude test first.": "Mọi ứng viên đều làm bài kiểm tra năng lực trước.",
+    "He passed the aptitude test but failed the interview.": "Anh qua bài kiểm tra năng lực nhưng trượt vòng phỏng vấn.",
+    "The assessment centre lasts a full day.": "Buổi đánh giá tập trung kéo dài trọn một ngày.",
+    "Candidates attend an assessment centre in groups of eight.": "Ứng viên dự buổi đánh giá theo nhóm tám người.",
+    "Onboarding here takes a single afternoon.": "Khâu tiếp nhận người mới ở đây chỉ mất một buổi chiều.",
+    "Better onboarding cut early resignations by half.": "Tiếp nhận người mới tốt hơn đã giảm một nửa số ca nghỉ sớm.",
+    "Her exit interview changed nothing.": "Buổi phỏng vấn thôi việc của cô chẳng thay đổi được gì.",
+    "Exit interviews are held with every leaver.": "Phỏng vấn thôi việc được thực hiện với mọi người rời đi.",
+    "She was appointed as acting head in July.": "Cô được bổ nhiệm làm quyền trưởng phòng vào tháng Bảy.",
+    "They appointed an outsider to the role.": "Họ bổ nhiệm một người ngoài vào vị trí đó.",
+    "Forty staff were redeployed rather than dismissed.": "Bốn mươi nhân viên được điều chuyển thay vì cho nghỉ.",
+    "The council redeployed her to the housing team.": "Hội đồng điều chuyển cô sang bộ phận nhà ở.",
+    "New recruits shadow a senior nurse for a week.": "Người mới đi theo học việc cùng một điều dưỡng kỳ cựu trong một tuần.",
+    "He shadowed the duty manager every Friday.": "Thứ Sáu nào anh cũng đi theo quan sát quản lý trực.",
+    "Several drivers moonlight as couriers.": "Vài tài xế làm thêm nghề giao hàng ngoài giờ.",
+    "She moonlighted as a tutor for two years.": "Cô dạy kèm thêm ngoài giờ suốt hai năm.",
+    "He retrained as an electrician at forty.": "Anh học lại nghề điện ở tuổi bốn mươi.",
+    "Miners were promised funds to retrain.": "Thợ mỏ được hứa cấp kinh phí để học nghề mới.",
+    "She was headhunted by a rival firm.": "Cô bị một công ty đối thủ săn mất.",
+    "They headhunt engineers straight out of the labs.": "Họ săn kỹ sư ngay từ khi còn trong phòng thí nghiệm.",
+    "He knuckled down after the first warning.": "Anh tu chí làm việc sau lời cảnh cáo đầu tiên.",
+    "The team knuckled down to the backlog.": "Cả nhóm bắt tay vào giải quyết đống việc tồn.",
+    "Everyone mucks in when a delivery arrives.": "Hễ có hàng về là ai cũng xắn tay vào.",
+    "The manager mucked in with the cleaning.": "Người quản lý cũng xắn tay vào dọn dẹp.",
+    "Two juniors stepped up while she was ill.": "Hai nhân viên trẻ đứng ra gánh việc trong lúc cô ốm.",
+    "He stepped up to the deputy role overnight.": "Anh nhận ngay vai trò cấp phó chỉ sau một đêm.",
+    "Neighbours pitched in during the harvest.": "Hàng xóm xúm vào giúp trong vụ gặt.",
+    "Everyone pitched in with the stocktake.": "Ai cũng góp một tay vào đợt kiểm kê.",
+    "She bowed out after the merger.": "Cô rút lui sau vụ sáp nhập.",
+    "He bowed out of the race for chair.": "Anh rút khỏi cuộc đua vào ghế chủ tịch.",
+    "Nobody clocks off before the handover.": "Không ai rời ca trước khi bàn giao xong.",
+    "They clocked off at three on Fridays.": "Thứ Sáu họ tan ca lúc ba giờ.",
+    "She took time off after the funeral.": "Cô xin nghỉ ít ngày sau đám tang.",
+    "He has taken no time off since January.": "Từ tháng Giêng tới giờ anh chưa nghỉ ngày nào.",
+    "A salaried post brought stability at last.": "Một vị trí hưởng lương cố định cuối cùng cũng mang lại sự ổn định.",
+    "Salaried staff do not record their hours.": "Nhân viên hưởng lương cố định không phải chấm công theo giờ.",
+    "Casual work pays the fare and little else.": "Việc làm thời vụ chỉ đủ tiền xe, chẳng còn mấy.",
+    "The farm employs casual labour in August.": "Nông trại thuê lao động thời vụ vào tháng Tám.",
+    "Two part-time posts replaced one full job.": "Hai vị trí bán thời gian thay cho một vị trí toàn thời gian.",
+    "She works part-time while studying.": "Cô làm bán thời gian trong lúc đi học.",
+    "He returned to full-time work in April.": "Anh quay lại làm toàn thời gian vào tháng Tư.",
+    "Only full-time staff join the pension scheme.": "Chỉ nhân viên toàn thời gian mới tham gia quỹ hưu trí.",
+    "Ninety workers were made redundant.": "Chín mươi công nhân bị cắt giảm.",
+    "She was made redundant three weeks before Christmas.": "Cô bị cho nghỉ ba tuần trước Giáng sinh.",
+    "The ward is overworked and understaffed.": "Khoa vừa quá tải vừa thiếu người.",
+    "Overworked staff make avoidable errors.": "Nhân viên quá tải mắc những lỗi lẽ ra tránh được.",
+    "Carers remain badly underpaid.": "Người làm nghề chăm sóc vẫn bị trả lương quá thấp.",
+    "She was underpaid for a year before noticing.": "Cô bị trả thiếu lương suốt một năm mà không hay.",
+    "Her first client-facing role terrified her.": "Vị trí đầu tiên phải tiếp xúc khách hàng khiến cô sợ hãi.",
+    "Client-facing staff are trained for a fortnight.": "Nhân viên tiếp xúc khách hàng được đào tạo trong hai tuần.",
+    "His first shift was a baptism of fire.": "Ca làm đầu tiên của anh là một phép thử lửa.",
+    "She had a baptism of fire in the complaints team.": "Cô trải qua phép thử lửa ở bộ phận xử lý khiếu nại.",
+    "He hit the ground running in his first week.": "Anh vào guồng ngay trong tuần đầu tiên.",
+    "A good handover lets a successor hit the ground running.": "Bàn giao tốt giúp người kế nhiệm vào guồng ngay lập tức."
+  }
+}

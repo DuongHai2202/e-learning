@@ -1,0 +1,2236 @@
+{
+  "classes": [
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ],
+    [
+      "Collocation · IELTS",
+      "Cụm tính từ"
+    ]
+  ],
+  "rows": [
+    [
+      "housing stock",
+      "quỹ nhà ở",
+      "danh từ không đếm được; the + housing stock + ages",
+      [
+        "Half the housing stock was built before 1919.",
+        "The housing stock has not grown with the population."
+      ],
+      "ˈhaʊzɪŋ stɒk",
+      0
+    ],
+    [
+      "housing shortage",
+      "tình trạng thiếu nhà ở",
+      "danh từ đếm được; a severe + housing shortage",
+      [
+        "The housing shortage is worst for single people.",
+        "A housing shortage of this size takes a decade to ease."
+      ],
+      "ˈhaʊzɪŋ ˈʃɔːtɪdʒ",
+      0
+    ],
+    [
+      "housing crisis",
+      "cuộc khủng hoảng nhà ở",
+      "danh từ đếm được, thường số ít; the + housing crisis + deepens",
+      [
+        "The housing crisis arrived in the small towns last.",
+        "Nobody disputes the housing crisis; everyone disputes the cause."
+      ],
+      "ˈhaʊzɪŋ ˈkraɪsɪs",
+      0
+    ],
+    [
+      "affordable housing",
+      "nhà ở giá phải chăng",
+      "danh từ không đếm được; build/provide + affordable housing",
+      [
+        "The scheme promised affordable housing and delivered nine units.",
+        "Affordable housing is defined against market rents, not wages."
+      ],
+      "əˈfɔːdəbl ˈhaʊzɪŋ",
+      0
+    ],
+    [
+      "social housing",
+      "nhà ở xã hội",
+      "danh từ không đếm được; build/sell off + social housing",
+      [
+        "Social housing was sold off faster than it was replaced.",
+        "She has lived in social housing all her life."
+      ],
+      "ˈsəʊʃl ˈhaʊzɪŋ",
+      0
+    ],
+    [
+      "council housing",
+      "nhà ở do chính quyền quản lí",
+      "danh từ không đếm được; council housing + waiting list",
+      [
+        "Council housing was the making of that estate.",
+        "The council housing list runs to nine thousand names."
+      ],
+      "ˈkaʊnsl ˈhaʊzɪŋ",
+      0
+    ],
+    [
+      "private rented sector",
+      "khu vực nhà cho thuê tư nhân",
+      "danh từ đếm được, thường số ít; the + private rented sector + grows",
+      [
+        "The private rented sector now houses a fifth of families.",
+        "Standards in the private rented sector vary street by street."
+      ],
+      "ˈpraɪvət ˈrentɪd ˈsektə",
+      0
+    ],
+    [
+      "owner-occupier",
+      "chủ sở hữu tự ở",
+      "danh từ đếm được; an + owner-occupier + maintains",
+      [
+        "Owner-occupiers outnumber tenants two to one here.",
+        "An owner-occupier pays for the roof and keeps the garden."
+      ],
+      "ˈəʊnə ˈɒkjupaɪə",
+      1
+    ],
+    [
+      "tenant",
+      "người thuê nhà",
+      "danh từ đếm được; a + tenant + rents/complains",
+      [
+        "The tenant had asked for the repair nine times.",
+        "Tenants here move every eighteen months on average."
+      ],
+      "ˈtenənt",
+      1
+    ],
+    [
+      "landlord",
+      "chủ nhà cho thuê",
+      "danh từ đếm được; a private/a good + landlord",
+      [
+        "The landlord lives two hundred kilometres away.",
+        "A good landlord fixes the boiler before the frost."
+      ],
+      "ˈlændlɔːd",
+      1
+    ],
+    [
+      "letting agent",
+      "môi giới cho thuê nhà",
+      "danh từ đếm được; a + letting agent + charges",
+      [
+        "The letting agent charged a fee for every document.",
+        "Two letting agents manage most of the street."
+      ],
+      "ˈletɪŋ ˈeɪdʒənt",
+      0
+    ],
+    [
+      "estate agent",
+      "môi giới bất động sản",
+      "danh từ đếm được; an + estate agent + values",
+      [
+        "The estate agent valued it twice in one month.",
+        "Estate agents fill four windows on the high street."
+      ],
+      "ɪˈsteɪt ˈeɪdʒənt",
+      0
+    ],
+    [
+      "tenancy agreement",
+      "hợp đồng thuê nhà",
+      "danh từ đếm được; sign/a + tenancy agreement",
+      [
+        "The tenancy agreement runs for twelve months.",
+        "She signed the tenancy agreement without reading clause nine."
+      ],
+      "ˈtenənsi əˈɡriːmənt",
+      0
+    ],
+    [
+      "lease",
+      "hợp đồng thuê dài hạn",
+      "danh từ đếm được; hold/extend + a lease",
+      [
+        "The lease has forty years left to run.",
+        "Extending the lease cost more than the kitchen."
+      ],
+      "liːs",
+      1
+    ],
+    [
+      "monthly rent",
+      "tiền thuê hằng tháng",
+      "danh từ đếm được; pay/raise + the monthly rent",
+      [
+        "The monthly rent rose by a fifth in one year.",
+        "The monthly rent takes half of what she earns."
+      ],
+      "ˈmʌnθli rent",
+      0
+    ],
+    [
+      "rent arrears",
+      "tiền thuê nhà còn nợ",
+      "danh từ số nhiều; fall into/clear + rent arrears",
+      [
+        "She fell into rent arrears after the hours were cut.",
+        "Rent arrears are the commonest cause of eviction."
+      ],
+      "rent əˈrɪəz",
+      0
+    ],
+    [
+      "rent control",
+      "kiểm soát giá thuê nhà",
+      "danh từ không đếm được; introduce/abolish + rent control",
+      [
+        "Rent control was abolished in 1988.",
+        "Two cities reintroduced rent control last year."
+      ],
+      "rent kənˈtrəʊl",
+      0
+    ],
+    [
+      "deposit",
+      "tiền cọc",
+      "danh từ đếm được; pay/withhold + a deposit",
+      [
+        "The deposit was withheld over a mark on the wall.",
+        "A deposit of six weeks' rent is now the norm."
+      ],
+      "dɪˈpɒzɪt",
+      1
+    ],
+    [
+      "mortgage",
+      "khoản vay mua nhà",
+      "danh từ đếm được; take out/pay off + a mortgage",
+      [
+        "The mortgage took twenty-five years to pay off.",
+        "They were refused a mortgage on an income like that."
+      ],
+      "ˈmɔːɡɪdʒ",
+      1
+    ],
+    [
+      "mortgage repayment",
+      "khoản trả góp vay mua nhà",
+      "danh từ đếm được; meet/a + mortgage repayment",
+      [
+        "The mortgage repayment rose by ninety a month.",
+        "Two missed mortgage repayments start the clock on repossession."
+      ],
+      "ˈmɔːɡɪdʒ riːˈpeɪmənt",
+      0
+    ],
+    [
+      "first-time buyer",
+      "người mua nhà lần đầu",
+      "danh từ đếm được; a + first-time buyer + saves",
+      [
+        "A first-time buyer here needs nine years of saving.",
+        "First-time buyers are older than they have ever been."
+      ],
+      "fɜːst taɪm ˈbaɪə",
+      0
+    ],
+    [
+      "property ladder",
+      "nấc thang sở hữu nhà",
+      "danh từ đếm được, thường số ít; get onto + the property ladder",
+      [
+        "Getting onto the property ladder took them until forty.",
+        "The property ladder lost its lower rungs."
+      ],
+      "ˈprɒpəti ˈlædə",
+      0
+    ],
+    [
+      "equity",
+      "phần giá trị nhà đã sở hữu",
+      "danh từ không đếm được; build up/release + equity",
+      [
+        "They released equity to pay for the roof.",
+        "Equity built up faster than any wage."
+      ],
+      "ˈekwəti",
+      1
+    ],
+    [
+      "negative equity",
+      "tình trạng nợ cao hơn giá trị nhà",
+      "danh từ không đếm được; be in + negative equity",
+      [
+        "They were in negative equity for nine years.",
+        "Negative equity traps people in the wrong house."
+      ],
+      "ˈneɡətɪv ˈekwəti",
+      0
+    ],
+    [
+      "repossession",
+      "việc thu hồi nhà thế chấp",
+      "danh từ đếm được hoặc không; face + repossession",
+      [
+        "Repossessions trebled in the second year of the recession.",
+        "The family faced repossession over four hundred pounds."
+      ],
+      "ˌriːpəˈzeʃn",
+      1
+    ],
+    [
+      "eviction",
+      "việc đuổi khỏi nhà",
+      "danh từ đếm được; face/an + eviction + notice",
+      [
+        "The eviction notice gave them two months.",
+        "Evictions rose as soon as the protection lapsed."
+      ],
+      "ɪˈvɪkʃn",
+      1
+    ],
+    [
+      "homelessness",
+      "tình trạng vô gia cư",
+      "danh từ không đếm được; tackle/hidden + homelessness",
+      [
+        "Hidden homelessness means sofas, not doorways.",
+        "Homelessness in this county doubled in four years."
+      ],
+      "ˈhəʊmləsnəs",
+      1
+    ],
+    [
+      "rough sleeping",
+      "việc ngủ ngoài đường",
+      "danh từ không đếm được; rough sleeping + figures",
+      [
+        "Rough sleeping is counted on one night in November.",
+        "Rough sleeping is the visible tenth of the problem."
+      ],
+      "rʌf ˈsliːpɪŋ",
+      0
+    ],
+    [
+      "temporary accommodation",
+      "nơi ở tạm",
+      "danh từ không đếm được; be placed in + temporary accommodation",
+      [
+        "The family spent nine months in temporary accommodation.",
+        "Temporary accommodation costs the council more than a tenancy."
+      ],
+      "ˈtempərəri əˌkɒməˈdeɪʃn",
+      0
+    ],
+    [
+      "housing register",
+      "danh sách chờ nhà ở xã hội",
+      "danh từ đếm được; join/be on + the housing register",
+      [
+        "The housing register has nine thousand names on it.",
+        "She has been on the housing register since her second child."
+      ],
+      "ˈhaʊzɪŋ ˈredʒɪstə",
+      0
+    ],
+    [
+      "terraced house",
+      "nhà liền kề",
+      "danh từ đếm được; a + terraced house + stands",
+      [
+        "The terraced house has two rooms up and two down.",
+        "Terraced houses were built for the mill workers."
+      ],
+      "ˈterəst haʊs",
+      0
+    ],
+    [
+      "semi-detached house",
+      "nhà song lập",
+      "danh từ đếm được; a + semi-detached house",
+      [
+        "A semi-detached house with a garden was the whole ambition.",
+        "Semi-detached houses fill the whole interwar suburb."
+      ],
+      "ˈsemi dɪˈtætʃt haʊs",
+      0
+    ],
+    [
+      "detached house",
+      "nhà đơn lập",
+      "danh từ đếm được; a + detached house + sells",
+      [
+        "A detached house here costs four times a flat.",
+        "Nine detached houses were built on the old orchard."
+      ],
+      "dɪˈtætʃt haʊs",
+      0
+    ],
+    [
+      "bungalow",
+      "nhà một tầng",
+      "danh từ đếm được; a + bungalow + suits",
+      [
+        "A bungalow suits anyone who dislikes stairs.",
+        "The bungalow was built in 1964 and never altered."
+      ],
+      "ˈbʌŋɡələʊ",
+      1
+    ],
+    [
+      "flat",
+      "căn hộ",
+      "danh từ đếm được; rent/a one-bedroom + flat",
+      [
+        "The flat is on the fourth floor with no lift.",
+        "She rents a one-bedroom flat above the shop."
+      ],
+      "flæt",
+      1,
+      "Anh-Anh; Anh-Mỹ gọi là apartment."
+    ],
+    [
+      "maisonette",
+      "căn hộ hai tầng có cửa riêng",
+      "danh từ đếm được; a + maisonette + has its own door",
+      [
+        "A maisonette has its own front door and no garden.",
+        "Nine maisonettes share one stairwell."
+      ],
+      "ˌmeɪzəˈnet",
+      1
+    ],
+    [
+      "tower block",
+      "chung cư cao tầng",
+      "danh từ đếm được; live in/demolish + a tower block",
+      [
+        "The tower block was demolished after the fire.",
+        "Two tower blocks house four hundred families."
+      ],
+      "ˈtaʊə blɒk",
+      0
+    ],
+    [
+      "tenement",
+      "chung cư kiểu cũ",
+      "danh từ đếm được; a + tenement + building",
+      [
+        "The tenement has been modernised twice.",
+        "Tenement flats here have the best ceilings in the city."
+      ],
+      "ˈtenəmənt",
+      1
+    ],
+    [
+      "bedsit",
+      "phòng trọ một gian",
+      "danh từ đếm được; live in/a + bedsit",
+      [
+        "He lived in a bedsit for eleven years.",
+        "A bedsit means one room, one ring and a shared bathroom."
+      ],
+      "ˈbedsɪt",
+      1
+    ],
+    [
+      "studio flat",
+      "căn hộ một phòng (liền bếp)",
+      "danh từ đếm được; rent/a + studio flat",
+      [
+        "The studio flat is nine square metres larger than the rules allow.",
+        "Studio flats absorb most of the single applicants."
+      ],
+      "ˈstjuːdiəʊ flæt",
+      0
+    ],
+    [
+      "shared house",
+      "nhà ở ghép",
+      "danh từ đếm được; live in/a + shared house",
+      [
+        "Five strangers live in the shared house.",
+        "A shared house is cheaper and noisier than anything else."
+      ],
+      "ʃeəd haʊs",
+      0
+    ],
+    [
+      "mobile home",
+      "nhà lưu động",
+      "danh từ đếm được; live in/a + mobile home",
+      [
+        "The mobile home is permanent in everything but name.",
+        "Nine mobile homes stand on the old caravan site."
+      ],
+      "ˈməʊbaɪl həʊm",
+      0
+    ],
+    [
+      "box room",
+      "phòng rất nhỏ",
+      "danh từ đếm được; a + box room + fits a bed",
+      [
+        "The box room fits a bed and a chair.",
+        "Children share the box room until one leaves."
+      ],
+      "bɒks ruːm",
+      0
+    ],
+    [
+      "loft conversion",
+      "việc cải tạo gác mái",
+      "danh từ đếm được; do/a + loft conversion",
+      [
+        "The loft conversion added a bedroom and a staircase.",
+        "A loft conversion was cheaper than moving."
+      ],
+      "lɒft kənˈvɜːʃn",
+      0
+    ],
+    [
+      "extension",
+      "phần nhà xây thêm",
+      "danh từ đếm được; build/a rear + extension",
+      [
+        "The rear extension doubled the kitchen.",
+        "They built an extension and lost the garden."
+      ],
+      "ɪkˈstenʃn",
+      1
+    ],
+    [
+      "conservatory",
+      "phòng kính nối với nhà",
+      "danh từ đếm được; add/a + conservatory",
+      [
+        "The conservatory is unusable in July and February.",
+        "They added a conservatory in 1998."
+      ],
+      "kənˈsɜːvətri",
+      1
+    ],
+    [
+      "utility room",
+      "phòng giặt và để đồ",
+      "danh từ đếm được; a + utility room + houses",
+      [
+        "The utility room houses the boiler and the washing.",
+        "A utility room is the most useful room in the house."
+      ],
+      "juːˈtɪləti ruːm",
+      0
+    ],
+    [
+      "cellar",
+      "tầng hầm chứa đồ",
+      "danh từ đếm được; a damp/use + a cellar",
+      [
+        "The cellar floods in every wet winter.",
+        "They use the cellar for the bicycles and the preserves."
+      ],
+      "ˈselə",
+      1
+    ],
+    [
+      "attic",
+      "gác mái",
+      "danh từ đếm được; clear out/an + attic",
+      [
+        "The attic holds four generations of paper.",
+        "She cleared the attic in one determined week."
+      ],
+      "ˈætɪk",
+      1
+    ],
+    [
+      "garage",
+      "nhà để xe",
+      "danh từ đếm được; a single/use + a garage",
+      [
+        "The garage has never held a car.",
+        "A single garage is too narrow for a modern vehicle."
+      ],
+      "ˈɡærɑːʒ",
+      1
+    ],
+    [
+      "garden shed",
+      "nhà kho nhỏ trong vườn",
+      "danh từ đếm được; a + garden shed + stores",
+      [
+        "The garden shed holds nine years of unsorted tools.",
+        "He rebuilt the garden shed from pallets."
+      ],
+      "ˈɡɑːdn ʃed",
+      0
+    ],
+    [
+      "patio",
+      "sân lát gạch cạnh nhà",
+      "danh từ đếm được; lay/a + patio",
+      [
+        "They laid a patio where the lawn had failed.",
+        "The patio catches the evening sun."
+      ],
+      "ˈpætiəʊ",
+      1
+    ],
+    [
+      "balcony",
+      "ban công",
+      "danh từ đếm được; a small/sit on + a balcony",
+      [
+        "The balcony is wide enough for two chairs.",
+        "Nine balconies face the same courtyard."
+      ],
+      "ˈbælkəni",
+      1
+    ],
+    [
+      "driveway",
+      "đường vào nhà",
+      "danh từ đếm được; park on/a + driveway",
+      [
+        "The driveway was paved over the front garden.",
+        "Two cars fill the driveway completely."
+      ],
+      "ˈdraɪvweɪ",
+      1
+    ],
+    [
+      "hallway",
+      "hành lang vào nhà",
+      "danh từ đếm được; a narrow + hallway",
+      [
+        "The hallway is narrow and always cold.",
+        "Bicycles live in the hallway all winter."
+      ],
+      "ˈhɔːlweɪ",
+      1
+    ],
+    [
+      "staircase",
+      "cầu thang",
+      "danh từ đếm được; a steep/a shared + staircase",
+      [
+        "The staircase is steep and badly lit.",
+        "A shared staircase serves nine flats."
+      ],
+      "ˈsteəkeɪs",
+      1
+    ],
+    [
+      "damp",
+      "tình trạng ẩm thấp",
+      "danh từ không đếm được; rising/treat + damp",
+      [
+        "Rising damp reaches a metre up the wall.",
+        "The damp returned the following winter."
+      ],
+      "dæmp",
+      1
+    ],
+    [
+      "mould",
+      "nấm mốc",
+      "danh từ không đếm được; black/treat + mould",
+      [
+        "Black mould spread across the bedroom ceiling.",
+        "Mould in a child's bedroom is a health matter, not a cleaning one."
+      ],
+      "məʊld",
+      1
+    ],
+    [
+      "draught",
+      "luồng gió lùa",
+      "danh từ đếm được; feel/block + a draught",
+      [
+        "The draught under the door moves the curtain.",
+        "Blocking the draughts cut the bill by a tenth."
+      ],
+      "drɑːft",
+      1
+    ],
+    [
+      "subsidence",
+      "hiện tượng lún nền",
+      "danh từ không đếm được; suffer from + subsidence",
+      [
+        "The terrace suffers from subsidence on the clay.",
+        "Subsidence cracked the back wall in two places."
+      ],
+      "səbˈsaɪdns",
+      1
+    ],
+    [
+      "disrepair",
+      "tình trạng xuống cấp",
+      "danh từ không đếm được; fall into + disrepair",
+      [
+        "The block fell into disrepair within a decade.",
+        "Nine properties stand in open disrepair."
+      ],
+      "ˌdɪsrɪˈpeə",
+      1
+    ],
+    [
+      "fire escape",
+      "lối thoát hiểm",
+      "danh từ đếm được; a + fire escape + is blocked",
+      [
+        "The fire escape was blocked with furniture.",
+        "Every flat above the second floor needs a fire escape."
+      ],
+      "ˈfaɪə ɪˈskeɪp",
+      0
+    ],
+    [
+      "service charge",
+      "phí quản lí dịch vụ",
+      "danh từ đếm được; pay/a + service charge",
+      [
+        "The service charge doubled without explanation.",
+        "A service charge of that size buys a cleaner and a lift."
+      ],
+      "ˈsɜːvɪs tʃɑːdʒ",
+      0
+    ],
+    [
+      "ground rent",
+      "tiền thuê đất hằng năm",
+      "danh từ đếm được hoặc không; pay + ground rent",
+      [
+        "The ground rent is nominal and the clause is not.",
+        "Ground rent was abolished for new leases."
+      ],
+      "ɡraʊnd rent",
+      0
+    ],
+    [
+      "utility bill",
+      "hoá đơn điện nước",
+      "danh từ đếm được; pay/a + utility bill",
+      [
+        "Utility bills took a fifth of the household income.",
+        "The utility bill arrived estimated and wrong."
+      ],
+      "juːˈtɪləti bɪl",
+      0
+    ],
+    [
+      "meter reading",
+      "chỉ số công tơ",
+      "danh từ đếm được; take/submit + a meter reading",
+      [
+        "She submits a meter reading every month.",
+        "An estimated meter reading overcharged them for a year."
+      ],
+      "ˈmiːtə ˈriːdɪŋ",
+      0
+    ],
+    [
+      "boiler",
+      "lò hơi sưởi và nước nóng",
+      "danh từ đếm được; service/replace + a boiler",
+      [
+        "The boiler failed in the coldest week.",
+        "Replacing the boiler cost two months' rent."
+      ],
+      "ˈbɔɪlə",
+      1
+    ],
+    [
+      "central heating",
+      "hệ thống sưởi trung tâm",
+      "danh từ không đếm được; install/have + central heating",
+      [
+        "Central heating reached that street in 1979.",
+        "The central heating heats two rooms properly."
+      ],
+      "ˈsentrəl ˈhiːtɪŋ",
+      0
+    ],
+    [
+      "plumbing",
+      "hệ thống cấp thoát nước trong nhà",
+      "danh từ không đếm được; replace/old + plumbing",
+      [
+        "The plumbing is lead in places.",
+        "Old plumbing knocks whenever the tap is turned."
+      ],
+      "ˈplʌmɪŋ",
+      1
+    ],
+    [
+      "wiring",
+      "hệ thống dây điện",
+      "danh từ không đếm được; rewire/faulty + wiring",
+      [
+        "The wiring dates from the 1950s.",
+        "Faulty wiring caused both fires."
+      ],
+      "ˈwaɪərɪŋ",
+      1
+    ],
+    [
+      "house price",
+      "giá nhà",
+      "danh từ đếm được; house prices + rise/fall",
+      [
+        "House prices here are nine times the median wage.",
+        "House prices fell for two years and recovered in one."
+      ],
+      "haʊs praɪs",
+      0
+    ],
+    [
+      "property market",
+      "thị trường nhà đất",
+      "danh từ đếm được, thường số ít; the + property market + stalls",
+      [
+        "The property market stalled when rates rose.",
+        "A hot property market empties the rental sector."
+      ],
+      "ˈprɒpəti ˈmɑːkɪt",
+      0
+    ],
+    [
+      "new build",
+      "nhà mới xây",
+      "danh từ đếm được; buy/a + new build",
+      [
+        "The new build has a garden the size of a table.",
+        "New builds dominate the outer edge of town."
+      ],
+      "njuː bɪld",
+      0
+    ],
+    [
+      "building regulations",
+      "quy chuẩn xây dựng",
+      "danh từ số nhiều; meet/breach + building regulations",
+      [
+        "The extension breached building regulations in three respects.",
+        "Building regulations tightened after the inquiry."
+      ],
+      "ˈbɪldɪŋ ˌreɡjuˈleɪʃnz",
+      0
+    ],
+    [
+      "surveyor",
+      "người thẩm định công trình",
+      "danh từ đếm được; instruct/a + surveyor + inspects",
+      [
+        "The surveyor found damp the buyers had missed.",
+        "A surveyor costs four hundred and saves thousands."
+      ],
+      "səˈveɪə",
+      1
+    ],
+    [
+      "property survey",
+      "báo cáo khảo sát nhà",
+      "danh từ đếm được; commission/a full + property survey",
+      [
+        "The property survey ran to nine pages of warnings.",
+        "They skipped the property survey and regretted it."
+      ],
+      "ˈprɒpəti ˈsɜːveɪ",
+      0
+    ],
+    [
+      "conveyancing",
+      "thủ tục pháp lí chuyển nhượng nhà",
+      "danh từ không đếm được; conveyancing + fees",
+      [
+        "Conveyancing took eleven weeks.",
+        "Conveyancing fees are the same whatever the price."
+      ],
+      "kənˈveɪənsɪŋ",
+      1
+    ],
+    [
+      "title deeds",
+      "giấy tờ nhà đất",
+      "danh từ số nhiều; hold/lodge + the title deeds",
+      [
+        "The title deeds were held by the bank for thirty years.",
+        "Nobody could find the title deeds to the yard."
+      ],
+      "ˈtaɪtl diːdz",
+      0
+    ],
+    [
+      "freehold",
+      "quyền sở hữu vĩnh viễn",
+      "danh từ đếm được; buy/own + the freehold",
+      [
+        "They bought the freehold between nine flats.",
+        "The freehold was sold to an investment company."
+      ],
+      "ˈfriːhəʊld",
+      1
+    ],
+    [
+      "leasehold",
+      "quyền sở hữu có thời hạn",
+      "danh từ đếm được; own + a leasehold + flat",
+      [
+        "A leasehold flat comes with a landlord attached.",
+        "Leasehold reform has been promised for twenty years."
+      ],
+      "ˈliːshəʊld",
+      1
+    ],
+    [
+      "property chain",
+      "chuỗi giao dịch liên hoàn",
+      "danh từ đếm được; a + property chain + collapses",
+      [
+        "The property chain collapsed at the fourth link.",
+        "A property chain of five sales takes one bad survey to break."
+      ],
+      "ˈprɒpəti tʃeɪn",
+      0
+    ],
+    [
+      "viewing",
+      "buổi xem nhà",
+      "danh từ đếm được; arrange/a + viewing",
+      [
+        "Nine viewings produced one offer.",
+        "The viewing lasted four minutes."
+      ],
+      "ˈvjuːɪŋ",
+      1
+    ],
+    [
+      "asking price",
+      "giá chào bán",
+      "danh từ đếm được; the + asking price + drops",
+      [
+        "The asking price dropped twice in a month.",
+        "They offered below the asking price and were refused."
+      ],
+      "ˈɑːskɪŋ praɪs",
+      0
+    ],
+    [
+      "stamp duty",
+      "thuế trước bạ nhà đất",
+      "danh từ không đếm được; pay/a + stamp duty + threshold",
+      [
+        "Stamp duty added nine thousand to the purchase.",
+        "The stamp duty threshold shapes where prices cluster."
+      ],
+      "stæmp ˈdjuːti",
+      0
+    ],
+    [
+      "removal van",
+      "xe chuyển nhà",
+      "danh từ đếm được; book/a + removal van",
+      [
+        "The removal van could not get down the lane.",
+        "They booked a removal van and moved in one day."
+      ],
+      "rɪˈmuːvl væn",
+      0
+    ],
+    [
+      "moving day",
+      "ngày dọn nhà",
+      "danh từ đếm được; on + moving day",
+      [
+        "Moving day started at five in the morning.",
+        "On moving day the keys arrived three hours late."
+      ],
+      "ˈmuːvɪŋ deɪ",
+      0
+    ],
+    [
+      "rent",
+      "thuê nhà",
+      "rent + N + from + sb",
+      [
+        "They rent the upper floor from a neighbour.",
+        "She has rented in the same street for nineteen years."
+      ],
+      "rent",
+      2
+    ],
+    [
+      "let",
+      "cho thuê",
+      "let + N + to + sb; thường bị động",
+      [
+        "The flat was let within two days.",
+        "They let the cottage to walkers in summer."
+      ],
+      "let",
+      2
+    ],
+    [
+      "sublet",
+      "cho thuê lại",
+      "sublet + N + to + sb",
+      [
+        "Subletting is forbidden by clause nine.",
+        "He sublet the back room without telling the landlord."
+      ],
+      "ˌsʌbˈlet",
+      2
+    ],
+    [
+      "purchase",
+      "mua",
+      "purchase + N; danh từ a purchase",
+      [
+        "They purchased the freehold jointly.",
+        "The house was purchased at auction."
+      ],
+      "ˈpɜːtʃəs",
+      2
+    ],
+    [
+      "decorate",
+      "sơn sửa trang trí",
+      "decorate + N; thường bị động",
+      [
+        "The flat was decorated between tenants.",
+        "They decorated the whole house in a fortnight."
+      ],
+      "ˈdekəreɪt",
+      2
+    ],
+    [
+      "furnish",
+      "trang bị nội thất",
+      "furnish + N; thường bị động",
+      [
+        "The rooms are furnished with whatever the last tenant left.",
+        "They furnished the flat from markets."
+      ],
+      "ˈfɜːnɪʃ",
+      2
+    ],
+    [
+      "repair",
+      "sửa chữa",
+      "repair + N; thường bị động",
+      [
+        "The roof was repaired after nine letters.",
+        "They repair everything themselves."
+      ],
+      "rɪˈpeə",
+      2
+    ],
+    [
+      "maintain",
+      "bảo dưỡng",
+      "maintain + N; thường bị động",
+      [
+        "The block is maintained by a managing agent.",
+        "A building that is maintained lasts three times as long."
+      ],
+      "meɪnˈteɪn",
+      2
+    ],
+    [
+      "evict",
+      "đuổi khỏi nhà",
+      "evict + sb; thường bị động",
+      [
+        "Two families were evicted in the same week.",
+        "They were evicted for arrears of four hundred."
+      ],
+      "ɪˈvɪkt",
+      2
+    ],
+    [
+      "vacate",
+      "dọn đi, trả nhà",
+      "vacate + N; thường bị động",
+      [
+        "Tenants must vacate the property by noon.",
+        "The flat was vacated and relet within a week."
+      ],
+      "vəˈkeɪt",
+      2
+    ],
+    [
+      "convert",
+      "cải tạo, chuyển đổi công năng",
+      "convert + N + into + N; thường bị động",
+      [
+        "The chapel was converted into four flats.",
+        "They converted the loft themselves."
+      ],
+      "kənˈvɜːt",
+      2
+    ],
+    [
+      "spacious",
+      "rộng rãi",
+      "a spacious + N (flat, room)",
+      [
+        "The rooms are spacious and impossible to heat.",
+        "A spacious flat in that block costs twice the average."
+      ],
+      "ˈspeɪʃəs",
+      3
+    ],
+    [
+      "cramped",
+      "chật chội",
+      "a cramped + N (flat, kitchen)",
+      [
+        "Four people share a cramped two-room flat.",
+        "The kitchen is cramped and perfectly workable."
+      ],
+      "kræmpt",
+      3
+    ],
+    [
+      "draughty",
+      "bị gió lùa",
+      "a draughty + N (house, hallway)",
+      [
+        "The house is draughty in every wind.",
+        "A draughty hallway costs more than a cold bedroom."
+      ],
+      "ˈdrɑːfti",
+      3
+    ],
+    [
+      "well-maintained",
+      "được bảo dưỡng tốt",
+      "a well-maintained + N (block, property)",
+      [
+        "The block is well-maintained and plainly old.",
+        "A well-maintained property hides its age."
+      ],
+      "wel meɪnˈteɪnd",
+      3
+    ],
+    [
+      "substandard",
+      "dưới chuẩn",
+      "substandard + N (housing, accommodation)",
+      [
+        "Substandard housing is concentrated in two wards.",
+        "They bought a substandard cottage and spent nine years on it."
+      ],
+      "ˌsʌbˈstændəd",
+      3
+    ],
+    [
+      "unfurnished",
+      "không kèm nội thất",
+      "an unfurnished + N (flat, let)",
+      [
+        "The flat is let unfurnished, including no cooker.",
+        "Unfurnished lets suit people who already own furniture."
+      ],
+      "ʌnˈfɜːnɪʃt",
+      3
+    ],
+    [
+      "furnished",
+      "có sẵn nội thất",
+      "a furnished + N (room, flat)",
+      [
+        "A furnished room costs a fifth more.",
+        "The flat is furnished to a very basic standard."
+      ],
+      "ˈfɜːnɪʃt",
+      3
+    ],
+    [
+      "self-contained",
+      "khép kín",
+      "a self-contained + N (flat, annexe)",
+      [
+        "The annexe is self-contained with its own entrance.",
+        "A self-contained flat was carved out of the ground floor."
+      ],
+      "self kənˈteɪnd",
+      3
+    ],
+    [
+      "south-facing",
+      "hướng nam",
+      "a south-facing + N (garden, window)",
+      [
+        "The south-facing garden sells the house.",
+        "A south-facing room needs blinds in summer."
+      ],
+      "saʊθ ˈfeɪsɪŋ",
+      3
+    ],
+    [
+      "rent-free",
+      "không phải trả tiền thuê",
+      "live + rent-free",
+      [
+        "They lived rent-free above the shop in exchange for hours.",
+        "A rent-free month was offered to fill the flat."
+      ],
+      "rent friː",
+      3
+    ],
+    [
+      "move in",
+      "dọn vào ở",
+      "move in; move into + N",
+      [
+        "They moved in on the coldest day of the year.",
+        "She moved into the flat with two bags."
+      ],
+      "muːv ɪn",
+      4
+    ],
+    [
+      "put down",
+      "đặt tiền cọc",
+      "put down + N (a deposit); tách được",
+      [
+        "They put down a deposit of nine thousand.",
+        "She put the deposit down from an inheritance."
+      ],
+      "pʊt daʊn",
+      4
+    ],
+    [
+      "take out",
+      "vay (thế chấp), mua (bảo hiểm)",
+      "take out + N hoặc take + N + out; tách được",
+      [
+        "They took out a mortgage over thirty years.",
+        "He took insurance out on the roof alone."
+      ],
+      "teɪk aʊt",
+      4
+    ],
+    [
+      "fall through",
+      "đổ bể giữa chừng",
+      "fall through; không có tân ngữ",
+      [
+        "The sale fell through in the ninth week.",
+        "Two purchases fell through before this one."
+      ],
+      "fɔːl θruː",
+      4
+    ],
+    [
+      "knock through",
+      "đập tường thông hai phòng",
+      "knock through + N hoặc knock + N + through; tách được",
+      [
+        "They knocked through to make one long room.",
+        "The wall was knocked through in 1986."
+      ],
+      "nɒk θruː",
+      4
+    ],
+    [
+      "let out",
+      "cho người khác thuê",
+      "let out + N hoặc let + N + out; tách được",
+      [
+        "They let out the top floor to students.",
+        "She lets the cottage out for nine weeks a year."
+      ],
+      "let aʊt",
+      4
+    ],
+    [
+      "get on the property ladder",
+      "mua được căn nhà đầu tiên",
+      "get on + the property ladder",
+      [
+        "They got on the property ladder at thirty-eight.",
+        "Getting on the property ladder now needs family money."
+      ],
+      "ɡet ɒn ðə ˈprɒpəti ˈlædə",
+      5
+    ],
+    [
+      "a roof over one's head",
+      "chỗ che mưa che nắng",
+      "have + a roof over one's head",
+      [
+        "They had a roof over their heads and very little else.",
+        "A roof over your head is the first condition of everything."
+      ],
+      "ə ruːf ˈəʊvə wʌnz hed",
+      5
+    ],
+    [
+      "bricks and mortar",
+      "nhà đất, bất động sản",
+      "invest in + bricks and mortar",
+      [
+        "They put their savings into bricks and mortar.",
+        "Bricks and mortar felt safer than any pension."
+      ],
+      "brɪks ænd ˈmɔːtə",
+      5
+    ],
+    [
+      "make oneself at home",
+      "cứ tự nhiên như ở nhà",
+      "make oneself at home",
+      [
+        "She told them to make themselves at home and meant it.",
+        "Guests make themselves at home within an hour in that kitchen."
+      ],
+      "meɪk wʌnˈself æt həʊm",
+      5
+    ],
+    [
+      "housing estate",
+      "khu nhà ở",
+      "danh từ đếm được; live on/build + a housing estate",
+      [
+        "The housing estate was built in two phases.",
+        "Nine hundred families live on the housing estate."
+      ],
+      "ˈhaʊzɪŋ ɪˈsteɪt",
+      0
+    ],
+    [
+      "residents' association",
+      "hội cư dân",
+      "danh từ đếm được; form/a + residents' association",
+      [
+        "The residents' association meets in the community hall.",
+        "A residents' association stopped the parking scheme."
+      ],
+      "ˈrezɪdənts əˌsəʊsiˈeɪʃn",
+      0
+    ],
+    [
+      "tenants' union",
+      "hội người thuê nhà",
+      "danh từ đếm được; join/a + tenants' union",
+      [
+        "The tenants' union negotiated the repairs collectively.",
+        "A tenants' union grew out of one damp block."
+      ],
+      "ˈtenənts ˈjuːniən",
+      0
+    ],
+    [
+      "housing association",
+      "tổ chức nhà ở phi lợi nhuận",
+      "danh từ đếm được; a + housing association + manages",
+      [
+        "The housing association manages four thousand homes.",
+        "Two housing associations merged last year."
+      ],
+      "ˈhaʊzɪŋ əˌsəʊsiˈeɪʃn",
+      0
+    ],
+    [
+      "right to buy",
+      "quyền mua nhà công đang thuê",
+      "danh từ không đếm được; exercise + the right to buy",
+      [
+        "The right to buy transferred two million homes.",
+        "They exercised the right to buy in 1986."
+      ],
+      "raɪt tuː baɪ",
+      0
+    ],
+    [
+      "shared ownership",
+      "hình thức mua một phần, thuê một phần",
+      "danh từ không đếm được; buy through + shared ownership",
+      [
+        "Shared ownership means paying rent and a mortgage at once.",
+        "They bought a half share through shared ownership."
+      ],
+      "ʃeəd ˈəʊnəʃɪp",
+      0
+    ],
+    [
+      "key worker",
+      "người lao động thiết yếu",
+      "danh từ đếm được; a + key worker + qualifies",
+      [
+        "Key workers cannot afford to live in the district they serve.",
+        "Nine key worker flats were built beside the hospital."
+      ],
+      "kiː ˈwɜːkə",
+      0
+    ],
+    [
+      "landlord licensing",
+      "việc cấp phép cho chủ nhà cho thuê",
+      "danh từ không đếm được; introduce + landlord licensing",
+      [
+        "Landlord licensing raised standards in two wards.",
+        "Landlord licensing was dropped after the lobbying."
+      ],
+      "ˈlændlɔːd ˈlaɪsnsɪŋ",
+      0
+    ],
+    [
+      "agency fee",
+      "phí môi giới",
+      "danh từ đếm được; charge/ban + an agency fee",
+      [
+        "Agency fees were banned for tenants in 2019.",
+        "The agency fee was two hundred for one signature."
+      ],
+      "ˈeɪdʒənsi fiː",
+      0
+    ],
+    [
+      "inventory check",
+      "kiểm kê tình trạng nhà",
+      "danh từ đếm được; carry out/an + inventory check",
+      [
+        "The inventory check listed every mark on the wall.",
+        "Without an inventory check the deposit is a gamble."
+      ],
+      "ˈɪnvəntri tʃek",
+      0
+    ],
+    [
+      "notice to quit",
+      "thông báo yêu cầu dọn đi",
+      "danh từ đếm được; serve/receive + a notice to quit",
+      [
+        "They were served a notice to quit in January.",
+        "A notice to quit gives two months in most tenancies."
+      ],
+      "ˈnəʊtɪs tuː kwɪt",
+      0
+    ],
+    [
+      "squatting",
+      "việc chiếm nhà bỏ trống",
+      "danh từ không đếm được; criminalise + squatting",
+      [
+        "Squatting in empty commercial buildings is still common.",
+        "Squatting was criminalised in residential property."
+      ],
+      "ˈskwɒtɪŋ",
+      1
+    ],
+    [
+      "housing benefit",
+      "trợ cấp tiền thuê nhà",
+      "danh từ không đếm được; claim/cap + housing benefit",
+      [
+        "Housing benefit is capped below the local rent.",
+        "She claims housing benefit and still falls short."
+      ],
+      "ˈhaʊzɪŋ ˈbenɪfɪt",
+      0
+    ],
+    [
+      "rent rebate",
+      "khoản hoàn lại tiền thuê",
+      "danh từ đếm được; receive/a + rent rebate",
+      [
+        "A rent rebate covered the two weeks of repairs.",
+        "They received a rent rebate after the complaint."
+      ],
+      "rent ˈriːbeɪt",
+      0
+    ],
+    [
+      "housing density",
+      "mật độ nhà ở",
+      "danh từ không đếm được; increase/high + housing density",
+      [
+        "Higher housing density need not mean towers.",
+        "Housing density in the old quarter is twice the suburb's."
+      ],
+      "ˈhaʊzɪŋ ˈdensəti",
+      0
+    ],
+    [
+      "floor space",
+      "diện tích sàn",
+      "danh từ không đếm được; floor space + per person",
+      [
+        "Floor space per person has shrunk since 1980.",
+        "New flats have less floor space than the minimum standard."
+      ],
+      "flɔː speɪs",
+      0
+    ],
+    [
+      "layout",
+      "cách bố trí mặt bằng",
+      "danh từ đếm được; an awkward/change + a layout",
+      [
+        "The layout wastes a third of the floor space.",
+        "They changed the layout and gained a bedroom."
+      ],
+      "ˈleɪaʊt",
+      1
+    ],
+    [
+      "open-plan living",
+      "không gian sống liên thông",
+      "danh từ không đếm được; open-plan living + suits",
+      [
+        "Open-plan living suits people who like each other.",
+        "Open-plan living makes a small flat feel larger and louder."
+      ],
+      "ˈəʊpən plæn ˈlɪvɪŋ",
+      0
+    ],
+    [
+      "storage space",
+      "chỗ cất đồ",
+      "danh từ không đếm được; lack/build in + storage space",
+      [
+        "The flat has no storage space at all.",
+        "Built-in storage space is worth more than a second bathroom."
+      ],
+      "ˈstɔːrɪdʒ speɪs",
+      0
+    ],
+    [
+      "natural light",
+      "ánh sáng tự nhiên",
+      "danh từ không đếm được; let in/lack + natural light",
+      [
+        "The back room gets no natural light after ten.",
+        "Natural light decides which room becomes the kitchen."
+      ],
+      "ˈnætʃrəl laɪt",
+      0
+    ],
+    [
+      "soundproofing",
+      "việc cách âm",
+      "danh từ không đếm được; poor/install + soundproofing",
+      [
+        "Poor soundproofing causes most of the complaints.",
+        "Soundproofing between flats was never required then."
+      ],
+      "ˈsaʊndpruːfɪŋ",
+      1
+    ],
+    [
+      "damp proofing",
+      "việc chống ẩm",
+      "danh từ không đếm được; install + damp proofing",
+      [
+        "Damp proofing was installed and the damp returned.",
+        "Damp proofing is useless without ventilation."
+      ],
+      "dæmp ˈpruːfɪŋ",
+      0
+    ],
+    [
+      "roofing",
+      "phần mái và vật liệu lợp",
+      "danh từ không đếm được; replace/slate + roofing",
+      [
+        "The slate roofing lasted a hundred years.",
+        "Replacing the roofing cost more than the kitchen."
+      ],
+      "ˈruːfɪŋ",
+      1
+    ],
+    [
+      "brickwork",
+      "phần xây gạch",
+      "danh từ không đếm được; repoint/crumbling + brickwork",
+      [
+        "The brickwork needs repointing on the weather side.",
+        "Crumbling brickwork lets in every shower."
+      ],
+      "ˈbrɪkwɜːk",
+      1
+    ],
+    [
+      "guttering",
+      "máng xối",
+      "danh từ không đếm được; clear/replace + guttering",
+      [
+        "Blocked guttering caused the damp upstairs.",
+        "They clear the guttering every autumn."
+      ],
+      "ˈɡʌtərɪŋ",
+      1
+    ],
+    [
+      "window frame",
+      "khung cửa sổ",
+      "danh từ đếm được; replace/a rotten + window frame",
+      [
+        "The window frames rotted through in nine years.",
+        "Replacing the window frames halved the draughts."
+      ],
+      "ˈwɪndəʊ freɪm",
+      0
+    ],
+    [
+      "front door",
+      "cửa chính",
+      "danh từ đếm được; a shared/your own + front door",
+      [
+        "Having your own front door changes how a flat feels.",
+        "Nine flats share one front door."
+      ],
+      "frʌnt dɔː",
+      0
+    ],
+    [
+      "letterbox",
+      "khe bỏ thư",
+      "danh từ đếm được; a + letterbox + in the door",
+      [
+        "The letterbox is the draughtiest part of the house.",
+        "Nine takeaway menus came through the letterbox."
+      ],
+      "ˈletəbɒks",
+      1
+    ],
+    [
+      "doorbell",
+      "chuông cửa",
+      "danh từ đếm được; ring/fix + a doorbell",
+      [
+        "The doorbell has not worked since the rewiring.",
+        "Nobody rings the doorbell; they knock."
+      ],
+      "ˈdɔːbel",
+      1
+    ],
+    [
+      "communal area",
+      "khu vực dùng chung",
+      "danh từ đếm được; clean/a + communal area",
+      [
+        "The communal areas are cleaned once a fortnight.",
+        "Communal areas are nobody's job and everyone's complaint."
+      ],
+      "kəˈmjuːnl ˈeəriə",
+      0
+    ],
+    [
+      "stairwell",
+      "lồng cầu thang",
+      "danh từ đếm được; a dark/light + a stairwell",
+      [
+        "The stairwell smells of damp in winter.",
+        "A lit stairwell changes how safe the block feels."
+      ],
+      "ˈsteəwel",
+      1
+    ],
+    [
+      "entry phone",
+      "chuông cửa liên lạc nội bộ",
+      "danh từ đếm được; install/a broken + entry phone",
+      [
+        "The entry phone has been broken for a year.",
+        "A working entry phone was the first thing they asked for."
+      ],
+      "ˈentri fəʊn",
+      0
+    ],
+    [
+      "bin store",
+      "nơi để thùng rác chung",
+      "danh từ đếm được; a + bin store + overflows",
+      [
+        "The bin store overflows every bank holiday.",
+        "A proper bin store keeps the gulls off the street."
+      ],
+      "bɪn stɔː",
+      0
+    ],
+    [
+      "parking space",
+      "chỗ đỗ xe",
+      "danh từ đếm được; have/rent + a parking space",
+      [
+        "A parking space adds nine thousand to the price.",
+        "The flat comes with no parking space at all."
+      ],
+      "ˈpɑːkɪŋ speɪs",
+      0
+    ],
+    [
+      "rent increase",
+      "đợt tăng tiền thuê",
+      "danh từ đếm được; a + rent increase + of + số liệu",
+      [
+        "A rent increase of twenty per cent arrived by text.",
+        "They challenged the rent increase and lost."
+      ],
+      "rent ˈɪnkriːs",
+      0
+    ],
+    [
+      "tenancy deposit scheme",
+      "chương trình bảo vệ tiền cọc thuê nhà",
+      "danh từ đếm được; protect sth in + a tenancy deposit scheme",
+      [
+        "Deposits must be held in a tenancy deposit scheme.",
+        "The tenancy deposit scheme returned the money in full."
+      ],
+      "ˈtenənsi dɪˈpɒzɪt skiːm",
+      0
+    ],
+    [
+      "housing policy",
+      "chính sách nhà ở",
+      "danh từ đếm được hoặc không; national + housing policy",
+      [
+        "Housing policy has changed with every minister.",
+        "National housing policy assumes a market that does not exist here."
+      ],
+      "ˈhaʊzɪŋ ˈpɒləsi",
+      0
+    ],
+    [
+      "planning appeal",
+      "việc khiếu nại quyết định cấp phép xây dựng",
+      "danh từ đếm được; lodge/win + a planning appeal",
+      [
+        "The planning appeal took eighteen months.",
+        "They won the planning appeal and built anyway."
+      ],
+      "ˈplænɪŋ əˈpiːl",
+      0
+    ],
+    [
+      "communal garden",
+      "vườn chung",
+      "danh từ đếm được; share/a + communal garden",
+      [
+        "Nine flats share one communal garden.",
+        "The communal garden is maintained by two residents."
+      ],
+      "kəˈmjuːnl ˈɡɑːdn",
+      0
+    ],
+    [
+      "lodger",
+      "người ở trọ (trong nhà chủ)",
+      "danh từ đếm được; take in/a + lodger",
+      [
+        "She took in a lodger to meet the mortgage.",
+        "A lodger pays rent and shares the kitchen."
+      ],
+      "ˈlɒdʒə",
+      1
+    ],
+    [
+      "lodge",
+      "ở trọ trong nhà người khác",
+      "lodge with + sb",
+      [
+        "He lodged with a widow for four years.",
+        "Students lodge with families during the course."
+      ],
+      "lɒdʒ",
+      2
+    ],
+    [
+      "occupy",
+      "ở, sử dụng (nhà, phòng)",
+      "occupy + N; thường bị động",
+      [
+        "The flat has been occupied since 1974.",
+        "Nine rooms are occupied and three stand empty."
+      ],
+      "ˈɒkjupaɪ",
+      2
+    ],
+    [
+      "inhabit",
+      "cư ngụ",
+      "inhabit + N; thường bị động",
+      [
+        "The upper floors are no longer inhabited.",
+        "Two families inhabit a house built for one."
+      ],
+      "ɪnˈhæbɪt",
+      2
+    ],
+    [
+      "extend",
+      "cơi nới, mở rộng nhà",
+      "extend + N; thường bị động",
+      [
+        "The cottage was extended twice in one decade.",
+        "They extended into the side passage."
+      ],
+      "ɪkˈstend",
+      2
+    ],
+    [
+      "modernise",
+      "hiện đại hoá",
+      "modernise + N; thường bị động",
+      [
+        "The block was modernised in 1998 and not since.",
+        "They modernised the kitchen and left the wiring."
+      ],
+      "ˈmɒdənaɪz",
+      2
+    ],
+    [
+      "underpin",
+      "gia cố móng",
+      "underpin + N; thường bị động",
+      [
+        "The wall had to be underpinned after the subsidence.",
+        "Underpinning the terrace took nine months."
+      ],
+      "ˌʌndəˈpɪn",
+      2
+    ],
+    [
+      "rewire",
+      "đi lại dây điện",
+      "rewire + N; thường bị động",
+      [
+        "The house was rewired before they moved in.",
+        "They rewired two floors and ran out of money."
+      ],
+      "ˌriːˈwaɪə",
+      2
+    ],
+    [
+      "redecorate",
+      "sơn sửa lại",
+      "redecorate + N; thường bị động",
+      [
+        "The flat is redecorated between tenancies.",
+        "She redecorated the whole hallway herself."
+      ],
+      "ˌriːˈdekəreɪt",
+      2
+    ],
+    [
+      "relet",
+      "cho thuê lại cho người mới",
+      "relet + N; thường bị động",
+      [
+        "The flat was relet within four days.",
+        "They relet at a rent a fifth higher."
+      ],
+      "ˌriːˈlet",
+      2
+    ],
+    [
+      "overhaul",
+      "đại tu",
+      "overhaul + N; thường bị động",
+      [
+        "The heating system was overhauled last summer.",
+        "They overhauled the whole plumbing in one go."
+      ],
+      "ˌəʊvəˈhɔːl",
+      2
+    ],
+    [
+      "habitable",
+      "ở được",
+      "be habitable; a habitable + N",
+      [
+        "Two rooms are habitable; the rest are not.",
+        "The cottage was barely habitable when they bought it."
+      ],
+      "ˈhæbɪtəbl",
+      3
+    ],
+    [
+      "uninhabitable",
+      "không thể ở được",
+      "be/declare sth + uninhabitable",
+      [
+        "The flat was declared uninhabitable after the leak.",
+        "Nine properties stand uninhabitable on that road."
+      ],
+      "ˌʌnɪnˈhæbɪtəbl",
+      3
+    ],
+    [
+      "security of tenure",
+      "sự bảo đảm quyền ở lâu dài",
+      "danh từ không đếm được; have/lose + security of tenure",
+      [
+        "Security of tenure changes how a family plans.",
+        "Private tenants have almost no security of tenure."
+      ],
+      "sɪˈkjʊərəti ɒv ˈtenjə",
+      0
+    ],
+    [
+      "precarious",
+      "bấp bênh",
+      "a precarious + N (tenancy, living)",
+      [
+        "Precarious tenancies move children between schools.",
+        "The whole sector is precarious by design."
+      ],
+      "prɪˈkeəriəs",
+      3
+    ],
+    [
+      "communal",
+      "dùng chung",
+      "communal + N (kitchen, hallway)",
+      [
+        "The communal kitchen serves nine bedsits.",
+        "Communal heating is cheaper and impossible to control."
+      ],
+      "kəˈmjuːnl",
+      3
+    ],
+    [
+      "mortgaged",
+      "đang thế chấp",
+      "be mortgaged; heavily mortgaged",
+      [
+        "The house is mortgaged to the limit.",
+        "A heavily mortgaged property is no cushion at all."
+      ],
+      "ˈmɔːɡɪdʒd",
+      3
+    ],
+    [
+      "rented",
+      "đi thuê",
+      "rented + N (accommodation, flat)",
+      [
+        "Rented accommodation houses a third of the ward.",
+        "They have lived in rented flats for nineteen years."
+      ],
+      "ˈrentɪd",
+      3
+    ],
+    [
+      "owner-occupied",
+      "do chủ tự ở",
+      "an owner-occupied + N (home, property)",
+      [
+        "Owner-occupied homes are better maintained on average.",
+        "The street is almost entirely owner-occupied."
+      ],
+      "ˈəʊnə ˈɒkjupaɪd",
+      3
+    ],
+    [
+      "purpose-built",
+      "xây riêng cho mục đích đó",
+      "a purpose-built + N (block, flat)",
+      [
+        "The purpose-built block has a lift and a bin store.",
+        "Purpose-built student housing filled the gap site."
+      ],
+      "ˈpɜːpəs bɪlt",
+      3
+    ],
+    [
+      "newly built",
+      "mới xây",
+      "a newly built + N (estate, home)",
+      [
+        "The newly built estate has no bus route.",
+        "Nine newly built homes stand unsold."
+      ],
+      "ˈnjuːli bɪlt",
+      6
+    ],
+    [
+      "modernised",
+      "đã cải tạo hiện đại",
+      "a modernised + N (flat, cottage)",
+      [
+        "A modernised flat in an old block sells fastest.",
+        "The cottage was modernised badly in the 1970s."
+      ],
+      "ˈmɒdənaɪzd",
+      3
+    ],
+    [
+      "high-ceilinged",
+      "trần cao",
+      "a high-ceilinged + N (room, flat)",
+      [
+        "The high-ceilinged rooms are magnificent and freezing.",
+        "A high-ceilinged flat costs a fortune to heat."
+      ],
+      "haɪ ˈsiːlɪŋd",
+      3
+    ],
+    [
+      "clear out",
+      "dọn sạch đồ đi",
+      "clear out + N hoặc clear + N + out; tách được",
+      [
+        "They cleared out the attic before the sale.",
+        "She cleared the whole cellar out in two days."
+      ],
+      "klɪə aʊt",
+      4
+    ],
+    [
+      "tidy up",
+      "dọn dẹp gọn",
+      "tidy up + N hoặc tidy + N + up; tách được",
+      [
+        "They tidied up the garden before the viewing.",
+        "He tidies the hallway up every Friday."
+      ],
+      "ˈtaɪdi ʌp",
+      4
+    ],
+    [
+      "take down",
+      "tháo dỡ",
+      "take down + N hoặc take + N + down; tách được",
+      [
+        "They took down the partition wall.",
+        "The shelves were taken down and never replaced."
+      ],
+      "teɪk daʊn",
+      4
+    ],
+    [
+      "shut off",
+      "khoá, ngắt nguồn",
+      "shut off + N hoặc shut + N + off; tách được",
+      [
+        "The water was shut off at the main.",
+        "They shut the gas off before the works."
+      ],
+      "ʃʌt ɒf",
+      4
+    ],
+    [
+      "seal up",
+      "bịt kín lại",
+      "seal up + N hoặc seal + N + up; tách được",
+      [
+        "The old fireplace was sealed up in 1960.",
+        "They sealed the gaps up around the frames."
+      ],
+      "siːl ʌp",
+      4
+    ],
+    [
+      "live in",
+      "ở luôn tại chỗ",
+      "live in; a live-in + N",
+      [
+        "The caretaker used to live in.",
+        "A live-in landlord changes the whole arrangement."
+      ],
+      "lɪv ɪn",
+      4
+    ],
+    [
+      "kick out",
+      "đuổi ra ngoài",
+      "kick out + sb hoặc kick + sb + out; tách được",
+      [
+        "They were kicked out with two weeks' notice.",
+        "He kicked the lodger out over the noise."
+      ],
+      "kɪk aʊt",
+      4
+    ],
+    [
+      "stay put",
+      "ở yên một chỗ",
+      "stay put; không có tân ngữ",
+      [
+        "They decided to stay put and extend instead.",
+        "She stayed put through nine landlords."
+      ],
+      "steɪ pʊt",
+      4
+    ],
+    [
+      "let in",
+      "cho vào, để lọt vào",
+      "let in + N hoặc let + N + in; tách được",
+      [
+        "The window frames let in the weather.",
+        "She let the surveyor in at eight."
+      ],
+      "let ɪn",
+      4
+    ],
+    [
+      "housing supply",
+      "nguồn cung nhà ở",
+      "danh từ không đếm được; increase/constrain + housing supply",
+      [
+        "Housing supply has not matched household formation since 1990.",
+        "Nothing in the plan increases housing supply this decade."
+      ],
+      "ˈhaʊzɪŋ səˈplaɪ",
+      0
+    ],
+    [
+      "sheltered housing",
+      "nhà ở có hỗ trợ cho người cao tuổi",
+      "danh từ không đếm được; move into + sheltered housing",
+      [
+        "She moved into sheltered housing at eighty-one.",
+        "Sheltered housing keeps a warden on site."
+      ],
+      "ˈʃeltəd ˈhaʊzɪŋ",
+      0
+    ],
+    [
+      "home is where the heart is",
+      "nhà là nơi có người thương",
+      "home is where the heart is",
+      [
+        "They say home is where the heart is, which helps nobody house-hunting.",
+        "Home is where the heart is, and the heart was still in the old street."
+      ],
+      "həʊm ɪz weə ðə hɑːt ɪz",
+      5
+    ],
+    [
+      "safe as houses",
+      "chắc chắn, rất an toàn",
+      "be + as safe as houses",
+      [
+        "Property was considered as safe as houses until 2008.",
+        "The investment was sold as safe as houses."
+      ],
+      "seɪf æz ˈhaʊzɪz",
+      5
+    ],
+    [
+      "keep the wolf from the door",
+      "đủ sống qua ngày",
+      "keep the wolf from the door",
+      [
+        "The lodger's rent keeps the wolf from the door.",
+        "Two jobs kept the wolf from the door that winter."
+      ],
+      "kiːp ðə wʊlf frɒm ðə dɔː",
+      5
+    ],
+    [
+      "set up home",
+      "lập tổ ấm riêng",
+      "set up home + with/in + N",
+      [
+        "They set up home above the bakery.",
+        "She set up home alone for the first time at fifty."
+      ],
+      "set ʌp həʊm",
+      5
+    ],
+    [
+      "put down roots",
+      "an cư, định cư lâu dài",
+      "put down roots + in + N",
+      [
+        "They put down roots in a town they had meant to pass through.",
+        "Renting short term makes it hard to put down roots."
+      ],
+      "pʊt daʊn ruːts",
+      5
+    ],
+    [
+      "a place of one's own",
+      "chỗ ở riêng",
+      "have/want + a place of one's own",
+      [
+        "A place of her own took nine years of saving.",
+        "They wanted a place of their own more than a wedding."
+      ],
+      "ə pleɪs ɒv wʌnz əʊn",
+      5
+    ],
+    [
+      "hold the fort",
+      "trông nhà, giữ việc thay",
+      "hold the fort",
+      [
+        "A neighbour held the fort while they were away.",
+        "She held the fort for a fortnight with two children."
+      ],
+      "həʊld ðə fɔːt",
+      5
+    ],
+    [
+      "close to home",
+      "liên quan trực tiếp đến mình",
+      "be/hit + close to home",
+      [
+        "The report on evictions hit close to home.",
+        "The story was close to home for half the street."
+      ],
+      "kləʊz tuː həʊm",
+      5
+    ],
+    [
+      "out on the street",
+      "ra đường, mất chỗ ở",
+      "end up/be + out on the street",
+      [
+        "Two families ended up out on the street that month.",
+        "Without the deposit back she would be out on the street."
+      ],
+      "aʊt ɒn ðə striːt",
+      5
+    ],
+    [
+      "a fixer-upper",
+      "căn nhà cần sửa nhiều",
+      "buy + a fixer-upper",
+      [
+        "They bought a fixer-upper and learned to plaster.",
+        "A fixer-upper is cheap until the survey arrives."
+      ],
+      "ə ˈfɪksə ˈʌpə",
+      5
+    ]
+  ],
+  "translations": {}
+}

@@ -1,0 +1,2231 @@
+{
+  "classes": [
+    [
+      "Collocation · IELTS",
+      "Cụm danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Danh từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Động từ"
+    ],
+    [
+      "Từ học thuật · IELTS",
+      "Tính từ"
+    ],
+    [
+      "Cụm động từ · IELTS",
+      "Cụm động từ"
+    ],
+    [
+      "Thành ngữ · IELTS",
+      "Thành ngữ"
+    ]
+  ],
+  "rows": [
+    [
+      "the arts",
+      "các ngành nghệ thuật",
+      "danh từ số nhiều; fund/work in + the arts",
+      [
+        "Funding for the arts fell faster than for sport.",
+        "She has worked in the arts since leaving college."
+      ],
+      "ðə ɑːts",
+      0
+    ],
+    [
+      "fine art",
+      "mĩ thuật",
+      "danh từ không đếm được; study/a + fine art + degree",
+      [
+        "He studied fine art for four years and now paints signs.",
+        "Fine art and craft were taught in separate buildings."
+      ],
+      "faɪn ɑːt",
+      0
+    ],
+    [
+      "visual arts",
+      "nghệ thuật thị giác",
+      "danh từ số nhiều; the + visual arts + attract",
+      [
+        "The visual arts attract the largest audiences and the smallest grants.",
+        "Her training was in the visual arts, not in design."
+      ],
+      "ˈvɪʒuəl ɑːts",
+      0
+    ],
+    [
+      "performing arts",
+      "nghệ thuật biểu diễn",
+      "danh từ số nhiều; study/a + performing arts + centre",
+      [
+        "The performing arts centre opened without an endowment.",
+        "Performing arts courses were cut in nine colleges."
+      ],
+      "pəˈfɔːmɪŋ ɑːts",
+      0
+    ],
+    [
+      "exhibition",
+      "cuộc triển lãm",
+      "danh từ đếm được; hold/mount + an exhibition",
+      [
+        "The exhibition toured four cities.",
+        "They mounted an exhibition of local photographs."
+      ],
+      "ˌeksɪˈbɪʃn",
+      1
+    ],
+    [
+      "gallery",
+      "phòng trưng bày nghệ thuật",
+      "danh từ đếm được; a public/a commercial + gallery",
+      [
+        "The public gallery is free on Wednesdays.",
+        "Two commercial galleries closed in the same year."
+      ],
+      "ˈɡæləri",
+      1
+    ],
+    [
+      "museum",
+      "viện bảo tàng",
+      "danh từ đếm được; visit/endow + a museum",
+      [
+        "The museum holds nine thousand objects and shows two hundred.",
+        "A local museum tells a story no national one can."
+      ],
+      "mjuːˈziːəm",
+      1
+    ],
+    [
+      "collection",
+      "bộ sưu tập",
+      "danh từ đếm được; build/donate + a collection",
+      [
+        "The collection was donated on condition it stayed together.",
+        "He built the collection over fifty years."
+      ],
+      "kəˈlekʃn",
+      1
+    ],
+    [
+      "curator",
+      "người giám tuyển (bảo tàng, phòng tranh)",
+      "danh từ đếm được; a + curator + selects",
+      [
+        "The curator chose objects nobody expected.",
+        "Two curators share the whole department."
+      ],
+      "kjʊəˈreɪtə",
+      1
+    ],
+    [
+      "artefact",
+      "hiện vật",
+      "danh từ đếm được; display/return + an artefact",
+      [
+        "The artefact was returned to its country of origin.",
+        "Nine artefacts were lost in transit."
+      ],
+      "ˈɑːtɪfækt",
+      1
+    ],
+    [
+      "sculpture",
+      "tác phẩm điêu khắc",
+      "danh từ đếm được hoặc không; carve/a bronze + sculpture",
+      [
+        "The sculpture stood in the square for forty years.",
+        "She works in sculpture rather than paint."
+      ],
+      "ˈskʌlptʃə",
+      1
+    ],
+    [
+      "painting",
+      "tranh vẽ",
+      "danh từ đếm được; hang/restore + a painting",
+      [
+        "The painting hung in a corridor for decades.",
+        "Restoring the painting revealed a second figure."
+      ],
+      "ˈpeɪntɪŋ",
+      1
+    ],
+    [
+      "portrait",
+      "bức chân dung",
+      "danh từ đếm được; paint/sit for + a portrait",
+      [
+        "She sat for the portrait four times.",
+        "The portrait is the only likeness that survives."
+      ],
+      "ˈpɔːtrət",
+      1
+    ],
+    [
+      "landscape painting",
+      "tranh phong cảnh",
+      "danh từ đếm được; a + landscape painting + of + N",
+      [
+        "The landscape painting shows the valley before the reservoir.",
+        "Landscape painting went out of fashion and came back."
+      ],
+      "ˈlændskeɪp ˈpeɪntɪŋ",
+      0
+    ],
+    [
+      "still life",
+      "tranh tĩnh vật",
+      "danh từ đếm được; paint/a + still life",
+      [
+        "He painted the same still life for a year.",
+        "A still life teaches patience more than talent."
+      ],
+      "stɪl laɪf",
+      0
+    ],
+    [
+      "abstract art",
+      "nghệ thuật trừu tượng",
+      "danh từ không đếm được; understand/dislike + abstract art",
+      [
+        "Abstract art emptied the galleries and filled the arguments.",
+        "She came to abstract art late."
+      ],
+      "ˈæbstrækt ɑːt",
+      0
+    ],
+    [
+      "installation",
+      "tác phẩm sắp đặt",
+      "danh từ đếm được; create/a site-specific + installation",
+      [
+        "The installation filled the whole turbine hall.",
+        "A site-specific installation cannot be sold on."
+      ],
+      "ˌɪnstəˈleɪʃn",
+      1
+    ],
+    [
+      "folk art",
+      "nghệ thuật dân gian",
+      "danh từ không đếm được; collect/study + folk art",
+      [
+        "Folk art was collected only when it had almost disappeared.",
+        "Folk art here means painted carts and embroidered cloth."
+      ],
+      "fəʊk ɑːt",
+      0
+    ],
+    [
+      "cultural heritage",
+      "di sản văn hoá",
+      "danh từ không đếm được; protect/destroy + cultural heritage",
+      [
+        "Cultural heritage was destroyed deliberately during the war.",
+        "Protecting cultural heritage costs money every year, not once."
+      ],
+      "ˈkʌltʃərəl ˈherɪtɪdʒ",
+      0
+    ],
+    [
+      "intangible heritage",
+      "di sản phi vật thể",
+      "danh từ không đếm được; safeguard + intangible heritage",
+      [
+        "Songs and crafts count as intangible heritage.",
+        "Intangible heritage disappears when the last speaker dies."
+      ],
+      "ɪnˈtændʒəbl ˈherɪtɪdʒ",
+      0
+    ],
+    [
+      "world heritage site",
+      "di sản thế giới được công nhận",
+      "danh từ đếm được; designate + a world heritage site",
+      [
+        "The valley became a world heritage site in 2001.",
+        "World heritage site status brought visitors and restrictions."
+      ],
+      "wɜːld ˈherɪtɪdʒ saɪt",
+      0
+    ],
+    [
+      "monument",
+      "đài tưởng niệm",
+      "danh từ đếm được; erect/preserve + a monument",
+      [
+        "The monument lists nine hundred names.",
+        "A monument was erected where the chapel stood."
+      ],
+      "ˈmɒnjumənt",
+      1
+    ],
+    [
+      "ruins",
+      "phế tích",
+      "danh từ số nhiều; the + ruins of + N",
+      [
+        "The ruins of the abbey draw visitors all summer.",
+        "Only the ruins of the bath house remain."
+      ],
+      "ˈruːɪnz",
+      1
+    ],
+    [
+      "restoration",
+      "việc trùng tu, phục chế",
+      "đếm được hoặc không; fund/a careful + restoration",
+      [
+        "The restoration took eleven years.",
+        "A careless restoration destroys more than neglect."
+      ],
+      "ˌrestəˈreɪʃn",
+      1
+    ],
+    [
+      "theatre",
+      "nhà hát, sân khấu",
+      "danh từ đếm được; a repertory/go to + the theatre",
+      [
+        "The theatre seats four hundred and loses money.",
+        "She goes to the theatre twice a month."
+      ],
+      "ˈθɪətə",
+      1
+    ],
+    [
+      "playwright",
+      "nhà soạn kịch",
+      "danh từ đếm được; a + playwright + writes",
+      [
+        "The playwright rewrote the ending during rehearsals.",
+        "Two playwrights were commissioned for the season."
+      ],
+      "ˈpleɪraɪt",
+      1
+    ],
+    [
+      "drama",
+      "kịch, kịch nghệ",
+      "đếm được hoặc không; study/a television + drama",
+      [
+        "The drama was staged in a converted warehouse.",
+        "Drama classes kept half the year group in school."
+      ],
+      "ˈdrɑːmə",
+      1
+    ],
+    [
+      "rehearsal",
+      "buổi tập dượt",
+      "danh từ đếm được; a dress/hold + a rehearsal",
+      [
+        "The dress rehearsal was open to the public.",
+        "Nine rehearsals in a cold hall preceded the premiere."
+      ],
+      "rɪˈhɜːsl",
+      1
+    ],
+    [
+      "opera",
+      "nhạc kịch opera",
+      "danh từ đếm được hoặc không; stage/sing in + an opera",
+      [
+        "The opera was sung in translation.",
+        "Opera carries a reputation for grandeur it rarely deserves."
+      ],
+      "ˈɒprə",
+      1
+    ],
+    [
+      "ballet",
+      "ba lê",
+      "danh từ đếm được hoặc không; dance in/a + ballet",
+      [
+        "The ballet company tours every spring.",
+        "She danced in the ballet for nine seasons."
+      ],
+      "ˈbæleɪ",
+      1
+    ],
+    [
+      "orchestra",
+      "dàn nhạc",
+      "danh từ đếm được; conduct/join + an orchestra",
+      [
+        "The orchestra lost its subsidy and its conductor.",
+        "A youth orchestra rehearses in the same hall."
+      ],
+      "ˈɔːkɪstrə",
+      1
+    ],
+    [
+      "symphony",
+      "bản giao hưởng",
+      "danh từ đếm được; compose/perform + a symphony",
+      [
+        "The symphony was performed twice in one week.",
+        "He left the symphony unfinished."
+      ],
+      "ˈsɪmfəni",
+      1
+    ],
+    [
+      "concert",
+      "buổi hoà nhạc",
+      "danh từ đếm được; give/attend + a concert",
+      [
+        "The concert sold out in an afternoon.",
+        "They give a free concert every midsummer."
+      ],
+      "ˈkɒnsət",
+      1
+    ],
+    [
+      "recital",
+      "buổi độc diễn",
+      "danh từ đếm được; give/a piano + recital",
+      [
+        "Her first recital was in a village church.",
+        "The recital lasted an hour without an interval."
+      ],
+      "rɪˈsaɪtl",
+      1
+    ],
+    [
+      "choir",
+      "ban hợp xướng",
+      "danh từ đếm được; sing in/join + a choir",
+      [
+        "The choir has sung in that church since 1890.",
+        "He joined the choir to meet people."
+      ],
+      "ˈkwaɪə",
+      1
+    ],
+    [
+      "folk music",
+      "nhạc dân gian",
+      "danh từ không đếm được; play/collect + folk music",
+      [
+        "Folk music survived in two valleys and nowhere else.",
+        "She collects folk music from the older singers."
+      ],
+      "fəʊk ˈmjuːzɪk",
+      0
+    ],
+    [
+      "classical music",
+      "nhạc cổ điển",
+      "danh từ không đếm được; listen to/study + classical music",
+      [
+        "Classical music lost its evening slot on the station.",
+        "Classical music is cheap to record and expensive to perform."
+      ],
+      "ˈklæsɪkl ˈmjuːzɪk",
+      0
+    ],
+    [
+      "live music",
+      "nhạc sống",
+      "danh từ không đếm được; host/play + live music",
+      [
+        "Three pubs still host live music.",
+        "Live music returned to the square in June."
+      ],
+      "lɪv ˈmjuːzɪk",
+      0
+    ],
+    [
+      "festival",
+      "liên hoan, lễ hội",
+      "danh từ đếm được; hold/a literary + festival",
+      [
+        "The festival fills every spare room in town.",
+        "A literary festival grew out of one bookshop."
+      ],
+      "ˈfestɪvl",
+      1
+    ],
+    [
+      "carnival",
+      "hội hoá trang đường phố",
+      "danh từ đếm được; a street + carnival",
+      [
+        "The carnival has run since 1964.",
+        "Nine thousand people walk in the carnival."
+      ],
+      "ˈkɑːnɪvl",
+      1
+    ],
+    [
+      "parade",
+      "đoàn diễu hành",
+      "danh từ đếm được; hold/watch + a parade",
+      [
+        "The parade takes two hours to pass.",
+        "A parade of lanterns closes the festival."
+      ],
+      "pəˈreɪd",
+      1
+    ],
+    [
+      "literature",
+      "văn học",
+      "danh từ không đếm được; study/translate + literature",
+      [
+        "The literature of the period is almost all anonymous.",
+        "She teaches literature in two languages."
+      ],
+      "ˈlɪtrətʃə",
+      1
+    ],
+    [
+      "novelist",
+      "tiểu thuyết gia",
+      "danh từ đếm được; a + novelist + publishes",
+      [
+        "The novelist wrote nine books and sold two.",
+        "A local novelist set three books in the town."
+      ],
+      "ˈnɒvəlɪst",
+      1
+    ],
+    [
+      "poetry",
+      "thơ",
+      "danh từ không đếm được; write/read + poetry",
+      [
+        "Poetry sells badly and lasts longest.",
+        "He writes poetry and shows nobody."
+      ],
+      "ˈpəʊətri",
+      1
+    ],
+    [
+      "prose",
+      "văn xuôi",
+      "danh từ không đếm được; plain/write + prose",
+      [
+        "Her prose is plain and exact.",
+        "He wrote prose for a living and poetry for himself."
+      ],
+      "prəʊz",
+      1
+    ],
+    [
+      "fiction",
+      "tác phẩm hư cấu",
+      "danh từ không đếm được; read/write + fiction",
+      [
+        "Fiction outsells everything else in the library.",
+        "She stopped writing fiction after the inquiry."
+      ],
+      "ˈfɪkʃn",
+      1
+    ],
+    [
+      "non-fiction",
+      "tác phẩm phi hư cấu",
+      "danh từ không đếm được; read/publish + non-fiction",
+      [
+        "Non-fiction accounts for most of their list.",
+        "He moved from fiction to non-fiction in his fifties."
+      ],
+      "nɒn ˈfɪkʃn",
+      1
+    ],
+    [
+      "short story",
+      "truyện ngắn",
+      "danh từ đếm được; write/a collection of + short stories",
+      [
+        "The short story runs to nine pages.",
+        "Her collection of short stories was reprinted twice."
+      ],
+      "ʃɔːt ˈstɔːri",
+      0
+    ],
+    [
+      "biography",
+      "cuốn tiểu sử",
+      "danh từ đếm được; write/an authorised + biography",
+      [
+        "The biography relied on nine boxes of letters.",
+        "An authorised biography tells you what the family allowed."
+      ],
+      "baɪˈɒɡrəfi",
+      1
+    ],
+    [
+      "autobiography",
+      "tự truyện",
+      "danh từ đếm được; write/publish + an autobiography",
+      [
+        "The autobiography stops at nineteen forty-five.",
+        "She wrote her autobiography at eighty-two."
+      ],
+      "ˌɔːtəbaɪˈɒɡrəfi",
+      1
+    ],
+    [
+      "memoir",
+      "hồi kí",
+      "danh từ đếm được; write/a + memoir + of + N",
+      [
+        "The memoir describes one winter in detail.",
+        "His memoir of the strike is the only account from inside."
+      ],
+      "ˈmemwɑː",
+      1
+    ],
+    [
+      "anthology",
+      "tuyển tập",
+      "danh từ đếm được; compile/appear in + an anthology",
+      [
+        "Her poem appears in every anthology of the period.",
+        "They compiled an anthology of local writing."
+      ],
+      "ænˈθɒlədʒi",
+      1
+    ],
+    [
+      "literary criticism",
+      "phê bình văn học",
+      "danh từ không đếm được; write/study + literary criticism",
+      [
+        "Literary criticism has its own impenetrable vocabulary.",
+        "He turned to literary criticism when the novels stopped."
+      ],
+      "ˈlɪtərəri ˈkrɪtɪsɪzəm",
+      0
+    ],
+    [
+      "translation",
+      "bản dịch",
+      "đếm được hoặc không; a new/read sth in + translation",
+      [
+        "The new translation changed how the book is read.",
+        "Most readers meet the poem only in translation."
+      ],
+      "trænsˈleɪʃn",
+      1
+    ],
+    [
+      "bestseller",
+      "sách bán chạy",
+      "danh từ đếm được; become/an international + bestseller",
+      [
+        "The book became a bestseller nine years after publication.",
+        "A bestseller funds four books that are not."
+      ],
+      "ˌbestˈselə",
+      1
+    ],
+    [
+      "cinema",
+      "điện ảnh, rạp chiếu phim",
+      "đếm được hoặc không; an independent/go to + the cinema",
+      [
+        "The independent cinema survives on a members' scheme.",
+        "National cinema here means four films a year."
+      ],
+      "ˈsɪnəmə",
+      1
+    ],
+    [
+      "film industry",
+      "ngành công nghiệp điện ảnh",
+      "danh từ đếm được, thường số ít; the + film industry + employs",
+      [
+        "The film industry employs more electricians than actors.",
+        "Tax relief rebuilt the film industry in a decade."
+      ],
+      "fɪlm ˈɪndəstri",
+      0
+    ],
+    [
+      "feature film",
+      "phim truyện dài",
+      "danh từ đếm được; make/a + feature film",
+      [
+        "Her first feature film was shot in nine days.",
+        "A feature film needs money long before it needs a script."
+      ],
+      "ˈfiːtʃə fɪlm",
+      0
+    ],
+    [
+      "screenplay",
+      "kịch bản phim",
+      "danh từ đếm được; write/adapt + a screenplay",
+      [
+        "The screenplay went through eleven drafts.",
+        "He adapted the screenplay from his own novel."
+      ],
+      "ˈskriːnpleɪ",
+      1
+    ],
+    [
+      "director",
+      "đạo diễn",
+      "danh từ đếm được; a film/the + director + casts",
+      [
+        "The director cast unknown actors deliberately.",
+        "Two directors left the project before filming."
+      ],
+      "dəˈrektə",
+      1
+    ],
+    [
+      "cast",
+      "dàn diễn viên",
+      "danh từ đếm được; assemble/the + cast + rehearses",
+      [
+        "The cast rehearsed for three weeks.",
+        "A cast of nine plays forty parts."
+      ],
+      "kɑːst",
+      1
+    ],
+    [
+      "box office",
+      "doanh thu phòng vé",
+      "danh từ đếm được, thường số ít; the + box office + takes",
+      [
+        "The film did badly at the box office and well afterwards.",
+        "Box office takings paid for the next production."
+      ],
+      "bɒks ˈɒfɪs",
+      0
+    ],
+    [
+      "blockbuster",
+      "phim bom tấn",
+      "danh từ đếm được; a summer + blockbuster",
+      [
+        "The blockbuster filled every screen for a month.",
+        "One blockbuster subsidises nine smaller films."
+      ],
+      "ˈblɒkbʌstə",
+      1
+    ],
+    [
+      "art-house film",
+      "phim nghệ thuật",
+      "danh từ đếm được; an + art-house film + screens",
+      [
+        "The art-house film ran for two nights only.",
+        "Art-house films keep the small cinemas alive."
+      ],
+      "ɑːt haʊs fɪlm",
+      0
+    ],
+    [
+      "film festival",
+      "liên hoan phim",
+      "danh từ đếm được; screen sth at/a + film festival",
+      [
+        "The film festival shows ninety films in ten days.",
+        "It won a prize at a small film festival and vanished."
+      ],
+      "fɪlm ˈfestɪvl",
+      0
+    ],
+    [
+      "premiere",
+      "buổi ra mắt, công chiếu",
+      "danh từ đếm được; hold/attend + a premiere",
+      [
+        "The premiere was held in the town where it was filmed.",
+        "She missed her own premiere."
+      ],
+      "ˈpremieə",
+      1
+    ],
+    [
+      "critic",
+      "nhà phê bình",
+      "danh từ đếm được; a theatre/a + critic + reviews",
+      [
+        "The critic hated it and the audience did not.",
+        "Two critics changed their minds in print."
+      ],
+      "ˈkrɪtɪk",
+      1
+    ],
+    [
+      "sequel",
+      "phần tiếp theo",
+      "danh từ đếm được; make/a + sequel + to + N",
+      [
+        "The sequel earned more and mattered less.",
+        "They made a sequel nine years later."
+      ],
+      "ˈsiːkwəl",
+      1
+    ],
+    [
+      "adaptation",
+      "bản chuyển thể",
+      "danh từ đếm được; a stage/a faithful + adaptation",
+      [
+        "The stage adaptation cut four characters.",
+        "A faithful adaptation is not always a good one."
+      ],
+      "ˌædæpˈteɪʃən",
+      1
+    ],
+    [
+      "soundtrack",
+      "nhạc nền phim",
+      "danh từ đếm được; compose/release + a soundtrack",
+      [
+        "The soundtrack outsold the film.",
+        "He composed the soundtrack in a fortnight."
+      ],
+      "ˈsaʊndtræk",
+      1
+    ],
+    [
+      "special effects",
+      "kĩ xảo",
+      "danh từ số nhiều; use/the + special effects + cost",
+      [
+        "The special effects cost more than the cast.",
+        "Special effects age faster than acting."
+      ],
+      "ˈspeʃl ɪˈfekts",
+      0
+    ],
+    [
+      "animation",
+      "phim hoạt hình",
+      "đếm được hoặc không; hand-drawn + animation",
+      [
+        "Hand-drawn animation takes a year a minute.",
+        "The animation was made by nine people in one room."
+      ],
+      "ˌænɪˈmeɪʃn",
+      1
+    ],
+    [
+      "custom",
+      "tập quán",
+      "danh từ đếm được; a local/an old + custom",
+      [
+        "The custom survives in two parishes.",
+        "An old custom gave the first catch to the oldest fisherman."
+      ],
+      "ˈkʌstəm",
+      1
+    ],
+    [
+      "tradition",
+      "truyền thống",
+      "đếm được hoặc không; keep up/break with + a tradition",
+      [
+        "The tradition goes back to the fourteenth century.",
+        "They broke with tradition and nobody objected."
+      ],
+      "trəˈdɪʃn",
+      1
+    ],
+    [
+      "ritual",
+      "nghi thức",
+      "danh từ đếm được; perform/a daily + ritual",
+      [
+        "The ritual is performed before every launch.",
+        "What began as a ritual became a habit."
+      ],
+      "ˈrɪtʃuəl",
+      1
+    ],
+    [
+      "ceremony",
+      "lễ, nghi lễ",
+      "danh từ đếm được; hold/attend + a ceremony",
+      [
+        "The ceremony lasted twenty minutes.",
+        "A short ceremony marked the reopening."
+      ],
+      "ˈserəməni",
+      1
+    ],
+    [
+      "folklore",
+      "văn hoá dân gian",
+      "danh từ không đếm được; local + folklore",
+      [
+        "Local folklore explains the standing stones.",
+        "Folklore keeps what the records lost."
+      ],
+      "ˈfəʊklɔː",
+      1
+    ],
+    [
+      "legend",
+      "truyền thuyết",
+      "danh từ đếm được; according to/a local + legend",
+      [
+        "According to legend the well never ran dry.",
+        "A local legend grew around the drowned village."
+      ],
+      "ˈledʒənd",
+      1
+    ],
+    [
+      "myth",
+      "thần thoại, huyền thoại",
+      "danh từ đếm được; a founding/dispel + a myth",
+      [
+        "The founding myth is more useful than the history.",
+        "One graph dispelled the myth entirely."
+      ],
+      "mɪθ",
+      1
+    ],
+    [
+      "superstition",
+      "điều mê tín",
+      "đếm được hoặc không; a local + superstition",
+      [
+        "The superstition about magpies is still quoted.",
+        "Superstition fills the space left by explanation."
+      ],
+      "ˌsuːpəˈstɪʃn",
+      1
+    ],
+    [
+      "taboo",
+      "điều cấm kị",
+      "danh từ đếm được; break/a social + taboo",
+      [
+        "Discussing wages remains a taboo here.",
+        "The play broke two taboos in one scene."
+      ],
+      "təˈbuː",
+      1
+    ],
+    [
+      "etiquette",
+      "phép tắc, nghi thức xã giao",
+      "danh từ không đếm được; observe/breach + etiquette",
+      [
+        "Table etiquette differs from valley to valley.",
+        "He breached every rule of etiquette and was forgiven."
+      ],
+      "ˈetɪket",
+      1
+    ],
+    [
+      "dress code",
+      "quy định về trang phục",
+      "danh từ đếm được; observe/relax + a dress code",
+      [
+        "The dress code was relaxed in 2004.",
+        "A strict dress code kept some people away entirely."
+      ],
+      "dres kəʊd",
+      0
+    ],
+    [
+      "national costume",
+      "quốc phục",
+      "danh từ đếm được hoặc không; wear + national costume",
+      [
+        "National costume is worn twice a year here.",
+        "The national costume varies by region and by century."
+      ],
+      "ˈnæʃnəl ˈkɒstjuːm",
+      0
+    ],
+    [
+      "place of worship",
+      "nơi thờ tự",
+      "danh từ đếm được; a + place of worship + serves",
+      [
+        "One place of worship serves four villages.",
+        "The building has been a place of worship since 1480."
+      ],
+      "pleɪs ɒv ˈwɜːʃɪp",
+      0
+    ],
+    [
+      "pilgrimage",
+      "cuộc hành hương",
+      "danh từ đếm được; make/go on + a pilgrimage",
+      [
+        "The pilgrimage covers ninety kilometres on foot.",
+        "She made the pilgrimage three times."
+      ],
+      "ˈpɪlɡrɪmɪdʒ",
+      1
+    ],
+    [
+      "cultural identity",
+      "bản sắc văn hoá",
+      "danh từ đếm được hoặc không; preserve/lose + cultural identity",
+      [
+        "Cultural identity survived the language loss by a generation.",
+        "Food carried the cultural identity when nothing else could."
+      ],
+      "ˈkʌltʃərəl aɪˈdentəti",
+      0
+    ],
+    [
+      "national identity",
+      "bản sắc dân tộc",
+      "danh từ đếm được hoặc không; a sense of + national identity",
+      [
+        "National identity was built on two wars and a railway.",
+        "Sport does more for national identity than any ministry."
+      ],
+      "ˈnæʃnəl aɪˈdentəti",
+      0
+    ],
+    [
+      "cultural diversity",
+      "đa dạng văn hoá",
+      "danh từ không đếm được; celebrate/reflect + cultural diversity",
+      [
+        "The school roll reflects the cultural diversity of the ward.",
+        "Cultural diversity is an everyday fact here, not a policy."
+      ],
+      "ˈkʌltʃərəl daɪˈvɜːsəti",
+      0
+    ],
+    [
+      "multiculturalism",
+      "chủ nghĩa đa văn hoá",
+      "danh từ không đếm được; defend/criticise + multiculturalism",
+      [
+        "Multiculturalism was policy before it was a word.",
+        "Critics of multiculturalism rarely define it."
+      ],
+      "ˌmʌltiˈkʌltʃərəlɪzəm",
+      1
+    ],
+    [
+      "assimilation",
+      "sự đồng hoá (văn hoá)",
+      "danh từ không đếm được; expect/resist + assimilation",
+      [
+        "Assimilation was expected within one generation.",
+        "Assimilation and integration are not the same demand."
+      ],
+      "əˌsɪmɪˈleɪʃn",
+      1
+    ],
+    [
+      "integration",
+      "sự hoà nhập hai chiều",
+      "danh từ không đếm được; promote/successful + integration",
+      [
+        "Integration happened in the schools before anywhere else.",
+        "Successful integration leaves both sides changed."
+      ],
+      "ˌɪntɪˈɡreɪʃn",
+      1
+    ],
+    [
+      "cultural exchange",
+      "giao lưu văn hoá",
+      "danh từ đếm được hoặc không; a + cultural exchange + programme",
+      [
+        "The cultural exchange programme sent nine students abroad.",
+        "Cultural exchange works best without a ministry involved."
+      ],
+      "ˈkʌltʃərəl ɪksˈtʃeɪndʒ",
+      0
+    ],
+    [
+      "cultural appropriation",
+      "sự chiếm dụng văn hoá",
+      "danh từ không đếm được; accuse sb of + cultural appropriation",
+      [
+        "The campaign was criticised as cultural appropriation.",
+        "Cultural appropriation is argued about most where the power is unequal."
+      ],
+      "ˈkʌltʃərəl əˌprəʊpriˈeɪʃn",
+      0
+    ],
+    [
+      "culture shock",
+      "cú sốc văn hoá",
+      "danh từ đếm được hoặc không; experience/suffer + culture shock",
+      [
+        "The culture shock lasted a term.",
+        "Returning home produced a second culture shock."
+      ],
+      "ˈkʌltʃə ʃɒk",
+      0
+    ],
+    [
+      "stereotype",
+      "định kiến rập khuôn",
+      "danh từ đếm được; reinforce/challenge + a stereotype",
+      [
+        "The film reinforced every stereotype about the region.",
+        "One teacher challenged the stereotype for a whole year group."
+      ],
+      "ˈsteriətaɪp",
+      1
+    ],
+    [
+      "cultural norm",
+      "chuẩn mực văn hoá",
+      "danh từ đếm được; a + cultural norm + shifts",
+      [
+        "The cultural norm shifted within fifteen years.",
+        "Cultural norms about noise differ street by street."
+      ],
+      "ˈkʌltʃərəl nɔːm",
+      0
+    ],
+    [
+      "generation gap",
+      "khoảng cách thế hệ",
+      "danh từ đếm được, thường số ít; a widening + generation gap",
+      [
+        "The generation gap here is about language, not music.",
+        "A widening generation gap emptied the chapel."
+      ],
+      "ˌdʒenəˈreɪʃn ɡæp",
+      0
+    ],
+    [
+      "subculture",
+      "tiểu văn hoá (văn hoá nhóm)",
+      "danh từ đếm được; a + subculture + forms",
+      [
+        "A subculture formed around two record shops.",
+        "The subculture had its own dress and its own venues."
+      ],
+      "ˈsʌbkʌltʃə",
+      1
+    ],
+    [
+      "popular culture",
+      "văn hoá đại chúng",
+      "danh từ không đếm được; study/shape + popular culture",
+      [
+        "Popular culture records what official history ignores.",
+        "Two television series shaped popular culture for a decade."
+      ],
+      "ˈpɒpjələ ˈkʌltʃə",
+      0
+    ],
+    [
+      "high culture",
+      "văn hoá tinh hoa",
+      "danh từ không đếm được; the distinction between + high culture + and + N",
+      [
+        "The distinction between high culture and popular culture is mostly about money.",
+        "High culture was subsidised; everything else paid its way."
+      ],
+      "haɪ ˈkʌltʃə",
+      0
+    ],
+    [
+      "perform",
+      "trình diễn",
+      "perform + N; perform at + N",
+      [
+        "They performed the piece in a disused chapel.",
+        "She performs at the festival every summer."
+      ],
+      "pəˈfɔːm",
+      2
+    ],
+    [
+      "exhibit",
+      "trưng bày",
+      "exhibit + N; exhibit at + N",
+      [
+        "He exhibited the series in three cities.",
+        "Her work was exhibited for the first time at sixty."
+      ],
+      "ɪɡˈzɪbɪt",
+      2
+    ],
+    [
+      "curate",
+      "tuyển chọn và sắp đặt (triển lãm)",
+      "curate + N; thường bị động",
+      [
+        "The show was curated by two local artists.",
+        "She curated an exhibition of family photographs."
+      ],
+      "kjʊəˈreɪt",
+      2
+    ],
+    [
+      "compose",
+      "sáng tác nhạc",
+      "compose + N; danh từ composer",
+      [
+        "He composed the score in three weeks.",
+        "The piece was composed for a village band."
+      ],
+      "kəmˈpəʊz",
+      2
+    ],
+    [
+      "improvise",
+      "ứng tác, biểu diễn ngẫu hứng",
+      "improvise; improvise + N",
+      [
+        "The band improvised for twenty minutes.",
+        "She improvised the ending when the lights failed."
+      ],
+      "ˈɪmprəvaɪz",
+      2
+    ],
+    [
+      "rehearse",
+      "tập dượt",
+      "rehearse + N; thường bị động",
+      [
+        "They rehearsed the play in a school hall.",
+        "The scene was rehearsed nine times."
+      ],
+      "rɪˈhɜːs",
+      2
+    ],
+    [
+      "stage",
+      "dàn dựng, tổ chức",
+      "stage + N; thường bị động",
+      [
+        "The opera was staged in the quarry.",
+        "They staged the play with nine actors."
+      ],
+      "steɪdʒ",
+      2
+    ],
+    [
+      "adapt",
+      "chuyển thể",
+      "adapt + N + for/from + N; thường bị động",
+      [
+        "The novel was adapted for radio first.",
+        "She adapted the story from her grandmother's account."
+      ],
+      "əˈdæpt",
+      2
+    ],
+    [
+      "portray",
+      "thể hiện, mô tả nhân vật",
+      "portray + N + as + N; thường bị động",
+      [
+        "The town is portrayed as empty and bitter.",
+        "He portrayed the same character for nine years."
+      ],
+      "pɔːˈtreɪ",
+      2
+    ],
+    [
+      "depict",
+      "khắc hoạ",
+      "depict + N; thường bị động",
+      [
+        "The mural depicts the strike of 1926.",
+        "They depicted the harbour as it was before the sea wall."
+      ],
+      "dɪˈpɪkt",
+      2
+    ],
+    [
+      "interpret",
+      "diễn giải, thể hiện cách hiểu",
+      "interpret + N; danh từ interpretation",
+      [
+        "Each director interprets the ending differently.",
+        "She interpreted the song as a protest and sang it slowly."
+      ],
+      "ɪnˈtɜːprɪt",
+      2
+    ],
+    [
+      "safeguard",
+      "bảo vệ, giữ gìn",
+      "safeguard + N; thường bị động",
+      [
+        "The dialect was safeguarded by one school.",
+        "They safeguarded the archive before the roof failed."
+      ],
+      "ˈseɪfɡɑːd",
+      2
+    ],
+    [
+      "commemorate",
+      "tưởng niệm",
+      "commemorate + N; thường bị động",
+      [
+        "The plaque commemorates nine men from one street.",
+        "They commemorate the flood every November."
+      ],
+      "kəˈmeməreɪt",
+      2
+    ],
+    [
+      "revive",
+      "làm sống lại",
+      "revive + N; thường bị động",
+      [
+        "The custom was revived in 1978.",
+        "They revived the play after sixty years."
+      ],
+      "rɪˈvaɪv",
+      2
+    ],
+    [
+      "craft",
+      "nghề thủ công",
+      "đếm được hoặc không; a traditional/learn + a craft",
+      [
+        "The craft was passed from father to daughter.",
+        "Three traditional crafts survive in the valley."
+      ],
+      "krɑːft",
+      1
+    ],
+    [
+      "craftsmanship",
+      "tay nghề thủ công",
+      "danh từ không đếm được; fine/admire + craftsmanship",
+      [
+        "The craftsmanship is visible only when you turn it over.",
+        "Craftsmanship like that takes nine years to learn."
+      ],
+      "ˈkrɑːftsmənʃɪp",
+      1
+    ],
+    [
+      "artisan",
+      "thợ thủ công, nghệ nhân",
+      "danh từ đếm được; a local + artisan",
+      [
+        "Nine artisans share the old granary.",
+        "The artisan trained four apprentices in forty years."
+      ],
+      "ˌɑːtɪˈzæn",
+      1
+    ],
+    [
+      "pottery",
+      "đồ gốm, nghề làm gốm",
+      "danh từ không đếm được; make/study + pottery",
+      [
+        "Pottery from the site dates to the Bronze Age.",
+        "She took up pottery after she retired."
+      ],
+      "ˈpɒtəri",
+      1
+    ],
+    [
+      "ceramics",
+      "nghệ thuật gốm sứ",
+      "danh từ không đếm được; study/a collection of + ceramics",
+      [
+        "The ceramics collection is the largest in the region.",
+        "He teaches ceramics two evenings a week."
+      ],
+      "səˈræmɪks",
+      1
+    ],
+    [
+      "weaving",
+      "nghề dệt",
+      "danh từ không đếm được; learn/hand + weaving",
+      [
+        "Hand weaving employed the whole village in winter.",
+        "Weaving patterns identify the family that made the cloth."
+      ],
+      "ˈwiːvɪŋ",
+      1
+    ],
+    [
+      "embroidery",
+      "nghề thêu",
+      "danh từ không đếm được; fine/traditional + embroidery",
+      [
+        "The embroidery took two winters to finish.",
+        "Traditional embroidery uses nine stitches and no machine."
+      ],
+      "ɪmˈbrɔɪdəri",
+      1
+    ],
+    [
+      "calligraphy",
+      "thư pháp",
+      "danh từ không đếm được; practise/study + calligraphy",
+      [
+        "Calligraphy is taught before painting here.",
+        "She practises calligraphy every morning."
+      ],
+      "kəˈlɪɡrəfi",
+      1
+    ],
+    [
+      "architecture",
+      "kiến trúc",
+      "danh từ không đếm được; study/vernacular + architecture",
+      [
+        "Vernacular architecture used whatever stone was nearest.",
+        "The architecture of the period favoured light over ornament."
+      ],
+      "ˈɑːkɪtektʃə",
+      1
+    ],
+    [
+      "architectural style",
+      "phong cách kiến trúc",
+      "danh từ đếm được; a + architectural style + dominates",
+      [
+        "One architectural style dominates the whole terrace.",
+        "The architectural style was imported and never suited the climate."
+      ],
+      "ˌɑːkɪˈtektʃərəl staɪl",
+      0
+    ],
+    [
+      "sound archive",
+      "kho lưu trữ âm thanh",
+      "danh từ đếm được; a + sound archive + holds",
+      [
+        "The sound archive holds nine thousand recordings.",
+        "A sound archive saved the dialect from disappearing."
+      ],
+      "saʊnd ˈɑːkaɪv",
+      0
+    ],
+    [
+      "manuscript",
+      "bản chép tay, bản thảo",
+      "danh từ đếm được; an illuminated/a + manuscript + survives",
+      [
+        "The manuscript survived in a parish chest.",
+        "An illuminated manuscript was displayed for one month."
+      ],
+      "ˈmænjuskrɪpt",
+      1
+    ],
+    [
+      "inscription",
+      "dòng chữ khắc",
+      "danh từ đếm được; read/a worn + inscription",
+      [
+        "The inscription is barely legible now.",
+        "A Latin inscription names the donor."
+      ],
+      "ɪnˈskrɪpʃn",
+      1
+    ],
+    [
+      "mosaic",
+      "tranh khảm, tranh ghép mảnh",
+      "danh từ đếm được; lay/uncover + a mosaic",
+      [
+        "A Roman mosaic was uncovered under the car park.",
+        "The mosaic took four craftsmen a winter."
+      ],
+      "məʊˈzeɪɪk",
+      1
+    ],
+    [
+      "fresco",
+      "bích hoạ (vẽ trên vữa ướt)",
+      "danh từ đếm được; paint/restore + a fresco",
+      [
+        "The fresco was whitewashed over in 1650.",
+        "Restoring the fresco revealed two earlier figures."
+      ],
+      "ˈfreskəʊ",
+      1
+    ],
+    [
+      "patron",
+      "người bảo trợ nghệ thuật",
+      "danh từ đếm được; a wealthy/find + a patron",
+      [
+        "A local patron paid for the whole roof.",
+        "Without a patron the company would not have reached its third season."
+      ],
+      "ˈpeɪtrən",
+      1
+    ],
+    [
+      "endowment",
+      "quỹ hiến tặng dài hạn",
+      "danh từ đếm được; leave/an + endowment + funds",
+      [
+        "An endowment keeps the museum open on Sundays.",
+        "She left an endowment for the choir."
+      ],
+      "ɪnˈdaʊmənt",
+      1
+    ],
+    [
+      "arts funding",
+      "kinh phí cho nghệ thuật",
+      "danh từ không đếm được; cut/apply for + arts funding",
+      [
+        "Arts funding fell by a third in four years.",
+        "Arts funding reaches the capital first and the coast last."
+      ],
+      "ɑːts ˈfʌndɪŋ",
+      0
+    ],
+    [
+      "grant",
+      "khoản tài trợ",
+      "danh từ đếm được; apply for/be awarded + a grant",
+      [
+        "The grant covered materials but not wages.",
+        "They were awarded a grant of nine thousand."
+      ],
+      "ɡrɑːnt",
+      1
+    ],
+    [
+      "artist residency",
+      "chương trình lưu trú sáng tác",
+      "danh từ đếm được; take up/an + artist residency",
+      [
+        "The artist residency lasts three months.",
+        "She took up an artist residency in a disused school."
+      ],
+      "ˈɑːtɪst ˈrezɪdənsi",
+      0
+    ],
+    [
+      "studio",
+      "xưởng sáng tác",
+      "danh từ đếm được; rent/share + a studio",
+      [
+        "Nine painters share one studio.",
+        "The studio is colder than the gallery and twice as useful."
+      ],
+      "ˈstjuːdiəʊ",
+      1
+    ],
+    [
+      "rehearsal space",
+      "phòng tập biểu diễn",
+      "danh từ đếm được hoặc không; find/cheap + rehearsal space",
+      [
+        "Cheap rehearsal space decides which bands survive.",
+        "The rehearsal space is a church hall with one socket."
+      ],
+      "rɪˈhɜːsl speɪs",
+      0
+    ],
+    [
+      "venue",
+      "địa điểm biểu diễn",
+      "danh từ đếm được; a small/book + a venue",
+      [
+        "Two small venues closed in the same month.",
+        "The venue holds ninety people and sells out."
+      ],
+      "ˈvenjuː",
+      1
+    ],
+    [
+      "auditorium",
+      "khán phòng",
+      "danh từ đếm được; fill/a + auditorium + seats",
+      [
+        "The auditorium seats four hundred.",
+        "They filled the auditorium twice in one evening."
+      ],
+      "ˌɔːdɪˈtɔːriəm",
+      1
+    ],
+    [
+      "stage set",
+      "bối cảnh sân khấu",
+      "danh từ đếm được; build/a + stage set",
+      [
+        "The stage set was built from salvaged doors.",
+        "One stage set served the whole trilogy."
+      ],
+      "steɪdʒ set",
+      0
+    ],
+    [
+      "costume design",
+      "thiết kế phục trang",
+      "danh từ không đếm được; costume design + for + N",
+      [
+        "The costume design drew on photographs from 1911.",
+        "Costume design took longer than the rehearsals."
+      ],
+      "ˈkɒstjuːm dɪˈzaɪn",
+      0
+    ],
+    [
+      "lighting design",
+      "thiết kế ánh sáng",
+      "danh từ không đếm được; lighting design + transforms",
+      [
+        "The lighting design turned a bare room into a street.",
+        "Lighting design is noticed only when it is wrong."
+      ],
+      "ˈlaɪtɪŋ dɪˈzaɪn",
+      0
+    ],
+    [
+      "repertoire",
+      "vốn tiết mục",
+      "danh từ đếm được; build/expand + a repertoire",
+      [
+        "The company has a repertoire of nine productions.",
+        "She expanded her repertoire to include folk songs."
+      ],
+      "ˈrepətwɑː",
+      1
+    ],
+    [
+      "audience",
+      "khán giả (người xem, người nghe)",
+      "danh từ đếm được; a loyal/attract + an audience",
+      [
+        "The audience was older than the performers by thirty years.",
+        "They attracted an audience of four hundred on a wet night."
+      ],
+      "ˈɔːdiəns",
+      1
+    ],
+    [
+      "applause",
+      "tiếng vỗ tay",
+      "danh từ không đếm được; warm/break into + applause",
+      [
+        "The applause lasted four minutes.",
+        "Warm applause greeted a very ordinary performance."
+      ],
+      "əˈplɔːz",
+      1
+    ],
+    [
+      "standing ovation",
+      "màn đứng dậy vỗ tay tán thưởng",
+      "danh từ đếm được; receive/give + a standing ovation",
+      [
+        "She received a standing ovation at seventy-nine.",
+        "A standing ovation is almost automatic now."
+      ],
+      "ˈstændɪŋ əʊˈveɪʃn",
+      0
+    ],
+    [
+      "encore",
+      "tiết mục diễn thêm",
+      "danh từ đếm được; play/demand + an encore",
+      [
+        "They played two encores and ran out of music.",
+        "The audience demanded an encore for ten minutes."
+      ],
+      "ˈɒŋkɔː",
+      1
+    ],
+    [
+      "interval",
+      "giờ giải lao (giữa buổi diễn)",
+      "danh từ đếm được; during/a twenty-minute + interval",
+      [
+        "The interval lasts twenty minutes.",
+        "Most of the takings come during the interval."
+      ],
+      "ˈɪntəvl",
+      1
+    ],
+    [
+      "matinee",
+      "suất diễn ban ngày",
+      "danh từ đếm được; a Saturday + matinee",
+      [
+        "The Saturday matinee is the busiest performance.",
+        "Matinees keep the company solvent."
+      ],
+      "ˈmætɪneɪ",
+      1
+    ],
+    [
+      "ticket sales",
+      "lượng vé bán được",
+      "danh từ số nhiều; ticket sales + cover/collapse",
+      [
+        "Ticket sales cover two thirds of the costs.",
+        "Ticket sales collapsed in the second week."
+      ],
+      "ˈtɪkɪt seɪlz",
+      0
+    ],
+    [
+      "cultural policy",
+      "chính sách văn hoá",
+      "danh từ đếm được hoặc không; a national + cultural policy",
+      [
+        "National cultural policy has not been rewritten since 1988.",
+        "Cultural policy is mostly a funding formula."
+      ],
+      "ˈkʌltʃərəl ˈpɒləsi",
+      0
+    ],
+    [
+      "oral tradition",
+      "truyền thống truyền khẩu",
+      "danh từ đếm được hoặc không; an + oral tradition + survives",
+      [
+        "The oral tradition preserved nine songs the books had lost.",
+        "An oral tradition dies with one unrecorded generation."
+      ],
+      "ˈɔːrəl trəˈdɪʃn",
+      0
+    ],
+    [
+      "inherit",
+      "thừa hưởng",
+      "inherit + N + from + sb",
+      [
+        "She inherited the workshop from an uncle.",
+        "They inherited the tradition and changed it slowly."
+      ],
+      "ɪnˈherɪt",
+      2
+    ],
+    [
+      "imitate",
+      "bắt chước",
+      "imitate + N; danh từ imitation",
+      [
+        "Younger painters imitated his brushwork for a decade.",
+        "The building imitates a style it never had."
+      ],
+      "ˈɪmɪteɪt",
+      2
+    ],
+    [
+      "celebrate",
+      "tổ chức ăn mừng",
+      "celebrate + N; danh từ celebration",
+      [
+        "The village celebrates the harvest in September.",
+        "They celebrated the centenary with a single concert."
+      ],
+      "ˈseləbreɪt",
+      2
+    ],
+    [
+      "observe",
+      "giữ (lễ, tục lệ), tuân thủ",
+      "observe + N (a custom, a holiday)",
+      [
+        "The family still observes the fast.",
+        "Two villages observe the same feast day differently."
+      ],
+      "əbˈzɜːv",
+      2
+    ],
+    [
+      "sponsor",
+      "tài trợ",
+      "sponsor + N; thường bị động",
+      [
+        "A brewery sponsored the festival for nine years.",
+        "The exhibition was sponsored by a bank."
+      ],
+      "ˈspɒnsə",
+      2
+    ],
+    [
+      "narrate",
+      "dẫn truyện, thuyết minh",
+      "narrate + N; thường bị động",
+      [
+        "The film is narrated by the man who built the boat.",
+        "She narrated the series without a script."
+      ],
+      "nəˈreɪt",
+      2
+    ],
+    [
+      "choreograph",
+      "biên đạo múa",
+      "choreograph + N; thường bị động",
+      [
+        "The piece was choreographed for nine dancers.",
+        "He choreographed the whole sequence in a day."
+      ],
+      "ˈkɒriəɡrɑːf",
+      2
+    ],
+    [
+      "illustrate",
+      "vẽ minh hoạ",
+      "illustrate + N; thường bị động",
+      [
+        "The book was illustrated by a local printer.",
+        "She illustrates children's books for a living."
+      ],
+      "ˈɪləstreɪt",
+      2
+    ],
+    [
+      "sketch",
+      "vẽ phác",
+      "sketch + N; danh từ a sketch",
+      [
+        "He sketched the harbour every morning for a year.",
+        "She sketched the design on the back of a ticket."
+      ],
+      "sketʃ",
+      2
+    ],
+    [
+      "weave",
+      "dệt",
+      "weave + N; quá khứ wove, woven",
+      [
+        "The cloth was woven on a loom from 1890.",
+        "They weave nine metres a week between them."
+      ],
+      "wiːv",
+      2
+    ],
+    [
+      "cultural",
+      "thuộc văn hoá",
+      "cultural + N (life, difference, event)",
+      [
+        "Cultural life here depends on two volunteers.",
+        "Cultural differences about punctuality caused most of the friction."
+      ],
+      "ˈkʌltʃərəl",
+      3
+    ],
+    [
+      "artistic",
+      "có tính nghệ thuật",
+      "artistic + N (freedom, director)",
+      [
+        "Artistic freedom was the first thing the sponsors trimmed.",
+        "The artistic director resigned over the programme."
+      ],
+      "ɑːˈtɪstɪk",
+      3
+    ],
+    [
+      "creative",
+      "sáng tạo",
+      "creative + N (industries, process)",
+      [
+        "The creative industries employ more people here than fishing.",
+        "The creative process looks like idleness from outside."
+      ],
+      "kriˈeɪtɪv",
+      3
+    ],
+    [
+      "traditional",
+      "theo truyền thống, cổ truyền",
+      "traditional + N (dance, dress, craft)",
+      [
+        "Traditional dance is taught in two schools only.",
+        "Traditional dress is worn for weddings and nothing else."
+      ],
+      "trəˈdɪʃənl",
+      3
+    ],
+    [
+      "contemporary",
+      "đương đại",
+      "contemporary + N (art, dance, writing)",
+      [
+        "Contemporary art divides the town neatly in half.",
+        "The gallery shows contemporary work from the county."
+      ],
+      "kənˈtemprəri",
+      3
+    ],
+    [
+      "avant-garde",
+      "tiên phong, phá cách",
+      "avant-garde + N (theatre, music)",
+      [
+        "The avant-garde theatre group used a fish market.",
+        "What was avant-garde in 1962 is now on the syllabus."
+      ],
+      "ˈævɒn ɡɑːd",
+      3
+    ],
+    [
+      "iconic",
+      "mang tính biểu tượng",
+      "an iconic + N (image, building)",
+      [
+        "The photograph became iconic within a week.",
+        "An iconic building can smother the street around it."
+      ],
+      "aɪˈkɒnɪk",
+      3
+    ],
+    [
+      "timeless",
+      "không bị lỗi thời",
+      "a timeless + N (design, story)",
+      [
+        "The design is timeless because it is plain.",
+        "A timeless story survives nine bad adaptations."
+      ],
+      "ˈtaɪmləs",
+      3
+    ],
+    [
+      "authentic",
+      "đúng nguyên bản",
+      "an authentic + N (performance, recipe)",
+      [
+        "The performance used authentic instruments.",
+        "Authentic does not always mean better."
+      ],
+      "ɔːˈθentɪk",
+      3
+    ],
+    [
+      "commercialised",
+      "bị thương mại hoá",
+      "a commercialised + N (festival, tradition)",
+      [
+        "The festival became commercialised within five years.",
+        "A commercialised custom still keeps the date."
+      ],
+      "kəˈmɜːʃəlaɪzd",
+      3
+    ],
+    [
+      "indigenous",
+      "bản địa",
+      "indigenous + N (language, art, people)",
+      [
+        "Indigenous languages are taught in nine schools.",
+        "Indigenous art was collected and credited to nobody."
+      ],
+      "ɪnˈdɪdʒənəs",
+      3
+    ],
+    [
+      "ancestral",
+      "của tổ tiên",
+      "ancestral + N (home, land, custom)",
+      [
+        "The ancestral home is now a museum.",
+        "Ancestral custom decided who sat where."
+      ],
+      "ænˈsestrəl",
+      3
+    ],
+    [
+      "ceremonial",
+      "mang tính nghi lễ",
+      "a ceremonial + N (role, dress)",
+      [
+        "The post is ceremonial and unpaid.",
+        "Ceremonial dress is kept in the vestry."
+      ],
+      "ˌserɪˈməʊniəl",
+      3
+    ],
+    [
+      "secular",
+      "phi tôn giáo",
+      "a secular + N (state, ceremony)",
+      [
+        "A secular ceremony replaced the church service.",
+        "The state is secular and the calendar is not."
+      ],
+      "ˈsekjʊlə",
+      3
+    ],
+    [
+      "sacred",
+      "thiêng liêng",
+      "a sacred + N (site, text)",
+      [
+        "The grove is a sacred site to three communities.",
+        "Sacred texts were copied by hand for centuries."
+      ],
+      "ˈseɪkrɪd",
+      3
+    ],
+    [
+      "mainstream",
+      "chủ lưu, theo số đông",
+      "mainstream + N (culture, taste)",
+      [
+        "Mainstream taste caught up nine years later.",
+        "The band moved into mainstream radio and lost its audience."
+      ],
+      "ˈmeɪnstriːm",
+      3
+    ],
+    [
+      "pass down",
+      "truyền lại cho đời sau",
+      "pass down + N hoặc pass + N + down; tách được",
+      [
+        "The recipe was passed down through four generations.",
+        "They passed the songs down without ever writing them out."
+      ],
+      "pɑːs daʊn",
+      4
+    ],
+    [
+      "hand down",
+      "để lại, truyền lại",
+      "hand down + N hoặc hand + N + down; tách được",
+      [
+        "The loom was handed down to the youngest daughter.",
+        "Skills are handed down in the workshop, not in college."
+      ],
+      "hænd daʊn",
+      4
+    ],
+    [
+      "bring back",
+      "đưa trở lại",
+      "bring back + N hoặc bring + N + back; tách được",
+      [
+        "They brought back the procession after forty years.",
+        "The festival brought the dialect back into public use."
+      ],
+      "brɪŋ bæk",
+      4
+    ],
+    [
+      "fade away",
+      "mai một dần, phai nhạt",
+      "fade away; không có tân ngữ",
+      [
+        "The dialect faded away in one generation.",
+        "The custom faded away when the mill closed."
+      ],
+      "feɪd əˈweɪ",
+      4
+    ],
+    [
+      "capture the imagination",
+      "khiến công chúng say mê",
+      "capture the imagination + of + N",
+      [
+        "The exhibition captured the imagination of the whole town.",
+        "One photograph captured the imagination in a way the report could not."
+      ],
+      "ˈkæptʃə ðə ɪˌmædʒɪˈneɪʃn",
+      5
+    ],
+    [
+      "keep up",
+      "duy trì, tiếp tục",
+      "keep up + N hoặc keep + N + up; tách được",
+      [
+        "His daughter kept up the workshop alone.",
+        "They kept the custom up through the war years."
+      ],
+      "kiːp ʌp",
+      4
+    ],
+    [
+      "draw on",
+      "lấy cảm hứng hoặc tư liệu từ",
+      "draw on + N; không tách được",
+      [
+        "The novel draws on nine years of letters.",
+        "She drew on folk songs for the whole score."
+      ],
+      "drɔː ɒn",
+      4
+    ],
+    [
+      "look back on",
+      "nhìn lại quá khứ",
+      "look back on + N; không tách được",
+      [
+        "Looking back on the period, the gaps are obvious.",
+        "They look back on the strike as the making of the town."
+      ],
+      "lʊk bæk ɒn",
+      4
+    ],
+    [
+      "sell out",
+      "bán hết vé",
+      "sell out; be sold out",
+      [
+        "The run sold out in two days.",
+        "Every matinee was sold out that season."
+      ],
+      "sel aʊt",
+      4
+    ],
+    [
+      "take off",
+      "nhanh chóng thành công, khởi sắc",
+      "take off; không có tân ngữ",
+      [
+        "The festival took off in its third year.",
+        "The style took off abroad before it sold at home."
+      ],
+      "teɪk ɒf",
+      4
+    ],
+    [
+      "cultural institution",
+      "thiết chế văn hoá",
+      "danh từ đếm được; fund/a + cultural institution",
+      [
+        "Two cultural institutions share one building.",
+        "A cultural institution outlives the fashion that founded it."
+      ],
+      "ˈkʌltʃərəl ˌɪnstɪˈtjuːʃn",
+      0
+    ],
+    [
+      "art collector",
+      "nhà sưu tập nghệ thuật",
+      "danh từ đếm được; a private + art collector",
+      [
+        "A private art collector bought the whole series.",
+        "Art collectors decide which painters are remembered."
+      ],
+      "ɑːt kəˈlektə",
+      0
+    ],
+    [
+      "poetry reading",
+      "buổi đọc thơ",
+      "danh từ đếm được; hold/attend + a poetry reading",
+      [
+        "The poetry reading filled a room above a pub.",
+        "They hold a poetry reading on the first Thursday."
+      ],
+      "ˈpəʊətri ˈriːdɪŋ",
+      0
+    ],
+    [
+      "street performer",
+      "nghệ sĩ đường phố",
+      "danh từ đếm được; license/a + street performer",
+      [
+        "Street performers were licensed rather than banned.",
+        "A street performer draws a bigger crowd than the gallery."
+      ],
+      "striːt pəˈfɔːmə",
+      0
+    ],
+    [
+      "a melting pot",
+      "nơi giao thoa, hoà trộn văn hoá",
+      "be/become + a melting pot",
+      [
+        "The port was a melting pot long before the word existed.",
+        "Calling it a melting pot flattered nobody who lived there."
+      ],
+      "ə ˈmeltɪŋ pɒt",
+      5
+    ],
+    [
+      "stand the test of time",
+      "trụ vững qua thời gian",
+      "stand the test of time",
+      [
+        "Two of his plays have stood the test of time.",
+        "The design stood the test of time better than the fashion around it."
+      ],
+      "stænd ðə test ɒv taɪm",
+      5
+    ],
+    [
+      "steal the show",
+      "chiếm hết sự chú ý",
+      "steal the show",
+      [
+        "A nine-year-old violinist stole the show.",
+        "The costumes stole the show from the script."
+      ],
+      "stiːl ðə ʃəʊ",
+      5
+    ],
+    [
+      "a household name",
+      "cái tên ai cũng biết",
+      "become + a household name",
+      [
+        "The programme made her a household name.",
+        "He was a household name for one summer."
+      ],
+      "ə ˈhaʊshəʊld neɪm",
+      5
+    ],
+    [
+      "a labour of love",
+      "việc làm vì tâm huyết",
+      "be + a labour of love",
+      [
+        "The archive is a labour of love run from a spare room.",
+        "The restoration was a labour of love and a financial disaster."
+      ],
+      "ə ˈleɪbə ɒv lʌv",
+      5
+    ],
+    [
+      "break new ground",
+      "mở ra hướng mới",
+      "break new ground",
+      [
+        "The series broke new ground in how dialect was used.",
+        "They broke new ground and nobody followed."
+      ],
+      "breɪk njuː ɡraʊnd",
+      5
+    ],
+    [
+      "the jewel in the crown",
+      "viên ngọc quý nhất",
+      "be + the jewel in the crown",
+      [
+        "The library is the jewel in the crown of the whole collection.",
+        "The museum was once the jewel in the crown and is now a storeroom."
+      ],
+      "ðə ˈdʒuːəl ɪn ðə kraʊn",
+      5
+    ],
+    [
+      "behind the scenes",
+      "phía sau sân khấu, hậu trường",
+      "work/happen + behind the scenes",
+      [
+        "Nine people work behind the scenes for every performer.",
+        "Behind the scenes the funding had already gone."
+      ],
+      "bɪˈhaɪnd ðə siːnz",
+      5
+    ]
+  ],
+  "translations": {}
+}

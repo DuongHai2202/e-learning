@@ -1,0 +1,417 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ECU uses one quiet academic visual system for both languages. Keeping the
+   same type rhythm between Vietnamese and English makes the product feel like
+   one learning workspace instead of switching visual identities at runtime. */
+:root {
+  --font-body: 'Noto Sans', 'Segoe UI', sans-serif;
+  --font-display: 'Noto Sans', 'Segoe UI', sans-serif;
+  --font-reading: 'Noto Sans', 'Segoe UI', sans-serif;
+  --ecu-ink: #0b1830;
+  --ecu-muted: #5f718e;
+  --ecu-canvas: #f4f7fb;
+  --ecu-line: #d7e2f0;
+  --ecu-blue: #1177c8;
+  --ecu-teal: #178c88;
+}
+
+html[data-language="en"] {
+  --font-body: 'Noto Sans', 'Segoe UI', sans-serif;
+  --font-display: 'Noto Sans', 'Segoe UI', sans-serif;
+  --font-reading: 'Noto Sans', 'Segoe UI', sans-serif;
+}
+
+@layer base {
+  html[data-text-size="s"] {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  html[data-text-size="m"] {
+    font-size: 16.5px;
+    line-height: 1.68;
+  }
+  html[data-text-size="l"] {
+    font-size: 18.5px;
+    line-height: 1.74;
+  }
+
+  body {
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    background-color: var(--ecu-canvas);
+    color: var(--ecu-ink);
+    font-size: 1rem;
+    line-height: 1.62;
+    letter-spacing: 0;
+  }
+
+  .dark body {
+    background-color: #08152D;
+    color: #F1F6FF;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.018em;
+    line-height: 1.24;
+  }
+}
+
+/* Icons are part of the product vocabulary again: show them consistently and
+   keep icon-only controls compact. Labels still carry the meaning. */
+svg.lucide {
+  display: inline-block;
+  flex: 0 0 auto;
+}
+
+button.icon-control > svg.lucide,
+.icon-visible > svg.lucide,
+.icon-visible svg.lucide,
+.auth-page svg.auth-icon {
+  display: block;
+  flex: 0 0 auto;
+}
+
+/* Readability floor for compact utility labels. The interface uses these
+   tokens in status chips and coach diagnostics; keeping them above 12px makes
+   the dense learning screens easier to scan without enlarging headings. */
+@layer utilities {
+  .text-\[9px\] {
+    font-size: 0.7rem;
+    line-height: 1.35;
+  }
+
+  .text-\[10px\] {
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+
+  .text-\[11px\] {
+    font-size: 0.8125rem;
+    line-height: 1.45;
+  }
+
+  .text-xs {
+    font-size: 0.8125rem;
+    line-height: 1.5;
+  }
+}
+
+/* English Learning Utility Components */
+@layer components {
+  /* Phonetic IPA transcript badge */
+  .ipa-badge {
+    @apply font-mono text-[13px] tracking-wide text-accent-700 dark:text-accent-200 bg-accent-50 dark:bg-accent-700/20 px-2.5 py-0.5 rounded-md border border-accent-200 dark:border-accent-700/30 inline-flex items-center gap-1;
+  }
+
+  /* Warm Editorial Card */
+  .card-editorial {
+    @apply bg-editorial-creamSoft dark:bg-editorial-darkSoft border border-editorial-sand/90 dark:border-editorial-sandDark rounded-xl shadow-editorial transition-all;
+  }
+
+  /* Older modules use this name; keep the same surface language everywhere. */
+  .academic-card {
+    @apply bg-editorial-creamSoft dark:bg-editorial-darkSoft border border-editorial-sand/90 dark:border-editorial-sandDark rounded-xl shadow-editorial transition-all;
+  }
+
+  .ecu-shell {
+    @apply mx-auto w-full max-w-[1280px];
+  }
+
+  .ecu-kicker {
+    @apply text-[11px] font-bold uppercase tracking-[0.16em] text-editorial-inkMuted dark:text-slate-400;
+  }
+
+  .ecu-panel {
+    @apply border border-editorial-sand/90 bg-white dark:border-editorial-sandDark dark:bg-editorial-darkSoft;
+  }
+
+  .ecu-rule {
+    @apply border-editorial-sand/80 dark:border-editorial-sandDark;
+  }
+
+  .ecu-section-intro {
+    text-wrap: balance;
+  }
+
+  /* All ECU learning tabs share a quieter reading surface. The content area
+     uses clear edges, a consistent control height, and restrained elevation so
+     vocabulary, grammar, practice, progress, and speaking feel like one
+     product without looking like repeated dashboard cards. */
+  .ecu-content {
+    min-width: 0;
+  }
+
+  .ecu-content .card-editorial,
+  .ecu-content .academic-card {
+    border-radius: 0.75rem;
+    box-shadow: 0 14px 30px -28px rgba(7, 20, 46, 0.55);
+  }
+
+  .ecu-content .rounded-3xl {
+    border-radius: 0.9rem;
+  }
+
+  .ecu-content-page > h1,
+  .ecu-content-page > h2,
+  .ecu-content-page > header {
+    letter-spacing: -0.02em;
+  }
+
+  .ecu-content input,
+  .ecu-content select,
+  .ecu-content textarea {
+    min-height: 42px;
+  }
+
+  .ecu-content button {
+    min-height: 36px;
+  }
+
+  .ecu-speaking-studio .rounded-3xl {
+    border-radius: 0.75rem;
+  }
+
+  .ecu-speaking-studio .rounded-full {
+    border-radius: 9999px;
+  }
+
+  .ecu-speaking-studio .ecu-section-intro,
+  .ecu-content-page .ecu-section-intro {
+    text-wrap: balance;
+  }
+
+  /* Keep the ECU home screen structured rather than toy-like: medium radii,
+     restrained cards and no inflated capsule treatment. */
+  .ecu-home .rounded-2xl {
+    border-radius: 0.75rem;
+  }
+
+  .ecu-home .rounded-3xl {
+    border-radius: 1rem;
+  }
+}
+
+/* ECU product polish ------------------------------------------------------
+   The learning surface should read like a calm club workspace. AI remains a
+   service behind the task; the visual layer avoids glow, gradients and bot
+   theatre so the learner can see the next action first. */
+.ecu-speaking-studio {
+  --ecu-surface: #ffffff;
+  --ecu-surface-muted: #f7f9fc;
+}
+
+.ecu-speaking-studio .shadow-editorial,
+.ecu-speaking-studio .shadow-sm,
+.ecu-speaking-studio .shadow-xs,
+.ecu-speaking-studio [class*="shadow-["] {
+  box-shadow: 0 1px 2px rgba(11, 24, 48, 0.05), 0 8px 22px -18px rgba(11, 24, 48, 0.24) !important;
+}
+
+.ecu-speaking-studio .bg-gradient-to-br {
+  background-image: none !important;
+  background-color: var(--ecu-surface) !important;
+}
+
+.ecu-speaking-studio [class*="rounded-[24px]"],
+.ecu-speaking-studio [class*="rounded-3xl"] {
+  border-radius: 0.75rem !important;
+}
+
+.ecu-speaking-studio .ecu-mission-card,
+.ecu-speaking-studio .ecu-task-card,
+.ecu-speaking-studio .ecu-summary-card {
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 2px rgba(11, 24, 48, 0.04);
+}
+
+.ecu-speaking-studio .ecu-mission-card {
+  border: 1px solid var(--ecu-line);
+  border-left: 3px solid var(--ecu-blue);
+  background: var(--ecu-surface);
+}
+
+.ecu-speaking-studio .ecu-task-card {
+  border: 1px solid var(--ecu-line);
+  border-left: 3px solid var(--ecu-blue);
+  background: var(--ecu-surface);
+}
+
+.ecu-speaking-studio .ecu-voice-stage {
+  min-height: 0;
+  border: 1px solid var(--ecu-line);
+  border-top: 3px solid var(--ecu-blue);
+  border-radius: 0.75rem;
+  background: var(--ecu-surface);
+  box-shadow: 0 1px 2px rgba(11, 24, 48, 0.04);
+}
+
+.ecu-speaking-studio .ecu-voice-button {
+  width: 84px;
+  height: 84px;
+  border: 1px solid #b9cde1;
+  border-radius: 50%;
+  background: var(--ecu-ink);
+  color: #fff;
+  box-shadow: 0 8px 20px -14px rgba(11, 24, 48, 0.8);
+  transition: background-color 160ms ease, transform 160ms ease, border-color 160ms ease;
+}
+
+/* The old implementation keeps the audio-reactive markup for behaviour, but
+   the presentation is intentionally reduced to one readable control. */
+.ecu-speaking-studio .ecu-voice-control > button > span {
+  display: none !important;
+}
+
+.ecu-speaking-studio .ecu-voice-control > button > div {
+  width: 100% !important;
+  height: 100% !important;
+  transform: none !important;
+  border-radius: 50% !important;
+  background: var(--ecu-ink) !important;
+  box-shadow: none !important;
+}
+
+.ecu-speaking-studio .ecu-voice-control > button[data-recording="true"] > div {
+  background: #b84d5a !important;
+}
+
+.ecu-speaking-studio .ecu-voice-control > button[data-speaking="true"] > div {
+  background: var(--ecu-teal) !important;
+}
+
+.ecu-speaking-studio .ecu-voice-button:hover {
+  background: var(--ecu-blue);
+  transform: translateY(-1px);
+}
+
+.ecu-speaking-studio .ecu-voice-button[data-recording="true"] {
+  border-color: #b84d5a;
+  background: #b84d5a;
+}
+
+.ecu-speaking-studio .ecu-voice-button[data-speaking="true"] {
+  border-color: var(--ecu-teal);
+  background: var(--ecu-teal);
+}
+
+.ecu-speaking-studio .ecu-status-line {
+  color: var(--ecu-muted);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.ecu-speaking-studio .ecu-conversation-panel,
+.ecu-speaking-studio .ecu-feedback-panel {
+  border-radius: 0.75rem;
+  border: 1px solid var(--ecu-line);
+  background: var(--ecu-surface);
+  box-shadow: 0 1px 2px rgba(11, 24, 48, 0.04);
+}
+
+.ecu-speaking-studio .ecu-action-dock button,
+.ecu-speaking-studio .ecu-action-dock input,
+.ecu-speaking-studio .ecu-action-dock select {
+  min-height: 44px;
+}
+
+.ecu-speaking-studio button {
+  min-height: 40px;
+}
+
+.ecu-speaking-studio .ecu-utility-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.01em;
+}
+
+.ecu-speaking-studio .ecu-summary-card {
+  border-color: rgba(23, 140, 136, 0.35);
+  background: #fbfefd;
+}
+
+@media (max-width: 639px) {
+  .ecu-speaking-studio .ecu-voice-button {
+    width: 72px;
+    height: 72px;
+  }
+
+  .ecu-speaking-studio .ecu-action-dock {
+    position: sticky;
+    bottom: 0;
+    z-index: 20;
+    margin-inline: -1rem;
+    padding-inline: 1rem;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(10px);
+  }
+}
+
+@layer base {
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid theme('colors.accent.400');
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: theme('colors.accent.200');
+    color: theme('colors.editorial.ink');
+  }
+}
+
+/* Sound wave animation for audio playback */
+@keyframes soundwave {
+  0%, 100% { height: 4px; }
+  50% { height: 16px; }
+}
+
+.soundwave-bar {
+  animation: soundwave 0.8s ease-in-out infinite;
+}
+.soundwave-bar:nth-child(2) { animation-delay: 0.12s; }
+.soundwave-bar:nth-child(3) { animation-delay: 0.24s; }
+.soundwave-bar:nth-child(4) { animation-delay: 0.36s; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom clean scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}

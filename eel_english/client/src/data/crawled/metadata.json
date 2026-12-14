@@ -1,0 +1,2105 @@
+{
+  "worlds": [
+    {
+      "id": "a1",
+      "cefr": "A1",
+      "title": "Trình độ căn bản",
+      "subtitle": "Nền tảng câu tiếng Anh",
+      "accent": "mint",
+      "description": "Nhận diện thành phần câu và diễn đạt những nhu cầu quen thuộc.",
+      "units": [
+        {
+          "id": "a1-be-pronouns",
+          "title": "To be & subject pronouns",
+          "titleVi": "Động từ to be và đại từ nhân xưng làm chủ ngữ",
+          "group": "Từ loại",
+          "summary": "Chọn am, is hoặc are theo đại từ nhân xưng hoặc danh từ làm chủ ngữ.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 1,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 28,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-object-pronouns",
+          "title": "Object pronouns",
+          "titleVi": "Đại từ nhân xưng làm tân ngữ",
+          "group": "Từ loại",
+          "summary": "Dùng me, you, him, her, it, us, them sau động từ hoặc sau giới từ.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 2,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 29,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-nouns",
+          "title": "Nouns & plurals",
+          "titleVi": "Danh từ và dạng số nhiều",
+          "group": "Từ loại",
+          "summary": "Tạo số nhiều bằng -s, -es và nhớ các danh từ số nhiều bất quy tắc.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 3,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 29,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-countability",
+          "title": "Countable & uncountable nouns",
+          "titleVi": "Danh từ đếm được và danh từ không đếm được",
+          "group": "Từ loại",
+          "summary": "Danh từ không đếm được không đi với a/an và không có dạng số nhiều.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 4,
+          "counts": {
+            "easy": 20,
+            "medium": 29,
+            "hard": 25,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-possessives",
+          "title": "Possessives",
+          "titleVi": "Tính từ sở hữu, đại từ sở hữu và sở hữu cách",
+          "group": "Từ loại",
+          "summary": "Tính từ sở hữu đứng trước danh từ, đại từ sở hữu đứng một mình, ’s chỉ người sở hữu.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 5,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 27,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-demonstratives",
+          "title": "This, that, these, those",
+          "titleVi": "Từ chỉ định",
+          "group": "Từ loại",
+          "summary": "Chọn từ chỉ định theo khoảng cách gần hay xa và theo số ít hay số nhiều.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 6,
+          "counts": {
+            "easy": 20,
+            "medium": 28,
+            "hard": 24,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-articles",
+          "title": "A, an & the",
+          "titleVi": "Mạo từ không xác định và mạo từ xác định",
+          "group": "Mạo từ",
+          "summary": "Dùng a/an khi nhắc lần đầu, the khi đối tượng đã xác định với cả người nói và người nghe.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 7,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 26,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-quantifiers",
+          "title": "Some, any, much & many",
+          "titleVi": "Lượng từ cơ bản",
+          "group": "Lượng từ",
+          "summary": "Some dùng trong câu khẳng định, any trong câu phủ định và nghi vấn; much đi với danh từ không đếm được, many với danh từ đếm được.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 8,
+          "counts": {
+            "easy": 20,
+            "medium": 29,
+            "hard": 25,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-adjectives",
+          "title": "Adjectives & adverbs",
+          "titleVi": "Tính từ và trạng từ chỉ cách thức",
+          "group": "Từ loại",
+          "summary": "Tính từ bổ nghĩa cho danh từ, trạng từ chỉ cách thức bổ nghĩa cho động từ.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 9,
+          "counts": {
+            "easy": 20,
+            "medium": 28,
+            "hard": 24,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-frequency",
+          "title": "Adverbs of frequency",
+          "titleVi": "Trạng từ chỉ tần suất",
+          "group": "Từ loại",
+          "summary": "Trạng từ chỉ tần suất đứng trước động từ thường nhưng đứng sau động từ to be.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 10,
+          "counts": {
+            "easy": 20,
+            "medium": 26,
+            "hard": 22,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-prepositions",
+          "title": "Prepositions of time & place",
+          "titleVi": "Giới từ chỉ thời gian và nơi chốn",
+          "group": "Giới từ",
+          "summary": "At chỉ điểm, on chỉ ngày và bề mặt, in chỉ khoảng thời gian và không gian bên trong.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 11,
+          "counts": {
+            "easy": 20,
+            "medium": 29,
+            "hard": 25,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-present-simple",
+          "title": "Present simple",
+          "titleVi": "Thì hiện tại đơn",
+          "group": "Thì",
+          "summary": "Dùng cho thói quen, sự thật và lịch trình; chủ ngữ số ít ngôi thứ ba thêm -s hoặc -es.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 12,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 27,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-likes",
+          "title": "Like, love & hate + V-ing",
+          "titleVi": "Diễn đạt sở thích với danh động từ",
+          "group": "Dạng thức động từ",
+          "summary": "Sau like, love, enjoy, hate dùng V-ing; riêng would like đi với động từ nguyên mẫu có to.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 13,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-present-continuous",
+          "title": "Present continuous",
+          "titleVi": "Thì hiện tại tiếp diễn",
+          "group": "Thì",
+          "summary": "Dùng cho hành động đang diễn ra lúc nói hoặc tình huống tạm thời.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 14,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-word-order",
+          "title": "Basic word order",
+          "titleVi": "Trật tự từ trong câu cơ bản",
+          "group": "Cấu trúc câu",
+          "summary": "Giữ trật tự chủ ngữ, động từ, tân ngữ rồi mới đến trạng ngữ nơi chốn và thời gian.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 15,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 27,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-questions",
+          "title": "Negatives & questions",
+          "titleVi": "Câu phủ định và câu nghi vấn với trợ động từ do",
+          "group": "Cấu trúc câu",
+          "summary": "Với động từ thường ở hiện tại đơn, dùng do hoặc does để tạo câu phủ định và câu hỏi.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 16,
+          "counts": {
+            "easy": 20,
+            "medium": 29,
+            "hard": 24,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-wh-questions",
+          "title": "Wh- questions",
+          "titleVi": "Câu hỏi với từ hỏi",
+          "group": "Cấu trúc câu",
+          "summary": "Từ hỏi đứng đầu câu, tiếp đến trợ động từ rồi chủ ngữ; riêng who làm chủ ngữ thì không cần trợ động từ.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 17,
+          "counts": {
+            "easy": 20,
+            "medium": 29,
+            "hard": 25,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-there-is",
+          "title": "There is / There are",
+          "titleVi": "Cấu trúc there is và there are",
+          "group": "Cấu trúc câu",
+          "summary": "Dùng there is với danh từ số ít hoặc không đếm được, there are với danh từ số nhiều.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 18,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 27,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a1-can-imperatives",
+          "title": "Can, could & imperatives",
+          "titleVi": "Động từ khuyết thiếu can, could và câu mệnh lệnh",
+          "group": "Động từ khuyết thiếu",
+          "summary": "Can và could đi với động từ nguyên mẫu không to; câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu.",
+          "cefr": "A1",
+          "worldId": "a1",
+          "worldTitle": "Trình độ căn bản",
+          "order": 19,
+          "counts": {
+            "easy": 20,
+            "medium": 29,
+            "hard": 25,
+            "questions": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "cefr": "A2",
+      "title": "Trình độ sơ cấp",
+      "subtitle": "Các cấu trúc thông dụng",
+      "accent": "yellow",
+      "description": "Dùng các thì cơ bản, lời khuyên, phép so sánh và cách liên kết ý.",
+      "units": [
+        {
+          "id": "a2-reflexive",
+          "title": "Reflexive pronouns",
+          "titleVi": "Đại từ phản thân",
+          "group": "Từ loại",
+          "summary": "Dùng myself, yourself, himself khi chủ ngữ và tân ngữ là cùng một người.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 1,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a2-past-simple",
+          "title": "Past simple",
+          "titleVi": "Thì quá khứ đơn",
+          "group": "Thì",
+          "summary": "Nói về hành động đã kết thúc tại một thời điểm xác định trong quá khứ.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 2,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a2-was-were",
+          "title": "Was, were & past questions",
+          "titleVi": "Động từ to be ở quá khứ và câu hỏi quá khứ",
+          "group": "Thì",
+          "summary": "Was dùng cho chủ ngữ số ít, were cho số nhiều; câu hỏi với động từ thường dùng did.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 3,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a2-prepositions-movement",
+          "title": "Prepositions of movement",
+          "titleVi": "Giới từ chỉ hướng chuyển động",
+          "group": "Giới từ",
+          "summary": "Into, out of, across, through, along, onto chỉ hướng di chuyển, khác với in và on chỉ vị trí tĩnh.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 4,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a2-future",
+          "title": "Will & be going to",
+          "titleVi": "Tương lai với will và be going to",
+          "group": "Thì",
+          "summary": "Will dùng cho quyết định tức thì và dự đoán; be going to dùng cho dự định đã có và dự đoán có căn cứ.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 5,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a2-present-perfect",
+          "title": "Present perfect: experience",
+          "titleVi": "Thì hiện tại hoàn thành chỉ trải nghiệm",
+          "group": "Thì",
+          "summary": "Nói về trải nghiệm hoặc kết quả tính đến hiện tại mà không nêu thời điểm cụ thể.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 6,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a2-obligation",
+          "title": "Must, have to & should",
+          "titleVi": "Động từ khuyết thiếu chỉ nghĩa vụ và lời khuyên",
+          "group": "Động từ khuyết thiếu",
+          "summary": "Must chỉ bắt buộc từ bên trong, have to chỉ bắt buộc từ quy định bên ngoài, should đưa ra lời khuyên.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 7,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a2-ed-ing-adjectives",
+          "title": "-ed and -ing adjectives",
+          "titleVi": "Tính từ đuôi -ed và tính từ đuôi -ing",
+          "group": "Từ loại",
+          "summary": "Tính từ đuôi -ing miêu tả sự vật gây ra cảm giác, tính từ đuôi -ed miêu tả người có cảm giác đó.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 8,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a2-adjective-order",
+          "title": "Adjective order",
+          "titleVi": "Trật tự của nhiều tính từ trước danh từ",
+          "group": "Từ loại",
+          "summary": "Khi nhiều tính từ cùng bổ nghĩa một danh từ, chúng xếp theo thứ tự ý kiến, kích thước, tuổi, màu sắc, xuất xứ, chất liệu.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 9,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a2-comparatives",
+          "title": "Comparatives",
+          "titleVi": "So sánh hơn",
+          "group": "So sánh",
+          "summary": "Tính từ ngắn thêm -er, tính từ dài dùng more và vế sau nối bằng than.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 10,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a2-superlatives",
+          "title": "Superlatives",
+          "titleVi": "So sánh nhất",
+          "group": "So sánh",
+          "summary": "Tính từ ngắn thêm -est, tính từ dài dùng the most và luôn có mạo từ the.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 11,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a2-too-enough",
+          "title": "Too & enough",
+          "titleVi": "Cấu trúc too và enough",
+          "group": "Cấu trúc câu",
+          "summary": "Too mang nghĩa quá mức nên không làm được; enough mang nghĩa đủ để làm được.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 12,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a2-so-such",
+          "title": "So & such",
+          "titleVi": "Cấu trúc nhấn mạnh mức độ với so và such",
+          "group": "Cấu trúc câu",
+          "summary": "So đi với tính từ hoặc trạng từ, such đi với một cụm danh từ; cả hai nhấn mạnh mức độ và dẫn tới kết quả.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 13,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a2-linkers",
+          "title": "And, but, or, so & because",
+          "titleVi": "Liên từ kết hợp và liên từ chỉ nguyên nhân",
+          "group": "Liên từ",
+          "summary": "Nối hai mệnh đề theo quan hệ thêm ý, tương phản, lựa chọn, kết quả hoặc nguyên nhân.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 14,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a2-indefinite-pronouns",
+          "title": "Indefinite pronouns",
+          "titleVi": "Đại từ phiếm chỉ",
+          "group": "Từ loại",
+          "summary": "Someone, anything, nobody, everywhere ghép từ some, any, no, every với -one, -thing, -where.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 15,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "a2-quantifiers",
+          "title": "A little, a few & a lot of",
+          "titleVi": "Lượng từ chỉ mức độ nhiều và ít",
+          "group": "Lượng từ",
+          "summary": "A few đi với danh từ đếm được, a little đi với danh từ không đếm được, a lot of dùng cho cả hai.",
+          "cefr": "A2",
+          "worldId": "a2",
+          "worldTitle": "Trình độ sơ cấp",
+          "order": 16,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "cefr": "B1",
+      "title": "Trình độ trung cấp",
+      "subtitle": "Mở rộng và liên kết câu",
+      "accent": "blue",
+      "description": "Phối hợp thì, lựa chọn dạng động từ và tạo câu phức rõ nghĩa.",
+      "units": [
+        {
+          "id": "b1-determiners",
+          "title": "Both, either, neither & all of",
+          "titleVi": "Từ hạn định chỉ nhóm và lựa chọn",
+          "group": "Lượng từ",
+          "summary": "Both, either, neither dùng cho hai đối tượng; all, most, none, each dùng cho nhóm từ ba đối tượng trở lên.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 1,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-past-continuous",
+          "title": "Past continuous",
+          "titleVi": "Thì quá khứ tiếp diễn",
+          "group": "Thì",
+          "summary": "Diễn tả hành động đang diễn ra tại một thời điểm trong quá khứ, thường bị một hành động khác xen vào.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 2,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-perfect-vs-past",
+          "title": "Present perfect vs past simple",
+          "titleVi": "Phân biệt hiện tại hoàn thành và quá khứ đơn",
+          "group": "Thì",
+          "summary": "Có mốc thời gian đã kết thúc thì dùng quá khứ đơn; không nêu thời điểm và quan tâm kết quả thì dùng hiện tại hoàn thành.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 3,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-perfect-markers",
+          "title": "For, since, just, already & yet",
+          "titleVi": "Các trạng từ và giới từ đi với hiện tại hoàn thành",
+          "group": "Thì",
+          "summary": "For đi với khoảng thời gian, since đi với mốc bắt đầu; just, already, yet cho biết tiến độ của sự việc.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 4,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-perfect-continuous",
+          "title": "Present perfect continuous",
+          "titleVi": "Thì hiện tại hoàn thành tiếp diễn",
+          "group": "Thì",
+          "summary": "Nhấn mạnh quá trình kéo dài từ quá khứ đến hiện tại, thường kèm for hoặc since.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 5,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-past-perfect",
+          "title": "Past perfect",
+          "titleVi": "Thì quá khứ hoàn thành",
+          "group": "Thì",
+          "summary": "Diễn tả hành động xảy ra trước một mốc hoặc một hành động khác trong quá khứ.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 6,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-future-continuous",
+          "title": "Future continuous",
+          "titleVi": "Thì tương lai tiếp diễn",
+          "group": "Thì",
+          "summary": "Diễn tả hành động đang diễn ra tại một thời điểm trong tương lai.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 7,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-time-clauses",
+          "title": "Future time clauses",
+          "titleVi": "Mệnh đề chỉ thời gian trong tương lai",
+          "group": "Mệnh đề",
+          "summary": "Sau when, as soon as, until, before, after thì dùng hiện tại đơn dù câu nói về tương lai.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 8,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-used-to",
+          "title": "Used to, would & be used to",
+          "titleVi": "Thói quen trong quá khứ và trạng thái đã quen",
+          "group": "Thói quen",
+          "summary": "Used to + V nói về thói quen đã dứt; be used to + V-ing nói về trạng thái đã quen.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 9,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-gerund-infinitive",
+          "title": "Gerunds & infinitives",
+          "titleVi": "Danh động từ và động từ nguyên mẫu có to",
+          "group": "Dạng thức động từ",
+          "summary": "Mỗi động từ chi phối một dạng riêng ở phía sau: enjoy đi với V-ing, decide đi với to-V.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 10,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-ability-permission",
+          "title": "Be able to & be allowed to",
+          "titleVi": "Diễn đạt khả năng và sự cho phép ở mọi thì",
+          "group": "Động từ khuyết thiếu",
+          "summary": "Be able to thay can ở những thì mà can không có dạng; be allowed to thay may để nói về sự cho phép.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 11,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-deduction",
+          "title": "Modals of deduction",
+          "titleVi": "Động từ khuyết thiếu chỉ mức độ suy đoán",
+          "group": "Động từ khuyết thiếu",
+          "summary": "Must chỉ suy đoán gần như chắc chắn, may và might chỉ khả năng, can't chỉ điều không thể.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 12,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-advice",
+          "title": "Ought to, had better & need",
+          "titleVi": "Các cấu trúc khuyên bảo và nhắc nhở",
+          "group": "Động từ khuyết thiếu",
+          "summary": "Ought to tương đương should, had better cảnh báo hậu quả, need to nêu sự cần thiết.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 13,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-purpose-clauses",
+          "title": "Clauses of purpose",
+          "titleVi": "Mệnh đề và cụm chỉ mục đích",
+          "group": "Mệnh đề",
+          "summary": "To-V và in order to đi với động từ; so that đi với một mệnh đề; for đi với danh từ.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 14,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-conditionals",
+          "title": "Zero & first conditionals",
+          "titleVi": "Câu điều kiện loại 0 và loại 1",
+          "group": "Mệnh đề",
+          "summary": "Loại 0 nói về điều luôn đúng, loại 1 nói về điều có thật khả năng xảy ra trong tương lai.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 15,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-second-conditional",
+          "title": "Second conditional",
+          "titleVi": "Câu điều kiện loại 2",
+          "group": "Mệnh đề",
+          "summary": "Nói về tình huống giả định trái với hiện tại hoặc khó xảy ra, dùng quá khứ đơn và would.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 16,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-passive",
+          "title": "Passive voice",
+          "titleVi": "Câu bị động",
+          "group": "Bị động",
+          "summary": "Đưa đối tượng chịu tác động lên làm chủ ngữ, dùng be chia theo thì cộng quá khứ phân từ.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 17,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-noun-clauses",
+          "title": "That- and wh- noun clauses",
+          "titleVi": "Mệnh đề danh ngữ",
+          "group": "Mệnh đề",
+          "summary": "Một mệnh đề có thể giữ vai trò như một danh từ: làm chủ ngữ, tân ngữ hoặc bổ ngữ.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 18,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-relative",
+          "title": "Defining relative clauses",
+          "titleVi": "Mệnh đề quan hệ xác định",
+          "group": "Mệnh đề",
+          "summary": "Mệnh đề bổ nghĩa cho danh từ, dùng who cho người, which cho vật, that cho cả hai.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 19,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-relative-prepositions",
+          "title": "Relative clauses with prepositions",
+          "titleVi": "Mệnh đề quan hệ có giới từ",
+          "group": "Mệnh đề",
+          "summary": "Giới từ có thể đứng ở cuối mệnh đề trong văn nói hoặc đứng trước whom và which trong văn viết trang trọng.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 20,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b1-agreement-tags",
+          "title": "Agreement & tag questions",
+          "titleVi": "Sự hòa hợp chủ ngữ với động từ và câu hỏi đuôi",
+          "group": "Cấu trúc bổ trợ",
+          "summary": "Câu hỏi đuôi lấy trợ động từ của mệnh đề chính và đảo dấu khẳng định hoặc phủ định.",
+          "cefr": "B1",
+          "worldId": "b1",
+          "worldTitle": "Trình độ trung cấp",
+          "order": 21,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "cefr": "B2",
+      "title": "Trình độ trung cao cấp",
+      "subtitle": "Mệnh đề và sắc thái",
+      "accent": "coral",
+      "description": "Dùng mệnh đề, lời tường thuật và các cấu trúc có nhiều tầng nghĩa.",
+      "units": [
+        {
+          "id": "b2-articles-advanced",
+          "title": "Articles: generic & zero article",
+          "titleVi": "Mạo từ nâng cao và trường hợp không dùng mạo từ",
+          "group": "Mạo từ",
+          "summary": "Phân biệt cách nói về cả loại, cách nói về một đối tượng xác định và những danh từ không cần mạo từ.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 1,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b2-verb-patterns",
+          "title": "Verb patterns: meaning change",
+          "titleVi": "Những động từ đổi nghĩa theo dạng thức đi sau",
+          "group": "Dạng thức động từ",
+          "summary": "Một số động từ đi được với cả V-ing và to-V nhưng nghĩa hai cách khác nhau rõ rệt.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 2,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b2-third-conditional",
+          "title": "Third conditional",
+          "titleVi": "Câu điều kiện loại 3",
+          "group": "Mệnh đề",
+          "summary": "Nói về điều trái với quá khứ, khi điều kiện không xảy ra nên kết quả cũng không xảy ra.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 3,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b2-condition-linkers",
+          "title": "Unless, as long as & in case",
+          "titleVi": "Các liên từ chỉ điều kiện khác ngoài if",
+          "group": "Mệnh đề",
+          "summary": "Unless mang nghĩa nếu không, as long as nêu điều kiện bắt buộc, in case nêu sự phòng xa.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 4,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b2-concession",
+          "title": "Clauses of concession",
+          "titleVi": "Mệnh đề nhượng bộ",
+          "group": "Mệnh đề",
+          "summary": "Although, though, even though đi với mệnh đề; despite và in spite of đi với danh từ hoặc V-ing.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 5,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b2-wishes",
+          "title": "Wish & if only",
+          "titleVi": "Cấu trúc diễn tả ước muốn và tiếc nuối",
+          "group": "Mệnh đề",
+          "summary": "Wish + quá khứ đơn cho hiện tại, wish + had + V3 cho quá khứ, wish + would cho mong muốn thay đổi.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 6,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b2-causative",
+          "title": "Have / get something done",
+          "titleVi": "Cấu trúc nhờ hoặc thuê người khác làm",
+          "group": "Bị động",
+          "summary": "Diễn tả việc chủ ngữ thuê hoặc nhờ người khác thực hiện, không tự mình làm.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 7,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b2-passive-advanced",
+          "title": "Advanced passive forms",
+          "titleVi": "Bị động với hai tân ngữ và dạng thức động từ",
+          "group": "Bị động",
+          "summary": "Động từ có hai tân ngữ cho hai câu bị động; sau động từ khuyết thiếu và giới từ cũng có dạng bị động riêng.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 8,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b2-reported",
+          "title": "Reported statements",
+          "titleVi": "Câu tường thuật dạng câu kể",
+          "group": "Tường thuật",
+          "summary": "Khi tường thuật, thì lùi một bậc và đại từ cùng trạng từ thời gian được điều chỉnh.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 9,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b2-reported-questions",
+          "title": "Reported questions & commands",
+          "titleVi": "Tường thuật câu hỏi và câu mệnh lệnh",
+          "group": "Tường thuật",
+          "summary": "Câu hỏi tường thuật trở về trật tự câu kể; câu mệnh lệnh chuyển thành tell hoặc ask + O + to-V.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 10,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b2-reporting-verbs",
+          "title": "Reporting verbs",
+          "titleVi": "Các động từ tường thuật và mẫu câu đi kèm",
+          "group": "Tường thuật",
+          "summary": "Mỗi động từ tường thuật đòi hỏi một mẫu câu riêng: advise + O + to-V, suggest + V-ing, admit + V-ing.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 11,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b2-relative-advanced",
+          "title": "Non-defining relative clauses",
+          "titleVi": "Mệnh đề quan hệ không xác định",
+          "group": "Mệnh đề",
+          "summary": "Nêu thông tin bổ sung, luôn tách bằng dấu phẩy và không dùng that.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 12,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b2-emphasis-do",
+          "title": "Emphasis with auxiliary do",
+          "titleVi": "Nhấn mạnh bằng trợ động từ do",
+          "group": "Nhấn mạnh",
+          "summary": "Thêm do, does hoặc did vào câu khẳng định để nhấn mạnh rằng điều đó có thật.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 13,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b2-whatever",
+          "title": "Whatever, however & no matter",
+          "titleVi": "Mệnh đề nhượng bộ không xác định",
+          "group": "Mệnh đề",
+          "summary": "Whatever, whoever, however và no matter what nêu rằng kết quả không đổi dù điều kiện thế nào.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 14,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b2-comparisons",
+          "title": "Double & multiple comparisons",
+          "titleVi": "So sánh kép và so sánh gấp nhiều lần",
+          "group": "So sánh",
+          "summary": "The + so sánh hơn, the + so sánh hơn diễn tả quan hệ tỉ lệ; twice as … as diễn tả gấp bội.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 15,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "b2-phrasal-prepositions",
+          "title": "Phrasal verbs & dependent prepositions",
+          "titleVi": "Cụm động từ và giới từ đi kèm cố định",
+          "group": "Cấu trúc bổ trợ",
+          "summary": "Nhiều động từ và tính từ đòi hỏi một giới từ cố định; cụm động từ có nghĩa khác hẳn động từ gốc.",
+          "cefr": "B2",
+          "worldId": "b2",
+          "worldTitle": "Trình độ trung cao cấp",
+          "order": 16,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "cefr": "C1",
+      "title": "Trình độ cao cấp",
+      "subtitle": "Diễn đạt học thuật",
+      "accent": "mint",
+      "description": "Nén thông tin, tạo nhấn mạnh và diễn đạt lập luận chính xác.",
+      "units": [
+        {
+          "id": "c1-past-perfect-continuous",
+          "title": "Past perfect continuous",
+          "titleVi": "Thì quá khứ hoàn thành tiếp diễn",
+          "group": "Thì nâng cao",
+          "summary": "Nhấn mạnh quá trình kéo dài trước một mốc trong quá khứ.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 1,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-future-perfect",
+          "title": "Future perfect",
+          "titleVi": "Thì tương lai hoàn thành",
+          "group": "Thì nâng cao",
+          "summary": "Diễn tả việc sẽ hoàn tất trước một mốc trong tương lai.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 2,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-future-perfect-continuous",
+          "title": "Future perfect continuous",
+          "titleVi": "Thì tương lai hoàn thành tiếp diễn",
+          "group": "Thì nâng cao",
+          "summary": "Nêu thời lượng của một quá trình tính đến một mốc trong tương lai.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 3,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-modal-perfect",
+          "title": "Past modals",
+          "titleVi": "Động từ khuyết thiếu kết hợp dạng hoàn thành",
+          "group": "Động từ khuyết thiếu",
+          "summary": "Dùng để suy đoán, phê bình hoặc tiếc nuối về một việc trong quá khứ.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 4,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-mixed-conditionals",
+          "title": "Mixed conditionals",
+          "titleVi": "Câu điều kiện hỗn hợp",
+          "group": "Điều kiện",
+          "summary": "Ghép điều kiện ở một mốc thời gian với kết quả ở mốc thời gian khác.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 5,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-condition-alternatives",
+          "title": "Alternatives to if",
+          "titleVi": "Các cách diễn đạt điều kiện thay cho if",
+          "group": "Điều kiện",
+          "summary": "Provided that, on condition that, but for, otherwise diễn đạt điều kiện với sắc thái trang trọng hơn.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 6,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-verb-complementation",
+          "title": "Verb complementation patterns",
+          "titleVi": "Mẫu bổ ngữ của động từ",
+          "group": "Dạng thức động từ",
+          "summary": "Mỗi động từ chi phối một mẫu bổ ngữ riêng: mệnh đề that, tân ngữ cộng as hoặc tân ngữ cộng mệnh đề wh-.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 7,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 29,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-relative-reduction",
+          "title": "Reduced relative clauses",
+          "titleVi": "Rút gọn mệnh đề quan hệ",
+          "group": "Rút gọn mệnh đề",
+          "summary": "Lược đại từ quan hệ và động từ be, giữ lại V-ing cho nghĩa chủ động và V3 cho nghĩa bị động.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 8,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-participle-clauses",
+          "title": "Participle clauses",
+          "titleVi": "Mệnh đề phân từ",
+          "group": "Rút gọn mệnh đề",
+          "summary": "Rút gọn mệnh đề trạng ngữ bằng V-ing, V3 hoặc having + V3, với điều kiện cùng chủ ngữ.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 9,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-negative-inversion",
+          "title": "Negative inversion",
+          "titleVi": "Đảo ngữ với trạng từ phủ định",
+          "group": "Nhấn mạnh",
+          "summary": "Khi trạng từ phủ định đứng đầu câu, trợ động từ đảo lên trước chủ ngữ.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 10,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-correlative-inversion",
+          "title": "Hardly, no sooner & not only",
+          "titleVi": "Đảo ngữ với cặp liên từ tương ứng",
+          "group": "Nhấn mạnh",
+          "summary": "Hardly … when, no sooner … than, not only … but also đều kéo theo đảo ngữ ở vế đầu.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 11,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-conditional-inversion",
+          "title": "Conditional inversion",
+          "titleVi": "Đảo ngữ trong câu điều kiện",
+          "group": "Nhấn mạnh",
+          "summary": "Bỏ if và đảo should, were hoặc had lên trước chủ ngữ để tạo giọng trang trọng.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 12,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-cleft",
+          "title": "Cleft sentences",
+          "titleVi": "Câu chẻ",
+          "group": "Nhấn mạnh",
+          "summary": "Tách câu thành hai phần để đưa một thành phần vào vị trí nổi bật.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 13,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-subjunctive",
+          "title": "Subjunctive mood",
+          "titleVi": "Thức giả định",
+          "group": "Giả định cách",
+          "summary": "Sau các động từ và tính từ chỉ sự cần thiết, mệnh đề that dùng động từ nguyên mẫu không chia.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 14,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-high-time",
+          "title": "It's time & would rather",
+          "titleVi": "Cấu trúc giả định với it's time và would rather",
+          "group": "Giả định cách",
+          "summary": "It's time và would rather khi có chủ ngữ thứ hai thì mệnh đề theo sau dùng quá khứ đơn.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 15,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-advanced-passive",
+          "title": "Impersonal & perception passives",
+          "titleVi": "Bị động vô nhân xưng và bị động tri giác",
+          "group": "Bị động",
+          "summary": "It is said that … và S is said to … dùng để nêu thông tin khách quan mà không chỉ rõ nguồn.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 16,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-complex-noun-phrase",
+          "title": "Complex noun phrases",
+          "titleVi": "Danh ngữ phức",
+          "group": "Ngữ pháp học thuật",
+          "summary": "Nén nhiều tầng thông tin vào một danh ngữ bằng cách thêm thành phần bổ nghĩa trước và sau danh từ chính.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 17,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-nominalisation",
+          "title": "Nominalisation",
+          "titleVi": "Danh hoá",
+          "group": "Ngữ pháp học thuật",
+          "summary": "Chuyển động từ hoặc tính từ thành danh từ để nén thông tin và tạo giọng khách quan.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 18,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-ellipsis",
+          "title": "Ellipsis & substitution",
+          "titleVi": "Phép lược và phép thế",
+          "group": "Liên kết văn bản",
+          "summary": "Lược bỏ hoặc thay thế phần đã nhắc để tránh lặp mà vẫn giữ nghĩa rõ ràng.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 19,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-punctuation",
+          "title": "Punctuation in complex sentences",
+          "titleVi": "Dấu câu trong câu phức",
+          "group": "Ngữ pháp học thuật",
+          "summary": "Dấu chấm phẩy nối hai mệnh đề độc lập, dấu hai chấm giới thiệu phần làm rõ, dấu gạch ngang chèn thông tin phụ.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 20,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c1-linkers",
+          "title": "Advanced linkers",
+          "titleVi": "Từ nối và trạng ngữ liên kết nâng cao",
+          "group": "Liên kết văn bản",
+          "summary": "Nevertheless, whereas, hence, moreover nối ý ở cấp độ câu và đoạn với dấu câu riêng.",
+          "cefr": "C1",
+          "worldId": "c1",
+          "worldTitle": "Trình độ cao cấp",
+          "order": 21,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "cefr": "C2",
+      "title": "Trình độ thành thạo",
+      "subtitle": "Phối hợp cấu trúc",
+      "accent": "yellow",
+      "description": "Kết hợp cấu trúc linh hoạt trong văn cảnh học thuật và chuyên nghiệp.",
+      "units": [
+        {
+          "id": "c2-tense-stance",
+          "title": "Tense & stance control",
+          "titleVi": "Thì và lập trường của người viết",
+          "group": "Tinh chỉnh",
+          "summary": "Trong văn học thuật, thì của động từ cho biết người viết coi thông tin là đã xác lập, là kết quả của một nghiên cứu cụ thể, hay là nhận định đang tranh luận.",
+          "cefr": "C2",
+          "worldId": "c2",
+          "worldTitle": "Trình độ thành thạo",
+          "order": 1,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c2-register",
+          "title": "Register & formality control",
+          "titleVi": "Điều chỉnh văn phong và mức trang trọng",
+          "group": "Tinh chỉnh",
+          "summary": "Cùng một nội dung có thể diễn đạt ở nhiều mức trang trọng khác nhau qua lựa chọn cấu trúc, cụm động từ và dạng rút gọn.",
+          "cefr": "C2",
+          "worldId": "c2",
+          "worldTitle": "Trình độ thành thạo",
+          "order": 2,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c2-information-flow",
+          "title": "Information flow",
+          "titleVi": "Mạch thông tin trong câu và đoạn",
+          "group": "Tinh chỉnh",
+          "summary": "Đặt thông tin đã biết ở đầu câu và thông tin mới ở cuối câu để đoạn văn đọc liền mạch.",
+          "cefr": "C2",
+          "worldId": "c2",
+          "worldTitle": "Trình độ thành thạo",
+          "order": 3,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c2-cohesion",
+          "title": "Cohesion across paragraphs",
+          "titleVi": "Liên kết xuyên đoạn",
+          "group": "Tinh chỉnh",
+          "summary": "Giữ mạch văn bằng chuỗi tham chiếu, cụm tóm ý và sự nhất quán của chủ đề qua nhiều đoạn.",
+          "cefr": "C2",
+          "worldId": "c2",
+          "worldTitle": "Trình độ thành thạo",
+          "order": 4,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c2-qualification",
+          "title": "Precision & qualification",
+          "titleVi": "Diễn đạt dè dặt và giới hạn phạm vi nhận định",
+          "group": "Tinh chỉnh",
+          "summary": "May well, appears to, tends to, albeit giúp nêu nhận định với mức độ chắc chắn và phạm vi được giới hạn rõ.",
+          "cefr": "C2",
+          "worldId": "c2",
+          "worldTitle": "Trình độ thành thạo",
+          "order": 5,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c2-parallelism",
+          "title": "Parallelism & coordination",
+          "titleVi": "Cấu trúc song song và phép đồng đẳng",
+          "group": "Tinh chỉnh",
+          "summary": "Các thành phần được nối với nhau phải cùng dạng ngữ pháp, nhất là trong liệt kê và cặp liên từ.",
+          "cefr": "C2",
+          "worldId": "c2",
+          "worldTitle": "Trình độ thành thạo",
+          "order": 6,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c2-synthesis",
+          "title": "Academic synthesis",
+          "titleVi": "Tổng hợp nhiều nguồn trong một câu",
+          "group": "Tinh chỉnh",
+          "summary": "Ghép nhận định của nhiều nguồn trong một câu bằng mệnh đề rút gọn, whereas và cấu trúc nêu nguồn.",
+          "cefr": "C2",
+          "worldId": "c2",
+          "worldTitle": "Trình độ thành thạo",
+          "order": 7,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        },
+        {
+          "id": "c2-rhetorical",
+          "title": "Argumentative structures",
+          "titleVi": "Cấu trúc lập luận trong văn học thuật",
+          "group": "Tinh chỉnh",
+          "summary": "Phối hợp nhượng bộ, phản biện, suy luận giả định và nêu giới hạn để xây một đoạn lập luận có sức thuyết phục.",
+          "cefr": "C2",
+          "worldId": "c2",
+          "worldTitle": "Trình độ thành thạo",
+          "order": 8,
+          "counts": {
+            "easy": 20,
+            "medium": 30,
+            "hard": 30,
+            "questions": 20
+          }
+        }
+      ]
+    }
+  ],
+  "placement": [
+    {
+      "worldId": "a1",
+      "title": "Kiểm tra kiến thức A1",
+      "description": "Kiểm tra câu đơn, động từ be, hiện tại đơn và các cấu trúc dùng trong sinh hoạt.",
+      "bands": [
+        380,
+        556,
+        499
+      ]
+    },
+    {
+      "worldId": "a2",
+      "title": "Kiểm tra kiến thức A2",
+      "description": "Tổng hợp thì quá khứ, tương lai, so sánh, lượng từ và hiện tại hoàn thành.",
+      "bands": [
+        320,
+        480,
+        480
+      ]
+    },
+    {
+      "worldId": "b1",
+      "title": "Kiểm tra kiến thức B1",
+      "description": "Kiểm tra cách dùng thì, động từ khuyết thiếu, câu điều kiện, câu bị động và mệnh đề quan hệ.",
+      "bands": [
+        420,
+        630,
+        630
+      ]
+    },
+    {
+      "worldId": "b2",
+      "title": "Kiểm tra kiến thức B2",
+      "description": "Tổng hợp câu điều kiện nâng cao, tường thuật, nhờ vả, mệnh đề và sắc thái nghĩa.",
+      "bands": [
+        320,
+        480,
+        480
+      ]
+    },
+    {
+      "worldId": "c1",
+      "title": "Kiểm tra kiến thức C1",
+      "description": "Đánh giá khả năng nén thông tin, đảo ngữ, nhấn mạnh và kiểm soát văn phong học thuật.",
+      "bands": [
+        420,
+        630,
+        629
+      ]
+    },
+    {
+      "worldId": "c2",
+      "title": "Kiểm tra kiến thức C2",
+      "description": "Kiểm tra năng lực phối hợp cấu trúc, lập trường, liên kết và độ chính xác ở cấp độ thành thạo.",
+      "bands": [
+        160,
+        240,
+        240
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "oxford-a1",
+      "eyebrow": "CEFR · Bậc A1",
+      "title": "Từ vựng cơ bản A1",
+      "accent": "blue",
+      "description": "Trọn bộ từ vựng nền tảng bậc A1 theo chuẩn CEFR, những từ tiếng Anh thông dụng nhất, học dần từ a đến yourself.",
+      "cefr": true,
+      "cardLabel": "Từ vựng cơ bản · Bậc A1",
+      "count": 890
+    },
+    {
+      "id": "oxford-a2",
+      "eyebrow": "CEFR · Bậc A2",
+      "title": "Từ vựng cơ bản A2",
+      "accent": "mint",
+      "description": "Trọn bộ từ vựng bậc A2 theo chuẩn CEFR, nối tiếp bậc A1 với từ dùng trong công việc, học tập và đời sống hằng ngày.",
+      "cefr": true,
+      "cardLabel": "Từ vựng cơ bản · Bậc A2",
+      "count": 792
+    },
+    {
+      "id": "oxford-b1",
+      "eyebrow": "CEFR · Bậc B1",
+      "title": "Từ vựng cơ bản B1",
+      "accent": "coral",
+      "description": "Trọn bộ từ vựng bậc B1 theo chuẩn CEFR, nối tiếp A1 và A2 với từ dùng cho ý kiến, cảm xúc, học thuật và chủ đề xã hội.",
+      "cefr": true,
+      "cardLabel": "Từ vựng cơ bản · Bậc B1",
+      "count": 688
+    },
+    {
+      "id": "oxford-b2",
+      "eyebrow": "CEFR · Bậc B2",
+      "title": "Từ vựng cơ bản B2",
+      "accent": "yellow",
+      "description": "Trọn bộ từ vựng bậc B2 theo chuẩn CEFR, nối tiếp A1-B1 với từ học thuật, trừu tượng và dùng trong tranh luận, phân tích.",
+      "cefr": true,
+      "cardLabel": "Từ vựng cơ bản · Bậc B2",
+      "count": 530
+    },
+    {
+      "id": "oxford-c1",
+      "eyebrow": "CEFR · Bậc C1",
+      "title": "Từ vựng cơ bản C1",
+      "accent": "blue",
+      "description": "Trọn bộ từ vựng bậc C1 theo Oxford 5000, nối tiếp A1-B2 với từ học thuật, chuyên ngành và sắc thái tinh tế dùng trong văn viết trang trọng.",
+      "cefr": true,
+      "cardLabel": "Từ vựng cơ bản · Bậc C1",
+      "count": 1300
+    },
+    {
+      "id": "oxford-c2",
+      "eyebrow": "CEFR · Bậc C2",
+      "title": "Từ vựng cơ bản C2",
+      "accent": "coral",
+      "description": "Bộ từ vựng bậc C2 chọn lọc: từ học thuật, trừu tượng, văn chương và chuyên ngành ở mức gần như người bản ngữ, hoàn thiện lộ trình A1-C2.",
+      "cefr": true,
+      "cardLabel": "Từ vựng cơ bản · Bậc C2",
+      "count": 722
+    },
+    {
+      "id": "education",
+      "eyebrow": "IELTS TOPIC 01",
+      "title": "Education & Learning",
+      "accent": "mint",
+      "description": "Từ vựng về hệ thống giáo dục, cơ hội học tập và quá trình phát triển kỹ năng.",
+      "count": 200
+    },
+    {
+      "id": "environment",
+      "eyebrow": "IELTS TOPIC 02",
+      "title": "Environment & Climate",
+      "accent": "coral",
+      "description": "Từ vựng về khí hậu, bảo tồn tài nguyên và các chính sách môi trường.",
+      "count": 200
+    },
+    {
+      "id": "technology",
+      "eyebrow": "IELTS TOPIC 03",
+      "title": "Technology & Digital Life",
+      "accent": "yellow",
+      "description": "Từ vựng về công nghệ số, quyền riêng tư và ảnh hưởng của tự động hoá.",
+      "count": 200
+    },
+    {
+      "id": "health",
+      "eyebrow": "IELTS TOPIC 04",
+      "title": "Health & Well-being",
+      "accent": "blue",
+      "description": "Từ vựng về y tế dự phòng, sức khỏe tinh thần và khả năng tiếp cận dịch vụ.",
+      "count": 200
+    },
+    {
+      "id": "work",
+      "eyebrow": "IELTS TOPIC 05",
+      "title": "Work & Employment",
+      "accent": "mint",
+      "description": "Từ vựng về thị trường lao động, điều kiện làm việc và quá trình phát triển nghề nghiệp.",
+      "count": 200
+    },
+    {
+      "id": "economy",
+      "eyebrow": "IELTS TOPIC 06",
+      "title": "Economy & Consumerism",
+      "accent": "coral",
+      "description": "Từ vựng về tăng trưởng, tài chính cá nhân và trách nhiệm của người tiêu dùng.",
+      "count": 200
+    },
+    {
+      "id": "cities",
+      "eyebrow": "IELTS TOPIC 07",
+      "title": "Cities & Urban Life",
+      "accent": "yellow",
+      "description": "Từ vựng về quy hoạch đô thị, hạ tầng và chất lượng sống trong thành phố.",
+      "count": 200
+    },
+    {
+      "id": "transport",
+      "eyebrow": "IELTS TOPIC 08",
+      "title": "Transport & Mobility",
+      "accent": "blue",
+      "description": "Từ vựng về giao thông công cộng, an toàn đường bộ và khả năng di chuyển.",
+      "count": 200
+    },
+    {
+      "id": "crime",
+      "eyebrow": "IELTS TOPIC 09",
+      "title": "Crime & Justice",
+      "accent": "mint",
+      "description": "Từ vựng về phòng ngừa tội phạm, tư pháp và quá trình tái hòa nhập cộng đồng.",
+      "count": 200
+    },
+    {
+      "id": "government",
+      "eyebrow": "IELTS TOPIC 10",
+      "title": "Government & Policy",
+      "accent": "coral",
+      "description": "Từ vựng về quản trị công, trách nhiệm giải trình và quá trình xây dựng chính sách.",
+      "count": 200
+    },
+    {
+      "id": "media",
+      "eyebrow": "IELTS TOPIC 11",
+      "title": "Media & Advertising",
+      "accent": "yellow",
+      "description": "Từ vựng về báo chí, quảng cáo, tin sai lệch và thói quen tiếp nhận thông tin.",
+      "count": 200
+    },
+    {
+      "id": "culture",
+      "eyebrow": "IELTS TOPIC 12",
+      "title": "Culture & Heritage",
+      "accent": "blue",
+      "description": "Từ vựng về di sản, bản sắc địa phương và hoạt động trao đổi văn hoá.",
+      "count": 200
+    },
+    {
+      "id": "globalisation",
+      "eyebrow": "IELTS TOPIC 13",
+      "title": "Globalisation & Trade",
+      "accent": "mint",
+      "description": "Từ vựng về thương mại quốc tế, dịch chuyển lao động và hợp tác xuyên biên giới.",
+      "count": 200
+    },
+    {
+      "id": "science",
+      "eyebrow": "IELTS TOPIC 14",
+      "title": "Science & Research",
+      "accent": "coral",
+      "description": "Từ vựng về nghiên cứu khoa học, bằng chứng và trách nhiệm trong học thuật.",
+      "count": 200
+    },
+    {
+      "id": "family",
+      "eyebrow": "IELTS TOPIC 15",
+      "title": "Family & Children",
+      "accent": "yellow",
+      "description": "Từ vựng về chăm sóc trẻ em, quan hệ gia đình và hỗ trợ giữa các thế hệ.",
+      "count": 200
+    },
+    {
+      "id": "food",
+      "eyebrow": "IELTS TOPIC 16",
+      "title": "Food & Agriculture",
+      "accent": "blue",
+      "description": "Từ vựng về sản xuất lương thực, nông nghiệp bền vững và dinh dưỡng.",
+      "count": 200
+    },
+    {
+      "id": "tourism",
+      "eyebrow": "IELTS TOPIC 17",
+      "title": "Tourism & Travel",
+      "accent": "mint",
+      "description": "Từ vựng về du lịch bền vững, quản lý điểm đến và lợi ích của cộng đồng địa phương.",
+      "count": 200
+    },
+    {
+      "id": "housing",
+      "eyebrow": "IELTS TOPIC 18",
+      "title": "Housing & Communities",
+      "accent": "coral",
+      "description": "Từ vựng về nhà ở, quyền của người thuê và chất lượng khu dân cư.",
+      "count": 200
+    },
+    {
+      "id": "energy",
+      "eyebrow": "IELTS TOPIC 19",
+      "title": "Energy & Resources",
+      "accent": "yellow",
+      "description": "Từ vựng về nguồn năng lượng, hiệu suất sử dụng và an ninh năng lượng.",
+      "count": 200
+    },
+    {
+      "id": "equality",
+      "eyebrow": "IELTS TOPIC 20",
+      "title": "Equality & Social Change",
+      "accent": "blue",
+      "description": "Từ vựng về cơ hội bình đẳng, hòa nhập xã hội và quyền tiếp cận dịch vụ.",
+      "count": 200
+    },
+    {
+      "id": "communication",
+      "eyebrow": "IELTS TOPIC 21",
+      "title": "Language & Communication",
+      "accent": "mint",
+      "description": "Từ vựng về giao tiếp, khả năng tiếp cận ngôn ngữ và kỹ năng đánh giá thông tin.",
+      "count": 200
+    },
+    {
+      "id": "population",
+      "eyebrow": "IELTS TOPIC 22",
+      "title": "Population & Migration",
+      "accent": "coral",
+      "description": "Từ vựng về dịch chuyển dân cư, cơ hội xã hội và dịch vụ dành cho các nhóm tuổi.",
+      "count": 200
+    },
+    {
+      "id": "active-life",
+      "eyebrow": "IELTS TOPIC 23",
+      "title": "Sport & Active Lifestyles",
+      "accent": "yellow",
+      "description": "Từ vựng về vận động, sức khỏe thể chất và điều kiện hỗ trợ lối sống năng động.",
+      "count": 200
+    },
+    {
+      "id": "oceans",
+      "eyebrow": "IELTS TOPIC 24",
+      "title": "Oceans & Water",
+      "accent": "blue",
+      "description": "Từ vựng về tài nguyên nước, hệ sinh thái biển và bảo vệ vùng ven bờ.",
+      "count": 200
+    },
+    {
+      "id": "personal-finance",
+      "eyebrow": "IELTS TOPIC 25",
+      "title": "Personal Finance & Household Life",
+      "accent": "mint",
+      "description": "Từ vựng về chi tiêu gia đình, nhà ở, thu nhập và khả năng tiếp cận dịch vụ thiết yếu.",
+      "count": 200
+    }
+  ]
+}

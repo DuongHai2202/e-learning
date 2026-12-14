@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title>EEL English E-learning</title>
+  <desc>Teal learning and conversation mark with the EEL initials.</desc>
+  <defs>
+    <linearGradient id="eel-bg" x1="8" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#168F83"/>
+      <stop offset="1" stop-color="#123C3A"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="17" fill="url(#eel-bg)"/>
+  <path d="M13 15.5A8.5 8.5 0 0 1 21.5 7h21A8.5 8.5 0 0 1 51 15.5v18A8.5 8.5 0 0 1 42.5 42H30l-10.8 9.2c-1.1.9-2.7.2-2.7-1.2V42.3A8.5 8.5 0 0 1 13 34.5z" fill="#F5FFFC" opacity=".96"/>
+  <circle cx="46.5" cy="49" r="5.5" fill="#B8E8D4"/>
+  <text x="32" y="30.5" fill="#123C3A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="-.8" text-anchor="middle">EEL</text>
+  <path d="M24 36h16" stroke="#168F83" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
