@@ -58,6 +58,7 @@ import {
   SlidersHorizontal,
   Download,
   ArrowLeft,
+  ArrowRight,
   Languages,
   HelpCircle,
   Clock,
@@ -986,6 +987,24 @@ export const SpeakingChatbot: React.FC = () => {
     setVoiceStatus('idle');
     setIsRecording(false);
     setInterimTranscript('');
+  };
+
+  const switchInterfaceMode = (mode: InterfaceMode, startVoiceImmediately = false) => {
+    if (mode === 'interactive_chat') {
+      // Leaving the live room must release the microphone and stop playback.
+      // This keeps the two practice routes independent and prevents a hidden
+      // voice call from continuing while the learner is reviewing text.
+      endVoiceCall();
+      setInterfaceMode('interactive_chat');
+      setMobilePanel('chat');
+      return;
+    }
+
+    setInterfaceMode('voice_call');
+    setMobilePanel('chat');
+    if (startVoiceImmediately && !callActiveRef.current) {
+      window.setTimeout(() => startVoiceCall(), 0);
+    }
   };
 
   const startListeningInCall = () => {
@@ -2384,6 +2403,110 @@ export const SpeakingChatbot: React.FC = () => {
     );
   };
 
+  const renderInterfaceModeChooser = () => {
+    const routes: Array<{
+      id: InterfaceMode;
+      titleVi: string;
+      titleEn: string;
+      detailVi: string;
+      detailEn: string;
+      metaVi: string;
+      metaEn: string;
+    }> = [
+      {
+        id: 'voice_call',
+        titleVi: 'Phản xạ bằng giọng',
+        titleEn: 'Live voice reflex',
+        detailVi: 'Nghe câu hỏi và trả lời liên tục bằng mic. Tập tốc độ, phát âm và sự tự tin.',
+        detailEn: 'Listen and respond continuously with your mic. Build speed, pronunciation, and confidence.',
+        metaVi: 'Mic · nghe và đáp liên tục',
+        metaEn: 'Mic · listen and respond'
+      },
+      {
+        id: 'interactive_chat',
+        titleVi: 'Hội thoại & sửa câu',
+        titleEn: 'Conversation & sentence repair',
+        detailVi: 'Gõ hoặc ghi âm từng lượt. Xem lỗi, câu tự nhiên và bài sửa ngay sau câu trả lời.',
+        detailEn: 'Type or record one turn at a time. Review errors, natural phrasing, and a repair step.',
+        metaVi: 'Transcript · sửa câu · nói lại',
+        metaEn: 'Transcript · repair · retry'
+      }
+    ];
+
+    return (
+      <section className="border border-editorial-sand/90 bg-white shadow-editorial dark:border-editorial-sandDark dark:bg-editorial-darkSoft">
+        <div className="flex flex-col gap-3 border-b border-editorial-sand/80 px-4 py-4 dark:border-editorial-sandDark sm:flex-row sm:items-end sm:justify-between sm:px-5">
+          <div className="min-w-0">
+            <div className="ecu-kicker">{globalLang === 'vi' ? 'CHỌN CÁCH LUYỆN' : 'CHOOSE A PRACTICE ROOM'}</div>
+            <h2 className="mt-1 font-heading text-base font-bold text-editorial-ink dark:text-white sm:text-lg">
+              {globalLang === 'vi' ? 'Hai phòng luyện nói, hai mục tiêu rõ ràng' : 'Two speaking rooms, two clear goals'}
+            </h2>
+            <p className="mt-1 max-w-2xl text-xs leading-relaxed text-editorial-inkMuted dark:text-slate-300">
+              {globalLang === 'vi'
+                ? 'Chọn cách luyện phù hợp với buổi học này. Bạn có thể đổi phòng bất cứ lúc nào mà không mất lịch sử.'
+                : 'Choose the room that matches today’s goal. You can switch rooms without losing your session history.'}
+            </p>
+          </div>
+          <span className="shrink-0 text-[11px] font-semibold text-editorial-inkMuted">
+            {globalLang === 'vi'
+              ? `Đang ở: ${interfaceMode === 'voice_call' ? 'Phản xạ bằng giọng' : 'Hội thoại & sửa câu'}`
+              : `Current: ${interfaceMode === 'voice_call' ? 'Live voice reflex' : 'Conversation & repair'}`}
+          </span>
+        </div>
+
+        <div className="grid gap-3 p-3 sm:grid-cols-2 sm:p-4">
+          {routes.map((route) => {
+            const isActive = interfaceMode === route.id;
+            const isVoiceRoute = route.id === 'voice_call';
+            const actionLabel = isActive
+              ? isVoiceRoute && callActive
+                ? globalLang === 'vi' ? 'Đang luyện' : 'In progress'
+                : globalLang === 'vi' ? 'Đang mở' : 'Open'
+              : globalLang === 'vi' ? 'Mở phòng' : 'Open room';
+
+            return (
+              <button
+                key={route.id}
+                type="button"
+                aria-pressed={isActive}
+                onClick={() => switchInterfaceMode(route.id, isVoiceRoute)}
+                className={`group flex min-h-[132px] flex-col justify-between rounded-xl border p-4 text-left transition-all ${isActive
+                  ? 'border-accent-500 bg-accent-50/60 ring-1 ring-accent-500/20 dark:bg-accent-500/10'
+                  : 'border-editorial-sand bg-editorial-cream/45 hover:border-accent-500/60 hover:bg-accent-50/30 dark:border-editorial-sandDark dark:bg-editorial-dark'
+                  }`}
+              >
+                <div className="flex items-start gap-3">
+                  <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${isActive
+                    ? 'bg-editorial-ink text-white dark:bg-white dark:text-editorial-ink'
+                    : 'bg-editorial-cream text-accent-600 dark:bg-editorial-darkSoft dark:text-accent-300'
+                    }`}>
+                    {isVoiceRoute ? <Headphones className="h-4 w-4" /> : <MessageSquare className="h-4 w-4" />}
+                  </span>
+                  <span className="min-w-0">
+                    <span className="flex items-center gap-2 font-heading text-sm font-bold text-editorial-ink dark:text-white">
+                      {globalLang === 'vi' ? route.titleVi : route.titleEn}
+                      {isActive && <CheckCircle2 className="h-4 w-4 shrink-0 text-growth-600 dark:text-growth-400" />}
+                    </span>
+                    <span className="mt-1 block text-xs leading-relaxed text-editorial-inkMuted dark:text-slate-300">
+                      {globalLang === 'vi' ? route.detailVi : route.detailEn}
+                    </span>
+                  </span>
+                </div>
+                <span className="mt-3 flex items-center justify-between gap-2 border-t border-editorial-sand/70 pt-2.5 text-[11px] font-semibold dark:border-editorial-sandDark">
+                  <span className="text-editorial-inkMuted">{globalLang === 'vi' ? route.metaVi : route.metaEn}</span>
+                  <span className={isActive ? 'text-accent-700 dark:text-accent-300' : 'text-editorial-inkMuted group-hover:text-accent-600'}>
+                    {actionLabel}
+                    {!isActive && <ArrowRight className="ml-1 inline h-3.5 w-3.5" />}
+                  </span>
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </section>
+    );
+  };
+
   const renderCoachMissionCard = () => {
     if (!isAuthenticated) return null;
     const coachStage = completedCoachCriteria > 0 && completedCoachCriteria === coachCriteria.length
@@ -2864,6 +2987,7 @@ export const SpeakingChatbot: React.FC = () => {
 
     return (
       <div className="ecu-shell ecu-speaking-studio space-y-5">
+        {renderInterfaceModeChooser()}
         {/* Clean Minimal Top Bar */}
         <div className="ecu-speaking-header flex flex-wrap items-center justify-between gap-2 rounded-none border border-l-4 border-editorial-sand/90 border-l-accent-500 bg-white px-2.5 py-2.5 shadow-editorial dark:border-editorial-sandDark dark:bg-editorial-darkSoft sm:px-3">
           <div className="flex items-center gap-2.5">
@@ -2980,17 +3104,11 @@ export const SpeakingChatbot: React.FC = () => {
             </button>
 
             <button
-              role="tab"
-              aria-selected={interfaceMode === 'voice_call'}
-              onClick={() => {
-                stopSpeaking();
-                stopAudioMeter();
-                setInterfaceMode('interactive_chat');
-              }}
+              onClick={() => switchInterfaceMode('interactive_chat')}
               className="px-3 py-1.5 rounded-xl border border-editorial-sand dark:border-editorial-sandDark bg-white dark:bg-editorial-darkSoft text-xs font-semibold inline-flex items-center gap-1.5 hover:border-accent-500"
             >
               <MessageSquare className="w-3.5 h-3.5 text-accent-500" />
-              <span>{globalLang === 'vi' ? 'Xem khung chat' : 'Chat View'}</span>
+              <span>{globalLang === 'vi' ? 'Hội thoại & sửa câu' : 'Conversation & repair'}</span>
             </button>
 
             <button
@@ -3639,6 +3757,7 @@ export const SpeakingChatbot: React.FC = () => {
   // ============================================================================
   return (
     <div className="ecu-shell ecu-speaking-studio space-y-4">
+      {renderInterfaceModeChooser()}
       {/* TOP BAR: Direct 1:1 Speaking Practice Studio */}
       <div className="ecu-speaking-header flex flex-wrap items-center justify-between gap-3 rounded-none border border-l-4 border-editorial-sand/90 border-l-accent-500 bg-white px-4 py-3 shadow-editorial dark:border-editorial-sandDark dark:bg-editorial-darkSoft">
         <div className="flex items-center gap-3 min-w-0">
@@ -3690,28 +3809,6 @@ export const SpeakingChatbot: React.FC = () => {
         </div>
 
         <div className="flex flex-wrap items-center gap-1.5">
-          <div role="tablist" aria-label={globalLang === 'vi' ? 'Chế độ tương tác' : 'Interaction mode'} className="inline-flex items-center gap-1 border-b border-editorial-sand text-xs font-semibold dark:border-editorial-sandDark">
-            <button
-              onClick={() => {
-                setInterfaceMode('voice_call');
-                startVoiceCall();
-              }}
-              className="flex items-center gap-1.5 border-b-2 border-transparent px-3 py-2 text-editorial-inkMuted transition-colors hover:border-editorial-sand hover:text-accent-600"
-            >
-              <Headphones className="w-3.5 h-3.5" />
-              <span>{globalLang === 'vi' ? 'Luyện nói bằng giọng' : 'Voice practice'}</span>
-            </button>
-            <button
-              role="tab"
-              aria-selected={interfaceMode === 'interactive_chat'}
-              onClick={() => setInterfaceMode('interactive_chat')}
-              className="flex items-center gap-1.5 border-b-2 border-editorial-ink px-3 py-2 text-editorial-ink dark:border-white dark:text-white"
-            >
-              <MessageSquare className="w-3.5 h-3.5" />
-              <span>{globalLang === 'vi' ? 'Hội thoại & Sửa bài' : 'Conversation & Review'}</span>
-            </button>
-          </div>
-
           <button
             onClick={() => setShowCoachOptions((s) => !s)}
             className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition-colors ${
