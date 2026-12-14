@@ -25,6 +25,7 @@ run_test/cache/
 run_test/logs/
 run_test/bin/
 run_test/scripts/
+**/run_test/.gocache/
 .DS_Store
 Thumbs.db
 *.log

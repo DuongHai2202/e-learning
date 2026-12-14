@@ -135,7 +135,12 @@ try {
     if (Test-Port $project.ApiPort) {
       Write-Host "  [--] API :$($project.ApiPort) is already running" -ForegroundColor DarkYellow
     } else {
-      $apiCommand = "`$env:PORT = '$($project.ApiPort)'; `$env:PUBLIC_APP_URL = 'http://localhost:$($project.FrontendPort)'; go run ./cmd/api"
+      # Keep Go's build cache inside the project. This makes the one-click
+      # launcher work on machines where the default user cache is restricted.
+      $goCacheDirectory = Join-Path $project.Server 'run_test\.gocache'
+      New-Item -ItemType Directory -Force -Path $goCacheDirectory | Out-Null
+      $safeGoCacheDirectory = $goCacheDirectory.Replace("'", "''")
+      $apiCommand = "`$env:GOCACHE = '$safeGoCacheDirectory'; `$env:PORT = '$($project.ApiPort)'; `$env:PUBLIC_APP_URL = 'http://localhost:$($project.FrontendPort)'; go run ./cmd/api"
       Start-Terminal "$($project.Name) - API :$($project.ApiPort)" $project.Server $apiCommand
       Write-Host "  [OK] API terminal opened on :$($project.ApiPort)" -ForegroundColor Green
     }
